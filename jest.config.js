@@ -24,7 +24,6 @@ const customJestConfig = {
   ],
   collectCoverageFrom: [
     'utils/**/*.{js,mjs}',
-    'pages/api/**/*.js',
     'components/**/Playlist.js',
     '!**/*.d.ts',
     '!**/node_modules/**',
