@@ -48,3 +48,4 @@ test-results/
 
 # nightly matcher logs
 scripts/spotify/nightly*.log
+.spotify-token.json
