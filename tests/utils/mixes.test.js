@@ -546,6 +546,75 @@ describe('getPostsSlugs', () => {
   });
 });
 
+describe('getPostBySlug player capabilities', () => {
+  beforeEach(() => {
+    clearCache();
+    mockReaddirSync.mockClear();
+    mockReadFileSync.mockClear();
+    mockExistsSync.mockClear();
+    mockMatter.mockClear();
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    jest.spyOn(process, 'cwd').mockReturnValue('/test');
+  });
+
+  afterEach(() => {
+    console.error.mockRestore();
+    process.cwd.mockRestore();
+  });
+
+  // Build one year whose audio and Spotify id are set independently, so each
+  // quadrant of the capability matrix can be asked for directly.
+  async function playersFor({ hasAudio, playlistId }) {
+    mockReaddirSync.mockReturnValue(['2099']);
+    // No peaks.json for this year; everything else the loader probes exists.
+    mockExistsSync.mockImplementation((path) => !String(path).includes('peaks.json'));
+    mockReadFileSync.mockImplementation((path) => {
+      if (String(path).includes('.md')) return Buffer.from(mockMarkdownContent);
+      if (String(path).includes('.m3u8')) return mockM3U8Content;
+      return '';
+    });
+
+    const data = { title: 2099, date: new Date('2099-12-25') };
+    if (playlistId) data.spotifyPlaylistId = playlistId;
+    mockMatter.mockReturnValue({ data, excerpt: '', content: '' });
+
+    mockParserManifest = hasAudio
+      ? { segments: [{ title: 'A Song - An Artist', uri: 'a.mp3', duration: 100 }] }
+      : { segments: [] };
+
+    const result = await getPostBySlug('2099');
+    return result.post.players;
+  }
+
+  test('a year with audio and no playlist offers the native player only', async () => {
+    expect(await playersFor({ hasAudio: true, playlistId: null })).toEqual({
+      native: true,
+      spotify: false,
+    });
+  });
+
+  test('a year with a playlist and no audio offers the embed only', async () => {
+    expect(await playersFor({ hasAudio: false, playlistId: 'abc123' })).toEqual({
+      native: false,
+      spotify: true,
+    });
+  });
+
+  test('a year with both offers both', async () => {
+    expect(await playersFor({ hasAudio: true, playlistId: 'abc123' })).toEqual({
+      native: true,
+      spotify: true,
+    });
+  });
+
+  test('a year with neither offers neither', async () => {
+    expect(await playersFor({ hasAudio: false, playlistId: null })).toEqual({
+      native: false,
+      spotify: false,
+    });
+  });
+});
+
 describe('getPostBySlug', () => {
   beforeEach(() => {
     clearCache(); // Clear the cached mixes between tests

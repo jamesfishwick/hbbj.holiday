@@ -10,3 +10,4 @@ export * from './MixPlayer';
 export * from './Playlist';
 export * from './Search';
 export * from './Seo';
+export * from './SpotifyEmbed';

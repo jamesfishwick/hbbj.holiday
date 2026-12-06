@@ -112,9 +112,9 @@ function formatPlaylist(playlist, directory) {
     const basename = item.uri.split('/').pop();
     // Some m3u8 files percent-encode their paths while peaks.json is keyed by the
     // real filename, so a lookup has to try both spellings.
-    let decodedBasename = basename;
+    let _decodedBasename = basename;
     try {
-      decodedBasename = decodeURIComponent(basename);
+      _decodedBasename = decodeURIComponent(basename);
     } catch {
       // A malformed escape sequence leaves the raw name as the only candidate.
     }
@@ -251,6 +251,14 @@ export async function getPostBySlug(slug) {
   // Waveform peaks are attached here rather than during the shared parse,
   // because getSortedMixes also feeds the homepage and the search index, and
   // neither renders a player.
+  // Which players a year can offer is derived from its own data rather than
+  // declared, so the two cannot disagree. A year with audio gets the native
+  // player, a year with a playlist id gets the embed, a year with both gets both.
+  const players = {
+    native: playlist.some((track) => track.musicSrc !== ''),
+    spotify: Boolean(frontmatter.spotifyPlaylistId),
+  };
+
   const peaks = readPeaks(slug);
   const playlistWithPeaks = playlist.map((track) => ({
     ...track,
@@ -266,6 +274,7 @@ export async function getPostBySlug(slug) {
       content,
       excerpt,
       playlist: playlistWithPeaks,
+      players,
       error: error || null, // Set error to null if undefined
     },
     previousPost,

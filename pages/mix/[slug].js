@@ -9,6 +9,7 @@ import {
   MixPlayer,
   PlaylistDisplay,
   SEO,
+  SpotifyEmbed,
   Squiggle,
   Triangle,
   useMixPlayer,
@@ -137,7 +138,13 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
             {/* The player precedes the tracklist so that `sticky bottom-0` has a
                 scroll range to pin through; as the last child it would simply sit
                 at the foot of the document, out of view while a track plays. */}
-            {player.hasPlayable && <MixPlayer tracks={post.playlist} player={player} />}
+            {post.players.native && <MixPlayer tracks={post.playlist} player={player} />}
+            {post.players.spotify && (
+              <SpotifyEmbed
+                playlistId={frontmatter.spotifyPlaylistId}
+                title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
+              />
+            )}
             <PlaylistDisplay
               tracks={post.playlist}
               currentIndex={player.hasPlayable ? player.currentIndex : null}
