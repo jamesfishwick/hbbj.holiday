@@ -135,11 +135,18 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               className="absolute -bottom-2 left-4 w-10 h-10 text-accent opacity-25"
               dotSize={5}
             />
-            {/* The player precedes the tracklist so that `sticky bottom-0` has a
-                scroll range to pin through; as the last child it would simply sit
-                at the foot of the document, out of view while a track plays. */}
+            {/* The native player is fixed to the viewport, so its position here
+                has no bearing on where it renders. It is first because the embed
+                below is part of the document flow and reads as a sibling of the
+                tracklist. */}
             {post.players.native && <MixPlayer tracks={post.playlist} player={player} />}
-            {post.players.spotify && (
+            {/* Only one player mounts. The two are cross-origin with no
+                postMessage channel, so neither could ever pause the other, and a
+                year with both audio and a playlist id would have played two mixes
+                over each other the moment create-playlists.mjs wrote an id onto
+                one of the 16 years that have audio. The site's own player wins
+                where a year has both, because it is the complete mix. */}
+            {!post.players.native && post.players.spotify && (
               <SpotifyEmbed
                 playlistId={frontmatter.spotifyPlaylistId}
                 title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}

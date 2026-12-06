@@ -1,7 +1,8 @@
 # Scripts
 
-All of these run locally and commit their output. None runs in the Netlify
-build, which therefore needs no credentials and no audio decoder.
+The Spotify and waveform scripts run locally and commit their output, so the
+Netlify build needs no credentials and no audio decoder. `generate-search-data`
+and `generate-sitemap` do run in the build, from `prebuild` in `package.json`.
 
 ## Waveform peaks
 
@@ -77,4 +78,4 @@ pnpm generate-search
 node scripts/generate-sitemap.mjs
 ```
 
-Both run in the Netlify build, ahead of `next build`.
+Both run in the Netlify build, ahead of `next build`, from `prebuild`.

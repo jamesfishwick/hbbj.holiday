@@ -49,10 +49,14 @@ function PauseIcon() {
 export function MixPlayer({ tracks, player }) {
   const { currentIndex, isPlaying, currentTime, duration, error, hasPlayable, audioRef } = player;
   const current = currentIndex === null ? null : tracks[currentIndex];
+  const position = `${formatTime(currentTime)} of ${formatTime(duration)}`;
 
   // Arrow keys seek and k toggles, bound to the player rather than the document
   // so they do not steal the space bar from page scrolling or from the search box.
   function onKeyDown(event) {
+    // The seek slider handles its own arrow keys, and handling them here as well
+    // would move the playhead twice per press.
+    if (event.target instanceof HTMLInputElement) return;
     if (event.key === 'ArrowLeft') {
       event.preventDefault();
       player.seekBy(-5);
@@ -68,8 +72,11 @@ export function MixPlayer({ tracks, player }) {
   return (
     <>
       {/* Reserves the bar's height in flow, because the bar itself is fixed and
-          would otherwise cover the last rows of the tracklist. */}
-      <div aria-hidden="true" className="h-32" />
+          would otherwise cover the last rows of the tracklist. The bar has one
+          height now that the error region is always rendered, so this is a single
+          measured value: 4px top border, 24px of py-3, a 44px button row, 8px,
+          the 52px waveform, 8px, and a 16px message line. */}
+      <div aria-hidden="true" className="h-40" />
 
       {/* Fixed rather than sticky: the article clips its Memphis decorations with
           overflow-hidden, which makes it the scroll container for a sticky child
@@ -129,14 +136,39 @@ export function MixPlayer({ tracks, player }) {
             </p>
           </div>
 
-          {/* The waveform is the seek control: wavesurfer turns a click into a seek. */}
-          <div ref={player.containerRef} className="mt-2 cursor-pointer" />
+          {/* The canvas draws the waveform and is the mouse seek surface, but
+              wavesurfer renders it into a shadow root that contributes nothing
+              focusable and nothing role-bearing, so on its own it offered
+              absolute seek to a mouse only. A real range input sits over it at
+              full size to carry the name, the role and the value, and to make
+              the same seek reachable from the keyboard and from assistive tech.
+              The canvas is hidden from the tree so the control is not announced
+              twice. */}
+          <div className="relative mt-2">
+            <div ref={player.containerRef} aria-hidden="true" className="cursor-pointer" />
+            <input
+              type="range"
+              className="absolute inset-0 h-full w-full cursor-pointer opacity-0"
+              min={0}
+              max={Math.max(1, Math.floor(duration))}
+              step={1}
+              value={Math.min(Math.floor(currentTime), Math.max(1, Math.floor(duration)))}
+              onChange={(event) => player.seekToSeconds(Number(event.target.value))}
+              disabled={!hasPlayable || duration === 0}
+              aria-label="Seek"
+              aria-valuetext={position}
+            />
+          </div>
 
-          {error ? (
-            <output className="mt-2 block text-xs text-danger">
-              That track could not be played. {error}
-            </output>
-          ) : null}
+          {/* Rendered unconditionally, with only its text conditional. A live
+              region inserted into the DOM together with its content is announced
+              unreliably or not at all across NVDA, JAWS and VoiceOver, which made
+              the one message explaining why nothing is playing the least likely
+              to be heard. Always being present also fixes the bar's height, so
+              the spacer above has one height to reserve. */}
+          <output className="mt-2 block min-h-[1rem] text-xs text-danger">
+            {error ? `That track could not be played. ${error}` : ''}
+          </output>
         </div>
       </section>
     </>

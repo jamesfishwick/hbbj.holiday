@@ -107,28 +107,35 @@ export function PlaylistDisplay({
               {/* Track Info */}
               <div className="flex-grow">
                 <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+                  {/* Spans, not h4/p: a button permits phrasing content only, and
+                      a heading per row also meant a 30-track page offered 30
+                      headings to anyone skimming by heading. */}
                   <div className="flex-grow">
-                    <h4 className="font-medium text-dark-blue dark:text-cream">{track.name}</h4>
-                    <p className="text-sm text-gray-600 dark:text-gray-400">{track.singer}</p>
+                    <span className="block font-medium text-dark-blue dark:text-cream">
+                      {track.name}
+                    </span>
+                    <span className="block text-sm text-gray-600 dark:text-gray-400">
+                      {track.singer}
+                    </span>
                   </div>
                 </div>
               </div>
 
+              {/* Present at every width and in the accessibility tree. This was
+                  hidden sm:block, so it was display:none on a phone, and the row
+                  label below used to delete it from the tree at every width.
+                  Telling a visitor which tracks the streaming version is missing
+                  is what the coverage feature is for. */}
               {coverage && !track.spotifyUri ? (
-                <span
-                  className="text-xs text-gray-400 dark:text-gray-500 hidden sm:block"
-                  title="Not on Spotify"
-                >
-                  not on Spotify
-                </span>
+                <span className="text-xs text-gray-400 dark:text-gray-500">not on Spotify</span>
               ) : null}
 
               {/* Duration if available */}
-              {track.duration && (
-                <span className="text-sm text-gray-500 dark:text-gray-400 hidden sm:block">
+              {track.duration ? (
+                <span className="text-sm text-gray-500 dark:text-gray-400">
                   {formatDuration(track.duration)}
                 </span>
-              )}
+              ) : null}
             </>
           );
 
@@ -149,7 +156,13 @@ export function PlaylistDisplay({
               onClick={() => onSelectTrack(index)}
               disabled={!playable}
               aria-current={isCurrent ? 'true' : undefined}
-              aria-label={`Play ${track.name} by ${track.singer}`}
+              // No aria-label: one on a button overrides its descendant content
+              // outright, which deleted the coverage marker and the duration from
+              // the accessibility tree. The name now computes from the row, so a
+              // screen reader reads the same words that are on screen.
+              // aria-pressed carries the state instead, because the label used to
+              // say "Play" even when activating the row would pause it.
+              aria-pressed={isCurrent ? isPlaying : undefined}
               className={`${ROW_BASE} ${hover} ${striping} ${rule} ${active} w-full text-left min-h-[44px] disabled:opacity-50 disabled:cursor-not-allowed`}
             >
               {body}

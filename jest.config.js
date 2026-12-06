@@ -25,6 +25,12 @@ const customJestConfig = {
   collectCoverageFrom: [
     'utils/**/*.{js,mjs}',
     'components/**/Playlist.js',
+    // The modules this branch adds. Leaving them out meant the diff's whole
+    // reason for existing was uncollected, so adding a test for any of them
+    // moved no number and the gate could not notice their absence.
+    'components/common/MixPlayer/**/*.js',
+    'components/common/SpotifyEmbed/**/*.js',
+    'scripts/**/*.mjs',
     '!**/*.d.ts',
     '!**/node_modules/**',
     '!**/.next/**',

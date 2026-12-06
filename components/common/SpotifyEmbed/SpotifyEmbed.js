@@ -22,7 +22,10 @@ export function SpotifyEmbed({ playlistId, title, height = 420 }) {
         style={{ borderRadius: '12px' }}
         frameBorder="0"
         loading="lazy"
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        // No autoplay and no clipboard-write: neither is needed to play a
+        // playlist on request, and autoplay is what let the embed start over the
+        // top of the site's own player.
+        allow="encrypted-media; fullscreen; picture-in-picture"
       />
     </section>
   );

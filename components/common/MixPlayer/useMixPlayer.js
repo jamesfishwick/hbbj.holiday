@@ -186,6 +186,18 @@ export function useMixPlayer(
     [wave]
   );
 
+  // Absolute seek, which the canvas could only ever offer to a mouse. The slider
+  // in MixPlayer drives this.
+  const seekToSeconds = useCallback(
+    (seconds) => {
+      if (!wave) return;
+      const total = wave.getDuration();
+      if (!total) return;
+      wave.seekTo(Math.min(1, Math.max(0, seconds / total)));
+    },
+    [wave]
+  );
+
   // Advance on track end, so a mix plays through.
   useEffect(() => {
     if (!wave) return;
@@ -260,6 +272,7 @@ export function useMixPlayer(
     next,
     previous,
     seekBy,
+    seekToSeconds,
   };
 }
 
