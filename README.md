@@ -45,15 +45,17 @@ Build command: `node scripts/generate-sitemap.mjs && npm run build && npx next e
 
 ## Music Compilations
 
-Each year features a unique playlist of eclectic Christmas and holiday-themed music tracks, available from 2006-2024.
+Each year features a unique playlist of eclectic Christmas and holiday-themed music tracks, one a year since 2006.
 
-## Spotify Integration
+## Spotify
 
-The site includes searchable Spotify playlists for select years. To set up:
+Years that have a Spotify playlist carry its id in their frontmatter and render
+an embed from it. Years built from local audio play in the site's own waveform
+player instead, and a year with both shows both.
 
-1. Get Spotify API credentials from https://developer.spotify.com/dashboard
-2. Create `.env` file (see `.env.example`)
-3. Run `npm run test-spotify` to verify credentials
-4. Run `npm run fetch-spotify` to generate tracklists
+`pnpm spotify:match` searches Spotify for every track and records what it found,
+which is where the "24 on Spotify" line on a tracklist comes from. It needs
+credentials from https://developer.spotify.com/dashboard in a `.env` file, it is
+read-only, and it runs locally rather than in the build.
 
-See `NEXT_STEPS.md` for detailed setup instructions.
+See `scripts/README.md`.

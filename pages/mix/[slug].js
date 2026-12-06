@@ -150,6 +150,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               currentIndex={player.hasPlayable ? player.currentIndex : null}
               isPlaying={player.isPlaying}
               onSelectTrack={player.hasPlayable ? player.play : undefined}
+              coverage={post.spotifyCoverage}
             />
           </div>
         )}

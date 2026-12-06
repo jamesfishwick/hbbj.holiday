@@ -546,6 +546,128 @@ describe('getPostsSlugs', () => {
   });
 });
 
+describe('getPostBySlug Spotify coverage', () => {
+  beforeEach(() => {
+    clearCache();
+    mockReaddirSync.mockClear();
+    mockReadFileSync.mockClear();
+    mockExistsSync.mockClear();
+    mockMatter.mockClear();
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    jest.spyOn(process, 'cwd').mockReturnValue('/test');
+  });
+
+  afterEach(() => {
+    console.error.mockRestore();
+    process.cwd.mockRestore();
+  });
+
+  // Drive one three-track year whose sidecar the caller supplies, so each
+  // coverage case can be asked for without a fixture file on disk.
+  async function postWithSidecar(sidecar) {
+    mockReaddirSync.mockReturnValue(['2099']);
+    mockExistsSync.mockImplementation((path) => {
+      const p = String(path);
+      if (p.includes('peaks.json')) return false;
+      if (p.includes('spotify.json')) return sidecar !== null;
+      return true;
+    });
+    mockReadFileSync.mockImplementation((path) => {
+      const p = String(path);
+      if (p.includes('spotify.json')) return JSON.stringify(sidecar);
+      if (p.includes('.md')) return Buffer.from(mockMarkdownContent);
+      if (p.includes('.m3u8')) return mockM3U8Content;
+      return '';
+    });
+    mockMatter.mockReturnValue({
+      data: { title: 2099, date: new Date('2099-12-25') },
+      excerpt: '',
+      content: '',
+    });
+    mockParserManifest = {
+      segments: [
+        { title: 'One - A', uri: 'a.mp3', duration: 10 },
+        { title: 'Two - B', uri: 'b.mp3', duration: 20 },
+        { title: 'Three - C', uri: 'c.mp3', duration: 30 },
+      ],
+    };
+    return (await getPostBySlug('2099')).post;
+  }
+
+  test('reports null when no match has ever been run', async () => {
+    const post = await postWithSidecar(null);
+
+    // Null rather than zero: "none found" and "never looked" are different
+    // answers and must not render the same.
+    expect(post.spotifyCoverage).toBeNull();
+    expect(post.playlist.every((t) => t.spotifyUri === null)).toBe(true);
+  });
+
+  test('counts only the tracks that matched', async () => {
+    const post = await postWithSidecar({
+      tracks: [
+        { index: 0, uri: 'spotify:track:aaa' },
+        { index: 1, uri: null },
+        { index: 2, uri: 'spotify:track:ccc' },
+      ],
+    });
+
+    expect(post.spotifyCoverage).toEqual({ matched: 2, total: 3 });
+  });
+
+  test('merges each uri onto its own track by index', async () => {
+    const post = await postWithSidecar({
+      tracks: [
+        { index: 0, uri: 'spotify:track:aaa' },
+        { index: 1, uri: null },
+        { index: 2, uri: 'spotify:track:ccc' },
+      ],
+    });
+
+    expect(post.playlist.map((t) => t.spotifyUri)).toEqual([
+      'spotify:track:aaa',
+      null,
+      'spotify:track:ccc',
+    ]);
+  });
+
+  test('reports zero matched when the sidecar found nothing', async () => {
+    const post = await postWithSidecar({
+      tracks: [
+        { index: 0, uri: null },
+        { index: 1, uri: null },
+        { index: 2, uri: null },
+      ],
+    });
+
+    // Distinct from the null case above, and that distinction is the point.
+    expect(post.spotifyCoverage).toEqual({ matched: 0, total: 3 });
+  });
+
+  test('survives an unreadable sidecar rather than failing the build', async () => {
+    mockReaddirSync.mockReturnValue(['2099']);
+    mockExistsSync.mockImplementation((path) => !String(path).includes('peaks.json'));
+    mockReadFileSync.mockImplementation((path) => {
+      const p = String(path);
+      if (p.includes('spotify.json')) return '{ not json';
+      if (p.includes('.md')) return Buffer.from(mockMarkdownContent);
+      if (p.includes('.m3u8')) return mockM3U8Content;
+      return '';
+    });
+    mockMatter.mockReturnValue({
+      data: { title: 2099, date: new Date('2099-12-25') },
+      excerpt: '',
+      content: '',
+    });
+    mockParserManifest = { segments: [{ title: 'One - A', uri: 'a.mp3', duration: 10 }] };
+
+    const { post } = await getPostBySlug('2099');
+
+    expect(post.spotifyCoverage).toBeNull();
+    expect(post.playlist).toHaveLength(1);
+  });
+});
+
 describe('getPostBySlug player capabilities', () => {
   beforeEach(() => {
     clearCache();

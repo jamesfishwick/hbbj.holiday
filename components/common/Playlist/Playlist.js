@@ -28,6 +28,7 @@ export function PlaylistDisplay({
   currentIndex = null,
   isPlaying = false,
   onSelectTrack,
+  coverage = null,
 }) {
   if (!tracks || !Array.isArray(tracks) || tracks.length === 0) {
     return null;
@@ -62,7 +63,16 @@ export function PlaylistDisplay({
 
         {/* Total duration if available */}
         {tracks.length > 0 && (
-          <div className="text-sm text-gray-500 dark:text-gray-400">{tracks.length} tracks</div>
+          <div className="text-sm text-gray-500 dark:text-gray-400">
+            {tracks.length} tracks
+            {/* Only worth saying when some are missing; "27 of 27" is noise. */}
+            {coverage && coverage.matched < coverage.total ? (
+              <span className="text-teal dark:text-light-blue">
+                {' '}
+                &middot; {coverage.matched} on Spotify
+              </span>
+            ) : null}
+          </div>
         )}
       </div>
 
@@ -103,6 +113,15 @@ export function PlaylistDisplay({
                   </div>
                 </div>
               </div>
+
+              {coverage && !track.spotifyUri ? (
+                <span
+                  className="text-xs text-gray-400 dark:text-gray-500 hidden sm:block"
+                  title="Not on Spotify"
+                >
+                  not on Spotify
+                </span>
+              ) : null}
 
               {/* Duration if available */}
               {track.duration && (
@@ -150,11 +169,16 @@ PlaylistDisplay.propTypes = {
       artist: PropTypes.string,
       duration: PropTypes.number,
       musicSrc: PropTypes.string,
+      spotifyUri: PropTypes.string,
     })
   ),
   currentIndex: PropTypes.number,
   isPlaying: PropTypes.bool,
   onSelectTrack: PropTypes.func,
+  coverage: PropTypes.shape({
+    matched: PropTypes.number,
+    total: PropTypes.number,
+  }),
 };
 
 export default PlaylistDisplay;

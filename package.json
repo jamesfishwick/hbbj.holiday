@@ -17,7 +17,10 @@
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
-    "prebuild": "node scripts/generate-search-data.mjs && node scripts/generate-sitemap.mjs"
+    "prebuild": "node scripts/generate-search-data.mjs && node scripts/generate-sitemap.mjs",
+    "spotify:match": "node --env-file=.env scripts/spotify/match-tracks.mjs",
+    "spotify:report": "node scripts/spotify/match-tracks.mjs --report",
+    "peaks": "node scripts/generate-waveform-peaks.mjs"
   },
   "dependencies": {
     "caniuse-lite": "^1.0.30001830",

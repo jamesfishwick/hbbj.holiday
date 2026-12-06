@@ -74,6 +74,20 @@ function splitTitle(rawTitle) {
 // Waveform peaks are generated offline by scripts/generate-waveform-peaks.mjs and
 // committed, so the build needs no decoder and the player can draw a waveform
 // before fetching any audio. A year without the file simply has no waveform.
+// Spotify match results are produced offline by scripts/spotify/match-tracks.mjs
+// and committed, so the build calls no API and a changed match shows up as a
+// reviewable diff. A year without the file simply has no coverage data.
+function readSpotifyMatches(directory) {
+  const matchPath = `content/mixes/${directory}/spotify.json`;
+  if (!fs.existsSync(matchPath)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(matchPath, 'utf8'));
+  } catch (err) {
+    console.error(`${matchPath}: unreadable, continuing without coverage`, err.message);
+    return null;
+  }
+}
+
 function readPeaks(directory) {
   const peaksPath = `content/mixes/${directory}/peaks.json`;
   if (!fs.existsSync(peaksPath)) return null;
@@ -259,11 +273,24 @@ export async function getPostBySlug(slug) {
     spotify: Boolean(frontmatter.spotifyPlaylistId),
   };
 
+  const matches = readSpotifyMatches(slug);
   const peaks = readPeaks(slug);
-  const playlistWithPeaks = playlist.map((track) => ({
+  const playlistWithPeaks = playlist.map((track, index) => ({
     ...track,
     peaks: peaks?.get(decodeFilename(track.musicSrc)) ?? null,
+    // The sidecar is keyed positionally against this same tracklist, so a
+    // reorder shows up as a mismatched index rather than a silent wrong match.
+    spotifyUri: matches?.tracks?.[index]?.uri ?? null,
   }));
+
+  // Null rather than zero when nothing has been matched yet: "none found" and
+  // "never looked" must not render the same.
+  const spotifyCoverage = matches
+    ? {
+        matched: playlistWithPeaks.filter((t) => t.spotifyUri).length,
+        total: playlistWithPeaks.length,
+      }
+    : null;
 
   return {
     frontmatter,
@@ -275,6 +302,7 @@ export async function getPostBySlug(slug) {
       excerpt,
       playlist: playlistWithPeaks,
       players,
+      spotifyCoverage,
       error: error || null, // Set error to null if undefined
     },
     previousPost,
