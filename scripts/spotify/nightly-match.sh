@@ -18,6 +18,10 @@ set -uo pipefail
 # throwaway git worktree the branch was developed in, so the agent would have kept
 # firing nightly against a path that stopped existing the moment that worktree was
 # removed, failing before anything was logged and with nothing able to unload it.
+# Set before anything shells out. Volta and Homebrew are not on a LaunchAgent's
+# PATH, and this used to sit 33 lines below the first external command.
+export PATH="/opt/homebrew/bin:$HOME/.volta/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 REPO="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel 2>/dev/null)"
 LABEL="holiday.spotify.nightly"
@@ -33,7 +37,10 @@ cd "$REPO" || exit 1
 
 # The single source for the scorer version is the matcher. It was retyped here and
 # in create-playlists.mjs, so three copies could drift apart silently.
-SCORER_VERSION="$(sed -n 's/^const SCORER_VERSION = \([0-9]\+\);.*/\1/p' scripts/spotify/match-tracks.mjs)"
+# POSIX BRE: \+ is a GNU extension, and BSD sed silently matches nothing with
+# it, which made this return empty on every unattended run while working by hand
+# in a shell that has gnu-sed ahead of /usr/bin.
+SCORER_VERSION="$(sed -n 's/^const SCORER_VERSION = \([0-9][0-9]*\);.*/\1/p' scripts/spotify/match-tracks.mjs)"
 if [ -z "$SCORER_VERSION" ]; then
   echo "nightly-match: could not read SCORER_VERSION from match-tracks.mjs" >>"$LOG"
   echo "nightly-match: could not read SCORER_VERSION from match-tracks.mjs" >&2
@@ -64,9 +71,6 @@ if [ ! -f .env ]; then
   echo "nightly-match: no .env in $REPO" >&2
   exit 1
 fi
-
-# Volta and Homebrew are not on a LaunchAgent's PATH.
-export PATH="/opt/homebrew/bin:$HOME/.volta/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 node --env-file=.env scripts/spotify/match-tracks.mjs >>"$LOG" 2>&1
 matcher_status=$?

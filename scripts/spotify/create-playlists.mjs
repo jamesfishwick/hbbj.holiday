@@ -231,6 +231,9 @@ function blockers(year) {
   return { found, sidecar };
 }
 
+// Ids created during this process, so a failure can name what it abandoned.
+const createdThisRun = [];
+
 async function publish(token, year, sidecar, replace) {
   const uris = sidecar.tracks.filter((t) => t.uri).map((t) => t.uri);
   const existing = frontmatterPlaylistId(year);
@@ -317,12 +320,12 @@ if (isMain) {
   console.log();
   for (const row of plan) {
     console.log(
-      `${row.year}  ${row.matched}/${row.total} matched  ${isReady(row, replace) ? 'READY' : 'BLOCKED'}`
+      `${row.year}  ${row.matched}/${row.total} matched  ${isReady(row.blockers, replace) ? 'READY' : 'BLOCKED'}`
     );
     for (const b of row.blockers) console.log(`    - ${b.why}`);
   }
 
-  const ready = plan.filter((r) => isReady(r, replace));
+  const ready = plan.filter((r) => isReady(r.blockers, replace));
 
   if (!create) {
     console.log(`\n${ready.length} of ${plan.length} year(s) ready.`);

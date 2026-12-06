@@ -53,7 +53,8 @@
         "recommended": true
       },
       "correctness": {
-        "recommended": true
+        "recommended": true,
+        "noUndeclaredVariables": "error"
       },
       "performance": {
         "recommended": true
@@ -72,6 +73,7 @@
     }
   },
   "javascript": {
+    "globals": ["jest"],
     "formatter": {
       "quoteStyle": "single",
       "trailingCommas": "es5",
