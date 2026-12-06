@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 20,
+  "matched": 18,
   "total": 26,
   "tracks": [
     {
@@ -33,13 +33,19 @@
         "name": "Please Come Home For Christmas",
         "artist": "The Insight (featuring Johnny & Edgar Winter)"
       },
-      "uri": "spotify:track:2jjTpxLZ7rjVFgwgjKbUjk",
+      "uri": null,
       "name": "Christmas (Baby Please Come Home)",
       "artist": "Chris Young",
       "durationMs": 162364,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "Please Come Home For Christmas The Insight (featuring Johnny & Edgar Winter)",
-      "score": 0.65
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:2jjTpxLZ7rjVFgwgjKbUjk",
+        "name": "Christmas (Baby Please Come Home)",
+        "artist": "Chris Young",
+        "durationMs": 162364
+      }
     },
     {
       "index": 3,
@@ -53,7 +59,7 @@
       "durationMs": 179773,
       "confidence": "exact",
       "query": "track:\"Christmas Time In Motor City\" artist:\"Was (Not Was)\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 4,
@@ -67,7 +73,7 @@
       "durationMs": 151226,
       "confidence": "exact",
       "query": "track:\"Let’s Get It Together This Christmas\" artist:\"Harvey Averne Band\"",
-      "score": 1.125
+      "score": 1
     },
     {
       "index": 5,
@@ -79,9 +85,9 @@
       "name": "Winter Wonderland Reggae",
       "artist": "Byron Lee & The Dragonaires",
       "durationMs": 150600,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"Winter Wonderland\" artist:\"Byron Lee & The Dragonaires\"",
-      "score": 1.083
+      "score": 0.833
     },
     {
       "index": 6,
@@ -103,13 +109,19 @@
         "name": "Merry Christmas Baby",
         "artist": "Dr. John"
       },
-      "uri": "spotify:track:0qdvSONhMber4rXbXlDvYz",
+      "uri": null,
       "name": "Merry Christmas Baby",
       "artist": "Train",
       "durationMs": 201200,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "Merry Christmas Baby Dr. John",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:0qdvSONhMber4rXbXlDvYz",
+        "name": "Merry Christmas Baby",
+        "artist": "Train",
+        "durationMs": 201200
+      }
     },
     {
       "index": 8,
@@ -123,7 +135,7 @@
       "durationMs": 143800,
       "confidence": "exact",
       "query": "track:\"Hey Santa Claus\" artist:\"The Moonglows\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 9,
@@ -149,9 +161,9 @@
         "artist": "Naeleck, Sound Of Legend",
         "durationMs": 137368
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Metal Mike, Alison & Julia Deck The Halls",
-      "score": 0.35
+      "score": 0
     },
     {
       "index": 11,
@@ -187,7 +199,7 @@
       "durationMs": 222013,
       "confidence": "exact",
       "query": "track:\"Ghost of Christmas\" artist:\"Manic Street Preachers\"",
-      "score": 1.125
+      "score": 0.875
     },
     {
       "index": 14,
@@ -201,7 +213,7 @@
       "durationMs": 224918,
       "confidence": "exact",
       "query": "track:\"Christmas, Bring Us\" artist:\"The Grip Weeds\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 15,
@@ -215,7 +227,7 @@
       "durationMs": 191615,
       "confidence": "exact",
       "query": "track:\"Christmas Was Better In The 80s\" artist:\"The Futureheads\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 16,
@@ -229,7 +241,7 @@
       "durationMs": 195746,
       "confidence": "exact",
       "query": "track:\"White Christmas\" artist:\"The Wedding Present\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 17,
@@ -257,7 +269,7 @@
       "durationMs": 240306,
       "confidence": "exact",
       "query": "track:\"Christmas in Prison (Live)\" artist:\"John Prine\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 19,
@@ -271,7 +283,7 @@
       "durationMs": 146844,
       "confidence": "exact",
       "query": "track:\"Christmas '83\" artist:\"Centro-matic\"",
-      "score": 0.875
+      "score": 1
     },
     {
       "index": 20,
@@ -285,7 +297,7 @@
       "durationMs": 259733,
       "confidence": "exact",
       "query": "track:\"Silver Bells\" artist:\"Arlo Guthrie & Ed Gerhard\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 21,
@@ -299,7 +311,7 @@
       "durationMs": 274773,
       "confidence": "exact",
       "query": "track:\"God Rest Ye Merry Gentleman\" artist:\"Jethro Tull\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 22,
@@ -313,7 +325,7 @@
       "durationMs": 215800,
       "confidence": "exact",
       "query": "track:\"Christmas Must Be Tonight\" artist:\"The Band\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 23,
@@ -327,7 +339,7 @@
       "durationMs": 121933,
       "confidence": "exact",
       "query": "track:\"Children Go Where I Send Thee\" artist:\"Odetta\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 24,
@@ -339,9 +351,9 @@
       "name": "River",
       "artist": "CeeLo Green",
       "durationMs": 242333,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"River\" artist:\"Cee Lo Green\"",
-      "score": 0.917
+      "score": 0.75
     },
     {
       "index": 25,
@@ -355,7 +367,9 @@
       "durationMs": 114386,
       "confidence": "exact",
       "query": "track:\"Thank You for Christmas\" artist:\"Bee Gees\"",
-      "score": 1.25
+      "score": 1
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }

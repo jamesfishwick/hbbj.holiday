@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 20,
+  "matched": 17,
   "total": 28,
   "tracks": [
     {
@@ -18,9 +18,9 @@
         "artist": "The Free Design",
         "durationMs": 215692
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Now Sound of Christmas The Free Design",
-      "score": 0.475
+      "score": 0
     },
     {
       "index": 1,
@@ -32,9 +32,9 @@
       "name": "Jesus Christ - Demo",
       "artist": "Big Star",
       "durationMs": 150346,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"Jesus Christ\" artist:\"Big Star\"",
-      "score": 1.083
+      "score": 0.833
     },
     {
       "index": 2,
@@ -48,7 +48,7 @@
       "durationMs": 123960,
       "confidence": "exact",
       "query": "track:\"Carol of the Bells\" artist:\"The Bird and the Bee\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 3,
@@ -62,7 +62,7 @@
       "durationMs": 217733,
       "confidence": "exact",
       "query": "track:\"2000 Miles\" artist:\"Pretenders\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 4,
@@ -76,7 +76,7 @@
       "durationMs": 145532,
       "confidence": "exact",
       "query": "track:\"Santa Claus Is Back In Town\" artist:\"Elvis Presley\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 5,
@@ -90,7 +90,7 @@
       "durationMs": 199733,
       "confidence": "exact",
       "query": "track:\"Blues for Christmas\" artist:\"John Lee Hooker\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 6,
@@ -116,9 +116,9 @@
       "name": "Christ Was Born On Christmas Morn - Remastered 2024 Version",
       "artist": "Frankie \"Half-Pint\" Jaxon",
       "durationMs": 204520,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "Christ Was Born On Christmas Morn Frankie \"Halfpint\" Jaxon",
-      "score": 1.083
+      "score": 0.833
     },
     {
       "index": 8,
@@ -126,13 +126,19 @@
         "name": "The Toys Gave a Party for Poppa Santa Claus",
         "artist": "Bing Crosby & The Andrews Sisters"
       },
-      "uri": "spotify:track:6xF6R6029v5XsSL0yFFW2X",
+      "uri": null,
       "name": "Poppa Santa Claus",
       "artist": "Bing Crosby, The Andrews Sisters",
       "durationMs": 193240,
-      "confidence": "exact",
+      "confidence": "missing",
       "query": "The Toys Gave a Party for Poppa Santa Claus Bing Crosby & The Andrews Sisters",
-      "score": 0.917
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:6xF6R6029v5XsSL0yFFW2X",
+        "name": "Poppa Santa Claus",
+        "artist": "Bing Crosby, The Andrews Sisters",
+        "durationMs": 193240
+      }
     },
     {
       "index": 9,
@@ -140,13 +146,19 @@
         "name": "Dance of the Sugar Plum Fairy",
         "artist": "Hal Mooney and his Orchestra"
       },
-      "uri": "spotify:track:0u0TlASkQWH2bGIZRu0HLh",
+      "uri": null,
       "name": "Dance of the Sugar Plum Fairy",
       "artist": "Pentatonix",
       "durationMs": 127303,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "Dance of the Sugar Plum Fairy Hal Mooney and his Orchestra",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:0u0TlASkQWH2bGIZRu0HLh",
+        "name": "Dance of the Sugar Plum Fairy",
+        "artist": "Pentatonix",
+        "durationMs": 127303
+      }
     },
     {
       "index": 10,
@@ -183,9 +195,9 @@
         "artist": "Karizma Duo",
         "durationMs": 142745
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Frosty The Snow Man The Candy Store",
-      "score": 0.5
+      "score": 0
     },
     {
       "index": 13,
@@ -200,9 +212,9 @@
         "artist": "Linai",
         "durationMs": 102620
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "O Tannenbaum Mirror Image",
-      "score": 0.35
+      "score": 0
     },
     {
       "index": 14,
@@ -230,7 +242,7 @@
       "durationMs": 119800,
       "confidence": "exact",
       "query": "track:\"We Wish You A Merry Christmas\" artist:\"The Ventures\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 16,
@@ -258,7 +270,7 @@
       "durationMs": 194945,
       "confidence": "exact",
       "query": "track:\"Little Drummer Boy\" artist:\"The Dandy Warhols\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 18,
@@ -273,9 +285,9 @@
         "artist": "Super Simple Songs, Caitie's Classroom",
         "durationMs": 211103
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Countdown To Christmas Glam Chops",
-      "score": 0.5
+      "score": 0
     },
     {
       "index": 19,
@@ -289,7 +301,7 @@
       "durationMs": 122986,
       "confidence": "exact",
       "query": "track:\"Frosty's Beach Party\" artist:\"Barbary Coasters\"",
-      "score": 1.083
+      "score": 1
     },
     {
       "index": 20,
@@ -328,7 +340,7 @@
       "durationMs": 190567,
       "confidence": "exact",
       "query": "track:\"Winter Wonderland\" artist:\"Goldfrapp\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 23,
@@ -336,13 +348,19 @@
         "name": "You're A Mean One Mr Grinch",
         "artist": "Sixpence None The Richer"
       },
-      "uri": "spotify:track:4uByAtEx2ED4ig3EHyt90p",
+      "uri": null,
       "name": "You're A Mean One, Mr. Grinch",
       "artist": "Pentatonix",
       "durationMs": 180023,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "You're A Mean One Mr Grinch Sixpence None The Richer",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:4uByAtEx2ED4ig3EHyt90p",
+        "name": "You're A Mean One, Mr. Grinch",
+        "artist": "Pentatonix",
+        "durationMs": 180023
+      }
     },
     {
       "index": 24,
@@ -357,9 +375,9 @@
         "artist": "Francesca Battistelli",
         "durationMs": 260239
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "O Come, O Come, Emmanuel Bodies of Water w/ No Small Kindness",
-      "score": 0.5
+      "score": 0
     },
     {
       "index": 25,
@@ -387,7 +405,7 @@
       "durationMs": 278533,
       "confidence": "exact",
       "query": "track:\"Long Way Around the Sea\" artist:\"Low\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 27,
@@ -403,5 +421,7 @@
       "artist": "Esquivel!",
       "durationMs": 193973
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }

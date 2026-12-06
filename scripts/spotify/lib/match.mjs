@@ -55,6 +55,17 @@ export function tokenOverlap(a, b) {
 // recording: a perfect title scores 1, a wholly unrelated artist scores 0, the
 // average is 0.5, and the duration bonus at :87 lifts that to 0.75.
 //
+// Measured 2026-12-06 by scoring each case with the floor and with it removed,
+// which is the only comparison that isolates this rule. Califone's "Welcome
+// Christmas" against a Walk off the Earth song of the same name goes 0.750
+// (likely) to 0.000 (missing), and Mark Kozelek's "White Christmas" against his
+// own "O Christmas Tree" goes 0.917 (exact) to 0.000. Without the floor the
+// second would have been published with a uri and no review at all.
+//
+// Comparing committed sidecars across revisions does NOT measure this and will
+// say the rule changed nothing, because those rows were written by the
+// pre-floor scorer and carry its scores until the matcher runs again.
+//
 // The value is the point below which a half is treated as not agreeing at all.
 // 0.34 admits a two-of-three token match (0.667) and a one-of-two (0.5) while
 // refusing one-of-three (0.333), which is the smallest overlap a correct match

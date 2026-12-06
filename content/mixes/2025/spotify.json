@@ -253,9 +253,9 @@
       "name": "Get Down Santa",
       "artist": "The Jive Turkeys, Leroi Conroy",
       "durationMs": 180998,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "track:\"Get Down Santa\" artist:\"The Jive Turkeys\"",
-      "score": 0.8
+      "score": 1
     },
     {
       "index": 18,
@@ -337,9 +337,9 @@
       "name": "Winter Song",
       "artist": "Lindisfarne",
       "durationMs": 309786,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"Winter Song\" artist:\"Lindisfarne\"",
-      "score": 1
+      "score": 0.7
     },
     {
       "index": 24,
@@ -365,9 +365,11 @@
       "name": "Welcome Christmas",
       "artist": "Love Spirals Downwards",
       "durationMs": 221000,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"Welcome Christmas\" artist:\"Love Spirals Downwards\"",
-      "score": 1
+      "score": 0.75
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }

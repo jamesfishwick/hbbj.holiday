@@ -17,7 +17,7 @@
       "durationMs": 131239,
       "confidence": "exact",
       "query": "track:\"Ring out the bells for Christmas\" artist:\"Edison Concert Band\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 1,
@@ -31,7 +31,7 @@
       "durationMs": 188280,
       "confidence": "exact",
       "query": "track:\"Let It Snow! Let It Snow! Let It Snow!\" artist:\"Vaughn Monroe\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 2,
@@ -45,7 +45,7 @@
       "durationMs": 178968,
       "confidence": "exact",
       "query": "track:\"Parade Of The Wooden Soldiers\" artist:\"The Crystals\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 3,
@@ -62,7 +62,7 @@
       },
       "confidence": "weak",
       "query": "Christmas in Jail The Youngsters",
-      "score": 0.375
+      "score": 0.5
     },
     {
       "index": 4,
@@ -74,9 +74,9 @@
       "name": "God Rest Ye Merry Gentlemen - Big Band Version",
       "artist": "Jimmy Smith",
       "durationMs": 259839,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"God Rest Ye Merry Gentlemen\" artist:\"Jimmy Smith\"",
-      "score": 1.063
+      "score": 0.813
     },
     {
       "index": 5,
@@ -90,7 +90,7 @@
       "durationMs": 191373,
       "confidence": "exact",
       "query": "track:\"Gift X-change\" artist:\"Calexico\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 6,
@@ -104,7 +104,7 @@
       "durationMs": 396760,
       "confidence": "exact",
       "query": "track:\"Listening to Otis Redding at Home During Christmas\" artist:\"Okkervil River\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 7,
@@ -132,7 +132,7 @@
       "durationMs": 169760,
       "confidence": "exact",
       "query": "track:\"Purple Snowflakes\" artist:\"Marvin Gaye\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 9,
@@ -144,9 +144,9 @@
       "name": "Merry Xmas Everybody",
       "artist": "Slade",
       "durationMs": 223720,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "A Merry Christmas Everybody Slade",
-      "score": 1
+      "score": 0.75
     },
     {
       "index": 10,
@@ -171,7 +171,7 @@
       "durationMs": 188720,
       "confidence": "exact",
       "query": "track:\"Just Like Christmas\" artist:\"Low\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 12,
@@ -185,7 +185,7 @@
       "durationMs": 289493,
       "confidence": "exact",
       "query": "in the bleak midwinter the blind boys of alabama w. chrissie hynde & richard thompson",
-      "score": 1.1
+      "score": 1
     },
     {
       "index": 13,
@@ -197,9 +197,9 @@
       "name": "Frosty The Snowman",
       "artist": "Cocteau Twins, Robin Guthrie, Elizabeth Fraser, Simon Raymonde",
       "durationMs": 175173,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "Frosty the Snowman The Cocteau Twins",
-      "score": 0.875
+      "score": 0.833
     },
     {
       "index": 14,
@@ -214,9 +214,9 @@
         "artist": "Corner Table Trio",
         "durationMs": 154031
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "I'll Be Home for Christmas Starflyer 59",
-      "score": 0.5
+      "score": 0
     },
     {
       "index": 15,
@@ -230,7 +230,7 @@
       "durationMs": 154866,
       "confidence": "exact",
       "query": "Christmas Calling The Valerie Masters",
-      "score": 1.083
+      "score": 1
     },
     {
       "index": 16,
@@ -244,7 +244,7 @@
       "durationMs": 158906,
       "confidence": "exact",
       "query": "track:\"Jingle Bells\" artist:\"Booker T. & The MG's\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 17,
@@ -259,9 +259,9 @@
         "artist": "Sufjan Stevens",
         "durationMs": 202186
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "lo, how a rose e're blooming Feist",
-      "score": 0.417
+      "score": 0
     },
     {
       "index": 18,
@@ -275,7 +275,7 @@
       "durationMs": 320800,
       "confidence": "exact",
       "query": "track:\"Christmas Wrapping\" artist:\"The Waitresses\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 19,
@@ -287,9 +287,9 @@
       "name": "Peace on Earth / Little Drummer Boy - With Dialogue",
       "artist": "Bing Crosby, David Bowie",
       "durationMs": 264000,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"little drummer boy\" artist:\"Bing Crosby & David Bowie\"",
-      "score": 0.938
+      "score": 0.688
     },
     {
       "index": 20,
@@ -304,9 +304,9 @@
         "artist": "Mark Kozelek",
         "durationMs": 175813
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "White Christmas Mark Kozelek",
-      "score": 0.517
+      "score": 0
     },
     {
       "index": 21,
@@ -320,7 +320,7 @@
       "durationMs": 328066,
       "confidence": "exact",
       "query": "track:\"Have Yourself A Merry Little Christmas\" artist:\"Ruth Brown\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 22,
@@ -345,7 +345,9 @@
       "durationMs": 140333,
       "confidence": "exact",
       "query": "track:\"Exotic Night\" artist:\"Martin Denny\"",
-      "score": 1.25
+      "score": 1
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }

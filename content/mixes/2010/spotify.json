@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 27,
+  "matched": 23,
   "total": 29,
   "tracks": [
     {
@@ -15,9 +15,9 @@
       "name": "Santa & The Satellite - 1957",
       "artist": "Dickie Goodman",
       "durationMs": 101693,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "Santa & The Satellite Pt.1 Buchanan & Goodman",
-      "score": 0.875
+      "score": 0.625
     },
     {
       "index": 1,
@@ -25,13 +25,19 @@
         "name": "Have Yourself A Merry Little Christmas",
         "artist": "The Going Thing"
       },
-      "uri": "spotify:track:030mot3ZKR3oskfMsqDB2R",
+      "uri": null,
       "name": "Have Yourself A Merry Little Christmas",
       "artist": "Judy Garland",
       "durationMs": 162333,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "Have Yourself A Merry Little Christmas The Going Thing",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:030mot3ZKR3oskfMsqDB2R",
+        "name": "Have Yourself A Merry Little Christmas",
+        "artist": "Judy Garland",
+        "durationMs": 162333
+      }
     },
     {
       "index": 2,
@@ -45,7 +51,7 @@
       "durationMs": 150880,
       "confidence": "exact",
       "query": "track:\"Who Took The Merry Out Of Christmas?\" artist:\"The Staple Singers\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 3,
@@ -59,7 +65,7 @@
       "durationMs": 189026,
       "confidence": "exact",
       "query": "track:\"God Rest Ye Merry Gentlemen\" artist:\"Smokey Robinson & the Miracles\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 4,
@@ -73,7 +79,7 @@
       "durationMs": 167506,
       "confidence": "exact",
       "query": "track:\"Christmas Blues\" artist:\"Ramsey Lewis Trio\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 5,
@@ -87,7 +93,7 @@
       "durationMs": 173826,
       "confidence": "exact",
       "query": "Merry Christmas, Baby Charles Brown & Band",
-      "score": 1.083
+      "score": 1
     },
     {
       "index": 6,
@@ -101,7 +107,7 @@
       "durationMs": 190733,
       "confidence": "exact",
       "query": "track:\"Presents for Christmas\" artist:\"Solomon Burke\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 7,
@@ -115,7 +121,7 @@
       "durationMs": 161868,
       "confidence": "exact",
       "query": "track:\"Sleighride\" artist:\"Lloyd Glenn\"",
-      "score": 1.083
+      "score": 1
     },
     {
       "index": 8,
@@ -127,9 +133,9 @@
       "name": "Holiday On Skis - 1996 Remaster",
       "artist": "Al Caiola, Riz Ortolani",
       "durationMs": 152000,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"Holiday On Skis\" artist:\"Al Caiola & Riz Ortolani\"",
-      "score": 1.05
+      "score": 0.8
     },
     {
       "index": 9,
@@ -143,7 +149,7 @@
       "durationMs": 138120,
       "confidence": "exact",
       "query": "track:\"Christmas Day\" artist:\"Detroit Junior\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 10,
@@ -165,13 +171,19 @@
         "name": "Twistin' Bells",
         "artist": "Santo & Johnny"
       },
-      "uri": "spotify:track:2ZoIGwdHUOILIsI2ZUeC9l",
+      "uri": null,
       "name": "Twistin'bells",
       "artist": "Santo & Johnny",
       "durationMs": 138019,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "track:\"Twistin' Bells\" artist:\"Santo & Johnny\"",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:2ZoIGwdHUOILIsI2ZUeC9l",
+        "name": "Twistin'bells",
+        "artist": "Santo & Johnny",
+        "durationMs": 138019
+      }
     },
     {
       "index": 12,
@@ -185,7 +197,7 @@
       "durationMs": 191908,
       "confidence": "likely",
       "query": "Jingle Bells Part 2 Pastor T.L. Barrett",
-      "score": 0.75
+      "score": 0.708
     },
     {
       "index": 13,
@@ -204,13 +216,19 @@
         "name": "Santa & The Satellite Pt.2",
         "artist": "Buchanan & Goodman"
       },
-      "uri": "spotify:track:2NHinjh9jRIsSHE18mfIwz",
+      "uri": null,
       "name": "Santa & the Satellite Part 2 - Dickie Goodman Christmas",
       "artist": "Dickie Goodman",
       "durationMs": 87480,
-      "confidence": "likely",
+      "confidence": "weak",
       "query": "Santa & The Satellite Pt.2 Buchanan & Goodman",
-      "score": 0.688
+      "score": 0.438,
+      "candidate": {
+        "uri": "spotify:track:2NHinjh9jRIsSHE18mfIwz",
+        "name": "Santa & the Satellite Part 2 - Dickie Goodman Christmas",
+        "artist": "Dickie Goodman",
+        "durationMs": 87480
+      }
     },
     {
       "index": 15,
@@ -218,13 +236,19 @@
         "name": "Winter Wonderland",
         "artist": "Ruth Welcome"
       },
-      "uri": "spotify:track:5kgjRPsAoCo5yPwgnqUSHI",
+      "uri": null,
       "name": "Winter Wonderland",
       "artist": "Amy Grant",
       "durationMs": 137586,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "Winter Wonderland Ruth Welcome",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:5kgjRPsAoCo5yPwgnqUSHI",
+        "name": "Winter Wonderland",
+        "artist": "Amy Grant",
+        "durationMs": 137586
+      }
     },
     {
       "index": 16,
@@ -238,7 +262,7 @@
       "durationMs": 169600,
       "confidence": "exact",
       "query": "track:\"We Four King (Little Drummer Boy)\" artist:\"The Blue Hawaiians\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 17,
@@ -252,7 +276,7 @@
       "durationMs": 207560,
       "confidence": "exact",
       "query": "track:\"Noelle A Hawaii\" artist:\"Antena\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 18,
@@ -266,7 +290,7 @@
       "durationMs": 268253,
       "confidence": "exact",
       "query": "track:\"Time of the Season\" artist:\"Isobel Campbell & Mark Lanegan\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 19,
@@ -291,7 +315,7 @@
       "durationMs": 168520,
       "confidence": "exact",
       "query": "track:\"Must Be Santa\" artist:\"Bob Dylan\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 21,
@@ -319,7 +343,7 @@
       "durationMs": 193920,
       "confidence": "exact",
       "query": "track:\"(I Want a) Rock and Roll Guitar\" artist:\"Johnny Preston\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 23,
@@ -333,7 +357,7 @@
       "durationMs": 100733,
       "confidence": "exact",
       "query": "track:\"One Of You (In Every Size)\" artist:\"Marty Robbins\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 24,
@@ -361,7 +385,7 @@
       "durationMs": 126502,
       "confidence": "exact",
       "query": "track:\"Rockin' Santa Claus\" artist:\"The Moods\"",
-      "score": 1.083
+      "score": 1
     },
     {
       "index": 26,
@@ -375,7 +399,7 @@
       "durationMs": 162011,
       "confidence": "exact",
       "query": "track:\"Santa Claus\" artist:\"Sonny Boy Williamson\"",
-      "score": 1.125
+      "score": 1
     },
     {
       "index": 27,
@@ -389,7 +413,7 @@
       "durationMs": 144040,
       "confidence": "exact",
       "query": "track:\"In the Bleak Mid Winter\" artist:\"Bert Jansch\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 28,
@@ -405,5 +429,7 @@
       "query": "track:\"Happy New Year Blues\" artist:\"Mary Harris\"",
       "score": 1
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }

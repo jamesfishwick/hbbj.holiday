@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 22,
+  "matched": 21,
   "total": 25,
   "tracks": [
     {
@@ -18,9 +18,9 @@
         "artist": "Elizabeth Poston, The Cambridge Singers, John Rutter",
         "durationMs": 157480
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Jesus Christ the Apple Tree Nico Muhly",
-      "score": 0.5
+      "score": 0
     },
     {
       "index": 1,
@@ -34,7 +34,7 @@
       "durationMs": 180871,
       "confidence": "exact",
       "query": "track:\"Happy Birthday Jesus\" artist:\"Sam Sweetsinger Bell\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 2,
@@ -48,7 +48,7 @@
       "durationMs": 206679,
       "confidence": "likely",
       "query": "track:\"Groovy Christmas & New Year\" artist:\"Pee Pee Dynamite\"",
-      "score": 0.694
+      "score": 0.833
     },
     {
       "index": 3,
@@ -58,11 +58,11 @@
       },
       "uri": "spotify:track:101Q3ixoTRBwkQqxISFzr8",
       "name": "Esta Navidad",
-      "artist": "H\u00e9ctor Lavoe, Willie Col\u00f3n, Yomo Toro",
+      "artist": "Héctor Lavoe, Willie Colón, Yomo Toro",
       "durationMs": 317640,
-      "confidence": "exact",
+      "confidence": "likely",
       "query": "track:\"Esta Navidad\" artist:\"Hector Lavoe & Willie Colon\"",
-      "score": 0.917
+      "score": 0.75
     },
     {
       "index": 4,
@@ -81,13 +81,19 @@
         "name": "Soul Christmas",
         "artist": "King Curtis"
       },
-      "uri": "spotify:track:6Ujum7JsCPLVysGSAd2gGD",
+      "uri": null,
       "name": "The Christmas Song",
       "artist": "King Curtis",
       "durationMs": 190733,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "Soul Christmas King Curtis",
-      "score": 0.667
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:6Ujum7JsCPLVysGSAd2gGD",
+        "name": "The Christmas Song",
+        "artist": "King Curtis",
+        "durationMs": 190733
+      }
     },
     {
       "index": 6,
@@ -101,7 +107,7 @@
       "durationMs": 140453,
       "confidence": "exact",
       "query": "track:\"The Bell That Couldn't Jingle\" artist:\"Bobby Vinton\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 7,
@@ -115,7 +121,7 @@
       "durationMs": 137733,
       "confidence": "exact",
       "query": "track:\"Santa's Gonna Shut 'em Down\" artist:\"Untamed Youth\"",
-      "score": 1.083
+      "score": 1
     },
     {
       "index": 8,
@@ -130,9 +136,9 @@
         "artist": "The Ronettes",
         "durationMs": 161450
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Santa Claus The Woggles",
-      "score": 0.417
+      "score": 0
     },
     {
       "index": 9,
@@ -160,7 +166,7 @@
       "durationMs": 138173,
       "confidence": "exact",
       "query": "track:\"Red Lights (Merry Christmas)\" artist:\"Dreams So Real\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 11,
@@ -174,7 +180,7 @@
       "durationMs": 224225,
       "confidence": "exact",
       "query": "track:\"Snails Christmas (I Want A New Shell)\" artist:\"The Snails\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 12,
@@ -188,7 +194,7 @@
       "durationMs": 138946,
       "confidence": "exact",
       "query": "track:\"Christmas on TV\" artist:\"Chris Isaak\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 13,
@@ -202,7 +208,7 @@
       "durationMs": 178560,
       "confidence": "exact",
       "query": "track:\"Children Go Where I Send Thee (Live)\" artist:\"Nick Lowe & Los Straitjackets\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 14,
@@ -230,7 +236,7 @@
       "durationMs": 222666,
       "confidence": "exact",
       "query": "track:\"Just Me and these Ponies (for Christmas this Year)\" artist:\"Corb Lund\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 16,
@@ -244,7 +250,7 @@
       "durationMs": 208066,
       "confidence": "exact",
       "query": "track:\"Santa Can't Stay\" artist:\"Dwight Yoakam\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 17,
@@ -286,7 +292,7 @@
       "durationMs": 170266,
       "confidence": "exact",
       "query": "track:\"Christmas Time Again\" artist:\"Reuben Anderson\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 20,
@@ -300,7 +306,7 @@
       "durationMs": 197666,
       "confidence": "exact",
       "query": "track:\"Christmas Is\" artist:\"Lou Rawls\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 21,
@@ -328,7 +334,7 @@
       "durationMs": 226489,
       "confidence": "exact",
       "query": "track:\"Disco Claus\" artist:\"THE BIONIC I\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 23,
@@ -342,7 +348,7 @@
       "durationMs": 195480,
       "confidence": "exact",
       "query": "track:\"Wonderful Christmastime\" artist:\"Cassie Ramone\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 24,
@@ -356,7 +362,9 @@
       "durationMs": 301473,
       "confidence": "exact",
       "query": "track:\"Earth: The Story So Far\" artist:\"Prefab Sprout\"",
-      "score": 1.25
+      "score": 1
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }

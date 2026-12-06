@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 19,
+  "matched": 17,
   "total": 25,
   "tracks": [
     {
@@ -31,7 +31,7 @@
       "durationMs": 190466,
       "confidence": "exact",
       "query": "track:\"When Was the Baby Born\" artist:\"The Swan Silvertones\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 2,
@@ -45,7 +45,7 @@
       "durationMs": 170266,
       "confidence": "exact",
       "query": "track:\"Black Christmas\" artist:\"Rose Graham\"",
-      "score": 0.85
+      "score": 1
     },
     {
       "index": 3,
@@ -59,7 +59,7 @@
       "durationMs": 120000,
       "confidence": "exact",
       "query": "track:\"Nut Rocker\" artist:\"B. Bumble and the Stingers\"",
-      "score": 1.15
+      "score": 1
     },
     {
       "index": 4,
@@ -74,9 +74,9 @@
         "artist": "Public Domain, Cantores in Ecclesia, Dean Applegate",
         "durationMs": 78760
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Ave Maria The New Adventures",
-      "score": 0.35
+      "score": 0
     },
     {
       "index": 5,
@@ -104,7 +104,7 @@
       "durationMs": 234026,
       "confidence": "exact",
       "query": "track:\"Merry Christmas, Pretty Baby\" artist:\"Jessie Mae Hemphill\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 7,
@@ -118,7 +118,7 @@
       "durationMs": 163768,
       "confidence": "exact",
       "query": "track:\"This Christmas\" artist:\"Color TV\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 8,
@@ -132,7 +132,7 @@
       "durationMs": 365706,
       "confidence": "exact",
       "query": "track:\"Holiday On The Moon\" artist:\"Love And Rockets\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 9,
@@ -146,7 +146,7 @@
       "durationMs": 143240,
       "confidence": "exact",
       "query": "track:\"Frosty the Snowman\" artist:\"Man or Astroman?\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 10,
@@ -160,7 +160,7 @@
       "durationMs": 233666,
       "confidence": "exact",
       "query": "track:\"We Three Kings\" artist:\"The Reverend Horton Heat\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 11,
@@ -185,7 +185,7 @@
       "durationMs": 163960,
       "confidence": "exact",
       "query": "track:\"Christmas Is Just Another Day\" artist:\"Ernest Tubb\"",
-      "score": 1.107
+      "score": 0.857
     },
     {
       "index": 13,
@@ -200,9 +200,9 @@
         "artist": "Screamin' Jay Hawkins",
         "durationMs": 144360
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "It's Christmas (A Time for Giving) Screamin' Jay Hawkins",
-      "score": 0.433
+      "score": 0
     },
     {
       "index": 14,
@@ -216,7 +216,7 @@
       "durationMs": 170413,
       "confidence": "exact",
       "query": "track:\"Santa's Little Helper\" artist:\"Evan Johns and his H-Bombs\"",
-      "score": 1.15
+      "score": 1
     },
     {
       "index": 15,
@@ -231,9 +231,9 @@
         "artist": "Hanson",
         "durationMs": 193160
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Merry Christmas Boogaloo Johnny Albino",
-      "score": 0.583
+      "score": 0
     },
     {
       "index": 16,
@@ -241,13 +241,19 @@
         "name": "Here Comes Santa Claus",
         "artist": "You"
       },
-      "uri": "spotify:track:0yTDUP561XKXrqgm53h0kG",
+      "uri": null,
       "name": "Here Comes Santa Claus",
       "artist": "Jimmy Young",
       "durationMs": 177493,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "track:\"Here Comes Santa Claus\" artist:\"You\"",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:0yTDUP561XKXrqgm53h0kG",
+        "name": "Here Comes Santa Claus",
+        "artist": "Jimmy Young",
+        "durationMs": 177493
+      }
     },
     {
       "index": 17,
@@ -261,7 +267,7 @@
       "durationMs": 152133,
       "confidence": "exact",
       "query": "track:\"I Just Want You For Christmas\" artist:\"The Golddiggers\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 18,
@@ -275,7 +281,7 @@
       "durationMs": 206549,
       "confidence": "exact",
       "query": "track:\"Christmas Time Is Here\" artist:\"Khruangbin\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 19,
@@ -289,7 +295,7 @@
       "durationMs": 212373,
       "confidence": "exact",
       "query": "track:\"(We Wish You) A Protein Christmas\" artist:\"The Fall\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 20,
@@ -303,7 +309,7 @@
       "durationMs": 141000,
       "confidence": "exact",
       "query": "track:\"Dance Of The Sugar Plum Fairy\" artist:\"Woody Phillips\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 21,
@@ -311,13 +317,19 @@
         "name": "Run with the Fox",
         "artist": "Yes"
       },
-      "uri": "spotify:track:4N9SEqHO4V6EUjIR4kGP2q",
+      "uri": null,
       "name": "Run With The Fox",
-      "artist": "Ulrik Artur\u00e9n",
+      "artist": "Ulrik Arturén",
       "durationMs": 253607,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "Run with the Fox Yes",
-      "score": 0.75
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:4N9SEqHO4V6EUjIR4kGP2q",
+        "name": "Run With The Fox",
+        "artist": "Ulrik Arturén",
+        "durationMs": 253607
+      }
     },
     {
       "index": 22,
@@ -342,7 +354,7 @@
       "durationMs": 150066,
       "confidence": "exact",
       "query": "track:\"Il Est Ne Le Divin Enfant\" artist:\"Siouxsie And The Banshees\"",
-      "score": 1.125
+      "score": 0.875
     },
     {
       "index": 24,
@@ -357,9 +369,11 @@
         "artist": "Jo Stafford, The Lyn Murray Singers",
         "durationMs": 182626
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "Silent Night Douglas Leedy",
-      "score": 0.5
+      "score": 0
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }

@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 20,
+  "matched": 19,
   "total": 30,
   "tracks": [
     {
@@ -28,7 +28,7 @@
       "durationMs": 145861,
       "confidence": "exact",
       "query": "track:\"Suddenly It's Christmas\" artist:\"Loudon Wainwright III\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 2,
@@ -40,9 +40,9 @@
       "name": "Mele Kalikimaka (Merry Christmas)",
       "artist": "Bing Crosby, The Andrews Sisters",
       "durationMs": 175333,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Mele Kalikimaka (Hawaiian Christmas) Bing Crosby",
-      "score": 0.825
+      "score": 0.875
     },
     {
       "index": 3,
@@ -56,7 +56,7 @@
       "durationMs": 164226,
       "confidence": "exact",
       "query": "track:\"Pretty Paper\" artist:\"Roy Orbison\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 4,
@@ -71,9 +71,9 @@
         "artist": "Laurel Aitken",
         "durationMs": 269400
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "\"Fair Share\" Sally Brown",
-      "score": 0.35
+      "score": 0
     },
     {
       "index": 5,
@@ -87,7 +87,7 @@
       "durationMs": 165666,
       "confidence": "exact",
       "query": "track:\"I Don't Intend To Spend Christmas Without You\" artist:\"Claudine Longet\"",
-      "score": 1.15
+      "score": 0.9
     },
     {
       "index": 6,
@@ -95,13 +95,19 @@
         "name": "I Wish It Was Christmas Today",
         "artist": "Julian Casablancas"
       },
-      "uri": "spotify:track:4Ie4u5mxn53KoPuEn928Gr",
+      "uri": null,
       "name": "Christmas Treat",
       "artist": "Julian Casablancas",
       "durationMs": 191466,
-      "confidence": "likely",
+      "confidence": "missing",
       "query": "I Wish It Was Christmas Today Julian Casablancas",
-      "score": 0.833
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:4Ie4u5mxn53KoPuEn928Gr",
+        "name": "Christmas Treat",
+        "artist": "Julian Casablancas",
+        "durationMs": 191466
+      }
     },
     {
       "index": 7,
@@ -140,7 +146,7 @@
       "durationMs": 261079,
       "confidence": "exact",
       "query": "track:\"Christmas Time Is Here\" artist:\"Steve Vai\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 10,
@@ -179,7 +185,7 @@
       "durationMs": 225200,
       "confidence": "exact",
       "query": "track:\"Let It Snow, Let It Snow, Let It Snow\" artist:\"Herb Alpert\"",
-      "score": 0.95
+      "score": 1
     },
     {
       "index": 13,
@@ -193,7 +199,7 @@
       "durationMs": 287904,
       "confidence": "exact",
       "query": "We Free Kings Rahsaan Roland Kirk Quartet",
-      "score": 1.125
+      "score": 1
     },
     {
       "index": 14,
@@ -207,7 +213,7 @@
       "durationMs": 276480,
       "confidence": "exact",
       "query": "track:\"Merry Christmas Baby\" artist:\"Jimmy McGriff\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 15,
@@ -222,9 +228,9 @@
         "artist": "Dawson Shorman, Christian Singleton",
         "durationMs": 126809
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "\"Real Estate\" Lucy van Pelt",
-      "score": 0.35
+      "score": 0
     },
     {
       "index": 16,
@@ -238,7 +244,7 @@
       "durationMs": 229707,
       "confidence": "exact",
       "query": "track:\"Santa\" artist:\"Lightnin' Hopkins\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 17,
@@ -252,7 +258,7 @@
       "durationMs": 196906,
       "confidence": "exact",
       "query": "Papa Ain't No Santa Clause, Mama Ain't No Christmas Tree Butterbeans & Susie",
-      "score": 1.188
+      "score": 0.938
     },
     {
       "index": 18,
@@ -266,7 +272,7 @@
       "durationMs": 176797,
       "confidence": "exact",
       "query": "Let Me Hang Your Stockings In Your Christmas Tree Roosevelt Sykes",
-      "score": 1.188
+      "score": 0.938
     },
     {
       "index": 19,
@@ -280,7 +286,7 @@
       "durationMs": 162466,
       "confidence": "exact",
       "query": "track:\"God Rest Ye Merry Gentlemen Fantasy\" artist:\"John Fahey\"",
-      "score": 1.179
+      "score": 0.929
     },
     {
       "index": 20,
@@ -305,7 +311,7 @@
       "durationMs": 388599,
       "confidence": "exact",
       "query": "track:\"Let's Make Christmas Mean Something This Year, Pts. 1 & 2\" artist:\"James Brown\"",
-      "score": 0.95
+      "score": 1
     },
     {
       "index": 22,
@@ -319,7 +325,7 @@
       "durationMs": 170143,
       "confidence": "exact",
       "query": "track:\"Christmas (Baby Please Come Home)\" artist:\"Darlene Love\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 23,
@@ -333,7 +339,7 @@
       "durationMs": 190733,
       "confidence": "exact",
       "query": "track:\"Presents for Christmas\" artist:\"Solomon Burke\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 24,
@@ -347,7 +353,7 @@
       "durationMs": 195306,
       "confidence": "exact",
       "query": "track:\"Christmas In the City\" artist:\"Marvin Gaye\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 25,
@@ -373,9 +379,9 @@
         "artist": "Nat King Cole",
         "durationMs": 176226
       },
-      "confidence": "weak",
+      "confidence": "missing",
       "query": "O Holy Night Smoking Popes",
-      "score": 0.5
+      "score": 0
     },
     {
       "index": 27,
@@ -389,7 +395,7 @@
       "durationMs": 148106,
       "confidence": "exact",
       "query": "track:\"If Christmas Can't Bring You Home\" artist:\"Reigning Sound\"",
-      "score": 1.25
+      "score": 1
     },
     {
       "index": 28,
@@ -413,5 +419,7 @@
       "query": "\"All About\" Linus van Pelt",
       "score": 0.183
     }
-  ]
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
 }
