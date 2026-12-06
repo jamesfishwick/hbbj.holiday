@@ -181,10 +181,11 @@ function ImagePlayground() {
           src={require('../content/assets/2025.jpg')}
           sizes="(max-width: 768px) 100vw, 736px"
           className="rounded-lg"
+          priority
         />
       </div>
       <div className="text-xs text-gray-500 dark:text-gray-400 mt-4">
-        <p>✅ Blur placeholder above the fold, from the static import</p>
+        <p>✅ Blur placeholder, which this demo gets by passing priority</p>
         <p>✅ Format negotiation at the image CDN</p>
         <p>✅ Native loading="lazy" below the fold</p>
       </div>

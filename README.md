@@ -25,10 +25,7 @@ npm install
 # Run development server
 npm run dev
 
-# Build for production
-npm run build
-
-# Export static site
+# Build for production, which writes the static site to out/
 pnpm run build
 
 # Lint and format
