@@ -37,6 +37,19 @@ Matching is fuzzy, so review before trusting it. Covers, live takes and
 remasters all score well against the wrong recording, which is why every row
 carries a confidence and `spotify:report` prints the ones worth a look.
 
+## Pulling a tracklist out of a Spotify playlist
+
+```
+node --env-file=.env scripts/spotify/fetch-playlist-tracks.mjs
+```
+
+Reads a playlist and prints frontmatter `tracklist:` YAML to paste into a year's
+markdown. This is how 2022, 2024 and 2025 got their tracks. Edit the `PLAYLISTS`
+array at the top to point it at a new year.
+
+Only needed for a year that exists on Spotify first. A year with local audio
+gets its tracklist from the m3u8 instead.
+
 ## Where a year's tracks come from
 
 A year with local audio keeps its tracklist in `content/mixes/<year>/<year>.m3u8`,
