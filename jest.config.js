@@ -48,12 +48,6 @@ const customJestConfig = {
       lines: 95,
       statements: 95,
     },
-    './pages/api/**/*.js': {
-      branches: 70,
-      functions: 100,
-      lines: 100,
-      statements: 100,
-    },
   },
 };
 

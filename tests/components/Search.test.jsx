@@ -1,5 +1,5 @@
 import Search from '@components/common/Search/Search';
-import { fireEvent, render, screen, waitFor } from '@testing-library/react';
+import { fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 
 // Mock Next.js router
 const mockPush = jest.fn();
@@ -18,10 +18,14 @@ const mockSearchData = [
     title: '2024',
     description: 'Best Christmas music of 2024',
     contentPreview: 'Merry Christmas everyone!',
+    // Five tracks, all matching "Artist", so the three-track cap is reachable.
+    // With three or fewer the slice is a no-op and cannot be asserted.
     tracks: [
       { name: 'Jingle Bells', artist: 'Artist One' },
       { name: 'Silent Night', artist: 'Artist Two' },
       { name: 'White Christmas', artist: 'Artist Three' },
+      { name: 'Little Drummer Boy', artist: 'Artist Five' },
+      { name: 'Blue Christmas', artist: 'Artist Six' },
     ],
   },
   {
@@ -69,6 +73,24 @@ describe('Search Component', () => {
     const announced = screen.getAllByText(/search is currently unavailable/i);
     expect(announced.some((el) => el.closest('[aria-live]'))).toBe(true);
     expect(announced.some((el) => !el.closest('[aria-live]'))).toBe(true);
+  });
+
+  test('should surface an error when the index responds with a non-ok status', async () => {
+    // Under output: 'export' a missing /search-data.json is served as an HTML
+    // 404, so ok === false with a parseable body is the realistic failure.
+    // mockRejectedValue only covers the network-rejection path.
+    global.fetch.mockResolvedValue({
+      ok: false,
+      status: 404,
+      json: async () => ({}),
+    });
+
+    render(<Search />);
+    fireEvent.focus(screen.getByPlaceholderText(/search mixes and tracks/i));
+
+    await waitFor(() => {
+      expect(screen.getAllByText(/search is currently unavailable/i).length).toBeGreaterThan(0);
+    });
   });
 
   test('should show results when searching for mix title', async () => {
@@ -240,17 +262,16 @@ describe('Search Component', () => {
     fireEvent.change(input, { target: { value: 'Artist' } });
 
     await waitFor(() => {
-      // Check that tracks are displayed (from mix 2024 which has 3 tracks)
-      const trackElements = screen.getAllByText(/.+ - .+/);
-      // Each mix should show max 3 tracks
-      // We're searching for "Artist" which matches all tracks
-      // Mix 2024 has 3 tracks, so we should see exactly 3 from that mix
-      expect(trackElements.length).toBeGreaterThanOrEqual(3);
+      expect(screen.getByRole('listbox')).toBeInTheDocument();
     });
+
+    // 2024 has five matching tracks. The row must show exactly the first three.
+    const option = screen.getByRole('option', { name: /2024/ });
+    expect(within(option).getAllByText(/.+ - .+/)).toHaveLength(3);
   });
 
-  // These two cases moved here from tests/api/search.test.js when the search API
-  // route was replaced by a static index searched on the client.
+  // Description and contentPreview matching used to be covered against the API
+  // route. That route is gone, so these assert it through the client index.
   test('should match on description text, not just title or tracks', async () => {
     render(<Search />);
     await waitFor(() => expect(global.fetch).toHaveBeenCalled());
