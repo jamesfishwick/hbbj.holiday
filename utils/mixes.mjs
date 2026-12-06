@@ -41,7 +41,7 @@ const TITLE_SEPARATOR = ' - ';
 // non-empty artist, then fall back to the rightmost separator at all so a title
 // ending in one still yields its song name. Splitting on a bare hyphen, which this
 // did previously, truncates every title or artist containing one.
-function splitTitle(rawTitle) {
+export function splitTitle(rawTitle) {
   const title = String(rawTitle ?? '');
   if (title.trim() === '') return ['Unknown', 'Unknown'];
 
@@ -71,6 +71,23 @@ function splitTitle(rawTitle) {
   ];
 }
 
+// Which scoring rule this site will publish. It has to match the SCORER_VERSION
+// in scripts/spotify/match-tracks.mjs; a sidecar written by anything else is
+// ignored rather than rendered, because a scoring change alters which candidates
+// count as a match and stale rows would publish the wrong recording under a
+// coverage figure that looks measured.
+const EXPECTED_SCORER = 2;
+
+// Compare a sidecar row's recorded source name against the tracklist name it
+// landed on. Both come from splitTitle over the same #EXTINF line, so they agree
+// exactly today; normalising guards the comparison against a future divergence in
+// case, spacing or Unicode form rather than inventing tolerance for real drift.
+function sameTrackName(a, b) {
+  if (typeof a !== 'string' || typeof b !== 'string') return false;
+  const norm = (v) => v.normalize('NFC').toLowerCase().replace(/\s+/g, ' ').trim();
+  return norm(a) === norm(b);
+}
+
 // Waveform peaks are generated offline by scripts/generate-waveform-peaks.mjs and
 // committed, so the build needs no decoder and the player can draw a waveform
 // before fetching any audio. A year without the file simply has no waveform.
@@ -93,9 +110,14 @@ function readPeaks(directory) {
   if (!fs.existsSync(peaksPath)) return null;
   try {
     const raw = JSON.parse(fs.readFileSync(peaksPath, 'utf8'));
-    // Filenames are compared after Unicode normalisation because the filesystem
-    // stores them decomposed while the m3u8 carries them composed, so a name
-    // holding an accent or a kana mark will not match byte for byte.
+    // Filenames are compared after Unicode normalisation because the two sides
+    // disagree on form and neither is reliably canonical: the audio filenames and
+    // these keys are composed, while most m3u8 files carry decomposed URI lines.
+    // Normalising both sides to one form is deliberately direction-free, so a name
+    // holding an accent or a kana mark matches whichever form each side happens to
+    // use. Pinning either side to a specific form instead silently loses its peaks.
+    // Measured: every non-ASCII audio filename and peaks key is NFC, while the
+    // 2013, 2014, 2019 and 2020 m3u8 URI lines are NFD and 2021's is NFC.
     const byName = new Map();
     for (const [name, points] of Object.entries(raw)) {
       byName.set(name.normalize('NFC'), points);
@@ -107,8 +129,9 @@ function readPeaks(directory) {
   }
 }
 
-// peaks.json is keyed by the real filename while musicSrc may be percent-encoded,
-// and the filesystem stores names decomposed while the m3u8 carries them composed.
+// peaks.json is keyed by the real filename while musicSrc may be percent-encoded.
+// Both sides are normalised to one form here for the reason given on readPeaks:
+// the forms differ per year and neither side is canonical.
 function decodeFilename(musicSrc) {
   const basename = String(musicSrc || '')
     .split('/')
@@ -124,14 +147,6 @@ function formatPlaylist(playlist, directory) {
   return playlist.segments.map((item) => {
     const [name, singer] = splitTitle(item.title);
     const basename = item.uri.split('/').pop();
-    // Some m3u8 files percent-encode their paths while peaks.json is keyed by the
-    // real filename, so a lookup has to try both spellings.
-    let _decodedBasename = basename;
-    try {
-      _decodedBasename = decodeURIComponent(basename);
-    } catch {
-      // A malformed escape sequence leaves the raw name as the only candidate.
-    }
 
     return {
       name,
@@ -275,17 +290,49 @@ export async function getPostBySlug(slug) {
 
   const matches = readSpotifyMatches(slug);
   const peaks = readPeaks(slug);
-  const playlistWithPeaks = playlist.map((track, index) => ({
-    ...track,
-    peaks: peaks?.get(decodeFilename(track.musicSrc)) ?? null,
-    // The sidecar is keyed positionally against this same tracklist, so a
-    // reorder shows up as a mismatched index rather than a silent wrong match.
-    spotifyUri: matches?.tracks?.[index]?.uri ?? null,
-  }));
 
-  // Null rather than zero when nothing has been matched yet: "none found" and
-  // "never looked" must not render the same.
-  const spotifyCoverage = matches
+  // The sidecar is keyed positionally, so a reorder of the tracklist would hand
+  // every row the previous occupant's URI. Position alone cannot detect that, so
+  // the row's recorded source name is compared against the track it landed on and
+  // a disagreement drops the URI. A whole-file length mismatch is treated as
+  // stale, because then no position is trustworthy.
+  const usableMatches =
+    matches !== null &&
+    matches.scorer === EXPECTED_SCORER &&
+    Array.isArray(matches.tracks) &&
+    matches.tracks.length === playlist.length
+      ? matches
+      : null;
+  let droppedByMismatch = 0;
+
+  const playlistWithPeaks = playlist.map((track, index) => {
+    const row = usableMatches?.tracks?.[index] ?? null;
+    const agrees = row !== null && sameTrackName(row.source?.name, track.name);
+    if (row?.uri && !agrees) droppedByMismatch += 1;
+    return {
+      ...track,
+      peaks: peaks?.get(decodeFilename(track.musicSrc)) ?? null,
+      spotifyUri: agrees ? (row.uri ?? null) : null,
+    };
+  });
+
+  if (droppedByMismatch > 0) {
+    console.error(
+      `content/mixes/${slug}/spotify.json: ${droppedByMismatch} row(s) name a different track than the tracklist at the same position; their URIs were dropped`
+    );
+  }
+  if (matches !== null && usableMatches === null) {
+    const why =
+      matches.scorer === EXPECTED_SCORER
+        ? `holds ${matches.tracks?.length ?? 'no'} rows against ${playlist.length} tracks`
+        : `was scored by ${matches.scorer ?? 'an unversioned rule'}, and the current rule is ${EXPECTED_SCORER}`;
+    console.error(`content/mixes/${slug}/spotify.json: ${why}, so it is stale and was ignored`);
+  }
+
+  // Three states have to stay distinguishable, because two of them used to
+  // render as a measured zero: never matched (no file, or one too stale to use)
+  // is null, while a file that was read and found nothing is a real zero.
+  const spotifyCoverage = usableMatches
     ? {
         matched: playlistWithPeaks.filter((t) => t.spotifyUri).length,
         total: playlistWithPeaks.length,

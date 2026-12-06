@@ -605,10 +605,12 @@ describe('getPostBySlug Spotify coverage', () => {
 
   test('counts only the tracks that matched', async () => {
     const post = await postWithSidecar({
+      scorer: 2,
+      total: 3,
       tracks: [
-        { index: 0, uri: 'spotify:track:aaa' },
-        { index: 1, uri: null },
-        { index: 2, uri: 'spotify:track:ccc' },
+        { index: 0, source: { name: 'One', artist: 'A' }, uri: 'spotify:track:aaa' },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: null },
+        { index: 2, source: { name: 'Three', artist: 'C' }, uri: 'spotify:track:ccc' },
       ],
     });
 
@@ -617,10 +619,12 @@ describe('getPostBySlug Spotify coverage', () => {
 
   test('merges each uri onto its own track by index', async () => {
     const post = await postWithSidecar({
+      scorer: 2,
+      total: 3,
       tracks: [
-        { index: 0, uri: 'spotify:track:aaa' },
-        { index: 1, uri: null },
-        { index: 2, uri: 'spotify:track:ccc' },
+        { index: 0, source: { name: 'One', artist: 'A' }, uri: 'spotify:track:aaa' },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: null },
+        { index: 2, source: { name: 'Three', artist: 'C' }, uri: 'spotify:track:ccc' },
       ],
     });
 
@@ -633,15 +637,106 @@ describe('getPostBySlug Spotify coverage', () => {
 
   test('reports zero matched when the sidecar found nothing', async () => {
     const post = await postWithSidecar({
+      scorer: 2,
+      total: 3,
       tracks: [
-        { index: 0, uri: null },
-        { index: 1, uri: null },
-        { index: 2, uri: null },
+        { index: 0, source: { name: 'One', artist: 'A' }, uri: null },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: null },
+        { index: 2, source: { name: 'Three', artist: 'C' }, uri: null },
       ],
     });
 
     // Distinct from the null case above, and that distinction is the point.
     expect(post.spotifyCoverage).toEqual({ matched: 0, total: 3 });
+  });
+
+  test('drops a uri whose row names a different track', async () => {
+    // What a reorder of the m3u8 looks like: positions still line up, so a
+    // positional read hands row 0's URI to a track it was never matched against.
+    const post = await postWithSidecar({
+      scorer: 2,
+      total: 3,
+      tracks: [
+        { index: 0, source: { name: 'Three', artist: 'C' }, uri: 'spotify:track:ccc' },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: 'spotify:track:bbb' },
+        { index: 2, source: { name: 'One', artist: 'A' }, uri: 'spotify:track:aaa' },
+      ],
+    });
+
+    // Only the middle row still names the track sitting at its position.
+    expect(post.playlist.map((t) => t.spotifyUri)).toEqual([null, 'spotify:track:bbb', null]);
+    expect(post.spotifyCoverage).toEqual({ matched: 1, total: 3 });
+  });
+
+  test('tolerates case and spacing drift in a row name', async () => {
+    const post = await postWithSidecar({
+      scorer: 2,
+      total: 3,
+      tracks: [
+        { index: 0, source: { name: '  one  ', artist: 'A' }, uri: 'spotify:track:aaa' },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: null },
+        { index: 2, source: { name: 'THREE', artist: 'C' }, uri: 'spotify:track:ccc' },
+      ],
+    });
+
+    expect(post.spotifyCoverage).toEqual({ matched: 2, total: 3 });
+  });
+
+  test('ignores a sidecar holding a different number of rows', async () => {
+    const post = await postWithSidecar({
+      scorer: 2,
+      total: 2,
+      tracks: [
+        { index: 0, source: { name: 'One', artist: 'A' }, uri: 'spotify:track:aaa' },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: 'spotify:track:bbb' },
+      ],
+    });
+
+    // No position is trustworthy against a tracklist of a different length, so
+    // this reads as never measured instead of as partial coverage.
+    expect(post.spotifyCoverage).toBeNull();
+    expect(post.playlist.every((t) => t.spotifyUri === null)).toBe(true);
+  });
+
+  test('ignores a sidecar written by a different scoring rule', async () => {
+    const post = await postWithSidecar({
+      scorer: 1,
+      total: 3,
+      tracks: [
+        { index: 0, source: { name: 'One', artist: 'A' }, uri: 'spotify:track:aaa' },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: 'spotify:track:bbb' },
+        { index: 2, source: { name: 'Three', artist: 'C' }, uri: 'spotify:track:ccc' },
+      ],
+    });
+
+    // A scoring change alters which candidates count as a match, so rows from an
+    // older rule would publish the wrong recording under a figure that looks
+    // measured. Reads as never measured until the matcher runs again.
+    expect(post.spotifyCoverage).toBeNull();
+    expect(post.playlist.every((t) => t.spotifyUri === null)).toBe(true);
+  });
+
+  test('ignores a sidecar carrying no scorer at all', async () => {
+    // Three rows that all agree by name and length, so the scorer field is the
+    // only thing that can reject this. A shorter fixture passes on the length
+    // check instead and never exercises the gate.
+    const post = await postWithSidecar({
+      total: 3,
+      tracks: [
+        { index: 0, source: { name: 'One', artist: 'A' }, uri: 'spotify:track:aaa' },
+        { index: 1, source: { name: 'Two', artist: 'B' }, uri: 'spotify:track:bbb' },
+        { index: 2, source: { name: 'Three', artist: 'C' }, uri: 'spotify:track:ccc' },
+      ],
+    });
+
+    expect(post.spotifyCoverage).toBeNull();
+  });
+
+  test('reports null for a sidecar with no tracks array at all', async () => {
+    const post = await postWithSidecar({});
+
+    // A truthy but shapeless object used to render as a measured zero.
+    expect(post.spotifyCoverage).toBeNull();
   });
 
   test('survives an unreadable sidecar rather than failing the build', async () => {

@@ -49,13 +49,24 @@ export function tokenOverlap(a, b) {
   return shared / Math.max(x.size, y.size);
 }
 
-// Score a candidate against the track both ways round, because a handful of
-// m3u8 entries carry the artist and title the other way about.
-// Both halves have to agree. Summing them let one perfect half carry a
-// candidate on its own, which is how "White Christmas" by Mark Kozelek matched
-// his "O Christmas Tree", and how Califone's "Welcome Christmas" matched a Walk
-// off the Earth song of the same name. Neither is a near miss worth reviewing.
+// Both halves of a candidate have to agree before its score counts. Averaging
+// them alone let one perfect half carry a candidate whose other half matched
+// nothing, which is how a shared title reaches `likely` on a different artist's
+// recording: a perfect title scores 1, a wholly unrelated artist scores 0, the
+// average is 0.5, and the duration bonus at :87 lifts that to 0.75.
+//
+// The value is the point below which a half is treated as not agreeing at all.
+// 0.34 admits a two-of-three token match (0.667) and a one-of-two (0.5) while
+// refusing one-of-three (0.333), which is the smallest overlap a correct match
+// in this catalogue has been observed to produce.
 const MIN_HALF_OVERLAP = 0.34;
+
+// The ceiling for a candidate matched on title alone, set just under the
+// `likely` boundary in confidenceFor so such a row is always reviewed. Measured
+// 2026-12-06: exactly one of the 380 tracklist entries carries no artist, and it
+// was promoted by hand anyway, so this costs nothing and closes the path that
+// could publish an unreviewed guess.
+const MAX_TITLE_ONLY_SCORE = 0.59;
 
 export function scoreCandidate(candidate, track) {
   const artists = candidate.artists.map((a) => a.name).join(' ');
@@ -76,7 +87,10 @@ export function scoreCandidate(candidate, track) {
 
   let score = 0;
   for (const [titleOverlap, artistOverlap] of pairs) {
-    if (haveArtist && Math.min(titleOverlap, artistOverlap) < MIN_HALF_OVERLAP) continue;
+    // The floor applies to the title-only path too. Skipping it there let a
+    // one-of-three token title be recorded as a reviewable near miss.
+    const half = haveArtist ? Math.min(titleOverlap, artistOverlap) : titleOverlap;
+    if (half < MIN_HALF_OVERLAP) continue;
     const combined = haveArtist ? (titleOverlap + artistOverlap) / 2 : titleOverlap;
     if (combined > score) score = combined;
   }
@@ -84,12 +98,30 @@ export function scoreCandidate(candidate, track) {
 
   if (Number.isFinite(track.duration) && track.duration > 0) {
     const delta = Math.abs(candidate.duration_ms / 1000 - track.duration);
+    // A duration agreement is the strongest single signal here, so it is worth
+    // a quarter of the scale: it promotes a half-agreeing candidate (0.5) to
+    // `likely` but cannot by itself reach `exact`.
     if (delta <= DURATION_TOLERANCE_S) score += 0.25;
+    // Half a minute out is a different arrangement, an edit or a live take
+    // rather than a tagging difference, so it costs enough to drop a `likely`
+    // to `weak` without forcing it all the way to `missing`.
     else if (delta > 30) score -= 0.15;
   }
+
+  // With no artist there is nothing corroborating the title, so this path never
+  // publishes on its own: the score is held below the `likely` boundary and a
+  // person promotes the row or it stays uncovered. This has to come after the
+  // duration bonus, since that bonus alone lifts any admitted title over the
+  // line, which is the whole reason a floor cannot do this job.
+  if (!haveArtist) return Math.min(score, MAX_TITLE_ONLY_SCORE);
   return score;
 }
 
+// The bands are set by what each score can be made of. 0.85 needs both halves
+// near-perfect, so it is safe to publish unreviewed. 0.6 is reachable by a
+// strong pair or by a half-agreement plus the duration bonus, so it publishes
+// but is worth reading. 0.35 is the lowest score a real match has produced here,
+// so below it there is nothing to review and above it a person decides.
 export function confidenceFor(score) {
   if (score >= 0.85) return 'exact';
   if (score >= 0.6) return 'likely';
