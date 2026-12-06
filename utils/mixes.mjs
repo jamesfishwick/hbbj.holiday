@@ -207,6 +207,9 @@ export async function getPostBySlug(slug) {
   return {
     frontmatter,
     post: {
+      // Seo derives both the canonical URL and the Article/MusicPlaylist schema
+      // from this; without it every mix page canonicalises to the site root.
+      slug,
       content,
       excerpt,
       playlist,

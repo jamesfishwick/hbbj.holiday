@@ -585,6 +585,9 @@ describe('getPostBySlug', () => {
 
     expect(result).toBeDefined();
     expect(result.frontmatter.title).toBe(2023);
+    // Seo builds the canonical URL and the Article/MusicPlaylist schema from this,
+    // so dropping it silently canonicalises every mix page to the site root.
+    expect(result.post.slug).toBe('2023');
     expect(result.previousPost).toBeDefined();
     expect(result.previousPost.slug).toBe('2022');
     expect(result.nextPost).toBeDefined();
