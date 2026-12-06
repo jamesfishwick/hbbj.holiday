@@ -176,27 +176,34 @@ export function useMixPlayer(
   const next = useCallback(() => step(1), [step]);
   const previous = useCallback(() => step(-1), [step]);
 
-  const seekBy = useCallback(
+  // Both seeks move currentTime themselves instead of waiting for a timeupdate.
+  // While paused the media element does not reliably emit one, so the slider is a
+  // controlled input whose value would lag the audio: measured in Chrome, one
+  // arrow press moved the audio to 2.0s while the slider still read 1, and a
+  // second press then recomputed from the stale value and went nowhere.
+  const seekTo = useCallback(
     (seconds) => {
       if (!wave) return;
       const total = wave.getDuration();
       if (!total) return;
-      wave.seekTo(Math.min(1, Math.max(0, (wave.getCurrentTime() + seconds) / total)));
+      const clamped = Math.min(total, Math.max(0, seconds));
+      wave.seekTo(clamped / total);
+      setCurrentTime(clamped);
     },
     [wave]
   );
 
-  // Absolute seek, which the canvas could only ever offer to a mouse. The slider
-  // in MixPlayer drives this.
-  const seekToSeconds = useCallback(
+  const seekBy = useCallback(
     (seconds) => {
       if (!wave) return;
-      const total = wave.getDuration();
-      if (!total) return;
-      wave.seekTo(Math.min(1, Math.max(0, seconds / total)));
+      seekTo(wave.getCurrentTime() + seconds);
     },
-    [wave]
+    [wave, seekTo]
   );
+
+  // Absolute seek, which the canvas could only ever offer to a mouse. The slider
+  // in MixPlayer drives this.
+  const seekToSeconds = seekTo;
 
   // Advance on track end, so a mix plays through.
   useEffect(() => {
