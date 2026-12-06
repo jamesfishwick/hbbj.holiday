@@ -161,6 +161,13 @@ export default function Search() {
     [results, focusedIndex, onResultClick]
   );
 
+  // The combobox owns whichever popup is on screen: results, the error panel or
+  // the empty state. Reporting collapsed while one of them is visible, and
+  // pointing aria-controls at an id that is not in the document, is worse than
+  // declaring no role at all.
+  const isPopupOpen =
+    active && !isLoading && (results.length > 0 || Boolean(error) || Boolean(query));
+
   return (
     <div className="relative w-full max-w-lg mx-auto" ref={searchRef}>
       <div className="relative">
@@ -198,7 +205,7 @@ export default function Search() {
           role="combobox"
           aria-label="Search mixes and tracks"
           aria-autocomplete="list"
-          aria-expanded={active && !error && results.length > 0}
+          aria-expanded={isPopupOpen}
           aria-controls="search-results"
           aria-activedescendant={
             focusedIndex >= 0 && results[focusedIndex]
@@ -213,8 +220,7 @@ export default function Search() {
               className="w-5 h-5 text-teal dark:text-light-blue animate-spin"
               fill="none"
               viewBox="0 0 24 24"
-              role="img"
-              aria-label="Loading"
+              aria-hidden="true"
             >
               <circle
                 className="opacity-25"
@@ -340,6 +346,7 @@ export default function Search() {
 
       {active && !isLoading && error && (
         <div
+          id="search-results"
           className="absolute w-full mt-2 p-6 text-center bg-white border border-red-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-red-600 z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
@@ -350,8 +357,7 @@ export default function Search() {
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
-            role="img"
-            aria-label="Error"
+            aria-hidden="true"
           >
             <path
               strokeLinecap="round"
@@ -366,6 +372,7 @@ export default function Search() {
 
       {active && query && !isLoading && !error && results.length === 0 && (
         <div
+          id="search-results"
           className="absolute w-full mt-2 p-6 text-center bg-white border border-gray-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
@@ -376,8 +383,7 @@ export default function Search() {
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
-            role="img"
-            aria-label="No results"
+            aria-hidden="true"
           >
             <path
               strokeLinecap="round"

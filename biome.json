@@ -46,7 +46,7 @@
         "noSvgWithoutTitle": "warn",
         "useSemanticElements": "warn",
         "useAriaPropsSupportedByRole": "warn",
-        "noNoninteractiveElementToInteractiveRole": "off"
+        "noNoninteractiveElementToInteractiveRole": "warn"
       },
       "complexity": {
         "recommended": true
