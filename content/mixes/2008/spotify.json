@@ -1,0 +1,410 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 19,
+  "total": 28,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Now Sound of Christmas",
+        "artist": "The Free Design"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:1ktNkOauRT6h8vk85LtKra",
+        "name": "Christmas Is The Day",
+        "artist": "The Free Design",
+        "durationMs": 215692
+      },
+      "confidence": "weak",
+      "query": "Now Sound of Christmas The Free Design",
+      "score": 0.475
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Jesus Christ",
+        "artist": "Big Star"
+      },
+      "uri": "spotify:track:67w06fcKa6qGdItKHS1B8p",
+      "name": "Jesus Christ - Demo",
+      "artist": "Big Star",
+      "durationMs": 150346,
+      "confidence": "exact",
+      "query": "track:\"Jesus Christ\" artist:\"Big Star\"",
+      "score": 1.083
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Carol of the Bells",
+        "artist": "The Bird and the Bee"
+      },
+      "uri": "spotify:track:1Tog7z9obwbdD2iBj1Ik0i",
+      "name": "Carol Of The Bells",
+      "artist": "the bird and the bee",
+      "durationMs": 123960,
+      "confidence": "exact",
+      "query": "track:\"Carol of the Bells\" artist:\"The Bird and the Bee\"",
+      "score": 1.25
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "2000 Miles",
+        "artist": "Pretenders"
+      },
+      "uri": "spotify:track:2DK1wbhNHD7HwA7Jpo8xtc",
+      "name": "2000 Miles",
+      "artist": "Pretenders",
+      "durationMs": 217733,
+      "confidence": "exact",
+      "query": "track:\"2000 Miles\" artist:\"Pretenders\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Santa Claus Is Back In Town",
+        "artist": "Elvis Presley"
+      },
+      "uri": "spotify:track:5b1jXYUOgAX5QAHXPVHdld",
+      "name": "Santa Claus Is Back In Town",
+      "artist": "Elvis Presley",
+      "durationMs": 145532,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus Is Back In Town\" artist:\"Elvis Presley\"",
+      "score": 1.25
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Blues for Christmas",
+        "artist": "John Lee Hooker"
+      },
+      "uri": "spotify:track:3bldbpvqL5jC4BqxgMOTrD",
+      "name": "Blues For Christmas",
+      "artist": "John Lee Hooker",
+      "durationMs": 199733,
+      "confidence": "exact",
+      "query": "track:\"Blues for Christmas\" artist:\"John Lee Hooker\"",
+      "score": 1.25
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Clyde McPhatter & The Drifters"
+      },
+      "uri": "spotify:track:72Z28IsvEVLjSWdUKEQgZ0",
+      "name": "White Christmas",
+      "artist": "The Drifters",
+      "durationMs": 158533,
+      "confidence": "exact",
+      "query": "track:\"White Christmas\" artist:\"Clyde McPhatter & The Drifters\"",
+      "score": 1
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Christ Was Born On Christmas Morn",
+        "artist": "Frankie \"Halfpint\" Jaxon"
+      },
+      "uri": "spotify:track:43qiYn8FKNwaL0NiyWx6IK",
+      "name": "Christ Was Born On Christmas Morn - Remastered 2024 Version",
+      "artist": "Frankie \"Half-Pint\" Jaxon",
+      "durationMs": 204520,
+      "confidence": "exact",
+      "query": "Christ Was Born On Christmas Morn Frankie \"Halfpint\" Jaxon",
+      "score": 1.083
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "The Toys Gave a Party for Poppa Santa Claus",
+        "artist": "Bing Crosby & The Andrews Sisters"
+      },
+      "uri": "spotify:track:6xF6R6029v5XsSL0yFFW2X",
+      "name": "Poppa Santa Claus",
+      "artist": "Bing Crosby, The Andrews Sisters",
+      "durationMs": 193240,
+      "confidence": "exact",
+      "query": "The Toys Gave a Party for Poppa Santa Claus Bing Crosby & The Andrews Sisters",
+      "score": 0.917
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Dance of the Sugar Plum Fairy",
+        "artist": "Hal Mooney and his Orchestra"
+      },
+      "uri": "spotify:track:0u0TlASkQWH2bGIZRu0HLh",
+      "name": "Dance of the Sugar Plum Fairy",
+      "artist": "Pentatonix",
+      "durationMs": 127303,
+      "confidence": "likely",
+      "query": "Dance of the Sugar Plum Fairy Hal Mooney and his Orchestra",
+      "score": 0.75
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "My Santa Daddy",
+        "artist": "Kay Martin"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "My Santa Daddy Kay Martin",
+      "score": 0.167
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Gettin Down For Xmas",
+        "artist": "Milly & Silly"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Frosty The Snow Man",
+        "artist": "The Candy Store"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:6P0YUPZfoluJU2zKkSUNVT",
+        "name": "Frosty the Snowman",
+        "artist": "Karizma Duo",
+        "durationMs": 142745
+      },
+      "confidence": "weak",
+      "query": "Frosty The Snow Man The Candy Store",
+      "score": 0.5
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "O Tannenbaum",
+        "artist": "Mirror Image"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:7KBTjGGwEsbj0R2wpgwdCa",
+        "name": "Mirror Image",
+        "artist": "Linai",
+        "durationMs": 102620
+      },
+      "confidence": "weak",
+      "query": "O Tannenbaum Mirror Image",
+      "score": 0.35
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Deck The Halls",
+        "artist": "The Moog Machine"
+      },
+      "uri": "spotify:track:5MYjYMODKRYdZelys5Ohrz",
+      "name": "Deck the Halls",
+      "artist": "The Moog Machine",
+      "durationMs": 59026,
+      "confidence": "exact",
+      "query": "track:\"Deck The Halls\" artist:\"The Moog Machine\"",
+      "score": 1
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "We Wish You A Merry Christmas",
+        "artist": "The Ventures"
+      },
+      "uri": "spotify:track:19DI5ZXiMjcPLGX0cSG2dA",
+      "name": "We Wish You A Merry Christmas",
+      "artist": "The Ventures",
+      "durationMs": 119800,
+      "confidence": "exact",
+      "query": "track:\"We Wish You A Merry Christmas\" artist:\"The Ventures\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Feliz Navi-Nada",
+        "artist": "El Vez"
+      },
+      "uri": "spotify:track:0HTr0t3CzQhqXv3pzh6DO9",
+      "name": "Feliz Navi-Nada",
+      "artist": "El Vez",
+      "durationMs": 167066,
+      "confidence": "exact",
+      "query": "track:\"Feliz Navi-Nada\" artist:\"El Vez\"",
+      "score": 1
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Little Drummer Boy",
+        "artist": "The Dandy Warhols"
+      },
+      "uri": "spotify:track:05HeLrubDvzz9oVCmF8y7r",
+      "name": "Little Drummer Boy",
+      "artist": "The Dandy Warhols",
+      "durationMs": 194945,
+      "confidence": "exact",
+      "query": "track:\"Little Drummer Boy\" artist:\"The Dandy Warhols\"",
+      "score": 1.25
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Countdown To Christmas",
+        "artist": "Glam Chops"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:2qZ2B6xZt29o94F6Y4w0DW",
+        "name": "Countdown to Christmas",
+        "artist": "Super Simple Songs, Caitie's Classroom",
+        "durationMs": 211103
+      },
+      "confidence": "weak",
+      "query": "Countdown To Christmas Glam Chops",
+      "score": 0.5
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Frosty's Beach Party",
+        "artist": "Barbary Coasters"
+      },
+      "uri": "spotify:track:1JWIKfur9pBJJxqaV2s9qn",
+      "name": "Frosty's Beach Party",
+      "artist": "The Barbary Coasters",
+      "durationMs": 122986,
+      "confidence": "exact",
+      "query": "track:\"Frosty's Beach Party\" artist:\"Barbary Coasters\"",
+      "score": 1.083
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "I Saw Mommy Kissing Santa Claus",
+        "artist": "Johnny Clarke"
+      },
+      "uri": "spotify:track:75HNYVlYFWitIkdIS7tlvt",
+      "name": "I Saw Mommy Kissing Santa Claus",
+      "artist": "Johnny Clarke",
+      "durationMs": 166160,
+      "confidence": "exact",
+      "query": "track:\"I Saw Mommy Kissing Santa Claus\" artist:\"Johnny Clarke\"",
+      "score": 1
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "The Spirit of Christmas Yet to Come",
+        "artist": "The Church"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "The Spirit of Christmas Yet to Come The Church",
+      "score": 0.143
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Winter Wonderland",
+        "artist": "Goldfrapp"
+      },
+      "uri": "spotify:track:17kxUKk0uhqbAkI9FIty0F",
+      "name": "Winter Wonderland",
+      "artist": "Goldfrapp",
+      "durationMs": 190567,
+      "confidence": "exact",
+      "query": "track:\"Winter Wonderland\" artist:\"Goldfrapp\"",
+      "score": 1.25
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "You're A Mean One Mr Grinch",
+        "artist": "Sixpence None The Richer"
+      },
+      "uri": "spotify:track:4uByAtEx2ED4ig3EHyt90p",
+      "name": "You're A Mean One, Mr. Grinch",
+      "artist": "Pentatonix",
+      "durationMs": 180023,
+      "confidence": "likely",
+      "query": "You're A Mean One Mr Grinch Sixpence None The Richer",
+      "score": 0.75
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "O Come, O Come, Emmanuel",
+        "artist": "Bodies of Water w/ No Small Kindness"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:1B2WCB8XMOoVxVH656xAso",
+        "name": "O Come, O Come, Emmanuel",
+        "artist": "Francesca Battistelli",
+        "durationMs": 260239
+      },
+      "confidence": "weak",
+      "query": "O Come, O Come, Emmanuel Bodies of Water w/ No Small Kindness",
+      "score": 0.5
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "Cold White Christmas",
+        "artist": "Casiotone for the Painfully Alone"
+      },
+      "uri": "spotify:track:6dbadHQiWKAVQ52ImGpvsr",
+      "name": "Cold White Christmas",
+      "artist": "Casiotone For The Painfully Alone",
+      "durationMs": 296306,
+      "confidence": "exact",
+      "query": "track:\"Cold White Christmas\" artist:\"Casiotone for the Painfully Alone\"",
+      "score": 1
+    },
+    {
+      "index": 26,
+      "source": {
+        "name": "Long Way Around the Sea",
+        "artist": "Low"
+      },
+      "uri": "spotify:track:5lipCYTlNhJ5U8CbwJ731r",
+      "name": "Long Way Around the Sea",
+      "artist": "Low",
+      "durationMs": 278533,
+      "confidence": "exact",
+      "query": "track:\"Long Way Around the Sea\" artist:\"Low\"",
+      "score": 1.25
+    },
+    {
+      "index": 27,
+      "source": {
+        "name": "Adios",
+        "artist": "Esquivel"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:0hl5ZswFKf9rGPUN1rxhuF",
+        "name": "Adios Mariquita Linda",
+        "artist": "Esquivel!",
+        "durationMs": 193973
+      },
+      "confidence": "weak",
+      "query": "track:\"Adios\" artist:\"Esquivel\"",
+      "score": 0.517
+    }
+  ]
+}

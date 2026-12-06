@@ -1,0 +1,323 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 18,
+  "total": 22,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "And the Angel Said Unto Them",
+        "artist": "David Axelrod"
+      },
+      "uri": "spotify:track:79WvdnHTE6DkqBZQFudTTA",
+      "name": "And the Angel Said Unto Them",
+      "artist": "David Axelrod",
+      "durationMs": 171346,
+      "confidence": "exact",
+      "query": "track:\"And the Angel Said Unto Them\" artist:\"David Axelrod\"",
+      "score": 1.25
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "White Christmas",
+        "artist": "He5"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:6lykpwGaoVgz4vbHfrlDwn",
+        "name": "White Christmas",
+        "artist": "Irving Berlin, Libera",
+        "durationMs": 228786
+      },
+      "confidence": "weak",
+      "query": "White Christmas He5",
+      "score": 0.5
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Christmas Time Is Here",
+        "artist": "John Zorn"
+      },
+      "uri": "spotify:track:2jtkTVjSfw7caWpFN2TSor",
+      "name": "Christmas Time Is Here",
+      "artist": "John Legend",
+      "durationMs": 200516,
+      "confidence": "likely",
+      "query": "Christmas Time Is Here John Zorn",
+      "score": 0.6
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Joy To The World",
+        "artist": "Lalo Schifrin"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:5CQF7rXAK0cpqSoAvZ4n5I",
+        "name": "Joy To The World",
+        "artist": "for KING & COUNTRY",
+        "durationMs": 235879
+      },
+      "confidence": "weak",
+      "query": "Joy To The World Lalo Schifrin",
+      "score": 0.35
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Hot Club Of Christmas",
+        "artist": "Aztec Camera"
+      },
+      "uri": "spotify:track:0NYmXjteVAJKGxEpaqn9jw",
+      "name": "Hot Club of Christ",
+      "artist": "Aztec Camera",
+      "durationMs": 108146,
+      "confidence": "exact",
+      "query": "Hot Club Of Christmas Aztec Camera",
+      "score": 1.125
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "All I Want For Christmas (Is A Little Bit Of Music)",
+        "artist": "Huey \"Piano\" Smith & The Clowns"
+      },
+      "uri": "spotify:track:4Vp1jvkJRxsLyK8dROmDis",
+      "name": "All I Want for Christmas",
+      "artist": "Huey 'Piano' Smith & The Clowns",
+      "durationMs": 181733,
+      "confidence": "exact",
+      "query": "All I Want For Christmas (Is A Little Bit Of Music) Huey \"Piano\" Smith & The Clowns",
+      "score": 0.977
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Little Drummer Boy",
+        "artist": "Lenox Avenue"
+      },
+      "uri": "spotify:track:4e7QQLyJUWGYu2o0PFYuTZ",
+      "name": "Little Drummer Boy",
+      "artist": "Lenox Avenue",
+      "durationMs": 192297,
+      "confidence": "exact",
+      "query": "track:\"Little Drummer Boy\" artist:\"Lenox Avenue\"",
+      "score": 1
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Run Rudolph Run",
+        "artist": "Richards, Keith"
+      },
+      "uri": "spotify:track:0wB9KBcgpWsDaHYgrY6gYQ",
+      "name": "Run Rudolph Run",
+      "artist": "Keith Richards",
+      "durationMs": 194720,
+      "confidence": "exact",
+      "query": "track:\"Run Rudolph Run\" artist:\"Richards, Keith\"",
+      "score": 1.25
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "The Blues Magoos"
+      },
+      "uri": "spotify:track:0a4SLvT4bnurDPjuWgdyQe",
+      "name": "Jingle Bells",
+      "artist": "The Blues Magoos",
+      "durationMs": 157266,
+      "confidence": "exact",
+      "query": "track:\"Jingle Bells\" artist:\"The Blues Magoos\"",
+      "score": 1
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Christmas Bop (version 2)",
+        "artist": "Bolan, Marc"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Christmas Bop (version 2) Bolan, Marc",
+      "score": 0.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Christmas for the Free",
+        "artist": "Argent"
+      },
+      "uri": "spotify:track:18DwQqydQIznpWI1lVlBbC",
+      "name": "Christmas for the Free",
+      "artist": "Argent",
+      "durationMs": 255106,
+      "confidence": "exact",
+      "query": "track:\"Christmas for the Free\" artist:\"Argent\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Merry Christmas Baby (alt edit)",
+        "artist": "Elvis Presley"
+      },
+      "uri": "spotify:track:3xFFoCrsvMfCWcGqaiBhG2",
+      "name": "Merry Christmas Baby",
+      "artist": "Elvis Presley",
+      "durationMs": 346612,
+      "confidence": "likely",
+      "query": "Merry Christmas Baby (alt edit) Elvis Presley",
+      "score": 0.65
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Les Paul & Mary Ford"
+      },
+      "uri": "spotify:track:33baHDlGjoiys1cfatHkqS",
+      "name": "White Christmas",
+      "artist": "Les Paul, Mary Ford",
+      "durationMs": 140000,
+      "confidence": "exact",
+      "query": "track:\"White Christmas\" artist:\"Les Paul & Mary Ford\"",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "The Christmas Song (Merry Christmas To You)",
+        "artist": "The Jackie Davis Trio"
+      },
+      "uri": "spotify:track:4Aa8bUjEZJzJBJU3XHkjDk",
+      "name": "The Christmas Song (Merry Christmas To You)",
+      "artist": "Jackie Gleason",
+      "durationMs": 191866,
+      "confidence": "likely",
+      "query": "The Christmas Song (Merry Christmas To You) The Jackie Davis Trio",
+      "score": 0.625
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Every Day Is Christmas (When I'm Lovin' You)",
+        "artist": "Charles Bradley"
+      },
+      "uri": "spotify:track:5FpRcehxy40e1xQgvf8yDt",
+      "name": "Every Day Is Christmas",
+      "artist": "Charles Bradley",
+      "durationMs": 283546,
+      "confidence": "exact",
+      "query": "Every Day Is Christmas (When I'm Lovin' You) Charles Bradley",
+      "score": 1
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Christmas On Riverside Drive",
+        "artist": "August Darnell"
+      },
+      "uri": "spotify:track:1DUwtNcsXpjscqEPYknM76",
+      "name": "Christmas On Riverside Drive",
+      "artist": "August Darnell",
+      "durationMs": 306480,
+      "confidence": "exact",
+      "query": "track:\"Christmas On Riverside Drive\" artist:\"August Darnell\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Things Fall Apart",
+        "artist": "Cristina"
+      },
+      "uri": "spotify:track:72ufqAeVBaTnQvINBoeRUG",
+      "name": "Things Fall Apart",
+      "artist": "Cristina",
+      "durationMs": 272986,
+      "confidence": "exact",
+      "query": "track:\"Things Fall Apart\" artist:\"Cristina\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "This Christmas",
+        "artist": "Shoes"
+      },
+      "uri": "spotify:track:6sIyYLbc4tJLh8dYrWgp4z",
+      "name": "This Christmas",
+      "artist": "Shoes",
+      "durationMs": 193133,
+      "confidence": "exact",
+      "query": "track:\"This Christmas\" artist:\"Shoes\"",
+      "score": 1.25
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Please Come Home for Christmas",
+        "artist": "The Uniques"
+      },
+      "uri": "spotify:track:5xomq3dwtEWNJubfnAfeKv",
+      "name": "Please Come Home for Christmas",
+      "artist": "The Uniques",
+      "durationMs": 176439,
+      "confidence": "exact",
+      "query": "track:\"Please Come Home for Christmas\" artist:\"The Uniques\"",
+      "score": 1
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Christmas Eve Can Kill You",
+        "artist": "Everly Brothers"
+      },
+      "uri": "spotify:track:6siVeocuKKnuynQK4PV7AE",
+      "name": "Christmas Eve Can Kill You",
+      "artist": "The Everly Brothers",
+      "durationMs": 206040,
+      "confidence": "exact",
+      "query": "track:\"Christmas Eve Can Kill You\" artist:\"Everly Brothers\"",
+      "score": 1.083
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Blue Christmas",
+        "artist": "Sharon Van Etten"
+      },
+      "uri": "spotify:track:6CgEVE9ZOCZNQ6Hkvti8MF",
+      "name": "Blue Christmas",
+      "artist": "Sharon Van Etten",
+      "durationMs": 160666,
+      "confidence": "exact",
+      "query": "track:\"Blue Christmas\" artist:\"Sharon Van Etten\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Silent Night",
+        "artist": "Charles T. Chapman"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:4VIiTeQmZ5WZMQVhQMsITT",
+        "name": "Silent Night",
+        "artist": "Charles Brown",
+        "durationMs": 295160
+      },
+      "confidence": "weak",
+      "query": "Silent Night Charles T. Chapman",
+      "score": 0.517
+    }
+  ]
+}

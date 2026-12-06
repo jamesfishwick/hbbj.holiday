@@ -13,6 +13,7 @@
 
 import fs from 'node:fs';
 import path from 'node:path';
+import { cleanTitle, confidenceFor, scoreCandidate } from './lib/match.mjs';
 
 const MIXES_DIR = 'content/mixes';
 const TOKEN_URL = 'https://accounts.spotify.com/api/token';
@@ -22,12 +23,15 @@ const SEARCH_URL = 'https://api.spotify.com/v1/search';
 // minutes and stays well inside the limit.
 const REQUEST_SPACING_MS = 350;
 
-// A duration within this many seconds of the m3u8 value is treated as the same
-// recording. It is the single best discriminator for this catalogue, where a
-// title like "Silent Night" returns hundreds of unrelated results.
-const DURATION_TOLERANCE_S = 5;
+// Spotify answers an exhausted daily quota with a Retry-After of many hours.
+// Waiting it out looks identical to a hung script, so anything beyond a short
+// pause stops the run instead. Development-mode apps hit this at a few hundred
+// requests; the already-written sidecars are kept and the run resumes later.
+const MAX_RETRY_WAIT_MS = 60_000;
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+class QuotaExhausted extends Error {}
 
 function credentials() {
   const id = process.env.SPOTIFY_CLIENT_ID;
@@ -59,66 +63,24 @@ async function clientCredentialsToken() {
   return (await res.json()).access_token;
 }
 
-// Titles carry provenance the catalogue does not: YouTube ids from the 2023
-// rips, remaster years, and "(Official Lyric Video)".
-function cleanTitle(raw) {
-  return String(raw)
-    .replace(/\[[A-Za-z0-9_-]{11}\]/g, '')
-    .replace(/\((?:official\s+)?(?:lyric\s+)?(?:music\s+)?video\)/gi, '')
-    .replace(/-\s*\d{4}\s+(?:digital\s+)?remaster(?:ed)?/gi, '')
-    .replace(/\(\d{4}\s+remaster(?:ed)?\)/gi, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function norm(s) {
-  return String(s)
-    .toLowerCase()
-    .normalize('NFC')
-    .replace(/[^\p{L}\p{N}\s]/gu, '')
-    .replace(/\s+/g, ' ')
-    .trim();
-}
-
-function tokenOverlap(a, b) {
-  const x = new Set(norm(a).split(' ').filter(Boolean));
-  const y = new Set(norm(b).split(' ').filter(Boolean));
-  if (x.size === 0 || y.size === 0) return 0;
-  let shared = 0;
-  for (const t of x) if (y.has(t)) shared++;
-  return shared / Math.max(x.size, y.size);
-}
-
-// Score a candidate against the track both ways round, because a handful of
-// m3u8 entries carry the artist and title the other way about.
-function scoreCandidate(candidate, track) {
-  const artists = candidate.artists.map((a) => a.name).join(' ');
-  const straight = tokenOverlap(candidate.name, track.name) + tokenOverlap(artists, track.artist);
-  const reversed = tokenOverlap(candidate.name, track.artist) + tokenOverlap(artists, track.name);
-  let score = Math.max(straight, reversed) / 2;
-
-  if (Number.isFinite(track.duration) && track.duration > 0) {
-    const delta = Math.abs(candidate.duration_ms / 1000 - track.duration);
-    if (delta <= DURATION_TOLERANCE_S) score += 0.25;
-    else if (delta > 30) score -= 0.15;
-  }
-  return score;
-}
-
-function confidenceFor(score) {
-  if (score >= 0.85) return 'exact';
-  if (score >= 0.6) return 'likely';
-  if (score >= 0.35) return 'weak';
-  return 'missing';
-}
-
 async function searchTracks(token, query) {
   const url = `${SEARCH_URL}?${new URLSearchParams({ q: query, type: 'track', limit: '8' })}`;
   const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
 
   if (res.status === 429) {
     const wait = Number(res.headers.get('Retry-After') || 2) * 1000;
-    console.error(`  rate limited, waiting ${wait}ms`);
+    if (wait > MAX_RETRY_WAIT_MS) {
+      // The window is rolling rather than daily, so name the clock time: "later"
+      // sent one re-run straight back into the same refusal.
+      const readyAt = new Date(Date.now() + wait);
+      throw new QuotaExhausted(
+        `Spotify returned QUOTA_EXCEEDED and asked to wait until ${readyAt.toLocaleString()}. ` +
+          'A development-mode app has a low daily cap, and a full pass spends about ' +
+          '1,100 searches. Sidecars already written are kept, so re-running after that ' +
+          'time picks up only the years still missing.'
+      );
+    }
+    console.error(`  rate limited, waiting ${Math.round(wait / 1000)}s`);
     await sleep(wait);
     return searchTracks(token, query);
   }
@@ -155,18 +117,26 @@ async function matchTrack(token, track) {
   }
 
   const confidence = confidenceFor(bestScore);
+  const score = Number(bestScore.toFixed(3));
   if (confidence === 'missing' || best === null) {
-    return { uri: null, confidence: 'missing', query: used, score: Number(bestScore.toFixed(3)) };
+    return { uri: null, confidence: 'missing', query: used, score };
   }
-  return {
-    uri: best.uri,
+
+  const found = {
     name: best.name,
     artist: best.artists.map((a) => a.name).join(', '),
     durationMs: best.duration_ms,
-    confidence,
-    query: used,
-    score: Number(bestScore.toFixed(3)),
   };
+
+  // A weak match is worse than none: it reads as coverage and would put the
+  // wrong recording in a playlist. "Welcome Christmas" by Califone scored 0.5
+  // against a Walk off the Earth song of the same name. So the candidate is
+  // recorded for review but uri stays null until a person promotes it.
+  if (confidence === 'weak') {
+    return { uri: null, candidate: { uri: best.uri, ...found }, confidence, query: used, score };
+  }
+
+  return { uri: best.uri, ...found, confidence, query: used, score };
 }
 
 // Read a year's tracks the same way the site does, so the sidecar lines up with
@@ -233,7 +203,9 @@ function report() {
     console.log(`\n${year}: ${rows.length} of ${data.tracks.length} need a look`);
     for (const r of rows) {
       console.log(`  [${r.confidence}] ${r.source.name} - ${r.source.artist}`);
-      if (r.uri) console.log(`      best guess: ${r.name} - ${r.artist}  (${r.score})`);
+      const guess = r.candidate ?? (r.uri ? r : null);
+      if (guess) console.log(`      best guess: ${guess.name} - ${guess.artist}  (${r.score})`);
+      if (r.candidate) console.log(`      promote with: "uri": "${r.candidate.uri}"`);
     }
   }
   console.log(`\n${needsReview} of ${total} tracks need review.`);
@@ -273,9 +245,27 @@ if (args.includes('--report')) {
 
   const token = await clientCredentialsToken();
 
+  // One handler for the whole run: a quota stop is an expected outcome, and the
+  // sidecars written before it are valid and already on disk.
+  process.on('uncaughtException', (err) => {
+    if (err instanceof QuotaExhausted) {
+      console.error(`\n${err.message}`);
+      process.exit(2);
+    }
+    throw err;
+  });
+
+  const force = args.includes('--force');
   for (const year of years) {
     const tracks = tracksForYear(year);
     if (tracks.length === 0) continue;
+
+    // Resume rather than restart, because a repeat run spends quota the first
+    // run already paid for.
+    if (!force && fs.existsSync(path.join(MIXES_DIR, year, 'spotify.json'))) {
+      console.log(`${year}: already matched, skipping (--force to redo)`);
+      continue;
+    }
 
     process.stdout.write(`${year}: ${tracks.length} tracks `);
     const matched = [];

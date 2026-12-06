@@ -1,0 +1,379 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 20,
+  "total": 26,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Henrik Cornelius (Arr. Max Seide Leth)"
+      },
+      "uri": "spotify:track:2bl112aEFKYv68YbQcAJAs",
+      "name": "White Christmas",
+      "artist": "Séarli Green",
+      "durationMs": 136458,
+      "confidence": "likely",
+      "query": "White Christmas Henrik Cornelius (Arr. Max Seide Leth)",
+      "score": 0.75
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Jing Jing A Ling",
+        "artist": "Honey & The Bees"
+      },
+      "uri": "spotify:track:1y9MlYq7uQyItmK2Lm96yl",
+      "name": "Jing Jing A Ling",
+      "artist": "Honey and the Bees",
+      "durationMs": 140600,
+      "confidence": "exact",
+      "query": "track:\"Jing Jing A Ling\" artist:\"Honey & The Bees\"",
+      "score": 1.125
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Horace Williams",
+        "artist": "I'm Going Christmas Shopping"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Sleigh Ride",
+        "artist": "Carpenters"
+      },
+      "uri": "spotify:track:07RmHXaYqBdUyfAESPZkRO",
+      "name": "Sleigh Ride",
+      "artist": "Carpenters",
+      "durationMs": 159440,
+      "confidence": "exact",
+      "query": "track:\"Sleigh Ride\" artist:\"Carpenters\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Do You Know How Christmas Trees Are Grown?",
+        "artist": "Jackie Deshannon"
+      },
+      "uri": "spotify:track:4ZqveKlXbwrakKLWJv2O9P",
+      "name": "Do You Know How Christmas Trees Are Grown?",
+      "artist": "Jackie DeShannon",
+      "durationMs": 218480,
+      "confidence": "exact",
+      "query": "track:\"Do You Know How Christmas Trees Are Grown?\" artist:\"Jackie Deshannon\"",
+      "score": 1.25
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Davy Jones"
+      },
+      "uri": "spotify:track:1qI9PhMIRWS27b3CB4DTfx",
+      "name": "White Christmas (Laurel Canyon Guitar Vocal)",
+      "artist": "Davy Jones",
+      "durationMs": 142826,
+      "confidence": "exact",
+      "query": "track:\"White Christmas\" artist:\"Davy Jones\"",
+      "score": 0.917
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Little Drummer Boy",
+        "artist": "The Crusaders"
+      },
+      "uri": "spotify:track:6BqF20ZoCI7yGQKmLTWDfg",
+      "name": "Little Drummer Boy",
+      "artist": "The Crusaders",
+      "durationMs": 163685,
+      "confidence": "exact",
+      "query": "track:\"Little Drummer Boy\" artist:\"The Crusaders\"",
+      "score": 1.25
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "I'll Have A Merry Christmas Without You",
+        "artist": "Flat Duo Jets"
+      },
+      "uri": "spotify:track:1p7xZuLhiPvXU6ay3y99sC",
+      "name": "I'll Have a Merry Christmas Without You",
+      "artist": "Flat Duo Jets",
+      "durationMs": 126664,
+      "confidence": "exact",
+      "query": "track:\"I'll Have A Merry Christmas Without You\" artist:\"Flat Duo Jets\"",
+      "score": 1.25
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Christmasland",
+        "artist": "The Spongetones"
+      },
+      "uri": "spotify:track:1f88Ny4FhyCl3gJkIKkm5H",
+      "name": "Christmasland",
+      "artist": "The Spongetones",
+      "durationMs": 183400,
+      "confidence": "exact",
+      "query": "track:\"Christmasland\" artist:\"The Spongetones\"",
+      "score": 1.25
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Christmas In Suburbia",
+        "artist": "Cleaners From Venus"
+      },
+      "uri": "spotify:track:0zcNOKE4HBXnwYorKUUNmQ",
+      "name": "Christmas in Suburbia",
+      "artist": "The Cleaners From Venus",
+      "durationMs": 202746,
+      "confidence": "exact",
+      "query": "track:\"Christmas In Suburbia\" artist:\"Cleaners From Venus\"",
+      "score": 1.125
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Non non rien n'a changé",
+        "artist": "Les Poppys"
+      },
+      "uri": "spotify:track:1fxoAloBlcKe3t49QwIL4m",
+      "name": "Non non rien n'a changé",
+      "artist": "Les Poppys",
+      "durationMs": 189666,
+      "confidence": "exact",
+      "query": "track:\"Non non rien n'a changé\" artist:\"Les Poppys\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Xmas Done Got Funky",
+        "artist": "Jimmy Jules & Nuclear Soul System"
+      },
+      "uri": "spotify:track:56aX7rRvnaHVVVnUvYLvBl",
+      "name": "Xmas Done Got Funky",
+      "artist": "Jimmy Jules & Nuclear Soul System",
+      "durationMs": 209440,
+      "confidence": "exact",
+      "query": "track:\"Xmas Done Got Funky\" artist:\"Jimmy Jules & Nuclear Soul System\"",
+      "score": 1.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Tijuana Christmas",
+        "artist": "Switched on Santa"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:5TASFJsc9R7Z55bnYBCQto",
+        "name": "Tijuana Christmas",
+        "artist": "The Border Brass And Singers",
+        "durationMs": 124046
+      },
+      "confidence": "weak",
+      "query": "Tijuana Christmas Switched on Santa",
+      "score": 0.5
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "The Night Before Christmas",
+        "artist": "Eek-A-Mouse"
+      },
+      "uri": "spotify:track:0hUYo1erCtPCgkU13EOUtg",
+      "name": "The Night Before Christmas",
+      "artist": "Eek-A-Mouse",
+      "durationMs": 325546,
+      "confidence": "exact",
+      "query": "track:\"The Night Before Christmas\" artist:\"Eek-A-Mouse\"",
+      "score": 1.25
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "Duke Pearson"
+      },
+      "uri": "spotify:track:2iEpAsm1w1VQicKlg9rluS",
+      "name": "Jingle Bells",
+      "artist": "Duke Pearson",
+      "durationMs": 312360,
+      "confidence": "exact",
+      "query": "track:\"Jingle Bells\" artist:\"Duke Pearson\"",
+      "score": 1.25
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Christmas Time Is Here",
+        "artist": "Mark Kozelek"
+      },
+      "uri": "spotify:track:0oDZqHmT3DRF5CAnqs94uT",
+      "name": "Christmas Time Is Here",
+      "artist": "Mark Kozelek",
+      "durationMs": 237746,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time Is Here\" artist:\"Mark Kozelek\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Jesus Christ",
+        "artist": "Hiss Golden Messenger"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:67m8TiHOZ7CaxoGfNFWou7",
+        "name": "Jesus Is Bored",
+        "artist": "Hiss Golden Messenger",
+        "durationMs": 247176
+      },
+      "confidence": "weak",
+      "query": "Jesus Christ Hiss Golden Messenger",
+      "score": 0.517
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "I'll Make Everyday Christmas (For My Woman)",
+        "artist": "Joe Tex"
+      },
+      "uri": "spotify:track:2UCj25jwl9h7ufeatR8qFC",
+      "name": "I'll Make Everyday Christmas (For My Woman) - Bonus Tracks",
+      "artist": "Joe Tex",
+      "durationMs": 211533,
+      "confidence": "exact",
+      "query": "track:\"I'll Make Everyday Christmas (For My Woman)\" artist:\"Joe Tex\"",
+      "score": 1.139
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Xmas Baby",
+        "artist": "Riff Ruffin"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Xmas Baby Riff Ruffin",
+      "score": 0.1
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Christmas Time Is Here Again",
+        "artist": "The Flirtations"
+      },
+      "uri": "spotify:track:6NG0GRh27YRn5xC6pCQZ7z",
+      "name": "Christmas Time Is Here Again",
+      "artist": "The Flirtations",
+      "durationMs": 226093,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time Is Here Again\" artist:\"The Flirtations\"",
+      "score": 1
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Stone Soul Christmas",
+        "artist": "Binky Griptite"
+      },
+      "uri": "spotify:track:6n6OFj4obq9cyfNCODUp8m",
+      "name": "Stone Soul Christmas",
+      "artist": "Binky Griptite",
+      "durationMs": 201200,
+      "confidence": "exact",
+      "query": "track:\"Stone Soul Christmas\" artist:\"Binky Griptite\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Far Away Christmas Blues",
+        "artist": "Little Esther & Mel Walker with John Otis Orchestra"
+      },
+      "uri": "spotify:track:4XwZmWQbgA8GuwxdxLYf3Z",
+      "name": "Far Away Christmas Blues",
+      "artist": "Johnny Otis, Esther Phillips",
+      "durationMs": 201760,
+      "confidence": "exact",
+      "query": "Far Away Christmas Blues Little Esther & Mel Walker with John Otis Orchestra",
+      "score": 0.875
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Midnight Clear",
+        "artist": "Roger McGuinn"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:4BLUejrndpnAYaCZMZg91k",
+        "name": "Midnight Hour",
+        "artist": "Roger",
+        "durationMs": 420266
+      },
+      "confidence": "weak",
+      "query": "Midnight Clear Roger McGuinn",
+      "score": 0.35
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Virgin Mary Had One Son",
+        "artist": "Joan Baez"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:2Hsrvp9g2iiUmt3reIfuWo",
+        "name": "Virgin Mary",
+        "artist": "Joan Baez",
+        "durationMs": 184133
+      },
+      "confidence": "weak",
+      "query": "Virgin Mary Had One Son Joan Baez",
+      "score": 0.55
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Still, Still, Still",
+        "artist": "Otto Lechner & Klaus Trabitsch"
+      },
+      "uri": "spotify:track:4uzfhdhycYkon2wxPDsJ6H",
+      "name": "Still, still, still",
+      "artist": "Otto Lechner, Klaus Trabitsch",
+      "durationMs": 204560,
+      "confidence": "exact",
+      "query": "track:\"Still, Still, Still\" artist:\"Otto Lechner & Klaus Trabitsch\"",
+      "score": 1.25
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "My Christmas Prayer",
+        "artist": "Billy Fury"
+      },
+      "uri": "spotify:track:26SLohhdA7OtPYKoMhIQzE",
+      "name": "My Christmas Prayer",
+      "artist": "Billy Fury",
+      "durationMs": 182093,
+      "confidence": "exact",
+      "query": "track:\"My Christmas Prayer\" artist:\"Billy Fury\"",
+      "score": 1.25
+    }
+  ]
+}
