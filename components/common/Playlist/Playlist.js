@@ -1,9 +1,41 @@
 import PropTypes from 'prop-types';
 
-export function PlaylistDisplay({ tracks = [] }) {
+const formatDuration = (seconds) => {
+  if (!seconds) return '--:--';
+  const whole = Math.floor(seconds);
+  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
+};
+
+const ROW_BASE = 'group flex items-center gap-4 p-3 rounded-md transition-colors';
+
+function PlayingIndicator({ isPlaying }) {
+  return (
+    <svg
+      className="w-4 h-4 text-teal dark:text-light-blue"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      {isPlaying ? <path d="M6 5h4v14H6zm8 0h4v14h-4z" /> : <path d="M8 5v14l11-7z" />}
+    </svg>
+  );
+}
+
+PlayingIndicator.propTypes = { isPlaying: PropTypes.bool };
+
+export function PlaylistDisplay({
+  tracks = [],
+  currentIndex = null,
+  isPlaying = false,
+  onSelectTrack,
+}) {
   if (!tracks || !Array.isArray(tracks) || tracks.length === 0) {
     return null;
   }
+
+  // Rows only become controls when a handler is supplied, so a tracklist rendered
+  // without a player keeps its original non-interactive markup.
+  const interactive = typeof onSelectTrack === 'function';
 
   return (
     <div className="bg-white dark:bg-dark-blue rounded-lg shadow-lg p-6 my-8">
@@ -36,37 +68,75 @@ export function PlaylistDisplay({ tracks = [] }) {
 
       {/* Track List */}
       <div className="space-y-0">
-        {tracks.map((track, index) => (
-          <div
-            key={`${track.name}-${track.singer || track.artist}-${index}`}
-            className={`group flex items-center gap-4 p-3 rounded-md
-                     hover:bg-gray-50 dark:hover:bg-gray-800 transition-colors
-                     ${index % 2 === 0 ? 'bg-white dark:bg-dark-blue' : 'bg-gray-50 dark:bg-gray-900 bg-opacity-50'}
-                     ${(index + 1) % 5 === 0 && index !== tracks.length - 1 ? 'mb-2 pb-1 border-b-2 border-gray-200 dark:border-gray-700' : ''}`}
-          >
-            {/* Track Number */}
-            <span className="w-8 text-right font-mono text-sm text-teal dark:text-light-blue">
-              {String(index + 1).padStart(2, '0')}
-            </span>
+        {tracks.map((track, index) => {
+          const isCurrent = currentIndex === index;
+          const playable = Boolean(track.musicSrc);
+          const striping =
+            index % 2 === 0
+              ? 'bg-white dark:bg-dark-blue'
+              : 'bg-gray-50 dark:bg-gray-900 bg-opacity-50';
+          const rule =
+            (index + 1) % 5 === 0 && index !== tracks.length - 1
+              ? 'mb-2 pb-1 border-b-2 border-gray-200 dark:border-gray-700'
+              : '';
+          const hover = 'hover:bg-gray-50 dark:hover:bg-gray-800';
+          const active = isCurrent ? 'ring-2 ring-teal ring-inset' : '';
+          const key = `${track.name}-${track.singer || track.artist}-${index}`;
 
-            {/* Track Info */}
-            <div className="flex-grow">
-              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
-                <div className="flex-grow">
-                  <h4 className="font-medium text-dark-blue dark:text-cream">{track.name}</h4>
-                  <p className="text-sm text-gray-600 dark:text-gray-400">{track.singer}</p>
+          const body = (
+            <>
+              {/* Track Number */}
+              <span className="w-8 flex justify-end font-mono text-sm text-teal dark:text-light-blue">
+                {interactive && isCurrent ? (
+                  <PlayingIndicator isPlaying={isPlaying} />
+                ) : (
+                  String(index + 1).padStart(2, '0')
+                )}
+              </span>
+
+              {/* Track Info */}
+              <div className="flex-grow">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between">
+                  <div className="flex-grow">
+                    <h4 className="font-medium text-dark-blue dark:text-cream">{track.name}</h4>
+                    <p className="text-sm text-gray-600 dark:text-gray-400">{track.singer}</p>
+                  </div>
                 </div>
               </div>
-            </div>
 
-            {/* Duration if available */}
-            {track.duration && (
-              <span className="text-sm text-gray-500 dark:text-gray-400 hidden sm:block">
-                {formatDuration(track.duration)}
-              </span>
-            )}
-          </div>
-        ))}
+              {/* Duration if available */}
+              {track.duration && (
+                <span className="text-sm text-gray-500 dark:text-gray-400 hidden sm:block">
+                  {formatDuration(track.duration)}
+                </span>
+              )}
+            </>
+          );
+
+          if (!interactive) {
+            return (
+              <div key={key} className={`${ROW_BASE} ${hover} ${striping} ${rule}`}>
+                {body}
+              </div>
+            );
+          }
+
+          // A real button rather than a div with a click handler, so Enter and
+          // Space activation and focus order come from the platform.
+          return (
+            <button
+              key={key}
+              type="button"
+              onClick={() => onSelectTrack(index)}
+              disabled={!playable}
+              aria-current={isCurrent ? 'true' : undefined}
+              aria-label={`Play ${track.name} by ${track.singer}`}
+              className={`${ROW_BASE} ${hover} ${striping} ${rule} ${active} w-full text-left min-h-[44px] disabled:opacity-50 disabled:cursor-not-allowed`}
+            >
+              {body}
+            </button>
+          );
+        })}
       </div>
     </div>
   );
@@ -79,19 +149,12 @@ PlaylistDisplay.propTypes = {
       singer: PropTypes.string,
       artist: PropTypes.string,
       duration: PropTypes.number,
+      musicSrc: PropTypes.string,
     })
   ),
-};
-
-PlaylistDisplay.defaultProps = {
-  tracks: [],
-};
-
-const formatDuration = (seconds) => {
-  if (!seconds) return '--:--';
-  const minutes = Math.floor(seconds / 60);
-  const remainingSeconds = seconds % 60;
-  return `${minutes}:${String(remainingSeconds).padStart(2, '0')}`;
+  currentIndex: PropTypes.number,
+  isPlaying: PropTypes.bool,
+  onSelectTrack: PropTypes.func,
 };
 
 export default PlaylistDisplay;

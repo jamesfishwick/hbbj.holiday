@@ -71,14 +71,58 @@ function splitTitle(rawTitle) {
   ];
 }
 
+// Waveform peaks are generated offline by scripts/generate-waveform-peaks.mjs and
+// committed, so the build needs no decoder and the player can draw a waveform
+// before fetching any audio. A year without the file simply has no waveform.
+function readPeaks(directory) {
+  const peaksPath = `content/mixes/${directory}/peaks.json`;
+  if (!fs.existsSync(peaksPath)) return null;
+  try {
+    const raw = JSON.parse(fs.readFileSync(peaksPath, 'utf8'));
+    // Filenames are compared after Unicode normalisation because the filesystem
+    // stores them decomposed while the m3u8 carries them composed, so a name
+    // holding an accent or a kana mark will not match byte for byte.
+    const byName = new Map();
+    for (const [name, points] of Object.entries(raw)) {
+      byName.set(name.normalize('NFC'), points);
+    }
+    return byName;
+  } catch (err) {
+    console.error(`${peaksPath}: unreadable, continuing without waveforms`, err.message);
+    return null;
+  }
+}
+
+// peaks.json is keyed by the real filename while musicSrc may be percent-encoded,
+// and the filesystem stores names decomposed while the m3u8 carries them composed.
+function decodeFilename(musicSrc) {
+  const basename = String(musicSrc || '')
+    .split('/')
+    .pop();
+  try {
+    return decodeURIComponent(basename).normalize('NFC');
+  } catch {
+    return basename.normalize('NFC');
+  }
+}
+
 function formatPlaylist(playlist, directory) {
   return playlist.segments.map((item) => {
     const [name, singer] = splitTitle(item.title);
+    const basename = item.uri.split('/').pop();
+    // Some m3u8 files percent-encode their paths while peaks.json is keyed by the
+    // real filename, so a lookup has to try both spellings.
+    let decodedBasename = basename;
+    try {
+      decodedBasename = decodeURIComponent(basename);
+    } catch {
+      // A malformed escape sequence leaves the raw name as the only candidate.
+    }
 
     return {
       name,
       singer,
-      musicSrc: `/${directory}/${item.uri.split('/').pop()}`,
+      musicSrc: `/${directory}/${basename}`,
       cover: `/${directory}/${directory}.jpg`,
       // Rounded because the tracklist renders seconds with a modulo and would
       // otherwise print a fraction.
@@ -204,6 +248,15 @@ export async function getPostBySlug(slug) {
   const previousPost = mixes[postIndex + 1];
   const nextPost = mixes[postIndex - 1];
 
+  // Waveform peaks are attached here rather than during the shared parse,
+  // because getSortedMixes also feeds the homepage and the search index, and
+  // neither renders a player.
+  const peaks = readPeaks(slug);
+  const playlistWithPeaks = playlist.map((track) => ({
+    ...track,
+    peaks: peaks?.get(decodeFilename(track.musicSrc)) ?? null,
+  }));
+
   return {
     frontmatter,
     post: {
@@ -212,7 +265,7 @@ export async function getPostBySlug(slug) {
       slug,
       content,
       excerpt,
-      playlist,
+      playlist: playlistWithPeaks,
       error: error || null, // Set error to null if undefined
     },
     previousPost,

@@ -233,15 +233,6 @@ export function SEO({
       {/* Icons and Resources */}
       <link rel="icon" href="/favicon.ico" sizes="any" />
       <link rel="apple-touch-icon" href="/favicon.ico" />
-      <link
-        rel="preload"
-        href="https://unpkg.com/react-jinke-music-player@4.18.1/assets/index.css"
-        as="style"
-      />
-      <link
-        rel="stylesheet"
-        href="https://unpkg.com/react-jinke-music-player@4.18.1/assets/index.css"
-      />
 
       {/* Analytics - Plausible (privacy-friendly) */}
       {process.env.NODE_ENV === 'production' && (
