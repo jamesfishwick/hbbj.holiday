@@ -2,12 +2,23 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { getSortedMixes } from '../utils/mixes.mjs';
 
+// The site's own lastmod is the newest mix date, so the generator is a pure
+// function of content. Using the clock instead rewrote this file on every build
+// and left a one-line diff in a tracked artifact for someone to triage.
+function siteLastModified(mixes) {
+  const times = mixes
+    .map(({ frontmatter }) => new Date(frontmatter.date).getTime())
+    .filter(Number.isFinite);
+
+  return times.length ? new Date(Math.max(...times)) : new Date(0);
+}
+
 function generateSiteMap(mixes) {
   return `<?xml version="1.0" encoding="UTF-8"?>
    <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
      <url>
        <loc>https://hbbj.holiday</loc>
-       <lastmod>${new Date().toISOString()}</lastmod>
+       <lastmod>${siteLastModified(mixes).toISOString()}</lastmod>
        <changefreq>daily</changefreq>
        <priority>1.0</priority>
      </url>
