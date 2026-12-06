@@ -18,29 +18,6 @@ function containsExclude(text, excludeKeywords) {
 }
 
 /**
- * Shuffle array using Fisher-Yates algorithm (seeded for consistency)
- */
-function shuffleArray(array, seed) {
-  const arr = [...array];
-  let currentIndex = arr.length;
-
-  // Use seed to generate deterministic random numbers
-  let random = seed;
-  const seededRandom = () => {
-    random = (random * 9301 + 49297) % 233280;
-    return random / 233280;
-  };
-
-  while (currentIndex !== 0) {
-    const randomIndex = Math.floor(seededRandom() * currentIndex);
-    currentIndex--;
-    [arr[currentIndex], arr[randomIndex]] = [arr[randomIndex], arr[currentIndex]];
-  }
-
-  return arr;
-}
-
-/**
  * Extract interesting metadata from mix descriptions and full content
  * Returns array of badge-worthy details (capped at MAX_BADGES, seeded shuffle if more)
  */
@@ -84,14 +61,11 @@ export function extractMetadata(description, content = '') {
   });
 
   // Past roughly half a dozen, badges stop labelling the mix and start competing
-  // with the description for attention. Shuffle is seeded so the set is stable.
-  if (badges.length > MAX_BADGES) {
-    const seed = description.length * 1000;
-    const shuffled = shuffleArray(badges, seed);
-    return shuffled.slice(0, MAX_BADGES);
-  }
-
-  return badges;
+  // with the description for attention. Keep the first few in metadataConfig
+  // order, which is the authored priority. A seeded shuffle used to pick them,
+  // but its seed was the description length, so editing one character of copy
+  // replaced every badge on the card.
+  return badges.slice(0, MAX_BADGES);
 }
 
 /**

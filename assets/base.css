@@ -91,15 +91,6 @@ p {
   }
 }
 
-@keyframes memphis-wiggle {
-  0%, 100% {
-    transform: rotate(calc(var(--base-rotation, 0deg) - 1deg));
-  }
-  50% {
-    transform: rotate(calc(var(--base-rotation, 0deg) + 1deg));
-  }
-}
-
 .memphis-hover-scale {
   transition: transform 250ms ease-out;
 }
@@ -114,10 +105,6 @@ p {
 
 .memphis-pulse {
   animation: memphis-pulse 2s ease-in-out infinite;
-}
-
-.memphis-wiggle {
-  animation: memphis-wiggle 6s ease-in-out infinite;
 }
 
 .wavy-underline {
