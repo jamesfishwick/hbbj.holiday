@@ -195,8 +195,10 @@ export default function Search() {
           placeholder="Search mixes and tracks..."
           type="search"
           value={query}
+          role="combobox"
           aria-label="Search mixes and tracks"
           aria-autocomplete="list"
+          aria-expanded={active && !error && results.length > 0}
           aria-controls="search-results"
           aria-activedescendant={
             focusedIndex >= 0 && results[focusedIndex]
@@ -211,6 +213,7 @@ export default function Search() {
               className="w-5 h-5 text-teal dark:text-light-blue animate-spin"
               fill="none"
               viewBox="0 0 24 24"
+              role="img"
               aria-label="Loading"
             >
               <circle
@@ -244,6 +247,8 @@ export default function Search() {
       {active && !error && results.length > 0 && (
         <ul
           id="search-results"
+          role="listbox"
+          aria-label="Search results"
           className="absolute w-full mt-2 bg-white border border-gray-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 overflow-hidden z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
@@ -253,6 +258,8 @@ export default function Search() {
             <li
               key={id}
               id={`result-${id}`}
+              role="option"
+              aria-selected={focusedIndex === index}
               className={`border-b last:border-b-0 border-gray-200 dark:border-gray-600
                        cursor-pointer transition-all duration-200
                        hover:bg-gray-50 dark:hover:bg-gray-800 hover:pl-2
@@ -347,6 +354,7 @@ export default function Search() {
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
+            role="img"
             aria-label="Error"
           >
             <path
@@ -372,6 +380,7 @@ export default function Search() {
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
+            role="img"
             aria-label="No results"
           >
             <path
