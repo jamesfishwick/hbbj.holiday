@@ -5,6 +5,7 @@ import { mockM3U8Content, mockMarkdownContent } from '../fixtures/mock-data';
 const mockReaddirSync = jest.fn();
 const mockReadFileSync = jest.fn();
 const mockExistsSync = jest.fn();
+const mockStatSync = jest.fn(() => ({ isDirectory: () => true }));
 const mockMatter = jest.fn();
 const mockParserPush = jest.fn();
 const mockParserEnd = jest.fn();
@@ -24,6 +25,7 @@ const { Parser } = require('m3u8-parser');
 fs.readdirSync = mockReaddirSync;
 fs.readFileSync = mockReadFileSync;
 fs.existsSync = mockExistsSync;
+fs.statSync = mockStatSync;
 matter.mockImplementation(mockMatter);
 Parser.mockImplementation(() => ({
   push: mockParserPush,
@@ -35,7 +37,7 @@ Parser.mockImplementation(() => ({
 
 // Import tested functions after mocks are configured
 const {
-  getMixesFolders,
+  getMixesFoldersExport: getMixesFolders,
   getSortedMixes,
   getPostsSlugs,
   getPostBySlug,

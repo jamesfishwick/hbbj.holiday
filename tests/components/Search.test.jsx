@@ -63,8 +63,12 @@ describe('Search Component', () => {
     fireEvent.focus(input);
 
     await waitFor(() => {
-      expect(screen.getByText(/search is currently unavailable/i)).toBeInTheDocument();
+      expect(screen.getAllByText(/search is currently unavailable/i).length).toBeGreaterThan(0);
     });
+
+    const announced = screen.getAllByText(/search is currently unavailable/i);
+    expect(announced.some((el) => el.closest('[aria-live]'))).toBe(true);
+    expect(announced.some((el) => !el.closest('[aria-live]'))).toBe(true);
   });
 
   test('should show results when searching for mix title', async () => {
@@ -115,8 +119,12 @@ describe('Search Component', () => {
     fireEvent.change(input, { target: { value: 'xyz123nonexistent' } });
 
     await waitFor(() => {
-      expect(screen.getByText(/no results found/i)).toBeInTheDocument();
+      expect(screen.getAllByText(/no results found/i).length).toBeGreaterThan(0);
     });
+
+    const announced = screen.getAllByText(/no results found/i);
+    expect(announced.some((el) => el.closest('[aria-live]'))).toBe(true);
+    expect(announced.some((el) => !el.closest('[aria-live]'))).toBe(true);
   });
 
   test('should navigate to mix page on result click', async () => {
@@ -239,5 +247,39 @@ describe('Search Component', () => {
       // Mix 2024 has 3 tracks, so we should see exactly 3 from that mix
       expect(trackElements.length).toBeGreaterThanOrEqual(3);
     });
+  });
+
+  // These two cases moved here from tests/api/search.test.js when the search API
+  // route was replaced by a static index searched on the client.
+  test('should match on description text, not just title or tracks', async () => {
+    render(<Search />);
+    await waitFor(() => expect(global.fetch).toHaveBeenCalled());
+
+    const input = screen.getByPlaceholderText(/search mixes and tracks/i);
+    fireEvent.focus(input);
+    // "music" appears only in the descriptions of both fixtures.
+    fireEvent.change(input, { target: { value: 'music' } });
+
+    await waitFor(() => {
+      expect(screen.getByRole('listbox')).toBeInTheDocument();
+    });
+    expect(screen.getAllByRole('option')).toHaveLength(2);
+  });
+
+  test('should match on content preview text', async () => {
+    render(<Search />);
+    await waitFor(() => expect(global.fetch).toHaveBeenCalled());
+
+    const input = screen.getByPlaceholderText(/search mixes and tracks/i);
+    fireEvent.focus(input);
+    // "holidays" appears only in the 2023 fixture's contentPreview.
+    fireEvent.change(input, { target: { value: 'holidays' } });
+
+    await waitFor(() => {
+      expect(screen.getByRole('listbox')).toBeInTheDocument();
+    });
+    const options = screen.getAllByRole('option');
+    expect(options).toHaveLength(1);
+    expect(options[0]).toHaveAttribute('id', 'result-2023');
   });
 });
