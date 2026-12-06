@@ -5,14 +5,34 @@
 // Read-only against Spotify. It creates nothing on the account and never writes
 // to a tracklist: the m3u8 files stay the only source of track order.
 //
-//   node --env-file=.env scripts/spotify/match-tracks.mjs          # every year
-//   node --env-file=.env scripts/spotify/match-tracks.mjs 2006     # one year
-//   node --env-file=.env scripts/spotify/match-tracks.mjs --report # review misses
+//   node --env-file=.env scripts/spotify/match-tracks.mjs               # every year
+//   node --env-file=.env scripts/spotify/match-tracks.mjs 2006          # one year
+//   node --env-file=.env scripts/spotify/match-tracks.mjs --force       # ignore resume
+//   node --env-file=.env scripts/spotify/match-tracks.mjs --list        # no network
+//   node --env-file=.env scripts/spotify/match-tracks.mjs --report      # review misses
+//   node scripts/spotify/match-tracks.mjs --promote 2006 2 <uri>        # resolve one row
 //
-// Writes content/mixes/<year>/spotify.json. Re-running is safe and overwrites.
+// Writes content/mixes/<year>/spotify.json. Re-running RESUMES rather than
+// overwriting: a year whose sidecar already carries the current SCORER_VERSION is
+// skipped, a year scored by an older rule is re-matched, and rows a person has
+// promoted are carried across either way. --force overrides the skip.
+//
+// The corpus is 456 tracks: 380 #EXTINF entries across the 15 m3u8 years, plus 76
+// read out of the frontmatter tracklists for 2022, 2024 and 2025. At up to three
+// queries per track a full pass spends about 1,100 searches, which is more than a
+// development-mode app gets in one rolling 24-hour window.
+//
+// This runs unattended. scripts/spotify/nightly-match.sh drives it from a
+// LaunchAgent every night until every year is current, so a failure here reaches
+// nobody in real time and has to be loud in the log and non-zero on exit.
 
 import fs from 'node:fs';
 import path from 'node:path';
+// The site's own splitter, imported rather than reimplemented. A local
+// lastIndexOf(' - ') disagreed with it on two of the 380 #EXTINF entries, and on
+// 2020 that sent the whole "title - artist" string as the track name with an
+// empty artist, which routed down the artist-less scoring path.
+import { splitTitle } from '../../utils/mixes.mjs';
 import { cleanTitle, confidenceFor, scoreCandidate } from './lib/match.mjs';
 
 const MIXES_DIR = 'content/mixes';
@@ -23,11 +43,19 @@ const SEARCH_URL = 'https://api.spotify.com/v1/search';
 // minutes and stays well inside the limit.
 const REQUEST_SPACING_MS = 350;
 
-// Spotify answers an exhausted daily quota with a Retry-After of many hours.
-// Waiting it out looks identical to a hung script, so anything beyond a short
-// pause stops the run instead. Development-mode apps hit this at a few hundred
-// requests; the already-written sidecars are kept and the run resumes later.
+// Spotify answers an exhausted quota with a Retry-After of many hours. Waiting
+// it out looks identical to a hung script, so anything beyond a short pause stops
+// the run instead. Development-mode apps hit this at a few hundred requests, and
+// the already-written sidecars are kept so the run resumes later.
 const MAX_RETRY_WAIT_MS = 60_000;
+
+// A per-wait ceiling alone does not bound anything: a persistent SHORT
+// Retry-After, which is what sustained rate limiting looks like, recurses
+// forever under it. These bound the retries for one query and the total time
+// spent waiting on them, because an unattended run that never returns blocks
+// every following night as well.
+const MAX_RETRIES_PER_QUERY = 5;
+const MAX_CUMULATIVE_WAIT_MS = 5 * 60_000;
 
 // Bumped whenever scoring changes meaning. A sidecar written by an older
 // version is stale and gets re-matched, so a change to the rules reaches the
@@ -71,27 +99,42 @@ async function clientCredentialsToken() {
 
 async function searchTracks(token, query) {
   const url = `${SEARCH_URL}?${new URLSearchParams({ q: query, type: 'track', limit: '8' })}`;
-  const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
+  let waited = 0;
 
-  if (res.status === 429) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers: { Authorization: `Bearer ${token}` } });
+
+    if (res.status !== 429) {
+      if (!res.ok) throw new Error(`search failed: ${res.status}`);
+      return (await res.json()).tracks?.items ?? [];
+    }
+
     const wait = Number(res.headers.get('Retry-After') || 2) * 1000;
     if (wait > MAX_RETRY_WAIT_MS) {
-      // The window is rolling rather than daily, so name the clock time: "later"
-      // sent one re-run straight back into the same refusal.
+      // The window is rolling and not a midnight reset, so name the clock time.
+      // Saying "later" sent one re-run straight back into the same refusal.
       const readyAt = new Date(Date.now() + wait);
       throw new QuotaExhausted(
         `Spotify returned QUOTA_EXCEEDED and asked to wait until ${readyAt.toLocaleString()}. ` +
-          'A development-mode app has a low daily cap, and a full pass spends about ' +
-          '1,100 searches. Sidecars already written are kept, so re-running after that ' +
-          'time picks up only the years still missing.'
+          'A development-mode app gets a few hundred searches per rolling 24-hour ' +
+          'window, and a full pass over the 456-track corpus spends about 1,100. ' +
+          'Sidecars already written are kept, so a run after that clock time picks ' +
+          'up only the years still missing.'
       );
     }
-    console.error(`  rate limited, waiting ${Math.round(wait / 1000)}s`);
+    if (attempt >= MAX_RETRIES_PER_QUERY || waited + wait > MAX_CUMULATIVE_WAIT_MS) {
+      throw new QuotaExhausted(
+        `Spotify rate limited the same query ${attempt + 1} time(s), asking for ` +
+          `${Math.round(wait / 1000)}s each. Gave up after ${Math.round(waited / 1000)}s ` +
+          'of waiting instead of retrying indefinitely, because this runs unattended ' +
+          'and a wedged process blocks every following night. Sidecars already ' +
+          'written are kept.'
+      );
+    }
+    console.error(`  rate limited, waiting ${Math.round(wait / 1000)}s (attempt ${attempt + 1})`);
     await sleep(wait);
-    return searchTracks(token, query);
+    waited += wait;
   }
-  if (!res.ok) throw new Error(`search failed: ${res.status}`);
-  return (await res.json()).tracks?.items ?? [];
 }
 
 async function matchTrack(token, track) {
@@ -145,8 +188,8 @@ async function matchTrack(token, track) {
   return { uri: best.uri, ...found, confidence, query: used, score };
 }
 
-// Read a year's tracks the same way the site does, so the sidecar lines up with
-// the rendered tracklist index for index.
+// Read a year's tracks through the site's own splitTitle, so the sidecar lines up
+// with the rendered tracklist index for index and the two cannot drift.
 function tracksForYear(year) {
   const m3u8 = path.join(MIXES_DIR, year, `${year}.m3u8`);
   if (fs.existsSync(m3u8)) {
@@ -154,17 +197,12 @@ function tracksForYear(year) {
     for (const line of fs.readFileSync(m3u8, 'utf8').split(/\r\n|\r|\n/)) {
       const m = /^#EXTINF:([0-9.]+),(.*)$/.exec(line);
       if (m === null) continue;
-      const title = m[2];
-      const idx = title.lastIndexOf(' - ');
+      const [name, artist] = splitTitle(m[2]);
       out.push({
-        name: idx === -1 ? title.trim() : title.slice(0, idx).trim(),
-        artist:
-          idx === -1
-            ? ''
-            : title
-                .slice(idx + 3)
-                .replace(/\s*-\s*$/, '')
-                .trim(),
+        name,
+        // splitTitle reports an absent artist as 'Unknown', which is right for a
+        // rendered tracklist and wrong as a search term.
+        artist: artist === 'Unknown' ? '' : artist,
         duration: Math.round(Number(m[1])),
       });
     }
@@ -184,13 +222,18 @@ function tracksForYear(year) {
   }));
 }
 
+// Returns { data } on success, { unreadable: true } when the file exists but
+// cannot be parsed. The two must not share a return value: the promotions a
+// person made by hand are carried across a re-match from this data, so a silent
+// null here throws every one of them away and prints nothing.
 function readSidecar(year) {
   const p = path.join(MIXES_DIR, year, 'spotify.json');
-  if (fs.existsSync(p) === false) return null;
+  if (fs.existsSync(p) === false) return { data: null };
   try {
-    return JSON.parse(fs.readFileSync(p, 'utf8'));
-  } catch {
-    return null;
+    return { data: JSON.parse(fs.readFileSync(p, 'utf8')) };
+  } catch (err) {
+    console.error(`${p}: unreadable (${err.message})`);
+    return { data: null, unreadable: true };
   }
 }
 
@@ -208,10 +251,20 @@ function report() {
     .sort();
   let total = 0;
   let needsReview = 0;
+  // Years with no sidecar used to be skipped before the counters, so they
+  // reached neither numerator nor denominator and a run before any matching
+  // printed "0 of 0 tracks need review", which is what a clean bill of health
+  // looks like. This is the gate a person is pointed at before publishing.
+  const unmatched = [];
+  const stale = [];
   for (const year of years) {
     const p = path.join(MIXES_DIR, year, 'spotify.json');
-    if (fs.existsSync(p) === false) continue;
+    if (fs.existsSync(p) === false) {
+      if (tracksForYear(year).length > 0) unmatched.push(year);
+      continue;
+    }
     const data = JSON.parse(fs.readFileSync(p, 'utf8'));
+    if (data.scorer !== SCORER_VERSION) stale.push(year);
     const rows = data.tracks.filter((t) => t.confidence === 'weak' || t.confidence === 'missing');
     total += data.tracks.length;
     needsReview += rows.length;
@@ -221,14 +274,96 @@ function report() {
       console.log(`  [${r.confidence}] ${r.source.name} - ${r.source.artist}`);
       const guess = r.candidate ?? (r.uri ? r : null);
       if (guess) console.log(`      best guess: ${guess.name} - ${guess.artist}  (${r.score})`);
-      if (r.candidate) console.log(`      promote with: "uri": "${r.candidate.uri}"`);
+      if (r.candidate) {
+        // Both fields, because setting the uri alone leaves confidence at
+        // 'weak': the publish guard still counts the row as unreviewed, and the
+        // next matcher run overwrites the uri a person chose.
+        console.log(`      promote with: "uri": "${r.candidate.uri}", "confidence": "promoted"`);
+        console.log(
+          `      or run: node scripts/spotify/match-tracks.mjs --promote ${year} ${r.index} ${r.candidate.uri}`
+        );
+      }
     }
   }
-  console.log(`\n${needsReview} of ${total} tracks need review.`);
+  if (total === 0) {
+    console.log('\nNOT MEASURED. No year carries a sidecar, so nothing has been scored yet.');
+  } else {
+    console.log(`\n${needsReview} of ${total} tracks need review.`);
+  }
+  if (unmatched.length > 0) {
+    console.log(`${unmatched.length} year(s) never matched: ${unmatched.join(', ')}`);
+  }
+  if (stale.length > 0) {
+    console.log(
+      `${stale.length} year(s) scored by an older rule and not counted above: ${stale.join(', ')}`
+    );
+  }
+  // A ratio over a population this narrow is not a verdict on the catalogue, so
+  // say what was left out rather than letting the reader infer it was nothing.
+  if (unmatched.length > 0 || stale.length > 0) {
+    console.log('Those years are unreviewed. Match them before publishing anything public.');
+  }
+}
+
+// Resolve one reviewed row. The contract is that a promotion sets BOTH the uri
+// and confidence: 'promoted', because the publish guard counts rows by
+// confidence and the matcher only carries a row across a re-match when it reads
+// 'promoted'. Doing it here means a reviewer cannot perform half of it.
+function promoteRow(year, index, uri) {
+  const p = path.join(MIXES_DIR, year, 'spotify.json');
+  const { data, unreadable } = readSidecar(year);
+  if (unreadable) {
+    console.error(`${p}: unreadable, refusing to edit it`);
+    process.exit(1);
+  }
+  if (data === null) {
+    console.error(`${p}: no sidecar for ${year}; match it first`);
+    process.exit(1);
+  }
+  if (/^spotify:track:[A-Za-z0-9]+$/.test(uri) === false) {
+    console.error(`${uri}: not a spotify track uri`);
+    process.exit(1);
+  }
+  const row = data.tracks.find((t) => t.index === Number(index));
+  if (row === undefined) {
+    console.error(`${year} has no row at index ${index}`);
+    process.exit(1);
+  }
+
+  const was = row.confidence;
+  row.uri = uri;
+  row.confidence = 'promoted';
+  if (row.candidate) {
+    // Keep the names so the row still says what it points at.
+    row.name = row.candidate.name;
+    row.artist = row.candidate.artist;
+    row.durationMs = row.candidate.durationMs;
+  }
+  data.matched = data.tracks.filter((t) => t.uri).length;
+  fs.writeFileSync(p, `${JSON.stringify(data, null, 2)}\n`);
+
+  // Read it back, because the point of this subcommand is that the edit landed.
+  const after = readSidecar(year).data.tracks.find((t) => t.index === Number(index));
+  if (after.uri !== uri || after.confidence !== 'promoted') {
+    console.error(`${p}: write did not take effect`);
+    process.exit(1);
+  }
+  console.log(`${year}[${index}] ${was} -> promoted`);
+  console.log(`  ${after.source.name} - ${after.source.artist}`);
+  console.log(`  ${after.uri}`);
+  console.log(`  ${year} now ${data.matched}/${data.tracks.length} matched`);
 }
 
 const args = process.argv.slice(2);
-if (args.includes('--report')) {
+if (args.includes('--promote')) {
+  const at = args.indexOf('--promote');
+  const [year, index, uri] = args.slice(at + 1, at + 4);
+  if (!year || index === undefined || !uri) {
+    console.error('usage: --promote <year> <index> <spotify:track:...>');
+    process.exit(1);
+  }
+  promoteRow(year, index, uri);
+} else if (args.includes('--report')) {
   report();
 } else if (args.includes('--list')) {
   // Reads the tracklists and prints what would be searched. Needs no
@@ -272,13 +407,25 @@ if (args.includes('--report')) {
   });
 
   const force = args.includes('--force');
+  // An unattended run has to say on exit whether anything was refused, because
+  // nobody is reading the log as it happens.
+  let failures = 0;
   for (const year of years) {
     const tracks = tracksForYear(year);
     if (tracks.length === 0) continue;
 
-    // Resume rather than restart, because a repeat run spends quota the first
+    // Resume instead of restarting, because a repeat run spends quota the first
     // run already paid for. A sidecar from an older scorer is not done.
-    const existing = readSidecar(year);
+    const { data: existing, unreadable } = readSidecar(year);
+    if (unreadable && !force) {
+      // Re-matching would overwrite promotions that cannot be read back, so this
+      // refuses and makes the operator choose, having already named the file.
+      console.error(
+        `${year}: refusing to re-match over an unreadable sidecar; --force to discard it`
+      );
+      failures += 1;
+      continue;
+    }
     if (!force && existing?.scorer === SCORER_VERSION) {
       console.log(`${year}: already matched, skipping (--force to redo)`);
       continue;
@@ -327,4 +474,8 @@ if (args.includes('--report')) {
 
   console.log('\nReview the weak and missing matches before creating any playlist:');
   console.log('  node scripts/spotify/match-tracks.mjs --report');
+  if (failures > 0) {
+    console.error(`\n${failures} year(s) were refused and not matched. See the lines above.`);
+    process.exit(1);
+  }
 }
