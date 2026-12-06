@@ -53,7 +53,7 @@ export function tokenOverlap(a, b) {
 // them alone let one perfect half carry a candidate whose other half matched
 // nothing, which is how a shared title reaches `likely` on a different artist's
 // recording: a perfect title scores 1, a wholly unrelated artist scores 0, the
-// average is 0.5, and the duration bonus at :87 lifts that to 0.75.
+// average is 0.5, and the duration bonus further down lifts that to 0.75.
 //
 // Measured 2026-12-06 by scoring each case with the floor and with it removed,
 // which is the only comparison that isolates this rule. Califone's "Welcome

@@ -136,15 +136,18 @@ export function MixPlayer({ tracks, player }) {
             </p>
           </div>
 
-          {/* The canvas draws the waveform and is the mouse seek surface, but
-              wavesurfer renders it into a shadow root that contributes nothing
-              focusable and nothing role-bearing, so on its own it offered
-              absolute seek to a mouse only. A real range input sits over it at
-              full size to carry the name, the role and the value, and to make
-              the same seek reachable from the keyboard and from assistive tech.
-              The canvas is hidden from the tree so the control is not announced
-              twice. */}
-          <div className="relative mt-2">
+          {/* The canvas draws the waveform and nothing else now: wavesurfer
+              renders it into a shadow root that contributes nothing focusable
+              and nothing role-bearing, so on its own it offered absolute seek to
+              a mouse only. The range input covers it at identical size and takes
+              every pointer and key event, carrying the name, the role and the
+              value. The canvas is hidden from the accessibility tree so the one
+              control is not announced twice. */}
+          {/* focus-within draws the ring on this wrapper, because the input
+              itself is transparent and an opacity-0 element cannot show a focus
+              ring of its own. Without this the only absolute-seek control had no
+              visible focus at all. */}
+          <div className="relative mt-2 rounded focus-within:ring-3 focus-within:ring-light-blue focus-within:ring-offset-2 focus-within:ring-offset-dark-blue">
             <div ref={player.containerRef} aria-hidden="true" className="cursor-pointer" />
             <input
               type="range"

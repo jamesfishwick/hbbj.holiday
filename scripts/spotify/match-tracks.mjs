@@ -71,8 +71,9 @@ function credentials() {
   const id = process.env.SPOTIFY_CLIENT_ID;
   const secret = process.env.SPOTIFY_CLIENT_SECRET;
   if (!id || !secret) {
-    // Fail loudly rather than swallowing it: this script runs twice a year and a
-    // silent credential failure looks identical to a catalogue miss.
+    // Fail loudly rather than swallowing it. This runs unattended from a
+    // LaunchAgent, and a silent credential failure looks identical to a
+    // catalogue miss in the log nobody reads live.
     console.error('Missing SPOTIFY_CLIENT_ID or SPOTIFY_CLIENT_SECRET.');
     console.error('Put them in .env and run:');
     console.error('  node --env-file=.env scripts/spotify/match-tracks.mjs');
@@ -257,13 +258,20 @@ function report() {
   // looks like. This is the gate a person is pointed at before publishing.
   const unmatched = [];
   const stale = [];
+  const unreadableYears = [];
   for (const year of years) {
     const p = path.join(MIXES_DIR, year, 'spotify.json');
     if (fs.existsSync(p) === false) {
       if (tracksForYear(year).length > 0) unmatched.push(year);
       continue;
     }
-    const data = JSON.parse(fs.readFileSync(p, 'utf8'));
+    // Through readSidecar, so the gate a person is pointed at before publishing
+    // names an unreadable file instead of dying on it.
+    const { data, unreadable } = readSidecar(year);
+    if (unreadable || data === null) {
+      unreadableYears.push(year);
+      continue;
+    }
     if (data.scorer !== SCORER_VERSION) stale.push(year);
     const rows = data.tracks.filter((t) => t.confidence === 'weak' || t.confidence === 'missing');
     total += data.tracks.length;
@@ -293,14 +301,19 @@ function report() {
   if (unmatched.length > 0) {
     console.log(`${unmatched.length} year(s) never matched: ${unmatched.join(', ')}`);
   }
+  if (unreadableYears.length > 0) {
+    console.log(`${unreadableYears.length} year(s) unreadable: ${unreadableYears.join(', ')}`);
+  }
   if (stale.length > 0) {
+    // Their rows ARE in the ratio above, which is the point: a weak count from
+    // an older rule is not a review of anything the current rule would publish.
     console.log(
-      `${stale.length} year(s) scored by an older rule and not counted above: ${stale.join(', ')}`
+      `${stale.length} year(s) above were scored by an older rule, so their counts are not a current review: ${stale.join(', ')}`
     );
   }
   // A ratio over a population this narrow is not a verdict on the catalogue, so
   // say what was left out rather than letting the reader infer it was nothing.
-  if (unmatched.length > 0 || stale.length > 0) {
+  if (unmatched.length > 0 || stale.length > 0 || unreadableYears.length > 0) {
     console.log('Those years are unreviewed. Match them before publishing anything public.');
   }
 }

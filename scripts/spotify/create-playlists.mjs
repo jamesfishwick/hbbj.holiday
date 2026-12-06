@@ -30,9 +30,16 @@ const SCORER_VERSION = 2;
 // Spotify takes at most this many uris per add request.
 const ADD_BATCH = 100;
 
+// For argument and setup errors, where there is nothing to clean up.
 function fail(message) {
   console.error(message);
   process.exit(1);
+}
+
+// For a refusal inside publish(). It has to throw rather than exit, or it
+// bypasses the handler that names the public playlist the run abandoned.
+function refuse(message) {
+  throw new Error(message);
 }
 
 function credentials() {
@@ -195,11 +202,12 @@ function frontmatterPlaylistId(year) {
 function writePlaylistId(year, playlistId) {
   const md = path.join(MIXES_DIR, year, `${year}.md`);
   const before = fs.readFileSync(md, 'utf8');
+  const existingId = frontmatterPlaylistId(year);
 
   // Anchored inside the leading --- block, so a body line beginning "date: "
   // cannot capture the insert.
   const fm = /^---\n[\s\S]*?\n---/.exec(before);
-  if (fm === null) fail(`  ${md}: no frontmatter block, refusing to write the id`);
+  if (fm === null) refuse(`  ${md}: no frontmatter block, refusing to write the id`);
 
   let block = fm[0];
   if (/^spotifyPlaylistId:/m.test(block)) {
@@ -207,16 +215,27 @@ function writePlaylistId(year, playlistId) {
   } else if (/^date: .*$/m.test(block)) {
     block = block.replace(/^(date: .*)$/m, `$1\nspotifyPlaylistId: "${playlistId}"`);
   } else {
-    fail(`  ${md}: frontmatter carries no date: line to anchor the insert`);
+    refuse(`  ${md}: frontmatter carries no date: line to anchor the insert`);
   }
 
   const text = before.slice(0, fm.index) + block + before.slice(fm.index + fm[0].length);
-  if (text === before) fail(`  ${md}: the id is already ${playlistId}, nothing to write`);
-  fs.writeFileSync(md, text);
+  if (text === before) {
+    if (existingId === playlistId) {
+      // --replace rewriting the same id into the same place. Nothing to write is
+      // the correct outcome here, and failing exited 1 on every successful
+      // replace, after the live playlist had already been overwritten.
+      console.log(`  frontmatter already records ${playlistId}`);
+    } else {
+      refuse(`  ${md}: the insert matched nothing, so ${playlistId} was not recorded`);
+    }
+  } else {
+    fs.writeFileSync(md, text);
+  }
 
+  // Read back either way, because the point is that the file names this id.
   const readBack = frontmatterPlaylistId(year);
   if (readBack !== playlistId) {
-    fail(`  ${md}: wrote ${playlistId} but reads back ${readBack ?? 'nothing'}`);
+    refuse(`  ${md}: wrote ${playlistId} but reads back ${readBack ?? 'nothing'}`);
   }
 }
 
@@ -235,7 +254,9 @@ function blockers(year) {
 const createdThisRun = [];
 
 async function publish(token, year, sidecar, replace) {
-  const uris = sidecar.tracks.filter((t) => t.uri).map((t) => t.uri);
+  const uris = (Array.isArray(sidecar?.tracks) ? sidecar.tracks : [])
+    .filter((t) => t.uri)
+    .map((t) => t.uri);
   const existing = frontmatterPlaylistId(year);
 
   let playlistId = existing;
@@ -274,10 +295,10 @@ async function publish(token, year, sidecar, replace) {
   if (uris.length === 0) {
     // Both totals at zero satisfied the comparison below, so an empty public
     // playlist was created, recorded and certified.
-    fail(`  REFUSING: ${year} produced no uris, so there is nothing to publish`);
+    refuse(`  REFUSING: ${year} produced no uris, so there is nothing to publish`);
   }
   if (back.tracks.total !== uris.length) {
-    fail(`  MISMATCH: sent ${uris.length} but the playlist holds ${back.tracks.total}`);
+    refuse(`  MISMATCH: sent ${uris.length} but the playlist holds ${back.tracks.total}`);
   }
 
   writePlaylistId(year, playlistId);
@@ -312,8 +333,11 @@ if (isMain) {
   for (const year of years) {
     const { found, sidecar } = blockers(year);
     if (sidecar === null && all) continue;
-    const matched = sidecar ? sidecar.tracks.filter((t) => t.uri).length : 0;
-    const total = sidecar ? sidecar.tracks.length : 0;
+    // Guarded the same way lib/readiness.mjs guards it, since a sidecar with no
+    // tracks array is a shape a test already pins as survivable there.
+    const rows = Array.isArray(sidecar?.tracks) ? sidecar.tracks : [];
+    const matched = rows.filter((t) => t.uri).length;
+    const total = rows.length;
     plan.push({ year, blockers: found, matched, total, sidecar });
   }
 

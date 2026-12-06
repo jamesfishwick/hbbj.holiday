@@ -30,7 +30,12 @@ const customJestConfig = {
     // moved no number and the gate could not notice their absence.
     'components/common/MixPlayer/**/*.js',
     'components/common/SpotifyEmbed/**/*.js',
-    'scripts/**/*.mjs',
+    // The pure scoring and readiness modules only. The CLI entrypoints beside
+    // them do their work at import time and are exercised by the subprocess
+    // suite in tests/utils/createPlaylistsCli.test.js, which istanbul cannot
+    // see, so collecting them reports 0% for code that is in fact driven and
+    // drags the global figure far enough to stop meaning anything.
+    'scripts/spotify/lib/**/*.mjs',
     '!**/*.d.ts',
     '!**/node_modules/**',
     '!**/.next/**',
