@@ -7,7 +7,6 @@ export default function Search() {
   const [query, setQuery] = useState('');
   const [active, setActive] = useState(false);
   const [results, setResults] = useState([]);
-  const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState(null);
   const [searchData, setSearchData] = useState(null);
   const [focusedIndex, setFocusedIndex] = useState(-1);
@@ -98,16 +97,12 @@ export default function Search() {
       setFocusedIndex(-1); // Reset focus when query changes
 
       if (query.length) {
-        setIsLoading(true);
         try {
-          const searchResults = performSearch(query);
-          setResults(searchResults);
+          setResults(performSearch(query));
         } catch (err) {
           console.error('Search error:', err);
           setError('An error occurred while searching');
           setResults([]);
-        } finally {
-          setIsLoading(false);
         }
       } else {
         setResults([]);
@@ -161,6 +156,12 @@ export default function Search() {
     [results, focusedIndex, onResultClick]
   );
 
+  // The combobox owns whichever popup is on screen: results, the error panel or
+  // the empty state. Reporting collapsed while one of them is visible, and
+  // pointing aria-controls at an id that is not in the document, is worse than
+  // declaring no role at all.
+  const isPopupOpen = active && (results.length > 0 || Boolean(error) || Boolean(query));
+
   return (
     <div className="relative w-full max-w-lg mx-auto" ref={searchRef}>
       <div className="relative">
@@ -188,20 +189,17 @@ export default function Search() {
 
         <input
           id="search-input"
-          className="w-full pl-10 pr-4 py-2 text-gray-900 bg-white border border-gray-300 rounded-lg
-                   focus:outline-none focus:border-teal focus:ring-2 focus:ring-teal focus:scale-102 focus:shadow-lg
-                   dark:bg-dark-blue dark:text-white dark:border-gray-600
-                   dark:focus:border-light-blue dark:focus:ring-light-blue
-                   placeholder-gray-500 dark:placeholder-gray-400
-                   transition-all duration-normal"
+          className="w-full pl-10 pr-4 py-2 text-gray-900 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-teal focus:ring-2 focus:ring-teal focus:scale-102 focus:shadow-lg dark:bg-dark-blue dark:text-white dark:border-gray-600 dark:focus:border-light-blue dark:focus:ring-light-blue placeholder-gray-500 dark:placeholder-gray-400 transition-all duration-normal"
           onChange={onChange}
           onFocus={onFocus}
           onKeyDown={handleKeyDown}
           placeholder="Search mixes and tracks..."
           type="search"
           value={query}
+          role="combobox"
           aria-label="Search mixes and tracks"
           aria-autocomplete="list"
+          aria-expanded={isPopupOpen}
           aria-controls="search-results"
           aria-activedescendant={
             focusedIndex >= 0 && results[focusedIndex]
@@ -209,49 +207,21 @@ export default function Search() {
               : undefined
           }
         />
-
-        {isLoading && (
-          <div className="absolute right-3 top-2.5">
-            <svg
-              className="w-5 h-5 text-teal dark:text-light-blue animate-spin"
-              fill="none"
-              viewBox="0 0 24 24"
-              aria-label="Loading"
-            >
-              <circle
-                className="opacity-25"
-                cx="12"
-                cy="12"
-                r="10"
-                stroke="currentColor"
-                strokeWidth="4"
-              />
-              <path
-                className="opacity-75"
-                fill="currentColor"
-                d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"
-              />
-            </svg>
-          </div>
-        )}
       </div>
 
       {/* Screen reader announcements */}
       <output aria-live="polite" aria-atomic="true" className="sr-only">
-        {isLoading && 'Searching...'}
-        {!isLoading &&
-          results.length > 0 &&
-          `${results.length} result${results.length === 1 ? '' : 's'} found`}
-        {!isLoading && query && results.length === 0 && !error && 'No results found'}
+        {results.length > 0 && `${results.length} result${results.length === 1 ? '' : 's'} found`}
+        {query && results.length === 0 && !error && 'No results found'}
         {error && error}
       </output>
 
       {active && !error && results.length > 0 && (
         <ul
           id="search-results"
-          className="absolute w-full mt-2 bg-white border border-gray-300 rounded-lg shadow-xl
-                     dark:bg-dark-blue dark:border-gray-600 overflow-hidden z-50
-                     animate-slideIn"
+          role="listbox"
+          aria-label="Search results"
+          className="absolute w-full mt-2 bg-white border border-gray-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 overflow-hidden z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
           }}
@@ -260,6 +230,8 @@ export default function Search() {
             <li
               key={id}
               id={`result-${id}`}
+              role="option"
+              aria-selected={focusedIndex === index}
               className={`border-b last:border-b-0 border-gray-200 dark:border-gray-600
                        cursor-pointer transition-all duration-200
                        hover:bg-gray-50 dark:hover:bg-gray-800 hover:pl-2
@@ -278,14 +250,10 @@ export default function Search() {
             >
               <div className="px-4 py-3">
                 <div className="flex items-center gap-2">
-                  {/* Year Badge */}
-                  <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-teal bg-opacity-20 text-teal dark:bg-light-blue dark:bg-opacity-20 dark:text-light-blue">
-                    {title}
-                  </span>
                   <h4 className="font-medium text-gray-900 dark:text-white">{title}</h4>
                 </div>
                 {description && (
-                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400 no-underline">
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400 no-underline line-clamp-2">
                     {description}
                   </p>
                 )}
@@ -342,11 +310,12 @@ export default function Search() {
         }
       `}</style>
 
-      {active && !isLoading && error && (
+      {active && error && (
         <div
-          className="absolute w-full mt-2 p-6 text-center bg-white border border-red-300
-                      rounded-lg shadow-xl dark:bg-dark-blue dark:border-red-600 z-50
-                      animate-slideIn"
+          id="search-results"
+          role="listbox"
+          aria-label="Search results"
+          className="absolute w-full mt-2 p-6 text-center bg-white border border-red-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-red-600 z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
           }}
@@ -356,7 +325,7 @@ export default function Search() {
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
-            aria-label="Error"
+            aria-hidden="true"
           >
             <path
               strokeLinecap="round"
@@ -369,11 +338,12 @@ export default function Search() {
         </div>
       )}
 
-      {active && query && !isLoading && !error && results.length === 0 && (
+      {active && query && !error && results.length === 0 && (
         <div
-          className="absolute w-full mt-2 p-6 text-center bg-white border border-gray-300
-                      rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 z-50
-                      animate-slideIn"
+          id="search-results"
+          role="listbox"
+          aria-label="Search results"
+          className="absolute w-full mt-2 p-6 text-center bg-white border border-gray-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
           }}
@@ -383,7 +353,7 @@ export default function Search() {
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
-            aria-label="No results"
+            aria-hidden="true"
           >
             <path
               strokeLinecap="round"

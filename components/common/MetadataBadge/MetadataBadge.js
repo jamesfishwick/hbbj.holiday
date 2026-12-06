@@ -1,8 +1,11 @@
 import PropTypes from 'prop-types';
 
 /**
- * Memphis-style chunky badge for highlighting interesting metadata
- * Features thick borders, playful rotation, and geometric shapes
+ * Memphis-style chunky badge for highlighting interesting metadata.
+ * The rotation is static: it previously ran as an infinite 1-degree wiggle on
+ * every badge, which is imperceptible and kept dozens of animations alive.
+ * The hover styles were dropped with it, since pointer-events-none means no
+ * badge can ever receive a hover.
  */
 export default function MetadataBadge({
   children,
@@ -24,16 +27,13 @@ export default function MetadataBadge({
         bg-teal text-dark-blue
         border-3 border-dark-blue
         font-bold text-xs uppercase tracking-wide
-        transition-all duration-200
-        hover:scale-105 hover:shadow-lg
         cursor-default
         pointer-events-none
         ${shapeClasses[shape] || shapeClasses.rounded}
         ${className}
       `}
       style={{
-        '--base-rotation': `${rotation}deg`,
-        animation: 'memphis-wiggle 4s ease-in-out infinite',
+        transform: `rotate(${rotation}deg)`,
         textDecoration: 'none !important',
       }}
     >

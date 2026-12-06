@@ -25,11 +25,8 @@ npm install
 # Run development server
 npm run dev
 
-# Build for production
-npm run build
-
-# Export static site
-npm run export
+# Build for production, which writes the static site to out/
+pnpm run build
 
 # Lint and format
 npm run lint
@@ -41,7 +38,7 @@ npm run format
 
 The site automatically deploys to Netlify when changes are pushed to the `master` branch.
 
-Build command: `node scripts/generate-sitemap.mjs && npm run build && npx next export`
+Build command: `pnpm run build`
 
 ## Music Compilations
 

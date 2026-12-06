@@ -296,10 +296,11 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               className="absolute -top-2 -left-2 w-8 h-8 text-light-blue opacity-0 group-hover:opacity-30 transition-opacity duration-200"
               filled={true}
             />
-            <Link href={'/mix/[slug]'} as={`/mix/${previousPost.slug}`}>
-              <a className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10">
-                ← {previousPost.frontmatter.title}
-              </a>
+            <Link
+              href={`/mix/${previousPost.slug}`}
+              className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10"
+            >
+              ← {previousPost.frontmatter.title}
             </Link>
           </div>
         ) : (
@@ -312,10 +313,11 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               rotation={30}
               filled={false}
             />
-            <Link href={'/mix/[slug]'} as={`/mix/${nextPost.slug}`}>
-              <a className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10">
-                {nextPost.frontmatter.title} →
-              </a>
+            <Link
+              href={`/mix/${nextPost.slug}`}
+              className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10"
+            >
+              {nextPost.frontmatter.title} →
             </Link>
           </div>
         ) : (
@@ -349,12 +351,11 @@ export async function getStaticProps({ params: { slug } }) {
   return { props: postData };
 }
 
-const MarkdownImage = ({ alt, src }) => (
+export const MarkdownImage = ({ alt, src }) => (
   <Image
     alt={alt}
     src={require(`../../content/assets/${src}`)}
-    webpSrc={require(`../../content/assets/${src}?webp`)}
-    previewSrc={require(`../../content/assets/${src}?lqip`)}
-    className="w-full"
+    className="w-full h-auto"
+    sizes="(max-width: 768px) 100vw, 736px"
   />
 );
