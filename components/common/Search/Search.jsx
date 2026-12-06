@@ -278,14 +278,10 @@ export default function Search() {
             >
               <div className="px-4 py-3">
                 <div className="flex items-center gap-2">
-                  {/* Year Badge */}
-                  <span className="inline-flex items-center px-2 py-0.5 rounded text-xs font-medium bg-teal bg-opacity-20 text-teal dark:bg-light-blue dark:bg-opacity-20 dark:text-light-blue">
-                    {title}
-                  </span>
                   <h4 className="font-medium text-gray-900 dark:text-white">{title}</h4>
                 </div>
                 {description && (
-                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400 no-underline">
+                  <p className="mt-1 text-sm text-gray-600 dark:text-gray-400 no-underline line-clamp-2">
                     {description}
                   </p>
                 )}
