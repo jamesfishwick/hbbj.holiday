@@ -174,54 +174,52 @@ export default function Home({ mixes, yearRange }) {
             className={`relative mb-8 rounded-lg border ${cardVariant.borderStyle} hover:border-opacity-40 hover:bg-dark-blue hover:bg-opacity-30 shadow-md hover:shadow-xl transform hover:scale-102 transition-all duration-normal focus-within:ring-2 focus-within:ring-accent overflow-hidden`}
             aria-labelledby={`mix-title-${slug}`}
           >
-            <Link href={'/mix/[slug]'} as={`/mix/${slug}`}>
-              <a className="block focus:outline-none group">
-                <div className="relative overflow-hidden">
-                  <Image
-                    alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
-                    src={require(`../content/assets/${title}.jpg`)}
-                    webpSrc={require(`../content/assets/${title}.jpg?webp`)}
-                    previewSrc={require(`../content/assets/${title}.jpg?lqip`)}
-                    className="w-full max-h-[736px] object-contain transition-transform duration-300 group-hover:scale-110"
-                  />
-                  <div className="absolute top-4 right-4">
-                    <MetadataBadge shape="rounded" rotation={cardVariant.badgeRotation}>
-                      {title}
-                    </MetadataBadge>
-                  </div>
-                </div>
-                <div className="relative p-6 overflow-hidden">
-                  {/* Memphis decorations distributed across text area */}
-                  {cardVariant.decorations}
-
-                  <h3
-                    id={`mix-title-${slug}`}
-                    className="text-4xl font-bold font-display text-light-blue mb-3 relative z-10"
-                  >
+            <Link href={`/mix/${slug}`} className="block focus:outline-none group">
+              <div className="relative overflow-hidden">
+                <Image
+                  alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
+                  src={require(`../content/assets/${title}.jpg`)}
+                  className="w-full h-auto max-h-[736px] object-contain transition-transform duration-300 group-hover:scale-110"
+                  sizes="(max-width: 768px) 100vw, 736px"
+                  priority={index === 0}
+                />
+                <div className="absolute top-4 right-4">
+                  <MetadataBadge shape="rounded" rotation={cardVariant.badgeRotation}>
                     {title}
-                  </h3>
-
-                  {/* Metadata badges */}
-                  <div className="flex flex-wrap gap-2 mb-4">
-                    {extractMetadata(description, content).map((badge, badgeIndex) => {
-                      // Deterministic rotation based on badge index
-                      const rotations = [-1.5, 2, -2.5, 1.5];
-                      const badgeRotation = rotations[badgeIndex % rotations.length];
-
-                      return (
-                        <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
-                          {badge}
-                        </MetadataBadge>
-                      );
-                    })}
-                  </div>
-
-                  {/* Description */}
-                  <p className="text-lg text-cream text-opacity-90 leading-relaxed inline-block">
-                    {description}
-                  </p>
+                  </MetadataBadge>
                 </div>
-              </a>
+              </div>
+              <div className="relative p-6 overflow-hidden">
+                {/* Memphis decorations distributed across text area */}
+                {cardVariant.decorations}
+
+                <h3
+                  id={`mix-title-${slug}`}
+                  className="text-4xl font-bold font-display text-light-blue mb-3 relative z-10"
+                >
+                  {title}
+                </h3>
+
+                {/* Metadata badges */}
+                <div className="flex flex-wrap gap-2 mb-4">
+                  {extractMetadata(description, content).map((badge, badgeIndex) => {
+                    // Deterministic rotation based on badge index
+                    const rotations = [-1.5, 2, -2.5, 1.5];
+                    const badgeRotation = rotations[badgeIndex % rotations.length];
+
+                    return (
+                      <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
+                        {badge}
+                      </MetadataBadge>
+                    );
+                  })}
+                </div>
+
+                {/* Description */}
+                <p className="text-lg text-cream text-opacity-90 leading-relaxed inline-block">
+                  {description}
+                </p>
+              </div>
             </Link>
           </article>
         );

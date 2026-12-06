@@ -188,12 +188,7 @@ export default function Search() {
 
         <input
           id="search-input"
-          className="w-full pl-10 pr-4 py-2 text-gray-900 bg-white border border-gray-300 rounded-lg
-                   focus:outline-none focus:border-teal focus:ring-2 focus:ring-teal focus:scale-102 focus:shadow-lg
-                   dark:bg-dark-blue dark:text-white dark:border-gray-600
-                   dark:focus:border-light-blue dark:focus:ring-light-blue
-                   placeholder-gray-500 dark:placeholder-gray-400
-                   transition-all duration-normal"
+          className="w-full pl-10 pr-4 py-2 text-gray-900 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-teal focus:ring-2 focus:ring-teal focus:scale-102 focus:shadow-lg dark:bg-dark-blue dark:text-white dark:border-gray-600 dark:focus:border-light-blue dark:focus:ring-light-blue placeholder-gray-500 dark:placeholder-gray-400 transition-all duration-normal"
           onChange={onChange}
           onFocus={onFocus}
           onKeyDown={handleKeyDown}
@@ -249,9 +244,7 @@ export default function Search() {
       {active && !error && results.length > 0 && (
         <ul
           id="search-results"
-          className="absolute w-full mt-2 bg-white border border-gray-300 rounded-lg shadow-xl
-                     dark:bg-dark-blue dark:border-gray-600 overflow-hidden z-50
-                     animate-slideIn"
+          className="absolute w-full mt-2 bg-white border border-gray-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 overflow-hidden z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
           }}
@@ -344,9 +337,7 @@ export default function Search() {
 
       {active && !isLoading && error && (
         <div
-          className="absolute w-full mt-2 p-6 text-center bg-white border border-red-300
-                      rounded-lg shadow-xl dark:bg-dark-blue dark:border-red-600 z-50
-                      animate-slideIn"
+          className="absolute w-full mt-2 p-6 text-center bg-white border border-red-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-red-600 z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
           }}
@@ -371,9 +362,7 @@ export default function Search() {
 
       {active && query && !isLoading && !error && results.length === 0 && (
         <div
-          className="absolute w-full mt-2 p-6 text-center bg-white border border-gray-300
-                      rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 z-50
-                      animate-slideIn"
+          className="absolute w-full mt-2 p-6 text-center bg-white border border-gray-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 z-50 animate-slideIn"
           style={{
             animation: 'slideIn 200ms ease-out',
           }}

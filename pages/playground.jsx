@@ -178,8 +178,7 @@ function ImagePlayground() {
         <Image
           alt="Sample Christmas playlist cover"
           src={require('../content/assets/2025.jpg')}
-          webpSrc={require('../content/assets/2025.jpg?webp')}
-          previewSrc={require('../content/assets/2025.jpg?lqip')}
+          sizes="(max-width: 768px) 100vw, 736px"
           className="rounded-lg"
         />
       </div>

@@ -21,9 +21,8 @@ export function Bio({ className }) {
       <Image
         className="flex-shrink-0 mb-0 mr-4 rounded-full w-16 h-16 hover:scale-110 transition-transform duration-normal relative z-10 border-3 border-light-blue"
         src={require('../../../content/assets/profile.png')}
-        webpSrc={require('../../../content/assets/profile.png?webp')}
-        previewSrc={require('../../../content/assets/profile.png?lqip')}
         alt="Profile"
+        sizes="64px"
       />
 
       <div className="text-base leading-7 relative z-10">
