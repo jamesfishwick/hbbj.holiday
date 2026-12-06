@@ -170,6 +170,7 @@ describe('getSortedMixes', () => {
       singer: 'Wham!',
       musicSrc: '',
       cover: '/2022/2022.jpg',
+      duration: null,
     });
     expect(result[0].playlist[1].singer).toBe('Mariah Carey');
   });
@@ -367,6 +368,151 @@ describe('getSortedMixes', () => {
     expect(result[0].playlist[1].singer).toBe(''); // Empty string after trim stays empty (truthy check passes)
     expect(result[0].playlist[2].name).toBe('Valid Artist');
     expect(result[0].playlist[2].singer).toBe('Valid Song');
+  });
+});
+
+describe('formatPlaylist title parsing', () => {
+  beforeEach(() => {
+    clearCache();
+    mockReaddirSync.mockClear();
+    mockReadFileSync.mockClear();
+    mockExistsSync.mockClear();
+    mockMatter.mockClear();
+    mockParserPush.mockClear();
+    mockParserEnd.mockClear();
+    jest.spyOn(console, 'error').mockImplementation(() => {});
+    jest.spyOn(process, 'cwd').mockReturnValue('/test');
+  });
+
+  afterEach(() => {
+    console.error.mockRestore();
+    process.cwd.mockRestore();
+  });
+
+  // Drive getSortedMixes with a single year whose segments are supplied by the
+  // caller, so a case only has to name its titles.
+  async function parseTitles(segments) {
+    mockReaddirSync.mockReturnValue(['2099']);
+    mockExistsSync.mockReturnValue(true);
+    mockReadFileSync.mockImplementation((path) => {
+      if (String(path).includes('.md')) return Buffer.from(mockMarkdownContent);
+      if (String(path).includes('.m3u8')) return mockM3U8Content;
+      return '';
+    });
+    mockMatter.mockReturnValue({
+      data: { title: 2099, date: new Date('2099-12-25') },
+      excerpt: '',
+      content: '',
+    });
+    mockParserManifest = { segments };
+
+    const result = await getSortedMixes();
+    return result[0].playlist;
+  }
+
+  // Every title below is a verbatim #EXTINF line from content/mixes, and each one
+  // was rendered wrong by the previous split on a bare hyphen. They are kept as
+  // real data rather than invented strings because a synthetic "Song - Artist"
+  // fixture passes under both the broken and the fixed implementation, so it
+  // could never have caught this.
+  const REAL_MANGLED_TITLES = [
+    ['2007', 'Gift X-change - Calexico', 'Gift X-change', 'Calexico'],
+    ['2008', 'Feliz Navi-Nada - El Vez', 'Feliz Navi-Nada', 'El Vez'],
+    ['2012', "Christmas '83 - Centro-matic", "Christmas '83", 'Centro-matic'],
+    [
+      '2013',
+      'Jingle Bells - Sy Mann with Jean-Jacques Perrey',
+      'Jingle Bells',
+      'Sy Mann with Jean-Jacques Perrey',
+    ],
+    [
+      '2013',
+      '14-Punch-Bowl-Full-of-Joy - Sonny Columbus & the Del Fuegos',
+      '14-Punch-Bowl-Full-of-Joy',
+      'Sonny Columbus & the Del Fuegos',
+    ],
+    [
+      '2014',
+      'The Night Before Christmas - Eek-A-Mouse',
+      'The Night Before Christmas',
+      'Eek-A-Mouse',
+    ],
+    [
+      '2018',
+      "Santa's Little Helper - Evan Johns and his H-Bombs",
+      "Santa's Little Helper",
+      'Evan Johns and his H-Bombs',
+    ],
+    [
+      '2019',
+      'Silent Night (Re-Recorded Version) - The Temptations',
+      'Silent Night (Re-Recorded Version)',
+      'The Temptations',
+    ],
+  ];
+
+  test.each(
+    REAL_MANGLED_TITLES
+  )('keeps hyphens inside a title (%s)', async (_year, title, expectedName, expectedSinger) => {
+    const playlist = await parseTitles([{ title, uri: 'track.mp3' }]);
+
+    expect(playlist[0].name).toBe(expectedName);
+    expect(playlist[0].singer).toBe(expectedSinger);
+  });
+
+  // Two 2021 titles carry the separator inside the song name itself, so the split
+  // has to happen at the rightmost one rather than the first.
+  const MULTI_SEPARATOR_TITLES = [
+    [
+      'Yuletide Throwdown - Cut Chemist Remix - Blondie/Fab 5 Freddy/Cut Chemist',
+      'Yuletide Throwdown - Cut Chemist Remix',
+      'Blondie/Fab 5 Freddy/Cut Chemist',
+    ],
+    [
+      'This Christmas - Alternate Version - Diana Ross',
+      'This Christmas - Alternate Version',
+      'Diana Ross',
+    ],
+  ];
+
+  test.each(
+    MULTI_SEPARATOR_TITLES
+  )('splits at the rightmost separator (%s)', async (title, expectedName, expectedSinger) => {
+    const playlist = await parseTitles([{ title, uri: 'track.mp3' }]);
+
+    expect(playlist[0].name).toBe(expectedName);
+    expect(playlist[0].singer).toBe(expectedSinger);
+  });
+
+  test('drops a dangling separator rather than reading it as the artist', async () => {
+    // 2020, verbatim.
+    const playlist = await parseTitles([
+      { title: 'クリスマス・イブ (Christmas Eve) - Tatsuro Yamashita - ', uri: 'track.mp3' },
+    ]);
+
+    expect(playlist[0].name).toBe('クリスマス・イブ (Christmas Eve)');
+    expect(playlist[0].singer).toBe('Tatsuro Yamashita');
+  });
+
+  test('reports an unparseable artist as Unknown', async () => {
+    // 2018, verbatim: a truncated title carrying no artist at all.
+    const playlist = await parseTitles([{ title: 'Rain, Sleet, ', uri: 'track.mp3' }]);
+
+    expect(playlist[0].name).toBe('Rain, Sleet,');
+    expect(playlist[0].singer).toBe('Unknown');
+  });
+
+  test('carries #EXTINF durations as whole seconds', async () => {
+    const playlist = await parseTitles([
+      { title: 'Rain, Sleet, ', uri: 'a.mp3', duration: 172 },
+      { title: 'Zat You Santa Claus - Buster Poindexter', uri: 'b.mp3', duration: 160.52 },
+      { title: 'No Duration - Someone', uri: 'c.mp3' },
+    ]);
+
+    expect(playlist[0].duration).toBe(172);
+    // Rounded, because the tracklist renders seconds with a modulo.
+    expect(playlist[1].duration).toBe(161);
+    expect(playlist[2].duration).toBeNull();
   });
 });
 

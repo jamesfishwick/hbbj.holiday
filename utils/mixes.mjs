@@ -33,15 +33,56 @@ function getFormattedDate(date) {
   return formattedDate;
 }
 
+const TITLE_SEPARATOR = ' - ';
+
+// Split an #EXTINF title into song and artist. Neither the first nor the literal
+// last separator is correct: a song title may contain the separator itself, and a
+// title may end in a dangling one. So prefer the rightmost separator that leaves a
+// non-empty artist, then fall back to the rightmost separator at all so a title
+// ending in one still yields its song name. Splitting on a bare hyphen, which this
+// did previously, truncates every title or artist containing one.
+function splitTitle(rawTitle) {
+  const title = String(rawTitle ?? '');
+  if (title.trim() === '') return ['Unknown', 'Unknown'];
+
+  let index = -1;
+  let rightmost = -1;
+  for (
+    let i = title.lastIndexOf(TITLE_SEPARATOR);
+    i !== -1;
+    i = title.lastIndexOf(TITLE_SEPARATOR, i - 1)
+  ) {
+    if (rightmost === -1) rightmost = i;
+    if (title.slice(i + TITLE_SEPARATOR.length).trim() !== '') {
+      index = i;
+      break;
+    }
+    if (i === 0) break;
+  }
+  if (index === -1) index = rightmost;
+  if (index === -1) return [title.trim(), 'Unknown'];
+
+  return [
+    title.slice(0, index).trim(),
+    title
+      .slice(index + TITLE_SEPARATOR.length)
+      .replace(/\s*-\s*$/, '')
+      .trim(),
+  ];
+}
+
 function formatPlaylist(playlist, directory) {
   return playlist.segments.map((item) => {
-    const title = item.title ? item.title.split('-') : ['Unknown', 'Unknown'];
+    const [name, singer] = splitTitle(item.title);
 
     return {
-      name: title[0] ? title[0].trim() : 'Unknown',
-      singer: title[1] ? title[1].trim() : 'Unknown',
+      name,
+      singer,
       musicSrc: `/${directory}/${item.uri.split('/').pop()}`,
       cover: `/${directory}/${directory}.jpg`,
+      // Rounded because the tracklist renders seconds with a modulo and would
+      // otherwise print a fraction.
+      duration: Number.isFinite(Number(item.duration)) ? Math.round(Number(item.duration)) : null,
     };
   });
 }
@@ -116,6 +157,9 @@ export async function getSortedMixes() {
         singer: track.artist || track.singer || 'Unknown',
         musicSrc: '', // No audio file for Spotify-only playlists
         cover: `/${directory}/${directory}.jpg`,
+        // Frontmatter tracklists carry no timings, so the shape stays uniform
+        // with the m3u8 path rather than omitting the key.
+        duration: null,
       }));
     }
 
