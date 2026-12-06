@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "next dev",
     "build": "pnpm exec biome check . && next build",
-    "start": "next start",
+    "start": "npx serve out",
     "cache-posts": "node utils/cache.js",
     "generate-search": "node scripts/generate-search-data.mjs",
     "test": "jest --coverage",
