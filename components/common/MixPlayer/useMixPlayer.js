@@ -10,13 +10,29 @@ import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 const WAVE_COLOR = '#B2DCF4';
 const PROGRESS_COLOR = '#29AFBB';
 
+const MEDIA_SESSION_ACTIONS = ['play', 'pause', 'previoustrack', 'nexttrack'];
+
+// A superseded load rejects by design, so only a different name is a fault.
+function isAbort(err) {
+  return err?.name === 'AbortError';
+}
+
 export function useMixPlayer(
   tracks,
   { waveColor = WAVE_COLOR, progressColor = PROGRESS_COLOR } = {}
 ) {
   const containerRef = useRef(null);
   const audioRef = useRef(null);
-  const waveRef = useRef(null);
+
+  // Whether the next 'ready' should start playback. A ref rather than state
+  // because the persistent 'ready' handler must read the value current at the
+  // moment it fires, and an explicit pause in between has to win.
+  const intendToPlayRef = useRef(false);
+
+  // The engine lives in state, not a ref: the load effect and the transport both
+  // have to re-run once the dynamic import resolves, and a ref assignment
+  // renders nothing.
+  const [wave, setWave] = useState(null);
 
   const [currentIndex, setCurrentIndex] = useState(null);
   const [isPlaying, setIsPlaying] = useState(false);
@@ -24,6 +40,24 @@ export function useMixPlayer(
   const [duration, setDuration] = useState(0);
   const [isReady, setIsReady] = useState(false);
   const [error, setError] = useState(null);
+
+  // A failed call leaves the transport claiming it is playing unless the state
+  // is walked back here, so every playback promise lands in one place.
+  const reportFailure = useCallback((err) => {
+    if (isAbort(err)) return;
+    setError(String(err?.message || err));
+    setIsPlaying(false);
+    setIsReady(false);
+  }, []);
+
+  // play(), pause() and playPause() all return promises that reject on iOS when
+  // the call sits outside a user gesture, so none of them may be fire-and-forget.
+  const settle = useCallback(
+    (result) => {
+      if (result && typeof result.catch === 'function') result.catch(reportFailure);
+    },
+    [reportFailure]
+  );
 
   // Rows with no audio file are rendered but not playable, so every skip has to
   // step over them rather than land on a dead track.
@@ -33,7 +67,7 @@ export function useMixPlayer(
   );
 
   useEffect(() => {
-    let wave = null;
+    let instance = null;
     let disposed = false;
 
     // wavesurfer touches the DOM on construction, so this cannot run during SSR
@@ -43,7 +77,7 @@ export function useMixPlayer(
       // dynamic import resolves, so bail rather than attach to a dead container.
       if (disposed || !containerRef.current || !audioRef.current) return;
 
-      wave = WaveSurfer.create({
+      instance = WaveSurfer.create({
         container: containerRef.current,
         media: audioRef.current,
         height: 52,
@@ -56,33 +90,40 @@ export function useMixPlayer(
         progressColor,
         cursorColor: progressColor,
       });
-      waveRef.current = wave;
 
-      wave.on('play', () => setIsPlaying(true));
-      wave.on('pause', () => setIsPlaying(false));
-      wave.on('timeupdate', (time) => setCurrentTime(time));
-      wave.on('ready', (seconds) => {
+      instance.on('play', () => setIsPlaying(true));
+      instance.on('pause', () => {
+        // An explicit pause outranks a load that has not finished yet.
+        intendToPlayRef.current = false;
+        setIsPlaying(false);
+      });
+      instance.on('timeupdate', (time) => setCurrentTime(time));
+      instance.on('ready', (seconds) => {
         setDuration(seconds);
         setIsReady(true);
+        // One listener for the lifetime of the instance. Registering a fresh
+        // once('ready') per play() leaked a closure for every superseded load.
+        if (intendToPlayRef.current) {
+          intendToPlayRef.current = false;
+          settle(instance.play());
+        }
       });
-      wave.on('error', (err) => {
-        // A load superseded by a newer one rejects by design; it is not a fault.
-        if (err?.name !== 'AbortError') setError(String(err?.message || err));
-      });
-      wave.on('finish', () => setIsPlaying(false));
+      instance.on('error', reportFailure);
+      instance.on('finish', () => setIsPlaying(false));
+
+      setWave(instance);
     });
 
     return () => {
       disposed = true;
-      waveRef.current = null;
-      if (wave) wave.destroy();
+      setWave(null);
+      if (instance) instance.destroy();
     };
-  }, [waveColor, progressColor]);
+  }, [waveColor, progressColor, reportFailure, settle]);
 
   // Load whichever track is selected. Peaks ship with the page, so the waveform
   // draws before any audio is fetched.
   useEffect(() => {
-    const wave = waveRef.current;
     if (!wave || currentIndex === null) return;
 
     const track = tracks[currentIndex];
@@ -93,25 +134,21 @@ export function useMixPlayer(
     setDuration(track.duration ?? 0);
 
     const peaks = Array.isArray(track.peaks) && track.peaks.length > 0 ? [track.peaks] : undefined;
-    wave.load(track.musicSrc, peaks, track.duration ?? undefined).catch((err) => {
-      if (err?.name !== 'AbortError') setError(String(err?.message || err));
-    });
-  }, [currentIndex, tracks]);
+    wave.load(track.musicSrc, peaks, track.duration ?? undefined).catch(reportFailure);
+  }, [wave, currentIndex, tracks, reportFailure]);
 
   const play = useCallback(
     (index) => {
       setError(null);
       if (index === currentIndex) {
-        waveRef.current?.playPause();
+        settle(wave?.playPause());
         return;
       }
+      // Consumed by the persistent 'ready' handler once the new source loads.
+      intendToPlayRef.current = true;
       setCurrentIndex(index);
-      // The track has to finish loading before it can play, and 'ready' is the
-      // only point at which the new source is seekable.
-      const wave = waveRef.current;
-      if (wave) wave.once('ready', () => wave.play());
     },
-    [currentIndex]
+    [currentIndex, wave, settle]
   );
 
   const toggle = useCallback(() => {
@@ -119,8 +156,8 @@ export function useMixPlayer(
       if (playableIndexes.length > 0) play(playableIndexes[0]);
       return;
     }
-    waveRef.current?.playPause();
-  }, [currentIndex, play, playableIndexes]);
+    settle(wave?.playPause());
+  }, [currentIndex, play, playableIndexes, wave, settle]);
 
   const step = useCallback(
     (delta) => {
@@ -139,22 +176,23 @@ export function useMixPlayer(
   const next = useCallback(() => step(1), [step]);
   const previous = useCallback(() => step(-1), [step]);
 
-  const seekBy = useCallback((seconds) => {
-    const wave = waveRef.current;
-    if (!wave) return;
-    const total = wave.getDuration();
-    if (!total) return;
-    wave.seekTo(Math.min(1, Math.max(0, (wave.getCurrentTime() + seconds) / total)));
-  }, []);
+  const seekBy = useCallback(
+    (seconds) => {
+      if (!wave) return;
+      const total = wave.getDuration();
+      if (!total) return;
+      wave.seekTo(Math.min(1, Math.max(0, (wave.getCurrentTime() + seconds) / total)));
+    },
+    [wave]
+  );
 
   // Advance on track end, so a mix plays through.
   useEffect(() => {
-    const wave = waveRef.current;
     if (!wave) return;
     const onFinish = () => next();
     wave.on('finish', onFinish);
     return () => wave.un('finish', onFinish);
-  }, [next]);
+  }, [wave, next]);
 
   // OS media session, so the lock screen names the track rather than the tab.
   useEffect(() => {
@@ -185,6 +223,24 @@ export function useMixPlayer(
         // An unsupported action throws rather than no-oping.
       }
     }
+
+    // Metadata and action handlers are document-global and outlive this
+    // component, so without this the lock screen keeps driving a destroyed
+    // player after a client-side navigation.
+    return () => {
+      try {
+        navigator.mediaSession.metadata = null;
+      } catch {
+        // Same older implementations; clearing is best-effort.
+      }
+      for (const action of MEDIA_SESSION_ACTIONS) {
+        try {
+          navigator.mediaSession.setActionHandler(action, null);
+        } catch {
+          // An unsupported action throws rather than no-oping.
+        }
+      }
+    };
   }, [currentIndex, tracks, toggle, next, previous]);
 
   return {
@@ -196,7 +252,9 @@ export function useMixPlayer(
     duration,
     isReady,
     error,
-    hasPlayable: playableIndexes.length > 0,
+    // Gated on the engine as well as the data: the transport rendered enabled
+    // before any instance existed, so Play did nothing and reported nothing.
+    hasPlayable: wave !== null && playableIndexes.length > 0,
     play,
     toggle,
     next,
