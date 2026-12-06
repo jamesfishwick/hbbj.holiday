@@ -231,8 +231,8 @@ export function SEO({
       />
 
       {/* Icons and Resources */}
-      <link rel="icon" type="image/png" href="/static/favicon.ico" />
-      <link rel="apple-touch-icon" href="/static/favicon.ico" />
+      <link rel="icon" href="/favicon.ico" sizes="any" />
+      <link rel="apple-touch-icon" href="/favicon.ico" />
       <link
         rel="preload"
         href="https://unpkg.com/react-jinke-music-player@4.18.1/assets/index.css"
