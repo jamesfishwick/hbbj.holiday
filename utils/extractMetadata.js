@@ -1,5 +1,7 @@
 import { metadataConfig } from './metadataConfig.js';
 
+export const MAX_BADGES = 6;
+
 /**
  * Check if text contains any of the keywords
  */
@@ -40,7 +42,7 @@ function shuffleArray(array, seed) {
 
 /**
  * Extract interesting metadata from mix descriptions and full content
- * Returns array of badge-worthy details (max 15 randomly selected if more)
+ * Returns array of badge-worthy details (capped at MAX_BADGES, seeded shuffle if more)
  */
 export function extractMetadata(description, content = '') {
   if (!description) return [];
@@ -81,11 +83,12 @@ export function extractMetadata(description, content = '') {
     }
   });
 
-  // Limit to 15 badges, randomly shuffled (seeded by description length for consistency)
-  if (badges.length > 15) {
+  // Past roughly half a dozen, badges stop labelling the mix and start competing
+  // with the description for attention. Shuffle is seeded so the set is stable.
+  if (badges.length > MAX_BADGES) {
     const seed = description.length * 1000;
     const shuffled = shuffleArray(badges, seed);
-    return shuffled.slice(0, 15);
+    return shuffled.slice(0, MAX_BADGES);
   }
 
   return badges;
