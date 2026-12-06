@@ -17,7 +17,7 @@
       "durationMs": 171346,
       "confidence": "exact",
       "query": "track:\"And the Angel Said Unto Them\" artist:\"David Axelrod\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 1,
@@ -48,7 +48,7 @@
       "durationMs": 200516,
       "confidence": "likely",
       "query": "Christmas Time Is Here John Zorn",
-      "score": 0.75
+      "score": 0.6
     },
     {
       "index": 3,
@@ -79,7 +79,7 @@
       "durationMs": 108146,
       "confidence": "exact",
       "query": "Hot Club Of Christmas Aztec Camera",
-      "score": 0.875
+      "score": 1.125
     },
     {
       "index": 5,
@@ -91,9 +91,9 @@
       "name": "All I Want for Christmas",
       "artist": "Huey 'Piano' Smith & The Clowns",
       "durationMs": 181733,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "All I Want For Christmas (Is A Little Bit Of Music) Huey \"Piano\" Smith & The Clowns",
-      "score": 0.727
+      "score": 0.977
     },
     {
       "index": 6,
@@ -121,7 +121,7 @@
       "durationMs": 194720,
       "confidence": "exact",
       "query": "track:\"Run Rudolph Run\" artist:\"Richards, Keith\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 8,
@@ -160,7 +160,7 @@
       "durationMs": 255106,
       "confidence": "exact",
       "query": "track:\"Christmas for the Free\" artist:\"Argent\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 11,
@@ -174,7 +174,7 @@
       "durationMs": 346612,
       "confidence": "likely",
       "query": "Merry Christmas Baby (alt edit) Elvis Presley",
-      "score": 0.8
+      "score": 0.65
     },
     {
       "index": 12,
@@ -188,7 +188,7 @@
       "durationMs": 140000,
       "confidence": "exact",
       "query": "track:\"White Christmas\" artist:\"Les Paul & Mary Ford\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 13,
@@ -214,9 +214,9 @@
       "name": "Every Day Is Christmas",
       "artist": "Charles Bradley",
       "durationMs": 283546,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Every Day Is Christmas (When I'm Lovin' You) Charles Bradley",
-      "score": 0.75
+      "score": 1
     },
     {
       "index": 15,
@@ -230,7 +230,7 @@
       "durationMs": 306480,
       "confidence": "exact",
       "query": "track:\"Christmas On Riverside Drive\" artist:\"August Darnell\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 16,
@@ -244,7 +244,7 @@
       "durationMs": 272986,
       "confidence": "exact",
       "query": "track:\"Things Fall Apart\" artist:\"Cristina\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 17,
@@ -258,7 +258,7 @@
       "durationMs": 193133,
       "confidence": "exact",
       "query": "track:\"This Christmas\" artist:\"Shoes\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 18,
@@ -286,7 +286,7 @@
       "durationMs": 206040,
       "confidence": "exact",
       "query": "track:\"Christmas Eve Can Kill You\" artist:\"Everly Brothers\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 20,
@@ -300,7 +300,7 @@
       "durationMs": 160666,
       "confidence": "exact",
       "query": "track:\"Blue Christmas\" artist:\"Sharon Van Etten\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 21,
@@ -311,7 +311,7 @@
       "uri": "spotify:track:4VIiTeQmZ5WZMQVhQMsITT",
       "confidence": "likely",
       "query": "Silent Night Charles T. Chapman",
-      "score": 0.75,
+      "score": 0.6,
       "name": "Silent Night",
       "artist": "Charles Brown",
       "durationMs": 295160

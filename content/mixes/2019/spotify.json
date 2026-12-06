@@ -54,7 +54,7 @@
       "durationMs": 192093,
       "confidence": "exact",
       "query": "track:\"The Snow Goose\" artist:\"Camel\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 3,
@@ -116,7 +116,7 @@
       "durationMs": 364946,
       "confidence": "exact",
       "query": "track:\"Silent Night (Re-Recorded Version)\" artist:\"The Temptations\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 7,
@@ -155,7 +155,7 @@
       "durationMs": 198032,
       "confidence": "exact",
       "query": "track:\"White Christmas\" artist:\"Delicate Steve\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 10,
@@ -200,7 +200,7 @@
       "durationMs": 194266,
       "confidence": "exact",
       "query": "track:\"Amazing Grace\" artist:\"Jeff Beck\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 13,
@@ -242,7 +242,7 @@
       "durationMs": 158386,
       "confidence": "exact",
       "query": "track:\"Silver Bells\" artist:\"The Flaming Lips\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 16,
@@ -273,7 +273,7 @@
       "durationMs": 112933,
       "confidence": "exact",
       "query": "track:\"The Holly And The Ivy\" artist:\"The Roches\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 18,
@@ -287,7 +287,7 @@
       "durationMs": 225120,
       "confidence": "exact",
       "query": "track:\"Silent Night\" artist:\"Sinéad O'Connor\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 19,
@@ -301,7 +301,7 @@
       "durationMs": 159360,
       "confidence": "exact",
       "query": "track:\"Happy New Year Darling\" artist:\"Lonnie Johnson\"",
-      "score": 1
+      "score": 1.25
     }
   ],
   "scorer": 2,

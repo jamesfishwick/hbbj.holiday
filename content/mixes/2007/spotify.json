@@ -17,7 +17,7 @@
       "durationMs": 131239,
       "confidence": "exact",
       "query": "track:\"Ring out the bells for Christmas\" artist:\"Edison Concert Band\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 1,
@@ -31,7 +31,7 @@
       "durationMs": 188280,
       "confidence": "exact",
       "query": "track:\"Let It Snow! Let It Snow! Let It Snow!\" artist:\"Vaughn Monroe\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 2,
@@ -45,7 +45,7 @@
       "durationMs": 178968,
       "confidence": "exact",
       "query": "track:\"Parade Of The Wooden Soldiers\" artist:\"The Crystals\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 3,
@@ -74,9 +74,9 @@
       "name": "God Rest Ye Merry Gentlemen - Big Band Version",
       "artist": "Jimmy Smith",
       "durationMs": 259839,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "track:\"God Rest Ye Merry Gentlemen\" artist:\"Jimmy Smith\"",
-      "score": 0.813
+      "score": 1.063
     },
     {
       "index": 5,
@@ -90,7 +90,7 @@
       "durationMs": 191373,
       "confidence": "exact",
       "query": "track:\"Gift X-change\" artist:\"Calexico\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 6,
@@ -104,7 +104,7 @@
       "durationMs": 396760,
       "confidence": "exact",
       "query": "track:\"Listening to Otis Redding at Home During Christmas\" artist:\"Okkervil River\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 7,
@@ -132,7 +132,7 @@
       "durationMs": 169760,
       "confidence": "exact",
       "query": "track:\"Purple Snowflakes\" artist:\"Marvin Gaye\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 9,
@@ -144,9 +144,9 @@
       "name": "Merry Xmas Everybody",
       "artist": "Slade",
       "durationMs": 223720,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "A Merry Christmas Everybody Slade",
-      "score": 0.75
+      "score": 1
     },
     {
       "index": 10,
@@ -171,7 +171,7 @@
       "durationMs": 188720,
       "confidence": "exact",
       "query": "track:\"Just Like Christmas\" artist:\"Low\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 12,
@@ -185,7 +185,7 @@
       "durationMs": 289493,
       "confidence": "exact",
       "query": "in the bleak midwinter the blind boys of alabama w. chrissie hynde & richard thompson",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 13,
@@ -197,9 +197,9 @@
       "name": "Frosty The Snowman",
       "artist": "Cocteau Twins, Robin Guthrie, Elizabeth Fraser, Simon Raymonde",
       "durationMs": 175173,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Frosty the Snowman The Cocteau Twins",
-      "score": 0.833
+      "score": 1.083
     },
     {
       "index": 14,
@@ -230,7 +230,7 @@
       "durationMs": 154866,
       "confidence": "exact",
       "query": "Christmas Calling The Valerie Masters",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 16,
@@ -244,7 +244,7 @@
       "durationMs": 158906,
       "confidence": "exact",
       "query": "track:\"Jingle Bells\" artist:\"Booker T. & The MG's\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 17,
@@ -275,7 +275,7 @@
       "durationMs": 320800,
       "confidence": "exact",
       "query": "track:\"Christmas Wrapping\" artist:\"The Waitresses\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 19,
@@ -287,9 +287,9 @@
       "name": "Peace on Earth / Little Drummer Boy - With Dialogue",
       "artist": "Bing Crosby, David Bowie",
       "durationMs": 264000,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "track:\"little drummer boy\" artist:\"Bing Crosby & David Bowie\"",
-      "score": 0.688
+      "score": 0.938
     },
     {
       "index": 20,
@@ -320,7 +320,7 @@
       "durationMs": 328066,
       "confidence": "exact",
       "query": "track:\"Have Yourself A Merry Little Christmas\" artist:\"Ruth Brown\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 22,
@@ -345,7 +345,7 @@
       "durationMs": 140333,
       "confidence": "exact",
       "query": "track:\"Exotic Night\" artist:\"Martin Denny\"",
-      "score": 1
+      "score": 1.25
     }
   ],
   "scorer": 2,

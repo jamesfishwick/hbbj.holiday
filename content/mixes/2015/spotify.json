@@ -34,7 +34,7 @@
       "durationMs": 180871,
       "confidence": "exact",
       "query": "track:\"Happy Birthday Jesus\" artist:\"Sam Sweetsinger Bell\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 2,
@@ -46,9 +46,9 @@
       "name": "A Groovy Christmas and New Year",
       "artist": "Kojo Donkoh, Pee Pee Dynamite, Led by El Gran Koffie",
       "durationMs": 206679,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "track:\"Groovy Christmas & New Year\" artist:\"Pee Pee Dynamite\"",
-      "score": 0.833
+      "score": 1.083
     },
     {
       "index": 3,
@@ -60,9 +60,9 @@
       "name": "Esta Navidad",
       "artist": "Héctor Lavoe, Willie Colón, Yomo Toro",
       "durationMs": 317640,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "track:\"Esta Navidad\" artist:\"Hector Lavoe & Willie Colon\"",
-      "score": 0.75
+      "score": 1
     },
     {
       "index": 4,
@@ -107,7 +107,7 @@
       "durationMs": 140453,
       "confidence": "exact",
       "query": "track:\"The Bell That Couldn't Jingle\" artist:\"Bobby Vinton\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 7,
@@ -121,7 +121,7 @@
       "durationMs": 137733,
       "confidence": "exact",
       "query": "track:\"Santa's Gonna Shut 'em Down\" artist:\"Untamed Youth\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 8,
@@ -166,7 +166,7 @@
       "durationMs": 138173,
       "confidence": "exact",
       "query": "track:\"Red Lights (Merry Christmas)\" artist:\"Dreams So Real\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 11,
@@ -180,7 +180,7 @@
       "durationMs": 224225,
       "confidence": "exact",
       "query": "track:\"Snails Christmas (I Want A New Shell)\" artist:\"The Snails\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 12,
@@ -194,7 +194,7 @@
       "durationMs": 138946,
       "confidence": "exact",
       "query": "track:\"Christmas on TV\" artist:\"Chris Isaak\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 13,
@@ -208,7 +208,7 @@
       "durationMs": 178560,
       "confidence": "exact",
       "query": "track:\"Children Go Where I Send Thee (Live)\" artist:\"Nick Lowe & Los Straitjackets\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 14,
@@ -236,7 +236,7 @@
       "durationMs": 222666,
       "confidence": "exact",
       "query": "track:\"Just Me and these Ponies (for Christmas this Year)\" artist:\"Corb Lund\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 16,
@@ -250,7 +250,7 @@
       "durationMs": 208066,
       "confidence": "exact",
       "query": "track:\"Santa Can't Stay\" artist:\"Dwight Yoakam\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 17,
@@ -292,7 +292,7 @@
       "durationMs": 170266,
       "confidence": "exact",
       "query": "track:\"Christmas Time Again\" artist:\"Reuben Anderson\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 20,
@@ -306,7 +306,7 @@
       "durationMs": 197666,
       "confidence": "exact",
       "query": "track:\"Christmas Is\" artist:\"Lou Rawls\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 21,
@@ -334,7 +334,7 @@
       "durationMs": 226489,
       "confidence": "exact",
       "query": "track:\"Disco Claus\" artist:\"THE BIONIC I\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 23,
@@ -348,7 +348,7 @@
       "durationMs": 195480,
       "confidence": "exact",
       "query": "track:\"Wonderful Christmastime\" artist:\"Cassie Ramone\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 24,
@@ -362,7 +362,7 @@
       "durationMs": 301473,
       "confidence": "exact",
       "query": "track:\"Earth: The Story So Far\" artist:\"Prefab Sprout\"",
-      "score": 1
+      "score": 1.25
     }
   ],
   "scorer": 2,

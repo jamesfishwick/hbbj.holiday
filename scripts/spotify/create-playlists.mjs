@@ -182,10 +182,19 @@ async function api(token, method, endpoint, body) {
   }
 }
 
+// Returns { data } or { data: null, unreadable: true }, the shape
+// match-tracks.mjs uses. Bare-parsing here meant one truncated file killed the
+// whole --all plan before a single year printed, in the one tool that turns a
+// one-way door.
 function sidecarFor(year) {
   const p = path.join(MIXES_DIR, year, 'spotify.json');
-  if (fs.existsSync(p) === false) return null;
-  return JSON.parse(fs.readFileSync(p, 'utf8'));
+  if (fs.existsSync(p) === false) return { data: null };
+  try {
+    return { data: JSON.parse(fs.readFileSync(p, 'utf8')) };
+  } catch (err) {
+    console.error(`  ${p}: unreadable (${err.message})`);
+    return { data: null, unreadable: true };
+  }
 }
 
 function frontmatterPlaylistId(year) {
@@ -241,7 +250,13 @@ function writePlaylistId(year, playlistId) {
 
 // Reads the files and hands the pure decision in lib/readiness.mjs what it needs.
 function blockers(year) {
-  const sidecar = sidecarFor(year);
+  const { data: sidecar, unreadable } = sidecarFor(year);
+  if (unreadable) {
+    return {
+      found: [{ kind: 'unreadable', why: 'spotify.json could not be parsed, see above' }],
+      sidecar: null,
+    };
+  }
   const found = blockersFor({
     sidecar,
     playlistId: frontmatterPlaylistId(year),
@@ -332,7 +347,10 @@ if (isMain) {
   const plan = [];
   for (const year of years) {
     const { found, sidecar } = blockers(year);
-    if (sidecar === null && all) continue;
+    // Under --all, skip a year that simply has no sidecar. An UNREADABLE one is
+    // not that: it gets a row, because a stderr line scrolls past where a BLOCKED
+    // row does not.
+    if (sidecar === null && all && found.some((b) => b.kind === 'unreadable') === false) continue;
     // Guarded the same way lib/readiness.mjs guards it, since a sidecar with no
     // tracks array is a shape a test already pins as survivable there.
     const rows = Array.isArray(sidecar?.tracks) ? sidecar.tracks : [];
@@ -370,14 +388,30 @@ if (isMain) {
       // recorded, so say which one and how to remove it. Dying mid-loop used to
       // leave it nameless, and a re-run then created a duplicate.
       console.error(`\n${row.year}: ${err.message}`);
-      if (createdThisRun.length > 0) {
-        console.error('\nThese playlists were created during this run:');
-        for (const id of createdThisRun) {
+      // Only an id that reached no frontmatter is an orphan. Printing a DELETE
+      // beside an id the site is already serving put an unpublish command for a
+      // live playlist one paste away, with a sentence as the only guard.
+      const recorded = new Set(
+        fs
+          .readdirSync(MIXES_DIR)
+          .filter((d) => d.startsWith('.') === false)
+          .map((d) => frontmatterPlaylistId(d))
+          .filter(Boolean)
+      );
+      const orphans = createdThisRun.filter((id) => recorded.has(id) === false);
+      const published = createdThisRun.filter((id) => recorded.has(id));
+      if (orphans.length > 0) {
+        console.error(`\n${orphans.length} playlist(s) were created and recorded nowhere:`);
+        for (const id of orphans) {
           console.error(`  ${id}`);
           console.error(`    unpublish: DELETE /playlists/${id}/followers`);
           console.error(`    open     : https://open.spotify.com/playlist/${id}`);
         }
-        console.error('Remove any whose id is not in the frontmatter before re-running.');
+      }
+      if (published.length > 0) {
+        console.error(
+          `\n${published.length} playlist(s) were created AND recorded, so leave them alone: ${published.join(', ')}`
+        );
       }
       process.exit(1);
     }

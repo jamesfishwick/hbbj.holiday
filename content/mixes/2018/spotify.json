@@ -17,7 +17,7 @@
       "durationMs": 218611,
       "confidence": "exact",
       "query": "track:\"Silent Night\" artist:\"William Shatner\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 1,
@@ -31,7 +31,7 @@
       "durationMs": 190466,
       "confidence": "exact",
       "query": "track:\"When Was the Baby Born\" artist:\"The Swan Silvertones\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 2,
@@ -45,7 +45,7 @@
       "durationMs": 170266,
       "confidence": "exact",
       "query": "track:\"Black Christmas\" artist:\"Rose Graham\"",
-      "score": 1
+      "score": 0.85
     },
     {
       "index": 3,
@@ -59,7 +59,7 @@
       "durationMs": 120000,
       "confidence": "exact",
       "query": "track:\"Nut Rocker\" artist:\"B. Bumble and the Stingers\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 4,
@@ -104,7 +104,7 @@
       "durationMs": 234026,
       "confidence": "exact",
       "query": "track:\"Merry Christmas, Pretty Baby\" artist:\"Jessie Mae Hemphill\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 7,
@@ -118,7 +118,7 @@
       "durationMs": 163768,
       "confidence": "exact",
       "query": "track:\"This Christmas\" artist:\"Color TV\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 8,
@@ -132,7 +132,7 @@
       "durationMs": 365706,
       "confidence": "exact",
       "query": "track:\"Holiday On The Moon\" artist:\"Love And Rockets\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 9,
@@ -146,7 +146,7 @@
       "durationMs": 143240,
       "confidence": "exact",
       "query": "track:\"Frosty the Snowman\" artist:\"Man or Astroman?\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 10,
@@ -160,7 +160,7 @@
       "durationMs": 233666,
       "confidence": "exact",
       "query": "track:\"We Three Kings\" artist:\"The Reverend Horton Heat\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 11,
@@ -185,7 +185,7 @@
       "durationMs": 163960,
       "confidence": "exact",
       "query": "track:\"Christmas Is Just Another Day\" artist:\"Ernest Tubb\"",
-      "score": 0.857
+      "score": 1.107
     },
     {
       "index": 13,
@@ -216,7 +216,7 @@
       "durationMs": 170413,
       "confidence": "exact",
       "query": "track:\"Santa's Little Helper\" artist:\"Evan Johns and his H-Bombs\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 15,
@@ -267,7 +267,7 @@
       "durationMs": 152133,
       "confidence": "exact",
       "query": "track:\"I Just Want You For Christmas\" artist:\"The Golddiggers\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 18,
@@ -281,7 +281,7 @@
       "durationMs": 206549,
       "confidence": "exact",
       "query": "track:\"Christmas Time Is Here\" artist:\"Khruangbin\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 19,
@@ -295,7 +295,7 @@
       "durationMs": 212373,
       "confidence": "exact",
       "query": "track:\"(We Wish You) A Protein Christmas\" artist:\"The Fall\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 20,
@@ -309,7 +309,7 @@
       "durationMs": 141000,
       "confidence": "exact",
       "query": "track:\"Dance Of The Sugar Plum Fairy\" artist:\"Woody Phillips\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 21,
@@ -354,7 +354,7 @@
       "durationMs": 150066,
       "confidence": "exact",
       "query": "track:\"Il Est Ne Le Divin Enfant\" artist:\"Siouxsie And The Banshees\"",
-      "score": 0.875
+      "score": 1.125
     },
     {
       "index": 24,

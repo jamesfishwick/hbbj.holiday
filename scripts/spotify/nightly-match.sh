@@ -20,12 +20,15 @@ set -uo pipefail
 # removed, failing before anything was logged and with nothing able to unload it.
 # Set before anything shells out. Volta and Homebrew are not on a LaunchAgent's
 # PATH, and this used to sit 33 lines below the first external command.
-export PATH="/opt/homebrew/bin:$HOME/.volta/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+# ${HOME:-} rather than $HOME, because set -u is on and this is now the first
+# expansion in the file: an environment without HOME would abort here, before
+# $LOG exists, so the script could not log its own death.
+export PATH="/opt/homebrew/bin:${HOME:-}/.volta/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
 SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 REPO="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel 2>/dev/null)"
 LABEL="holiday.spotify.nightly"
-PLIST="$HOME/Library/LaunchAgents/$LABEL.plist"
+PLIST="${HOME:-}/Library/LaunchAgents/$LABEL.plist"
 
 if [ -z "$REPO" ] || [ ! -d "$REPO" ]; then
   echo "nightly-match: $SCRIPT_DIR is not inside a git worktree, refusing to run" >&2

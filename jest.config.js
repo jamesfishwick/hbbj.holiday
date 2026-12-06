@@ -30,11 +30,13 @@ const customJestConfig = {
     // moved no number and the gate could not notice their absence.
     'components/common/MixPlayer/**/*.js',
     'components/common/SpotifyEmbed/**/*.js',
-    // The pure scoring and readiness modules only. The CLI entrypoints beside
-    // them do their work at import time and are exercised by the subprocess
-    // suite in tests/utils/createPlaylistsCli.test.js, which istanbul cannot
-    // see, so collecting them reports 0% for code that is in fact driven and
-    // drags the global figure far enough to stop meaning anything.
+    // The pure scoring and readiness modules only. Collecting the CLI
+    // entrypoints beside them reported 0% and took the global figure to 31%,
+    // because they do their work at import time. Only create-playlists.mjs has
+    // a substitute: the subprocess suite in createPlaylistsCli.test.js, which
+    // istanbul cannot instrument. match-tracks.mjs and rescore-sidecars.mjs are
+    // uncollected AND untested, which is how a scoring defect shipped in the
+    // rescore, so they want their own tests rather than a wider glob.
     'scripts/spotify/lib/**/*.mjs',
     '!**/*.d.ts',
     '!**/node_modules/**',

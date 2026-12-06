@@ -37,7 +37,7 @@
       "durationMs": 140600,
       "confidence": "exact",
       "query": "track:\"Jing Jing A Ling\" artist:\"Honey & The Bees\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 2,
@@ -62,7 +62,7 @@
       "durationMs": 159440,
       "confidence": "exact",
       "query": "track:\"Sleigh Ride\" artist:\"Carpenters\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 4,
@@ -76,7 +76,7 @@
       "durationMs": 218480,
       "confidence": "exact",
       "query": "track:\"Do You Know How Christmas Trees Are Grown?\" artist:\"Jackie Deshannon\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 5,
@@ -110,7 +110,7 @@
       "durationMs": 163685,
       "confidence": "exact",
       "query": "track:\"Little Drummer Boy\" artist:\"The Crusaders\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 7,
@@ -124,7 +124,7 @@
       "durationMs": 126664,
       "confidence": "exact",
       "query": "track:\"I'll Have A Merry Christmas Without You\" artist:\"Flat Duo Jets\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 8,
@@ -138,7 +138,7 @@
       "durationMs": 183400,
       "confidence": "exact",
       "query": "track:\"Christmasland\" artist:\"The Spongetones\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 9,
@@ -152,7 +152,7 @@
       "durationMs": 202746,
       "confidence": "exact",
       "query": "track:\"Christmas In Suburbia\" artist:\"Cleaners From Venus\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 10,
@@ -166,7 +166,7 @@
       "durationMs": 189666,
       "confidence": "exact",
       "query": "track:\"Non non rien n'a changé\" artist:\"Les Poppys\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 11,
@@ -180,7 +180,7 @@
       "durationMs": 209440,
       "confidence": "exact",
       "query": "track:\"Xmas Done Got Funky\" artist:\"Jimmy Jules & Nuclear Soul System\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 12,
@@ -211,7 +211,7 @@
       "durationMs": 325546,
       "confidence": "exact",
       "query": "track:\"The Night Before Christmas\" artist:\"Eek-A-Mouse\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 14,
@@ -225,7 +225,7 @@
       "durationMs": 312360,
       "confidence": "exact",
       "query": "track:\"Jingle Bells\" artist:\"Duke Pearson\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 15,
@@ -239,7 +239,7 @@
       "durationMs": 237746,
       "confidence": "exact",
       "query": "track:\"Christmas Time Is Here\" artist:\"Mark Kozelek\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 16,
@@ -270,7 +270,7 @@
       "durationMs": 211533,
       "confidence": "exact",
       "query": "track:\"I'll Make Everyday Christmas (For My Woman)\" artist:\"Joe Tex\"",
-      "score": 0.889
+      "score": 1.139
     },
     {
       "index": 18,
@@ -309,7 +309,7 @@
       "durationMs": 201200,
       "confidence": "exact",
       "query": "track:\"Stone Soul Christmas\" artist:\"Binky Griptite\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 21,
@@ -321,9 +321,9 @@
       "name": "Far Away Christmas Blues",
       "artist": "Johnny Otis, Esther Phillips",
       "durationMs": 201760,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Far Away Christmas Blues Little Esther & Mel Walker with John Otis Orchestra",
-      "score": 0.75
+      "score": 1
     },
     {
       "index": 22,
@@ -334,7 +334,7 @@
       "uri": "spotify:track:4BLUejrndpnAYaCZMZg91k",
       "confidence": "likely",
       "query": "Midnight Clear Roger McGuinn",
-      "score": 0.75,
+      "score": 0.6,
       "name": "Midnight Hour",
       "artist": "Roger",
       "durationMs": 420266
@@ -365,7 +365,7 @@
       "durationMs": 204560,
       "confidence": "exact",
       "query": "track:\"Still, Still, Still\" artist:\"Otto Lechner & Klaus Trabitsch\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 25,
@@ -379,7 +379,7 @@
       "durationMs": 182093,
       "confidence": "exact",
       "query": "track:\"My Christmas Prayer\" artist:\"Billy Fury\"",
-      "score": 1
+      "score": 1.25
     }
   ],
   "scorer": 2,

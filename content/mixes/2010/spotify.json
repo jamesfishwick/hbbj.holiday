@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 23,
+  "matched": 24,
   "total": 29,
   "tracks": [
     {
@@ -15,9 +15,9 @@
       "name": "Santa & The Satellite - 1957",
       "artist": "Dickie Goodman",
       "durationMs": 101693,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Santa & The Satellite Pt.1 Buchanan & Goodman",
-      "score": 0.625
+      "score": 0.875
     },
     {
       "index": 1,
@@ -51,7 +51,7 @@
       "durationMs": 150880,
       "confidence": "exact",
       "query": "track:\"Who Took The Merry Out Of Christmas?\" artist:\"The Staple Singers\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 3,
@@ -65,7 +65,7 @@
       "durationMs": 189026,
       "confidence": "exact",
       "query": "track:\"God Rest Ye Merry Gentlemen\" artist:\"Smokey Robinson & the Miracles\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 4,
@@ -79,7 +79,7 @@
       "durationMs": 167506,
       "confidence": "exact",
       "query": "track:\"Christmas Blues\" artist:\"Ramsey Lewis Trio\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 5,
@@ -93,7 +93,7 @@
       "durationMs": 173826,
       "confidence": "exact",
       "query": "Merry Christmas, Baby Charles Brown & Band",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 6,
@@ -107,7 +107,7 @@
       "durationMs": 190733,
       "confidence": "exact",
       "query": "track:\"Presents for Christmas\" artist:\"Solomon Burke\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 7,
@@ -121,7 +121,7 @@
       "durationMs": 161868,
       "confidence": "exact",
       "query": "track:\"Sleighride\" artist:\"Lloyd Glenn\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 8,
@@ -133,9 +133,9 @@
       "name": "Holiday On Skis - 1996 Remaster",
       "artist": "Al Caiola, Riz Ortolani",
       "durationMs": 152000,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "track:\"Holiday On Skis\" artist:\"Al Caiola & Riz Ortolani\"",
-      "score": 0.8
+      "score": 1.05
     },
     {
       "index": 9,
@@ -149,7 +149,7 @@
       "durationMs": 138120,
       "confidence": "exact",
       "query": "track:\"Christmas Day\" artist:\"Detroit Junior\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 10,
@@ -163,7 +163,7 @@
       "durationMs": 179653,
       "confidence": "exact",
       "query": "track:\"Baby, It's Cold Outside\" artist:\"Pearl Bailey & Hot Lips Page\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 11,
@@ -195,9 +195,9 @@
       "name": "Jingle Bells, Pt. 2",
       "artist": "Rev. T.L. Barrett, The Youth For Christ Choir",
       "durationMs": 191908,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Jingle Bells Part 2 Pastor T.L. Barrett",
-      "score": 0.708
+      "score": 0.958
     },
     {
       "index": 13,
@@ -216,19 +216,13 @@
         "name": "Santa & The Satellite Pt.2",
         "artist": "Buchanan & Goodman"
       },
-      "uri": null,
+      "uri": "spotify:track:2NHinjh9jRIsSHE18mfIwz",
       "name": "Santa & the Satellite Part 2 - Dickie Goodman Christmas",
       "artist": "Dickie Goodman",
       "durationMs": 87480,
-      "confidence": "weak",
+      "confidence": "likely",
       "query": "Santa & The Satellite Pt.2 Buchanan & Goodman",
-      "score": 0.438,
-      "candidate": {
-        "uri": "spotify:track:2NHinjh9jRIsSHE18mfIwz",
-        "name": "Santa & the Satellite Part 2 - Dickie Goodman Christmas",
-        "artist": "Dickie Goodman",
-        "durationMs": 87480
-      }
+      "score": 0.688
     },
     {
       "index": 15,
@@ -262,7 +256,7 @@
       "durationMs": 169600,
       "confidence": "exact",
       "query": "track:\"We Four King (Little Drummer Boy)\" artist:\"The Blue Hawaiians\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 17,
@@ -276,7 +270,7 @@
       "durationMs": 207560,
       "confidence": "exact",
       "query": "track:\"Noelle A Hawaii\" artist:\"Antena\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 18,
@@ -290,7 +284,7 @@
       "durationMs": 268253,
       "confidence": "exact",
       "query": "track:\"Time of the Season\" artist:\"Isobel Campbell & Mark Lanegan\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 19,
@@ -315,7 +309,7 @@
       "durationMs": 168520,
       "confidence": "exact",
       "query": "track:\"Must Be Santa\" artist:\"Bob Dylan\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 21,
@@ -343,7 +337,7 @@
       "durationMs": 193920,
       "confidence": "exact",
       "query": "track:\"(I Want a) Rock and Roll Guitar\" artist:\"Johnny Preston\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 23,
@@ -357,7 +351,7 @@
       "durationMs": 100733,
       "confidence": "exact",
       "query": "track:\"One Of You (In Every Size)\" artist:\"Marty Robbins\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 24,
@@ -385,7 +379,7 @@
       "durationMs": 126502,
       "confidence": "exact",
       "query": "track:\"Rockin' Santa Claus\" artist:\"The Moods\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 26,
@@ -399,7 +393,7 @@
       "durationMs": 162011,
       "confidence": "exact",
       "query": "track:\"Santa Claus\" artist:\"Sonny Boy Williamson\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 27,
@@ -413,7 +407,7 @@
       "durationMs": 144040,
       "confidence": "exact",
       "query": "track:\"In the Bleak Mid Winter\" artist:\"Bert Jansch\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 28,
@@ -427,7 +421,7 @@
       "durationMs": 193133,
       "confidence": "exact",
       "query": "track:\"Happy New Year Blues\" artist:\"Mary Harris\"",
-      "score": 1
+      "score": 1.25
     }
   ],
   "scorer": 2,

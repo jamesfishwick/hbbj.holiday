@@ -32,9 +32,9 @@
       "name": "Jesus Christ - Demo",
       "artist": "Big Star",
       "durationMs": 150346,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "track:\"Jesus Christ\" artist:\"Big Star\"",
-      "score": 0.833
+      "score": 1.083
     },
     {
       "index": 2,
@@ -48,7 +48,7 @@
       "durationMs": 123960,
       "confidence": "exact",
       "query": "track:\"Carol of the Bells\" artist:\"The Bird and the Bee\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 3,
@@ -62,7 +62,7 @@
       "durationMs": 217733,
       "confidence": "exact",
       "query": "track:\"2000 Miles\" artist:\"Pretenders\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 4,
@@ -76,7 +76,7 @@
       "durationMs": 145532,
       "confidence": "exact",
       "query": "track:\"Santa Claus Is Back In Town\" artist:\"Elvis Presley\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 5,
@@ -90,7 +90,7 @@
       "durationMs": 199733,
       "confidence": "exact",
       "query": "track:\"Blues for Christmas\" artist:\"John Lee Hooker\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 6,
@@ -104,7 +104,7 @@
       "durationMs": 158533,
       "confidence": "exact",
       "query": "track:\"White Christmas\" artist:\"Clyde McPhatter & The Drifters\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 7,
@@ -116,9 +116,9 @@
       "name": "Christ Was Born On Christmas Morn - Remastered 2024 Version",
       "artist": "Frankie \"Half-Pint\" Jaxon",
       "durationMs": 204520,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Christ Was Born On Christmas Morn Frankie \"Halfpint\" Jaxon",
-      "score": 0.833
+      "score": 1.083
     },
     {
       "index": 8,
@@ -242,7 +242,7 @@
       "durationMs": 119800,
       "confidence": "exact",
       "query": "track:\"We Wish You A Merry Christmas\" artist:\"The Ventures\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 16,
@@ -270,7 +270,7 @@
       "durationMs": 194945,
       "confidence": "exact",
       "query": "track:\"Little Drummer Boy\" artist:\"The Dandy Warhols\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 18,
@@ -301,7 +301,7 @@
       "durationMs": 122986,
       "confidence": "exact",
       "query": "track:\"Frosty's Beach Party\" artist:\"Barbary Coasters\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 20,
@@ -340,7 +340,7 @@
       "durationMs": 190567,
       "confidence": "exact",
       "query": "track:\"Winter Wonderland\" artist:\"Goldfrapp\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 23,
@@ -405,7 +405,7 @@
       "durationMs": 278533,
       "confidence": "exact",
       "query": "track:\"Long Way Around the Sea\" artist:\"Low\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 27,

@@ -28,7 +28,7 @@
       "durationMs": 145861,
       "confidence": "exact",
       "query": "track:\"Suddenly It's Christmas\" artist:\"Loudon Wainwright III\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 2,
@@ -42,7 +42,7 @@
       "durationMs": 175333,
       "confidence": "exact",
       "query": "Mele Kalikimaka (Hawaiian Christmas) Bing Crosby",
-      "score": 0.875
+      "score": 1.125
     },
     {
       "index": 3,
@@ -56,7 +56,7 @@
       "durationMs": 164226,
       "confidence": "exact",
       "query": "track:\"Pretty Paper\" artist:\"Roy Orbison\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 4,
@@ -87,7 +87,7 @@
       "durationMs": 165666,
       "confidence": "exact",
       "query": "track:\"I Don't Intend To Spend Christmas Without You\" artist:\"Claudine Longet\"",
-      "score": 0.9
+      "score": 1.15
     },
     {
       "index": 6,
@@ -146,7 +146,7 @@
       "durationMs": 261079,
       "confidence": "exact",
       "query": "track:\"Christmas Time Is Here\" artist:\"Steve Vai\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 10,
@@ -185,7 +185,7 @@
       "durationMs": 225200,
       "confidence": "exact",
       "query": "track:\"Let It Snow, Let It Snow, Let It Snow\" artist:\"Herb Alpert\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 13,
@@ -199,7 +199,7 @@
       "durationMs": 287904,
       "confidence": "exact",
       "query": "We Free Kings Rahsaan Roland Kirk Quartet",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 14,
@@ -213,7 +213,7 @@
       "durationMs": 276480,
       "confidence": "exact",
       "query": "track:\"Merry Christmas Baby\" artist:\"Jimmy McGriff\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 15,
@@ -244,7 +244,7 @@
       "durationMs": 229707,
       "confidence": "exact",
       "query": "track:\"Santa\" artist:\"Lightnin' Hopkins\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 17,
@@ -258,7 +258,7 @@
       "durationMs": 196906,
       "confidence": "exact",
       "query": "Papa Ain't No Santa Clause, Mama Ain't No Christmas Tree Butterbeans & Susie",
-      "score": 0.938
+      "score": 1.188
     },
     {
       "index": 18,
@@ -272,7 +272,7 @@
       "durationMs": 176797,
       "confidence": "exact",
       "query": "Let Me Hang Your Stockings In Your Christmas Tree Roosevelt Sykes",
-      "score": 0.938
+      "score": 1.188
     },
     {
       "index": 19,
@@ -286,7 +286,7 @@
       "durationMs": 162466,
       "confidence": "exact",
       "query": "track:\"God Rest Ye Merry Gentlemen Fantasy\" artist:\"John Fahey\"",
-      "score": 0.929
+      "score": 1.179
     },
     {
       "index": 20,
@@ -311,7 +311,7 @@
       "durationMs": 388599,
       "confidence": "exact",
       "query": "track:\"Let's Make Christmas Mean Something This Year, Pts. 1 & 2\" artist:\"James Brown\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 22,
@@ -325,7 +325,7 @@
       "durationMs": 170143,
       "confidence": "exact",
       "query": "track:\"Christmas (Baby Please Come Home)\" artist:\"Darlene Love\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 23,
@@ -339,7 +339,7 @@
       "durationMs": 190733,
       "confidence": "exact",
       "query": "track:\"Presents for Christmas\" artist:\"Solomon Burke\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 24,
@@ -353,7 +353,7 @@
       "durationMs": 195306,
       "confidence": "exact",
       "query": "track:\"Christmas In the City\" artist:\"Marvin Gaye\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 25,
@@ -395,7 +395,7 @@
       "durationMs": 148106,
       "confidence": "exact",
       "query": "track:\"If Christmas Can't Bring You Home\" artist:\"Reigning Sound\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 28,

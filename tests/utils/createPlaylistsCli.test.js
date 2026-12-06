@@ -16,8 +16,15 @@ let dir;
 // Returns both streams and the status, because a refusal is a non-zero exit and
 // a crash is too. Asserting on output alone cannot tell them apart.
 function run(args) {
+  // Blank the credentials. next/jest loads .env, so without this the subprocess
+  // inherits real Spotify keys: any regression that let a not-ready year through
+  // would reach authorize(), print an OAuth url, bind 127.0.0.1:8888 and sit
+  // there for 180 seconds. execFileSync is synchronous, so jest cannot time that
+  // out and the suite hangs instead of failing. With --create and someone
+  // clicking through, it would create a real public playlist from a fixture.
+  const env = { ...process.env, SPOTIFY_CLIENT_ID: '', SPOTIFY_CLIENT_SECRET: '' };
   try {
-    const stdout = execFileSync('node', [SCRIPT, ...args], { cwd: dir, encoding: 'utf8' });
+    const stdout = execFileSync('node', [SCRIPT, ...args], { cwd: dir, encoding: 'utf8', env });
     return { status: 0, out: stdout };
   } catch (err) {
     return { status: err.status, out: `${err.stdout || ''}${err.stderr || ''}` };
@@ -68,6 +75,23 @@ afterAll(() => {
 });
 
 describe('create-playlists plan output', () => {
+  test('the subprocess carries no Spotify credentials', () => {
+    // If this fails, every case below can reach a live OAuth listener and the
+    // suite hangs for 180 seconds rather than failing.
+    const probe = run(['--all']);
+    expect(probe.status).toBe(0);
+    const withCreds = execFileSync(
+      'node',
+      ['-e', 'process.stdout.write(String(Boolean(process.env.SPOTIFY_CLIENT_ID)))'],
+      {
+        cwd: dir,
+        encoding: 'utf8',
+        env: { ...process.env, SPOTIFY_CLIENT_ID: '', SPOTIFY_CLIENT_SECRET: '' },
+      }
+    );
+    expect(withCreds).toBe('false');
+  });
+
   test('a current, reviewed, unpublished year reaches READY', () => {
     // The case the broken call sites could never produce.
     expect(plan(['2001']).out).toMatch(/2001\s+1\/1 matched\s+READY/);

@@ -41,6 +41,9 @@ export function blockersFor({ sidecar, playlistId, scorerVersion }) {
   return found;
 }
 
+// Kinds the publisher can report, so a reader sees the whole set in one place:
+// no-sidecar, unreadable, scorer, weak, has-id, empty.
+//
 // --replace waives one kind of blocker and nothing else. It is about reusing an
 // id that is already embedded and shared, which is why it cannot stand in for
 // having reviewed the matches or having scored them with the current rule.

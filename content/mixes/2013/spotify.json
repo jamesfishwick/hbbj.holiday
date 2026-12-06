@@ -17,7 +17,7 @@
       "durationMs": 313704,
       "confidence": "exact",
       "query": "track:\"Variations On Carol of the Bells\" artist:\"The Mermen\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 1,
@@ -31,7 +31,7 @@
       "durationMs": 158173,
       "confidence": "exact",
       "query": "track:\"Silent Night\" artist:\"Nick Lowe\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 2,
@@ -67,7 +67,7 @@
       "durationMs": 129160,
       "confidence": "exact",
       "query": "track:\"Silver Bells\" artist:\"Chet Atkins\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 5,
@@ -124,9 +124,9 @@
       "name": "Cry Of A Tiny Babe (with Lou Reed, Rosanne Cash & Rob Wasserman) - Live Version",
       "artist": "Bruce Cockburn, Lou Reed, Rosanne Cash, Rob Wasserman",
       "durationMs": 461800,
-      "confidence": "likely",
+      "confidence": "exact",
       "query": "Cry Of A Tiny Babe (Live Version) Bruce Cockburn with Lou Reed, Rosanne Cash & Rob Wasserman",
-      "score": 0.75
+      "score": 1
     },
     {
       "index": 9,
@@ -140,7 +140,7 @@
       "durationMs": 117720,
       "confidence": "exact",
       "query": "Hurray for Santa Claus The Fleshtones",
-      "score": 0.875
+      "score": 1.125
     },
     {
       "index": 10,
@@ -154,7 +154,7 @@
       "durationMs": 141173,
       "confidence": "exact",
       "query": "Little Drummer Boy (Up the Khyber) Hoodoo Gurus",
-      "score": 0.917
+      "score": 1.167
     },
     {
       "index": 11,
@@ -168,7 +168,7 @@
       "durationMs": 127733,
       "confidence": "exact",
       "query": "track:\"O Come, O Come Emmanuel\" artist:\"Bad Religion\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 12,
@@ -182,7 +182,7 @@
       "durationMs": 224416,
       "confidence": "exact",
       "query": "track:\"White Christmas (Guitar Stooge Version)\" artist:\"Iggy Pop\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 13,
@@ -218,7 +218,7 @@
       "durationMs": 188666,
       "confidence": "exact",
       "query": "track:\"Mary's Little Boy Child\" artist:\"Jim Reeves\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 16,
@@ -232,7 +232,7 @@
       "durationMs": 115093,
       "confidence": "exact",
       "query": "track:\"Merry Christmas\" artist:\"The Cameos\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 17,
@@ -260,7 +260,7 @@
       "durationMs": 316013,
       "confidence": "exact",
       "query": "Christmas in the City King Sun feat. D Moët",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 19,
@@ -291,7 +291,7 @@
       "durationMs": 253360,
       "confidence": "exact",
       "query": "track:\"Home for the Season\" artist:\"Neil Halstead\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 21,
@@ -305,7 +305,7 @@
       "durationMs": 206733,
       "confidence": "exact",
       "query": "Christmas Eve Can Kill You Dawn McCarthy and Bonnie \"Prince\" Billy",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 22,
@@ -319,7 +319,7 @@
       "durationMs": 152093,
       "confidence": "exact",
       "query": "track:\"Gaudete\" artist:\"Steeleye Span\"",
-      "score": 1
+      "score": 1.25
     }
   ],
   "scorer": 2,
