@@ -24,8 +24,11 @@ async function generateSearchData() {
         : [],
     }));
 
-    // Write to public directory so it's accessible at /search-data.json
-    const outputPath = path.join(process.cwd(), 'public', 'search-data.json');
+    // Served at /search-data.json, so it has to land in the public directory.
+    // Overridable so tests can write somewhere disposable instead of deleting
+    // the real index out from under the running site.
+    const outputPath =
+      process.env.SEARCH_DATA_OUTPUT || path.join(process.cwd(), 'public', 'search-data.json');
     fs.writeFileSync(outputPath, JSON.stringify(searchData, null, 2), 'utf8');
 
     if (process.env.NODE_ENV !== 'production') {

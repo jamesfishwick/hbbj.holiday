@@ -2,6 +2,7 @@
  * @jest-environment node
  */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { jest } from '@jest/globals';
 
@@ -12,7 +13,11 @@ jest.mock('../../utils/mixes.mjs', () => ({
 
 describe('Search Data Generation', () => {
   let getSortedMixes;
-  const outputPath = path.join(process.cwd(), 'public', 'search-data.json');
+  // Never the real public/search-data.json: this suite unlinks the file it
+  // points at, and deleting the live search index is not the test's business.
+  const outputDir = fs.mkdtempSync(path.join(os.tmpdir(), 'search-data-'));
+  const outputPath = path.join(outputDir, 'search-data.json');
+  process.env.SEARCH_DATA_OUTPUT = outputPath;
 
   beforeEach(() => {
     // Clear modules to get fresh mocks
