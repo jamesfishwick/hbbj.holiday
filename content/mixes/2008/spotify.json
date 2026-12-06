@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 19,
+  "matched": 20,
   "total": 28,
   "tracks": [
     {
@@ -395,16 +395,13 @@
         "name": "Adios",
         "artist": "Esquivel"
       },
-      "uri": null,
-      "candidate": {
-        "uri": "spotify:track:0hl5ZswFKf9rGPUN1rxhuF",
-        "name": "Adios Mariquita Linda",
-        "artist": "Esquivel!",
-        "durationMs": 193973
-      },
-      "confidence": "weak",
+      "uri": "spotify:track:0hl5ZswFKf9rGPUN1rxhuF",
+      "confidence": "promoted",
       "query": "track:\"Adios\" artist:\"Esquivel\"",
-      "score": 0.517
+      "score": 0.517,
+      "name": "Adios Mariquita Linda",
+      "artist": "Esquivel!",
+      "durationMs": 193973
     }
   ]
 }

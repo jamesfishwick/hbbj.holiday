@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 20,
+  "matched": 22,
   "total": 25,
   "tracks": [
     {
@@ -58,7 +58,7 @@
       },
       "uri": "spotify:track:101Q3ixoTRBwkQqxISFzr8",
       "name": "Esta Navidad",
-      "artist": "Héctor Lavoe, Willie Colón, Yomo Toro",
+      "artist": "H\u00e9ctor Lavoe, Willie Col\u00f3n, Yomo Toro",
       "durationMs": 317640,
       "confidence": "exact",
       "query": "track:\"Esta Navidad\" artist:\"Hector Lavoe & Willie Colon\"",
@@ -140,16 +140,13 @@
         "name": "Teenage Christmas",
         "artist": "Jacobites"
       },
-      "uri": null,
-      "candidate": {
-        "uri": "spotify:track:1zXKvks4fMle9anZvvD0EM",
-        "name": "Teenage Christmas",
-        "artist": "Jacobites, Nikki Sudden, Dave Kusworth",
-        "durationMs": 266066
-      },
-      "confidence": "weak",
+      "uri": "spotify:track:1zXKvks4fMle9anZvvD0EM",
+      "confidence": "promoted",
       "query": "track:\"Teenage Christmas\" artist:\"Jacobites\"",
-      "score": 0.45
+      "score": 0.45,
+      "name": "Teenage Christmas",
+      "artist": "Jacobites, Nikki Sudden, Dave Kusworth",
+      "durationMs": 266066
     },
     {
       "index": 10,
@@ -269,16 +266,13 @@
         "name": "Dance of the Sugar Plum Fairy",
         "artist": "Etienne Charles"
       },
-      "uri": null,
-      "candidate": {
-        "uri": "spotify:track:4QTFU7BukoyDtyyemGPNCX",
-        "name": "Dance of the Sugar Plum Fairy",
-        "artist": "Pyotr Ilyich Tchaikovsky, Lior Rosner, Scott Dunn, Royal Philharmonic Orchestra",
-        "durationMs": 124104
-      },
-      "confidence": "weak",
+      "uri": "spotify:track:4QTFU7BukoyDtyyemGPNCX",
+      "confidence": "promoted",
       "query": "Dance of the Sugar Plum Fairy Etienne Charles",
-      "score": 0.35
+      "score": 0.35,
+      "name": "Dance of the Sugar Plum Fairy",
+      "artist": "Pyotr Ilyich Tchaikovsky, Lior Rosner, Scott Dunn, Royal Philharmonic Orchestra",
+      "durationMs": 124104
     },
     {
       "index": 19,

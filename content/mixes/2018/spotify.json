@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 18,
+  "matched": 19,
   "total": 25,
   "tracks": [
     {
@@ -84,16 +84,13 @@
         "name": "Rain, Sleet,",
         "artist": ""
       },
-      "uri": null,
-      "candidate": {
-        "uri": "spotify:track:5qCL3Y0I54BfOFSV31D657",
-        "name": "Rain, Sleet, Snow",
-        "artist": "Paul Revere & The Raiders, Mark Lindsay",
-        "durationMs": 171440
-      },
-      "confidence": "weak",
+      "uri": "spotify:track:5qCL3Y0I54BfOFSV31D657",
+      "confidence": "promoted",
       "query": "Rain, Sleet, ",
-      "score": 0.583
+      "score": 0.583,
+      "name": "Rain, Sleet, Snow",
+      "artist": "Paul Revere & The Raiders, Mark Lindsay",
+      "durationMs": 171440
     },
     {
       "index": 6,
@@ -316,7 +313,7 @@
       },
       "uri": "spotify:track:4N9SEqHO4V6EUjIR4kGP2q",
       "name": "Run With The Fox",
-      "artist": "Ulrik Arturén",
+      "artist": "Ulrik Artur\u00e9n",
       "durationMs": 253607,
       "confidence": "likely",
       "query": "Run with the Fox Yes",

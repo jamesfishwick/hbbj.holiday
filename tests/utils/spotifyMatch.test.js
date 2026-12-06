@@ -51,16 +51,37 @@ describe('scoreCandidate', () => {
     expect(confidenceFor(score)).toBe('exact');
   });
 
-  // The failure this whole confidence scheme exists for: a different artist's
-  // song of the same name scored 0.5 against Califone's and would have been
-  // published as a match.
-  test('does not call a same-title different-artist result a match', () => {
+  // The failure this whole scheme exists for. A different artist's song of the
+  // same name once scored 0.5 here, enough to read as coverage. Both halves now
+  // have to agree, so it does not reach the review pile at all.
+  test('rejects a same-title different-artist result outright', () => {
     const score = scoreCandidate(
       candidate('Welcome Christmas', ['Walk off the Earth'], 210000),
       track
     );
 
-    expect(confidenceFor(score)).toBe('weak');
+    expect(confidenceFor(score)).toBe('missing');
+  });
+
+  // The mirror case, and the commoner one: a perfect artist match used to carry
+  // a completely different song.
+  test('rejects a same-artist different-song result outright', () => {
+    const kozelek = { name: 'White Christmas', artist: 'Mark Kozelek', duration: 200 };
+    const score = scoreCandidate(candidate('O Christmas Tree', ['Mark Kozelek'], 200000), kozelek);
+
+    expect(confidenceFor(score)).toBe('missing');
+  });
+
+  // One m3u8 entry has a truncated title and no artist, so the title has to
+  // carry the match on its own rather than failing the both-halves rule.
+  test('matches on title alone when the tracklist has no artist', () => {
+    const noArtist = { name: 'Rain, Sleet,', artist: '', duration: 172 };
+    const score = scoreCandidate(
+      candidate('Rain, Sleet, Snow', ['Paul Revere & The Raiders'], 172000),
+      noArtist
+    );
+
+    expect(confidenceFor(score)).not.toBe('missing');
   });
 
   test('a duration within tolerance outranks one far away', () => {

@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 19,
+  "matched": 20,
   "total": 27,
   "tracks": [
     {
@@ -42,16 +42,13 @@
         "name": "Christmas Time Is Here (alternate vocal take)",
         "artist": "Vince Guaraldi"
       },
-      "uri": null,
-      "candidate": {
-        "uri": "spotify:track:06Pfxmp9TtC2H00apclouT",
-        "name": "Christmas Time Is Here - Vocal",
-        "artist": "Vince Guaraldi Trio",
-        "durationMs": 166386
-      },
-      "confidence": "weak",
+      "uri": "spotify:track:06Pfxmp9TtC2H00apclouT",
+      "confidence": "promoted",
       "query": "Christmas Time Is Here (alternate vocal take) Vince Guaraldi",
-      "score": 0.54
+      "score": 0.54,
+      "name": "Christmas Time Is Here - Vocal",
+      "artist": "Vince Guaraldi Trio",
+      "durationMs": 166386
     },
     {
       "index": 3,
@@ -339,15 +336,15 @@
     {
       "index": 23,
       "source": {
-        "name": "Le Twist Du Père Noël",
+        "name": "Le Twist Du P\u00e8re No\u00ebl",
         "artist": "Les Chaussettes Noires"
       },
       "uri": "spotify:track:7fUTZCLNm1vKVhzlyBeanv",
-      "name": "Le twist du Père Noël",
+      "name": "Le twist du P\u00e8re No\u00ebl",
       "artist": "Les Chaussettes Noires",
       "durationMs": 122626,
       "confidence": "exact",
-      "query": "track:\"Le Twist Du Père Noël\" artist:\"Les Chaussettes Noires\"",
+      "query": "track:\"Le Twist Du P\u00e8re No\u00ebl\" artist:\"Les Chaussettes Noires\"",
       "score": 1.25
     },
     {

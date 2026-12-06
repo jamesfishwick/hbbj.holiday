@@ -2,7 +2,7 @@
   "playlistId": null,
   "matchedAt": "2026-12-06",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 20,
+  "matched": 21,
   "total": 26,
   "tracks": [
     {
@@ -13,7 +13,7 @@
       },
       "uri": "spotify:track:2bl112aEFKYv68YbQcAJAs",
       "name": "White Christmas",
-      "artist": "Séarli Green",
+      "artist": "S\u00e9arli Green",
       "durationMs": 136458,
       "confidence": "likely",
       "query": "White Christmas Henrik Cornelius (Arr. Max Seide Leth)",
@@ -145,15 +145,15 @@
     {
       "index": 10,
       "source": {
-        "name": "Non non rien n'a changé",
+        "name": "Non non rien n'a chang\u00e9",
         "artist": "Les Poppys"
       },
       "uri": "spotify:track:1fxoAloBlcKe3t49QwIL4m",
-      "name": "Non non rien n'a changé",
+      "name": "Non non rien n'a chang\u00e9",
       "artist": "Les Poppys",
       "durationMs": 189666,
       "confidence": "exact",
-      "query": "track:\"Non non rien n'a changé\" artist:\"Les Poppys\"",
+      "query": "track:\"Non non rien n'a chang\u00e9\" artist:\"Les Poppys\"",
       "score": 1.25
     },
     {
@@ -336,16 +336,13 @@
         "name": "Virgin Mary Had One Son",
         "artist": "Joan Baez"
       },
-      "uri": null,
-      "candidate": {
-        "uri": "spotify:track:2Hsrvp9g2iiUmt3reIfuWo",
-        "name": "Virgin Mary",
-        "artist": "Joan Baez",
-        "durationMs": 184133
-      },
-      "confidence": "weak",
+      "uri": "spotify:track:2Hsrvp9g2iiUmt3reIfuWo",
+      "confidence": "promoted",
       "query": "Virgin Mary Had One Son Joan Baez",
-      "score": 0.55
+      "score": 0.55,
+      "name": "Virgin Mary",
+      "artist": "Joan Baez",
+      "durationMs": 184133
     },
     {
       "index": 24,

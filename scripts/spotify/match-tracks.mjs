@@ -267,9 +267,29 @@ if (args.includes('--report')) {
       continue;
     }
 
+    // A promotion is a human decision about a specific recording. Re-running the
+    // matcher must not silently throw those away, so they are carried across.
+    const sidecarPath = path.join(MIXES_DIR, year, 'spotify.json');
+    const promoted = new Map();
+    if (fs.existsSync(sidecarPath)) {
+      try {
+        for (const row of JSON.parse(fs.readFileSync(sidecarPath, 'utf8')).tracks ?? []) {
+          if (row.confidence === 'promoted') promoted.set(row.index, row);
+        }
+      } catch {
+        // An unreadable sidecar is about to be replaced anyway.
+      }
+    }
+
     process.stdout.write(`${year}: ${tracks.length} tracks `);
     const matched = [];
     for (const [index, track] of tracks.entries()) {
+      const kept = promoted.get(index);
+      if (kept) {
+        matched.push(kept);
+        process.stdout.write('P');
+        continue;
+      }
       const result = await matchTrack(token, track);
       matched.push({ index, source: { name: track.name, artist: track.artist }, ...result });
       process.stdout.write(result.uri ? '.' : 'x');
