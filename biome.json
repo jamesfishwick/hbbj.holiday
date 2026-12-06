@@ -20,7 +20,8 @@
       "!**/public",
       "!**/cache",
       "!**/coverage",
-      "!**/.playwright-mcp"
+      "!**/.playwright-mcp",
+      "!content/mixes/**/peaks.json"
     ]
   },
   "formatter": {
