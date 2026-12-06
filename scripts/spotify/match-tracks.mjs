@@ -29,6 +29,12 @@ const REQUEST_SPACING_MS = 350;
 // requests; the already-written sidecars are kept and the run resumes later.
 const MAX_RETRY_WAIT_MS = 60_000;
 
+// Bumped whenever scoring changes meaning. A sidecar written by an older
+// version is stale and gets re-matched, so a change to the rules reaches the
+// committed data without a blanket --force that also re-spends quota on years
+// already scored by the current one.
+const SCORER_VERSION = 2;
+
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 class QuotaExhausted extends Error {}
@@ -178,6 +184,16 @@ function tracksForYear(year) {
   }));
 }
 
+function readSidecar(year) {
+  const p = path.join(MIXES_DIR, year, 'spotify.json');
+  if (fs.existsSync(p) === false) return null;
+  try {
+    return JSON.parse(fs.readFileSync(p, 'utf8'));
+  } catch {
+    return null;
+  }
+}
+
 function playlistIdFor(year) {
   const md = path.join(MIXES_DIR, year, `${year}.md`);
   if (!fs.existsSync(md)) return null;
@@ -261,24 +277,21 @@ if (args.includes('--report')) {
     if (tracks.length === 0) continue;
 
     // Resume rather than restart, because a repeat run spends quota the first
-    // run already paid for.
-    if (!force && fs.existsSync(path.join(MIXES_DIR, year, 'spotify.json'))) {
+    // run already paid for. A sidecar from an older scorer is not done.
+    const existing = readSidecar(year);
+    if (!force && existing?.scorer === SCORER_VERSION) {
       console.log(`${year}: already matched, skipping (--force to redo)`);
       continue;
+    }
+    if (!force && existing) {
+      console.log(`${year}: scored by an older rule, re-matching`);
     }
 
     // A promotion is a human decision about a specific recording. Re-running the
     // matcher must not silently throw those away, so they are carried across.
-    const sidecarPath = path.join(MIXES_DIR, year, 'spotify.json');
     const promoted = new Map();
-    if (fs.existsSync(sidecarPath)) {
-      try {
-        for (const row of JSON.parse(fs.readFileSync(sidecarPath, 'utf8')).tracks ?? []) {
-          if (row.confidence === 'promoted') promoted.set(row.index, row);
-        }
-      } catch {
-        // An unreadable sidecar is about to be replaced anyway.
-      }
+    for (const row of existing?.tracks ?? []) {
+      if (row.confidence === 'promoted') promoted.set(row.index, row);
     }
 
     process.stdout.write(`${year}: ${tracks.length} tracks `);
@@ -298,6 +311,7 @@ if (args.includes('--report')) {
     const found = matched.filter((m) => m.uri).length;
     const out = {
       playlistId: playlistIdFor(year),
+      scorer: SCORER_VERSION,
       matchedAt: new Date().toISOString().slice(0, 10),
       generatedBy: 'scripts/spotify/match-tracks.mjs',
       matched: found,

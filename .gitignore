@@ -45,3 +45,6 @@ yarn.lock
 # Playwright test results
 playwright-report/
 test-results/
+
+# nightly matcher logs
+scripts/spotify/nightly*.log
