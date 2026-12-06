@@ -12,9 +12,12 @@
 // Needs playlist-modify-public, which the client credentials flow cannot grant,
 // so the first run opens a browser once and caches a refresh token.
 
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { blockersFor, isReady } from './lib/readiness.mjs';
 
 const MIXES_DIR = 'content/mixes';
 const TOKEN_CACHE = '.spotify-token.json';
@@ -70,13 +73,22 @@ async function authorize() {
     return fresh.access_token;
   }
 
-  const state = Math.random().toString(36).slice(2);
+  // A CSPRNG, not Math.random, which is xorshift128+ in V8. Without PKCE the
+  // state was the only thing separating this run's authorization code from
+  // anyone else's.
+  const state = crypto.randomBytes(32).toString('base64url');
+  // PKCE, so a code intercepted at the callback cannot be exchanged without the
+  // verifier, which never leaves this process.
+  const verifier = crypto.randomBytes(64).toString('base64url');
+  const challenge = crypto.createHash('sha256').update(verifier).digest('base64url');
   const authUrl = `https://accounts.spotify.com/authorize?${new URLSearchParams({
     client_id: id,
     response_type: 'code',
     redirect_uri: redirect,
     scope: SCOPES,
     state,
+    code_challenge_method: 'S256',
+    code_challenge: challenge,
   })}`;
 
   console.log('\nOpen this and approve the request:\n');
@@ -84,50 +96,83 @@ async function authorize() {
 
   const port = Number(new URL(redirect).port || 8888);
   const code = await new Promise((resolve, reject) => {
+    let timer = null;
+    const done = (fn, arg) => {
+      // The timer used to be left running, so a successful first-auth run hung
+      // for up to three minutes after publishing.
+      if (timer !== null) clearTimeout(timer);
+      server.close();
+      fn(arg);
+    };
     const server = http.createServer((req, res) => {
       const url = new URL(req.url, redirect);
       if (url.pathname !== new URL(redirect).pathname) {
         res.writeHead(404).end();
         return;
       }
+      // A refusal at the consent screen came back as ?error=access_denied and
+      // fell through to be reported as a token exchange failure.
+      const denied = url.searchParams.get('error');
+      if (denied !== null) {
+        res.writeHead(200, { 'Content-Type': 'text/plain' }).end('Declined. Close this tab.');
+        done(reject, new Error(`authorization declined: ${denied}`));
+        return;
+      }
       if (url.searchParams.get('state') !== state) {
         res.writeHead(400).end('state mismatch');
-        server.close();
-        reject(new Error('state mismatch'));
+        done(reject, new Error('state mismatch'));
         return;
       }
       res.writeHead(200, { 'Content-Type': 'text/plain' }).end('Approved. Close this tab.');
-      server.close();
-      resolve(url.searchParams.get('code'));
+      done(resolve, url.searchParams.get('code'));
     });
-    server.listen(port);
-    setTimeout(() => {
-      server.close();
-      reject(new Error('timed out waiting for the browser'));
-    }, 180_000);
+    // Loopback only. With no host this bound ::, so during the 180-second window
+    // the callback was reachable from the whole LAN.
+    server.on('error', (err) => done(reject, err));
+    server.listen(port, '127.0.0.1');
+    timer = setTimeout(() => done(reject, new Error('timed out waiting for the browser')), 180_000);
   });
 
   const token = await exchange({
     grant_type: 'authorization_code',
     code,
     redirect_uri: redirect,
+    code_verifier: verifier,
   });
   fs.writeFileSync(TOKEN_CACHE, `${JSON.stringify(token, null, 2)}\n`, { mode: 0o600 });
   console.log(`cached a refresh token in ${TOKEN_CACHE}\n`);
   return token.access_token;
 }
 
+// Honours Retry-After on a 429 with a bounded retry count. match-tracks.mjs,
+// which only reads, already did this; this is the script that creates state on
+// someone's account, so a rate limit here abandons a public playlist whose id was
+// never written down.
+const MAX_429_RETRIES = 5;
+const MAX_429_WAIT_MS = 60_000;
+
 async function api(token, method, endpoint, body) {
-  const res = await fetch(`https://api.spotify.com/v1${endpoint}`, {
-    method,
-    headers: {
-      Authorization: `Bearer ${token}`,
-      'Content-Type': 'application/json',
-    },
-    body: body === undefined ? undefined : JSON.stringify(body),
-  });
-  if (!res.ok) fail(`${method} ${endpoint} failed: ${res.status} ${await res.text()}`);
-  return res.status === 204 ? null : res.json();
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(`https://api.spotify.com/v1${endpoint}`, {
+      method,
+      headers: {
+        Authorization: `Bearer ${token}`,
+        'Content-Type': 'application/json',
+      },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+
+    if (res.status === 429 && attempt < MAX_429_RETRIES) {
+      const wait = Math.min(Number(res.headers.get('Retry-After') || 2) * 1000, MAX_429_WAIT_MS);
+      console.error(`  rate limited on ${method} ${endpoint}, waiting ${Math.round(wait / 1000)}s`);
+      await new Promise((r) => setTimeout(r, wait));
+      continue;
+    }
+    if (!res.ok) {
+      throw new Error(`${method} ${endpoint} failed: ${res.status} ${await res.text()}`);
+    }
+    return res.status === 204 ? null : res.json();
+  }
 }
 
 function sidecarFor(year) {
@@ -143,40 +188,46 @@ function frontmatterPlaylistId(year) {
   return m === null ? null : m[1];
 }
 
+// Writes the id into the frontmatter and proves it landed. The insert branch was
+// a bare replace whose no-match case returned the string unchanged and wrote
+// identical bytes without throwing, which would have left a public playlist whose
+// id is recorded nowhere and a second one created on the next run.
 function writePlaylistId(year, playlistId) {
   const md = path.join(MIXES_DIR, year, `${year}.md`);
-  let text = fs.readFileSync(md, 'utf8');
-  if (/^spotifyPlaylistId:/m.test(text)) {
-    text = text.replace(/^spotifyPlaylistId:.*$/m, `spotifyPlaylistId: "${playlistId}"`);
+  const before = fs.readFileSync(md, 'utf8');
+
+  // Anchored inside the leading --- block, so a body line beginning "date: "
+  // cannot capture the insert.
+  const fm = /^---\n[\s\S]*?\n---/.exec(before);
+  if (fm === null) fail(`  ${md}: no frontmatter block, refusing to write the id`);
+
+  let block = fm[0];
+  if (/^spotifyPlaylistId:/m.test(block)) {
+    block = block.replace(/^spotifyPlaylistId:.*$/m, `spotifyPlaylistId: "${playlistId}"`);
+  } else if (/^date: .*$/m.test(block)) {
+    block = block.replace(/^(date: .*)$/m, `$1\nspotifyPlaylistId: "${playlistId}"`);
   } else {
-    text = text.replace(/^(date: .*)$/m, `$1\nspotifyPlaylistId: "${playlistId}"`);
+    fail(`  ${md}: frontmatter carries no date: line to anchor the insert`);
   }
+
+  const text = before.slice(0, fm.index) + block + before.slice(fm.index + fm[0].length);
+  if (text === before) fail(`  ${md}: the id is already ${playlistId}, nothing to write`);
   fs.writeFileSync(md, text);
+
+  const readBack = frontmatterPlaylistId(year);
+  if (readBack !== playlistId) {
+    fail(`  ${md}: wrote ${playlistId} but reads back ${readBack ?? 'nothing'}`);
+  }
 }
 
-// Everything that would make publishing a mistake, gathered before anything is
-// created rather than discovered halfway through.
+// Reads the files and hands the pure decision in lib/readiness.mjs what it needs.
 function blockers(year) {
-  const found = [];
   const sidecar = sidecarFor(year);
-
-  if (sidecar === null) {
-    found.push('no spotify.json; run the matcher first');
-    return { found, sidecar };
-  }
-  if (sidecar.scorer !== SCORER_VERSION) {
-    found.push(`matched by scorer ${sidecar.scorer ?? 'unknown'}, current is ${SCORER_VERSION}`);
-  }
-  const unreviewed = sidecar.tracks.filter((t) => t.confidence === 'weak').length;
-  if (unreviewed > 0) {
-    found.push(`${unreviewed} weak match(es) not reviewed; see spotify:report`);
-  }
-  if (frontmatterPlaylistId(year) !== null) {
-    found.push('already has a playlist id; --replace to overwrite its tracks');
-  }
-  if (sidecar.tracks.filter((t) => t.uri).length === 0) {
-    found.push('no matched tracks');
-  }
+  const found = blockersFor({
+    sidecar,
+    playlistId: frontmatterPlaylistId(year),
+    scorerVersion: SCORER_VERSION,
+  });
   return { found, sidecar };
 }
 
@@ -198,10 +249,11 @@ async function publish(token, year, sidecar, replace) {
       description: `The ${year} mix, as far as Spotify has it. hbbj.holiday/mix/${year}`,
     });
     playlistId = created.id;
+    createdThisRun.push(playlistId);
+    console.log(`  created ${playlistId}`);
     await api(token, 'POST', `/playlists/${playlistId}/tracks`, {
       uris: uris.slice(0, ADD_BATCH),
     });
-    console.log(`  created ${playlistId}`);
   }
 
   for (let i = ADD_BATCH; i < uris.length; i += ADD_BATCH) {
@@ -210,65 +262,98 @@ async function publish(token, year, sidecar, replace) {
     });
   }
 
-  writePlaylistId(year, playlistId);
-
-  // Read the playlist back rather than trusting the create response, because a
-  // partial add would otherwise be published as complete.
+  // Read the playlist back before recording the id, not after. Writing first
+  // meant the id was already in the markdown by the time the mismatch check
+  // called fail(), so the next commit published the embed and the guard refused
+  // nothing it was built to refuse.
   const back = await api(token, 'GET', `/playlists/${playlistId}?fields=id,name,tracks(total)`);
   console.log(`  read back: ${back.name}, ${back.tracks.total} tracks (sent ${uris.length})`);
+  if (uris.length === 0) {
+    // Both totals at zero satisfied the comparison below, so an empty public
+    // playlist was created, recorded and certified.
+    fail(`  REFUSING: ${year} produced no uris, so there is nothing to publish`);
+  }
   if (back.tracks.total !== uris.length) {
     fail(`  MISMATCH: sent ${uris.length} but the playlist holds ${back.tracks.total}`);
   }
+
+  writePlaylistId(year, playlistId);
   return playlistId;
 }
 
-const args = process.argv.slice(2);
-const create = args.includes('--create');
-const replace = args.includes('--replace');
-const all = args.includes('--all');
-const named = args.find((a) => a.startsWith('--') === false);
+// Importing this module must not publish anything, so the CLI body only runs
+// when the file is executed directly. Without this the work ran at import time
+// and blockers(), where the readiness decision lives, could not be tested.
+const isMain =
+  process.argv[1] !== undefined && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 
-if (!named && !all) {
-  fail('Name a year, or --all. Add --create to actually publish.');
+if (isMain) {
+  const args = process.argv.slice(2);
+  const create = args.includes('--create');
+  const replace = args.includes('--replace');
+  const all = args.includes('--all');
+  const named = args.find((a) => a.startsWith('--') === false);
+
+  if (!named && !all) {
+    fail('Name a year, or --all. Add --create to actually publish.');
+  }
+
+  const years = named
+    ? [named]
+    : fs
+        .readdirSync(MIXES_DIR)
+        .filter((d) => d.startsWith('.') === false)
+        .sort();
+
+  const plan = [];
+  for (const year of years) {
+    const { found, sidecar } = blockers(year);
+    if (sidecar === null && all) continue;
+    const matched = sidecar ? sidecar.tracks.filter((t) => t.uri).length : 0;
+    const total = sidecar ? sidecar.tracks.length : 0;
+    plan.push({ year, blockers: found, matched, total, sidecar });
+  }
+
+  console.log();
+  for (const row of plan) {
+    console.log(
+      `${row.year}  ${row.matched}/${row.total} matched  ${isReady(row, replace) ? 'READY' : 'BLOCKED'}`
+    );
+    for (const b of row.blockers) console.log(`    - ${b.why}`);
+  }
+
+  const ready = plan.filter((r) => isReady(r, replace));
+
+  if (!create) {
+    console.log(`\n${ready.length} of ${plan.length} year(s) ready.`);
+    console.log('This printed the plan and created nothing. Add --create to publish.');
+    process.exit(0);
+  }
+
+  if (ready.length === 0) fail('\nNothing is ready to publish.');
+
+  console.log(`\nPublishing ${ready.length} year(s).`);
+  const token = await authorize();
+  for (const row of ready) {
+    console.log(`${row.year}:`);
+    try {
+      await publish(token, row.year, row.sidecar, replace);
+    } catch (err) {
+      // Anything that fails after the create leaves a public playlist nobody has
+      // recorded, so say which one and how to remove it. Dying mid-loop used to
+      // leave it nameless, and a re-run then created a duplicate.
+      console.error(`\n${row.year}: ${err.message}`);
+      if (createdThisRun.length > 0) {
+        console.error('\nThese playlists were created during this run:');
+        for (const id of createdThisRun) {
+          console.error(`  ${id}`);
+          console.error(`    unpublish: DELETE /playlists/${id}/followers`);
+          console.error(`    open     : https://open.spotify.com/playlist/${id}`);
+        }
+        console.error('Remove any whose id is not in the frontmatter before re-running.');
+      }
+      process.exit(1);
+    }
+  }
+  console.log('\nCommit the frontmatter changes to put the embeds on the site.');
 }
-
-const years = named
-  ? [named]
-  : fs
-      .readdirSync(MIXES_DIR)
-      .filter((d) => d.startsWith('.') === false)
-      .sort();
-
-const plan = [];
-for (const year of years) {
-  const { found, sidecar } = blockers(year);
-  if (sidecar === null && all) continue;
-  const matched = sidecar ? sidecar.tracks.filter((t) => t.uri).length : 0;
-  const total = sidecar ? sidecar.tracks.length : 0;
-  plan.push({ year, blockers: found, matched, total, sidecar });
-}
-
-console.log();
-for (const row of plan) {
-  const ready = row.blockers.length === 0 || (replace && row.blockers.length === 1);
-  console.log(`${row.year}  ${row.matched}/${row.total} matched  ${ready ? 'READY' : 'BLOCKED'}`);
-  for (const b of row.blockers) console.log(`    - ${b}`);
-}
-
-const ready = plan.filter((r) => r.blockers.length === 0 || (replace && r.blockers.length === 1));
-
-if (!create) {
-  console.log(`\n${ready.length} of ${plan.length} year(s) ready.`);
-  console.log('This printed the plan and created nothing. Add --create to publish.');
-  process.exit(0);
-}
-
-if (ready.length === 0) fail('\nNothing is ready to publish.');
-
-console.log(`\nPublishing ${ready.length} year(s).`);
-const token = await authorize();
-for (const row of ready) {
-  console.log(`${row.year}:`);
-  await publish(token, row.year, row.sidecar, replace);
-}
-console.log('\nCommit the frontmatter changes to put the embeds on the site.');
