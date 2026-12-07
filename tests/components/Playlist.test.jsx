@@ -117,11 +117,17 @@ describe('PlaylistDisplay Component', () => {
     expect(screen.getByText('Unknown Artist')).toBeDefined();
   });
 
-  test('applies correct CSS classes for styling', () => {
+  // querySelector returns null on a miss and expect(null).toBeDefined() passes,
+  // so these three assert on the node itself and on classes the card carries.
+  test('card uses the site dark card language, not a light box', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const playlistContainer = container.querySelector('.bg-dark-blue');
-    expect(playlistContainer).toBeDefined();
+    const card = container.firstChild;
+    expect(card.className).toContain('bg-teal');
+    expect(card.className).toContain('border-teal');
+    for (const dead of ['bg-white', 'bg-surface', 'bg-cream']) {
+      expect(card.className).not.toContain(dead);
+    }
   });
 
   test('renders track artist and name in correct order', () => {
@@ -169,18 +175,72 @@ describe('PlaylistDisplay Component', () => {
     expect(svgIcon).toBeDefined();
   });
 
-  test('applies hover styles on track rows', () => {
+  test('every row carries the hover background', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const trackRow = container.querySelector('.hover\\:bg-light-blue');
-    expect(trackRow).toBeDefined();
+    const rows = container.querySelectorAll('li');
+    expect(rows).toHaveLength(mockPlaylist.length);
+    for (const row of rows) {
+      expect(row.className).toContain('hover:bg-light-blue/10');
+    }
   });
 
-  test('alternates row background colors', () => {
+  test('rows are separated by one divider rhythm, not per-row backgrounds', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const evenRows = container.querySelectorAll('.bg-white');
-    expect(evenRows.length).toBeGreaterThan(0);
+    const list = container.querySelector('ol');
+    expect(list.className).toContain('divide-y');
+    // The old design shaded every second row and ruled every fifth. Both are
+    // gone, so no row sets an unconditional background or bottom border. A
+    // variant like hover:bg-light-blue/10 carries a prefix, so only bare
+    // utilities count here.
+    for (const row of container.querySelectorAll('li')) {
+      const bare = row.className.split(/\s+/).filter((c) => /^(bg-|border-b)/.test(c));
+      expect(bare).toEqual([]);
+    }
+  });
+
+  test('renders an ordered list with one item per track', () => {
+    const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
+
+    const list = container.querySelector('ol');
+    expect(list).not.toBeNull();
+    // Safari drops list semantics when list-style is none, so the role is explicit.
+    expect(list.getAttribute('role')).toBe('list');
+    expect(list.querySelectorAll('li')).toHaveLength(mockPlaylist.length);
+  });
+
+  test('hides the numeral from assistive tech, since the list conveys position', () => {
+    const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
+
+    const numeral = container.querySelector('li span');
+    expect(numeral.textContent).toBe('01');
+    expect(numeral.getAttribute('aria-hidden')).toBe('true');
+  });
+
+  test('renders a duration as a machine-readable time element', () => {
+    const { container } = render(
+      <PlaylistDisplay tracks={[{ name: 'Song', singer: 'Artist', duration: 214 }]} />
+    );
+
+    const time = container.querySelector('time');
+    expect(time).not.toBeNull();
+    expect(time.textContent).toBe('3:34');
+    expect(time.getAttribute('datetime')).toBe('PT3M34S');
+    // It used to carry `hidden sm:block`, so it vanished on phones.
+    expect(time.className).not.toContain('hidden');
+  });
+
+  test('does not truncate an artist name', () => {
+    const { container } = render(
+      <PlaylistDisplay
+        tracks={[{ name: 'Song', singer: 'Sy Mann with Jean-Jacques Perrey', duration: 104 }]}
+      />
+    );
+
+    // Measured at 375px: truncating clipped 6 of 23 artists on the 2013 mix.
+    const artist = container.querySelector('li span span span');
+    expect(artist.className).not.toContain('truncate');
   });
 
   test('pads track numbers with leading zero', () => {
