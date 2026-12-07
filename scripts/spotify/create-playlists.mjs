@@ -21,7 +21,14 @@ import { blockersFor, isReady } from './lib/readiness.mjs';
 
 const MIXES_DIR = 'content/mixes';
 const TOKEN_CACHE = '.spotify-token.json';
-const SCOPES = 'playlist-modify-public';
+// Create Playlist requires BOTH of these, per its reference page, even to make
+// a public playlist. Requesting only playlist-modify-public gets a consent
+// screen, a usable token, working reads, and then a bare 403 with an empty
+// message on the create itself. Measured 2026-12-07 against two7s_clash, a
+// premium account on an allowlisted development-mode app: GET /me and
+// GET /me/playlists both answered 200 while POST /users/{id}/playlists answered
+// 403, which reads as an account or app problem and is a missing scope.
+const SCOPES = 'playlist-modify-public playlist-modify-private';
 
 // Matches the scorer that wrote the sidecars. A year scored by an older rule is
 // not safe to publish, because the rule changed what counts as a match.
@@ -29,6 +36,13 @@ const SCORER_VERSION = 2;
 
 // Spotify takes at most this many uris per add request.
 const ADD_BATCH = 100;
+
+// How long the loopback callback waits for a person to approve. This was 180
+// seconds, which assumed whoever runs the script is watching the terminal and
+// clicks at once. In practice the url reaches someone who was doing something
+// else, and a lapsed window costs a whole re-run, so the honest figure is
+// minutes. Measured 2026-12-07: a first attempt lapsed at 180s unapproved.
+const AUTH_WINDOW_MS = 15 * 60_000;
 
 // For argument and setup errors, where there is nothing to clean up.
 function fail(message) {
@@ -137,7 +151,14 @@ async function authorize() {
     // the callback was reachable from the whole LAN.
     server.on('error', (err) => done(reject, err));
     server.listen(port, '127.0.0.1');
-    timer = setTimeout(() => done(reject, new Error('timed out waiting for the browser')), 180_000);
+    timer = setTimeout(
+      () =>
+        done(
+          reject,
+          new Error(`no approval within ${Math.round(AUTH_WINDOW_MS / 60_000)} minutes`)
+        ),
+      AUTH_WINDOW_MS
+    );
   });
 
   const token = await exchange({
@@ -265,6 +286,49 @@ function blockers(year) {
   return { found, sidecar };
 }
 
+// How many tracks a playlist holds, or null when that cannot be determined.
+// Never 0 for an unreadable playlist: a count and the absence of a count have
+// to print differently, or an empty playlist and an unverifiable one look the
+// same. Three shapes are tried, because this API does not serve the documented
+// one: the tracks sub-resource 403s here, and the playlist object returns its
+// items at the top level instead of a tracks paging object.
+async function trackCount(token, playlistId) {
+  try {
+    const page = await api(token, 'GET', `/playlists/${playlistId}/tracks?limit=1`);
+    if (Number.isInteger(page?.total)) return page.total;
+  } catch {
+    // Not permitted on this app. Fall through.
+  }
+  try {
+    const full = await api(token, 'GET', `/playlists/${playlistId}`);
+    if (Number.isInteger(full?.tracks?.total)) return full.tracks.total;
+    if (Array.isArray(full?.items)) return full.items.length;
+  } catch {
+    // Fall through to the honest answer.
+  }
+  return null;
+}
+
+// Playlists the account already owns whose name matches what this script would
+// create. Readiness is computed from frontmatter alone, which cannot see a
+// playlist made in an earlier run or by hand, so a --create would have made a
+// second one carrying the same name. Measured 2026-12-07: the account owns
+// "Happy Birthday Baby Jesus 2010" while 2010's frontmatter held no id and the
+// year planned READY.
+async function existingByName(token) {
+  const found = new Map();
+  let endpoint = '/me/playlists?limit=50';
+  while (endpoint) {
+    const page = await api(token, 'GET', endpoint);
+    for (const pl of page?.items ?? []) {
+      const m = /^(?:happy birthday baby jesus|hbbj)\s+(\d{4})$/i.exec((pl.name ?? '').trim());
+      if (m) found.set(m[1], { id: pl.id, name: pl.name });
+    }
+    endpoint = page?.next ? page.next.replace('https://api.spotify.com/v1', '') : null;
+  }
+  return found;
+}
+
 // Ids created during this process, so a failure can name what it abandoned.
 const createdThisRun = [];
 
@@ -305,15 +369,26 @@ async function publish(token, year, sidecar, replace) {
   // meant the id was already in the markdown by the time the mismatch check
   // called fail(), so the next commit published the embed and the guard refused
   // nothing it was built to refuse.
-  const back = await api(token, 'GET', `/playlists/${playlistId}?fields=id,name,tracks(total)`);
-  console.log(`  read back: ${back.name}, ${back.tracks.total} tracks (sent ${uris.length})`);
   if (uris.length === 0) {
-    // Both totals at zero satisfied the comparison below, so an empty public
-    // playlist was created, recorded and certified.
+    // Checked before the read-back, because zero sent against an unreadable
+    // count used to satisfy the comparison and certify an empty playlist.
     refuse(`  REFUSING: ${year} produced no uris, so there is nothing to publish`);
   }
-  if (back.tracks.total !== uris.length) {
-    refuse(`  MISMATCH: sent ${uris.length} but the playlist holds ${back.tracks.total}`);
+
+  const total = await trackCount(token, playlistId);
+  if (total === null) {
+    // The count is unavailable rather than zero, and those must not share an
+    // outcome. Measured 2026-12-07: `?fields=id,name,tracks(total)` comes back
+    // as {id, name} with the projection silently dropped, so reading
+    // back.tracks.total threw a TypeError on a playlist that had just been
+    // created, and GET /playlists/{id}/tracks answers 403 on this app.
+    refuse(
+      `  UNVERIFIED: created ${playlistId} and sent ${uris.length} uris, but the track count could not be read, so the id was NOT recorded`
+    );
+  }
+  console.log(`  read back: ${total} tracks (sent ${uris.length})`);
+  if (total !== uris.length) {
+    refuse(`  MISMATCH: sent ${uris.length} but the playlist holds ${total}`);
   }
 
   writePlaylistId(year, playlistId);
@@ -378,7 +453,40 @@ if (isMain) {
   if (ready.length === 0) fail('\nNothing is ready to publish.');
 
   console.log(`\nPublishing ${ready.length} year(s).`);
-  const token = await authorize();
+
+  let token;
+  try {
+    token = await authorize();
+  } catch (err) {
+    // Nothing has been created at this point, so there is nothing to orphan and
+    // nothing to undo. Say what happened and how to retry, rather than letting a
+    // declined consent or a lapsed window surface as an unhandled rejection.
+    console.error(`\nAuthorization did not complete: ${err.message}`);
+    console.error('Nothing was created. Re-run the same command to try again:');
+    console.error(`  node --env-file=.env scripts/spotify/create-playlists.mjs ${args.join(' ')}`);
+    process.exit(1);
+  }
+  // Nothing is created until the account has been checked for a playlist this
+  // run would duplicate. An id already in frontmatter is a different case and
+  // is handled by the has-id blocker.
+  const already = await existingByName(token);
+  const clashes = ready.filter(
+    (r) => already.has(r.year) && frontmatterPlaylistId(r.year) === null
+  );
+  if (clashes.length > 0) {
+    console.error(`\n${clashes.length} year(s) already have a playlist this run would duplicate:`);
+    for (const r of clashes) {
+      const hit = already.get(r.year);
+      console.error(`  ${r.year}  "${hit.name}"  ${hit.id}`);
+      console.error(
+        `    adopt it:  spotifyPlaylistId: "${hit.id}"  in content/mixes/${r.year}/${r.year}.md`
+      );
+      console.error('    then re-run with --replace to refresh its contents');
+    }
+    console.error('\nNothing was created. Record or delete those first.');
+    process.exit(1);
+  }
+
   for (const row of ready) {
     console.log(`${row.year}:`);
     try {
