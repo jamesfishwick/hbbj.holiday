@@ -1,4 +1,3 @@
-//import 'react-jinke-music-player/assets/index.css'
 import {
   Bio,
   Blob,
@@ -7,17 +6,19 @@ import {
   Image,
   Layout,
   MetadataBadge,
+  MixPlayer,
   PlaylistDisplay,
   SEO,
+  SpotifyEmbed,
   Squiggle,
   Triangle,
+  useMixPlayer,
 } from '@components/common';
 import { extractMetadata } from '@utils/extractMetadata';
 import { getPostBySlug, getPostsSlugs } from '@utils/mixes';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import ReactMarkdown from 'react-markdown/with-html';
-import ReactJkMusicPlayer from '../player';
 
 // Import Search component dynamically to avoid SSR issues
 const Search = dynamic(() => import('@components/common/Search/Search'), {
@@ -34,151 +35,9 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
   // Ensure title is always a string for calculations
   const titleString = String(frontmatter.title);
 
-  const options = {
-    // audio lists model
-    audioLists: post.playlist,
-
-    // default play index of the audio player  [type `number` default `0`]
-    defaultPlayIndex: 0,
-
-    // if you want dynamic change current play audio you can change it [type `number` default `0`]
-    // playIndex: 0,
-
-    // color of the music player theme    [ type: 'light' | 'dark' | 'auto'  default `dark` ]
-    theme: 'auto',
-
-    // Specifies movement boundaries. Accepted values:
-    // - `parent` restricts movement within the node's offsetParent
-    //    (nearest node with position relative or absolute), or
-    // - a selector, restricts movement within the targeted node
-    // - An object with `left, top, right, and bottom` properties.
-    //   These indicate how far in each direction the draggable
-    //   can be moved.
-    // Ref: https://github.com/STRML/react-draggable#draggable-api
-    bounds: 'parent',
-
-    /**
-     * Don't interrupt current playing state when audio list updated
-     * audioLists eg. (A) is current playing...
-     * [A,B] => [A,C,B]
-     * [A,B] => [A,B,C]
-     *
-     * if (A) not in updated audio lists
-     * [A,B] => [C]
-     * (C) is playing
-     */
-    // [type `boolean`, default `false`]
-    quietUpdate: false,
-
-    // Replace a new playlist with the first loaded playlist
-    // instead of adding it at the end of it.
-    // [type `boolean`, default `false`]
-    clearPriorAudioLists: true,
-
-    // Play your new play list right after your new play list is loaded turn false.
-    // [type `boolean`, default `false`]
-    autoPlayInitLoadPlayList: true,
-
-    // Whether to load audio immediately after the page loads.  [type `Boolean | String`, default `false`]
-    // "auto|metadata|none" "true| false"
-    preload: true,
-
-    // Whether the player's background displays frosted glass effect  [type `Boolean`, default `false`]
-    glassBg: true,
-
-    // The next time you access the player, do you keep the last state  [type `Boolean` default `false`]
-    remember: false,
-
-    // The Audio Can be deleted  [type `Boolean`, default `true`]
-    remove: false,
-
-    // audio controller initial position    [ type `Object` default '{top:0,left:0}' ]
-    defaultPosition: {
-      right: 100,
-      bottom: 120,
-    },
-
-    // if you want dynamic change current play mode you can change it
-    // [type`order | orderLoop | singleLoop | shufflePlay`, default `order`]
-    // playMode: 'order',
-    // defaultPlayMode: "orderLoop",
-
-    // audio mode        mini | full          [type `String`  default `mini`]
-    mode: 'full',
-
-    /**
-     * [ type `Boolean` default 'false' ]
-     * The default audioPlay handle function will be played again after each pause, If you only want to trigger it once, you can set 'true'
-     */
-    once: false,
-
-    // Whether the audio is played after loading is completed. [type `Boolean` default 'true']
-    autoPlay: true,
-
-    // Whether you can switch between two modes, full => mini  or mini => full   [type 'Boolean' default 'true']
-    toggleMode: true,
-
-    // audio cover is show of the "mini" mode [type `Boolean` default 'true']
-    showMiniModeCover: true,
-
-    // audio playing progress is show of the "mini"  mode
-    showMiniProcessBar: false,
-
-    // audio controller is can be drag of the "mini" mode     [type `Boolean` default `true`]
-    drag: true,
-
-    // drag the audio progress bar [type `Boolean` default `true`]
-    seeked: true,
-
-    // Display chrome media session.  [type `Boolean` default `false`]
-    showMediaSession: true,
-
-    // Displays the audio load progress bar.  [type `Boolean` default `true`]
-    showProgressLoadBar: true,
-
-    // play button display of the audio player panel   [type `Boolean` default `true`]
-    showPlay: true,
-
-    // reload button display of the audio player panel   [type `Boolean` default `true`]
-    showReload: true,
-
-    // download button display of the audio player panel   [type `Boolean` default `true`]
-    showDownload: true,
-
-    // loop button display of the audio player panel   [type `Boolean` default `true`]
-    showPlayMode: true,
-
-    // theme toggle switch  display of the audio player panel   [type `Boolean` default `true`]
-    showThemeSwitch: true,
-
-    // Extensible custom content       [type 'Array' default '-' ]
-    extendsContent: null,
-
-    // default volume of the audio player [type `Number` default `1` range `0-1`]
-    defaultVolume: 1,
-
-    // playModeText show time [type `Number(ms)` default `700`]
-    playModeShowTime: 600,
-
-    // Whether to try playing the next audio when the current audio playback fails [type `Boolean` default `true`]
-    loadAudioErrorPlayNext: true,
-
-    // Auto hide the cover photo if no cover photo is available [type `Boolean` default `false`]
-    autoHiddenCover: true,
-
-    // Play and pause audio through blank space [type `Boolean` default `false`]
-    spaceBar: true,
-
-    // Enable responsive player, auto toggle desktop and mobile [type `Boolean` default `true`]
-    responsive: true,
-
-    /**
-     * Custom mobile media query string, eg use the mobile version UI on iPad.
-     * https://developer.mozilla.org/en-US/docs/Web/CSS/Media_Queries/Using_media_queries
-     * [type `String` default '(max-width: 768px) and (orientation : portrait)']
-     */
-    mobileMediaQuery: '(max-width: 1024px)',
-  };
+  // The player owns playback and the tracklist drives it, so both read one
+  // instance rather than keeping separate copies of the current track.
+  const player = useMixPlayer(post.playlist);
 
   return (
     <Layout>
@@ -276,11 +135,50 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               className="absolute -bottom-2 left-4 w-10 h-10 text-accent opacity-25"
               dotSize={5}
             />
-            <PlaylistDisplay tracks={post.playlist} />
-            {/* Only show player if playlist has actual audio sources */}
-            {post.playlist.some((track) => track.musicSrc && track.musicSrc.trim() !== '') && (
-              <ReactJkMusicPlayer {...options} />
-            )}
+            {/* The native player is fixed to the viewport, so its position here
+                has no bearing on where it renders. It is first because the embed
+                below is part of the document flow and reads as a sibling of the
+                tracklist. */}
+            {post.players.native && <MixPlayer tracks={post.playlist} player={player} />}
+            {/* Both players are offered where a year has both, which is the
+                point of this page. They are cross-origin with no postMessage
+                channel, so neither can pause the other, and mounting both open
+                would have played two mixes over each other the moment a playlist
+                id landed on one of the 16 years that have audio. So a year with
+                audio gets the embed collapsed, and the iframe asks for no
+                autoplay: hearing both at once takes opening this and pressing
+                play while the mix is already running. A Spotify-only year has
+                nothing to collide with and renders the embed directly. */}
+            {post.players.spotify &&
+              (post.players.native ? (
+                <details className="mt-6 rounded border-3 border-teal border-opacity-25 p-4">
+                  <summary className="cursor-pointer font-bold text-dark-blue dark:text-cream">
+                    {`Listen on Spotify instead${
+                      post.spotifyCoverage
+                        ? ` (${post.spotifyCoverage.matched} of ${post.spotifyCoverage.total} tracks)`
+                        : ''
+                    }`}
+                  </summary>
+                  <div className="mt-4">
+                    <SpotifyEmbed
+                      playlistId={frontmatter.spotifyPlaylistId}
+                      title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
+                    />
+                  </div>
+                </details>
+              ) : (
+                <SpotifyEmbed
+                  playlistId={frontmatter.spotifyPlaylistId}
+                  title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
+                />
+              ))}
+            <PlaylistDisplay
+              tracks={post.playlist}
+              currentIndex={player.hasPlayable ? player.currentIndex : null}
+              isPlaying={player.isPlaying}
+              onSelectTrack={player.hasPlayable ? player.play : undefined}
+              coverage={post.spotifyCoverage}
+            />
           </div>
         )}
         <hr className="mt-4" />

@@ -1,0 +1,425 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 19,
+  "total": 30,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "\"Isn't There Anyone\"",
+        "artist": "Charlie Brown"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "\"Isn't There Anyone\" Charlie Brown",
+      "score": 0.1
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Suddenly It's Christmas",
+        "artist": "Loudon Wainwright III"
+      },
+      "uri": "spotify:track:0UAG0O7WruJSnh0rqj89P9",
+      "name": "Suddenly It's Christmas",
+      "artist": "Loudon Wainwright III",
+      "durationMs": 145861,
+      "confidence": "exact",
+      "query": "track:\"Suddenly It's Christmas\" artist:\"Loudon Wainwright III\"",
+      "score": 1.25
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Mele Kalikimaka (Hawaiian Christmas)",
+        "artist": "Bing Crosby"
+      },
+      "uri": "spotify:track:04vLj9QUXoKdRlsp3gkURo",
+      "name": "Mele Kalikimaka (Merry Christmas)",
+      "artist": "Bing Crosby, The Andrews Sisters",
+      "durationMs": 175333,
+      "confidence": "exact",
+      "query": "Mele Kalikimaka (Hawaiian Christmas) Bing Crosby",
+      "score": 1.125
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Pretty Paper",
+        "artist": "Roy Orbison"
+      },
+      "uri": "spotify:track:1dXcUx5gQ8rkHctSsRnZuH",
+      "name": "Pretty Paper",
+      "artist": "Roy Orbison",
+      "durationMs": 164226,
+      "confidence": "exact",
+      "query": "track:\"Pretty Paper\" artist:\"Roy Orbison\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "\"Fair Share\"",
+        "artist": "Sally Brown"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:73wJGxCSk85BfOri5XfKv8",
+        "name": "Sally Brown",
+        "artist": "Laurel Aitken",
+        "durationMs": 269400
+      },
+      "confidence": "missing",
+      "query": "\"Fair Share\" Sally Brown",
+      "score": 0
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "I Don't Intend To Spend Christmas Without You",
+        "artist": "Claudine Longet"
+      },
+      "uri": "spotify:track:4F4oeYVC7bpEty0wgAXyk7",
+      "name": "I Don't Intend To Spend Christmas Without You - Single Version",
+      "artist": "Claudine Longet",
+      "durationMs": 165666,
+      "confidence": "exact",
+      "query": "track:\"I Don't Intend To Spend Christmas Without You\" artist:\"Claudine Longet\"",
+      "score": 1.15
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "I Wish It Was Christmas Today",
+        "artist": "Julian Casablancas"
+      },
+      "uri": null,
+      "name": "Christmas Treat",
+      "artist": "Julian Casablancas",
+      "durationMs": 191466,
+      "confidence": "missing",
+      "query": "I Wish It Was Christmas Today Julian Casablancas",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:4Ie4u5mxn53KoPuEn928Gr",
+        "name": "Christmas Treat",
+        "artist": "Julian Casablancas",
+        "durationMs": 191466
+      }
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Gotta Get Lucky For Xmas",
+        "artist": "Johnny Rabb"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Gotta Get Lucky For Xmas Johnny Rabb",
+      "score": 0.3
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "A Merry Jingle",
+        "artist": "The Greedies"
+      },
+      "uri": "spotify:track:7Llj2T7PPLNMkoEPEgWxEo",
+      "name": "A Merry Jingle",
+      "artist": "The Greedies",
+      "durationMs": 195066,
+      "confidence": "exact",
+      "query": "track:\"A Merry Jingle\" artist:\"The Greedies\"",
+      "score": 1
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Christmas Time Is Here",
+        "artist": "Steve Vai"
+      },
+      "uri": "spotify:track:7bOjKqEE5LiD3XzFCh7qnS",
+      "name": "Christmas Time Is Here",
+      "artist": "Steve Vai",
+      "durationMs": 261079,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time Is Here\" artist:\"Steve Vai\"",
+      "score": 1.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "\"Eastern Syndicate\"",
+        "artist": "Lucy van Pelt"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "\"Eastern Syndicate\" Lucy van Pelt",
+      "score": 0.017
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Julian Koster"
+      },
+      "uri": "spotify:track:0dw9rmLouDxlRJpmg4DLbq",
+      "name": "White Christmas",
+      "artist": "Julian Koster",
+      "durationMs": 164000,
+      "confidence": "exact",
+      "query": "track:\"White Christmas\" artist:\"Julian Koster\"",
+      "score": 1
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Let It Snow, Let It Snow, Let It Snow",
+        "artist": "Herb Alpert"
+      },
+      "uri": "spotify:track:3UBCZMLxD5ib8mbS3repiw",
+      "name": "Let It Snow, Let It Snow, Let It Snow",
+      "artist": "Herb Alpert & The Tijuana Brass",
+      "durationMs": 225200,
+      "confidence": "exact",
+      "query": "track:\"Let It Snow, Let It Snow, Let It Snow\" artist:\"Herb Alpert\"",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "We Free Kings",
+        "artist": "Rahsaan Roland Kirk Quartet"
+      },
+      "uri": "spotify:track:2NWBYlVxuUBzu07OTiMrWl",
+      "name": "We Free Kings",
+      "artist": "Rahsaan Roland Kirk",
+      "durationMs": 287904,
+      "confidence": "exact",
+      "query": "We Free Kings Rahsaan Roland Kirk Quartet",
+      "score": 1.25
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Merry Christmas Baby",
+        "artist": "Jimmy McGriff"
+      },
+      "uri": "spotify:track:0CW3TywtVUYbFO5pVkGWkq",
+      "name": "Merry Christmas Baby",
+      "artist": "Jimmy McGriff",
+      "durationMs": 276480,
+      "confidence": "exact",
+      "query": "track:\"Merry Christmas Baby\" artist:\"Jimmy McGriff\"",
+      "score": 1.25
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "\"Real Estate\"",
+        "artist": "Lucy van Pelt"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:45QtepJYogOwKm68gaDyMs",
+        "name": "Real Estate",
+        "artist": "Dawson Shorman, Christian Singleton",
+        "durationMs": 126809
+      },
+      "confidence": "missing",
+      "query": "\"Real Estate\" Lucy van Pelt",
+      "score": 0
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Santa",
+        "artist": "Lightnin' Hopkins"
+      },
+      "uri": "spotify:track:368CjVaNY2cVgn393Rmp7Z",
+      "name": "Santa",
+      "artist": "Lightnin' Hopkins",
+      "durationMs": 229707,
+      "confidence": "exact",
+      "query": "track:\"Santa\" artist:\"Lightnin' Hopkins\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Papa Ain't No Santa Clause, Mama Ain't No Christmas Tree",
+        "artist": "Butterbeans & Susie"
+      },
+      "uri": "spotify:track:2BweSOzipNTijJbaia2S49",
+      "name": "Papa Ain't No Santa Claus (Mama Ain't No Christmas Tree)",
+      "artist": "Butterbeans & Susie",
+      "durationMs": 196906,
+      "confidence": "exact",
+      "query": "Papa Ain't No Santa Clause, Mama Ain't No Christmas Tree Butterbeans & Susie",
+      "score": 1.188
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Let Me Hang Your Stockings In Your Christmas Tree",
+        "artist": "Roosevelt Sykes"
+      },
+      "uri": "spotify:track:5yrtkOD1YKLTBjztfDTwMM",
+      "name": "Let Me Hand Your Stockings In Your Christmas Tree",
+      "artist": "Roosevelt Sykes",
+      "durationMs": 176797,
+      "confidence": "exact",
+      "query": "Let Me Hang Your Stockings In Your Christmas Tree Roosevelt Sykes",
+      "score": 1.188
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "God Rest Ye Merry Gentlemen Fantasy",
+        "artist": "John Fahey"
+      },
+      "uri": "spotify:track:0UHTnVhaw48JoyF5QdVaCj",
+      "name": "God Rest Ye Merry Gentlemen Fantasy - Instrumental",
+      "artist": "John Fahey",
+      "durationMs": 162466,
+      "confidence": "exact",
+      "query": "track:\"God Rest Ye Merry Gentlemen Fantasy\" artist:\"John Fahey\"",
+      "score": 1.179
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "\"Playing Shepherd\"",
+        "artist": "Shermy"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "\"Playing Shepherd\" Shermy",
+      "score": 0.1
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Let's Make Christmas Mean Something This Year, Pts. 1 & 2",
+        "artist": "James Brown"
+      },
+      "uri": "spotify:track:17Oo2wHRQhEggdsy0eiowR",
+      "name": "Let's Make Christmas Mean Something This Year - Pts. 1 & 2",
+      "artist": "James Brown & The Famous Flames",
+      "durationMs": 388599,
+      "confidence": "exact",
+      "query": "track:\"Let's Make Christmas Mean Something This Year, Pts. 1 & 2\" artist:\"James Brown\"",
+      "score": 1.25
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Christmas (Baby Please Come Home)",
+        "artist": "Darlene Love"
+      },
+      "uri": "spotify:track:46pF1zFimM582ss1PrMy68",
+      "name": "Christmas (Baby Please Come Home)",
+      "artist": "Darlene Love",
+      "durationMs": 170143,
+      "confidence": "exact",
+      "query": "track:\"Christmas (Baby Please Come Home)\" artist:\"Darlene Love\"",
+      "score": 1.25
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Presents for Christmas",
+        "artist": "Solomon Burke"
+      },
+      "uri": "spotify:track:4fJkHmCq6M5tsbdI0VjKKQ",
+      "name": "Presents for Christmas",
+      "artist": "Solomon Burke",
+      "durationMs": 190733,
+      "confidence": "exact",
+      "query": "track:\"Presents for Christmas\" artist:\"Solomon Burke\"",
+      "score": 1.25
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Christmas In the City",
+        "artist": "Marvin Gaye"
+      },
+      "uri": "spotify:track:6AqfxRRqj2RR3cGlbXq1JD",
+      "name": "Christmas In The City",
+      "artist": "Marvin Gaye",
+      "durationMs": 195306,
+      "confidence": "exact",
+      "query": "track:\"Christmas In the City\" artist:\"Marvin Gaye\"",
+      "score": 1.25
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "\"Wooden Trees\"",
+        "artist": "Linus van Pelt"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 26,
+      "source": {
+        "name": "O Holy Night",
+        "artist": "Smoking Popes"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:4c4LylLvTh91IhwQgSXPRc",
+        "name": "O Holy Night",
+        "artist": "Nat King Cole",
+        "durationMs": 176226
+      },
+      "confidence": "missing",
+      "query": "O Holy Night Smoking Popes",
+      "score": 0
+    },
+    {
+      "index": 27,
+      "source": {
+        "name": "If Christmas Can't Bring You Home",
+        "artist": "Reigning Sound"
+      },
+      "uri": "spotify:track:1B8iDfUHhMcQW0WeOZcpvz",
+      "name": "If Christmas Can't Bring You Home",
+      "artist": "Reigning Sound",
+      "durationMs": 148106,
+      "confidence": "exact",
+      "query": "track:\"If Christmas Can't Bring You Home\" artist:\"Reigning Sound\"",
+      "score": 1.25
+    },
+    {
+      "index": 28,
+      "source": {
+        "name": "Xmas (Baby, Please Come Home)",
+        "artist": "Arab Strap"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Xmas (Baby, Please Come Home) Arab Strap",
+      "score": 0.25
+    },
+    {
+      "index": 29,
+      "source": {
+        "name": "\"All About\"",
+        "artist": "Linus van Pelt"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "\"All About\" Linus van Pelt",
+      "score": 0.183
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

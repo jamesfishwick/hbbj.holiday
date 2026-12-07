@@ -1,0 +1,379 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 17,
+  "total": 25,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Silent Night",
+        "artist": "William Shatner"
+      },
+      "uri": "spotify:track:0JooIPOkgbBCo23Eqtw86Y",
+      "name": "Silent Night",
+      "artist": "William Shatner, Iggy Pop",
+      "durationMs": 218611,
+      "confidence": "exact",
+      "query": "track:\"Silent Night\" artist:\"William Shatner\"",
+      "score": 1.25
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "When Was the Baby Born",
+        "artist": "The Swan Silvertones"
+      },
+      "uri": "spotify:track:6IkcgVF0BcMXQflvhDPzdk",
+      "name": "When Was The Baby Born",
+      "artist": "The Swan Silvertones",
+      "durationMs": 190466,
+      "confidence": "exact",
+      "query": "track:\"When Was the Baby Born\" artist:\"The Swan Silvertones\"",
+      "score": 1.25
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Black Christmas",
+        "artist": "Rose Graham"
+      },
+      "uri": "spotify:track:0zxLUyjkhMNMxpOMihJjNU",
+      "name": "Black Christmas",
+      "artist": "Rose Graham",
+      "durationMs": 170266,
+      "confidence": "exact",
+      "query": "track:\"Black Christmas\" artist:\"Rose Graham\"",
+      "score": 0.85
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Nut Rocker",
+        "artist": "B. Bumble and the Stingers"
+      },
+      "uri": "spotify:track:4gLfY32qbSjfP9IfhSnnMM",
+      "name": "Nut Rocker",
+      "artist": "B. Bumble & The Stingers",
+      "durationMs": 120000,
+      "confidence": "exact",
+      "query": "track:\"Nut Rocker\" artist:\"B. Bumble and the Stingers\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Ave Maria",
+        "artist": "The New Adventures"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:0VrRA1aOLbAjUTvexOC5Zg",
+        "name": "Ave Maria",
+        "artist": "Public Domain, Cantores in Ecclesia, Dean Applegate",
+        "durationMs": 78760
+      },
+      "confidence": "missing",
+      "query": "Ave Maria The New Adventures",
+      "score": 0
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Rain, Sleet, Snow",
+        "artist": "Paul Revere & The Raiders"
+      },
+      "uri": "spotify:track:5qCL3Y0I54BfOFSV31D657",
+      "confidence": "promoted",
+      "query": "Rain, Sleet, Snow Paul Revere & The Raiders",
+      "score": 1.25,
+      "name": "Rain, Sleet, Snow",
+      "artist": "Paul Revere & The Raiders, Mark Lindsay",
+      "durationMs": 171440
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Merry Christmas, Pretty Baby",
+        "artist": "Jessie Mae Hemphill"
+      },
+      "uri": "spotify:track:414w8eTv6J190LzP5wAD3f",
+      "name": "Merry Christmas, Pretty Baby",
+      "artist": "Jessie Mae Hemphill",
+      "durationMs": 234026,
+      "confidence": "exact",
+      "query": "track:\"Merry Christmas, Pretty Baby\" artist:\"Jessie Mae Hemphill\"",
+      "score": 1.25
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "This Christmas",
+        "artist": "Color TV"
+      },
+      "uri": "spotify:track:6zbs5GidRoX3uTtPH6E8tV",
+      "name": "This Christmas",
+      "artist": "Color TV",
+      "durationMs": 163768,
+      "confidence": "exact",
+      "query": "track:\"This Christmas\" artist:\"Color TV\"",
+      "score": 1.25
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Holiday On The Moon",
+        "artist": "Love And Rockets"
+      },
+      "uri": "spotify:track:6Tmvb9B7cFnTJXr2L2MCd8",
+      "name": "Holiday on the Moon",
+      "artist": "Love and Rockets",
+      "durationMs": 365706,
+      "confidence": "exact",
+      "query": "track:\"Holiday On The Moon\" artist:\"Love And Rockets\"",
+      "score": 1.25
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Frosty the Snowman",
+        "artist": "Man or Astroman?"
+      },
+      "uri": "spotify:track:6rWTYEutCoy2bQDrxHhvc9",
+      "name": "Frosty the Snowman",
+      "artist": "Man Or Astro-Man?",
+      "durationMs": 143240,
+      "confidence": "exact",
+      "query": "track:\"Frosty the Snowman\" artist:\"Man or Astroman?\"",
+      "score": 1.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "We Three Kings",
+        "artist": "The Reverend Horton Heat"
+      },
+      "uri": "spotify:track:2ug4WDnI9JtYoJYL4J1FDa",
+      "name": "We Three Kings",
+      "artist": "The Reverend Horton Heat",
+      "durationMs": 233666,
+      "confidence": "exact",
+      "query": "track:\"We Three Kings\" artist:\"The Reverend Horton Heat\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "December Mourning",
+        "artist": "The Crocodile Shop"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "December Mourning The Crocodile Shop",
+      "score": 0.1
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Christmas Is Just Another Day",
+        "artist": "Ernest Tubb"
+      },
+      "uri": "spotify:track:3qdwssurJQqCDc1Ujzm5d9",
+      "name": "Christmas Is Just Another Day for Me",
+      "artist": "Ernest Tubb",
+      "durationMs": 163960,
+      "confidence": "exact",
+      "query": "track:\"Christmas Is Just Another Day\" artist:\"Ernest Tubb\"",
+      "score": 1.107
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "It's Christmas (A Time for Giving)",
+        "artist": "Screamin' Jay Hawkins"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:1YwoYPfhuZlLDbJUH1cKSi",
+        "name": "I Put a Spell on You",
+        "artist": "Screamin' Jay Hawkins",
+        "durationMs": 144360
+      },
+      "confidence": "missing",
+      "query": "It's Christmas (A Time for Giving) Screamin' Jay Hawkins",
+      "score": 0
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Santa's Little Helper",
+        "artist": "Evan Johns and his H-Bombs"
+      },
+      "uri": "spotify:track:691cNRpx1bFT8aX9bmQf1i",
+      "name": "Santa's Little Helper",
+      "artist": "Evan Johns & His H-Bombs",
+      "durationMs": 170413,
+      "confidence": "exact",
+      "query": "track:\"Santa's Little Helper\" artist:\"Evan Johns and his H-Bombs\"",
+      "score": 1.25
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Merry Christmas Boogaloo",
+        "artist": "Johnny Albino"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:0YfqNEJAThiWwfsMbGlRPQ",
+        "name": "Merry Christmas Baby",
+        "artist": "Hanson",
+        "durationMs": 193160
+      },
+      "confidence": "missing",
+      "query": "Merry Christmas Boogaloo Johnny Albino",
+      "score": 0
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Here Comes Santa Claus",
+        "artist": "You"
+      },
+      "uri": null,
+      "name": "Here Comes Santa Claus",
+      "artist": "Jimmy Young",
+      "durationMs": 177493,
+      "confidence": "missing",
+      "query": "track:\"Here Comes Santa Claus\" artist:\"You\"",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:0yTDUP561XKXrqgm53h0kG",
+        "name": "Here Comes Santa Claus",
+        "artist": "Jimmy Young",
+        "durationMs": 177493
+      }
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "I Just Want You For Christmas",
+        "artist": "The Golddiggers"
+      },
+      "uri": "spotify:track:0Knrz4p6yuKMe0y8XRmVHR",
+      "name": "I Just Want You for Christmas",
+      "artist": "The Golddiggers",
+      "durationMs": 152133,
+      "confidence": "exact",
+      "query": "track:\"I Just Want You For Christmas\" artist:\"The Golddiggers\"",
+      "score": 1.25
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Christmas Time Is Here",
+        "artist": "Khruangbin"
+      },
+      "uri": "spotify:track:3hpvCB2XjiN6RVedOQ2437",
+      "name": "Christmas Time Is Here",
+      "artist": "Khruangbin",
+      "durationMs": 206549,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time Is Here\" artist:\"Khruangbin\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "(We Wish You) A Protein Christmas",
+        "artist": "The Fall"
+      },
+      "uri": "spotify:track:3IisYPaLzpIPhEAoKku8C6",
+      "name": "(We Wish You) A Protein Christmas",
+      "artist": "The Fall",
+      "durationMs": 212373,
+      "confidence": "exact",
+      "query": "track:\"(We Wish You) A Protein Christmas\" artist:\"The Fall\"",
+      "score": 1.25
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Dance Of The Sugar Plum Fairy",
+        "artist": "Woody Phillips"
+      },
+      "uri": "spotify:track:4vpyMqmM9GBYLMbQL3O5sM",
+      "name": "Dance Of The Sugar Plum Fairy",
+      "artist": "Woody Phillips",
+      "durationMs": 141000,
+      "confidence": "exact",
+      "query": "track:\"Dance Of The Sugar Plum Fairy\" artist:\"Woody Phillips\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Run with the Fox",
+        "artist": "Yes"
+      },
+      "uri": null,
+      "name": "Run With The Fox",
+      "artist": "Ulrik Arturén",
+      "durationMs": 253607,
+      "confidence": "missing",
+      "query": "Run with the Fox Yes",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:4N9SEqHO4V6EUjIR4kGP2q",
+        "name": "Run With The Fox",
+        "artist": "Ulrik Arturén",
+        "durationMs": 253607
+      }
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Christmas Here (Could Never Be Like That)",
+        "artist": "Wednesday Week"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Il Est Ne Le Divin Enfant",
+        "artist": "Siouxsie And The Banshees"
+      },
+      "uri": "spotify:track:5FjSfqsO4qHIWOfVOd1EbJ",
+      "name": "Il Est Ne Le Divin Enfant - Remastered 2026",
+      "artist": "Siouxsie and the Banshees",
+      "durationMs": 150066,
+      "confidence": "exact",
+      "query": "track:\"Il Est Ne Le Divin Enfant\" artist:\"Siouxsie And The Banshees\"",
+      "score": 1.125
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Silent Night",
+        "artist": "Douglas Leedy"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:2v82qKOaelopct7BPxZePp",
+        "name": "Silent Night",
+        "artist": "Jo Stafford, The Lyn Murray Singers",
+        "durationMs": 182626
+      },
+      "confidence": "missing",
+      "query": "Silent Night Douglas Leedy",
+      "score": 0
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

@@ -1,5 +1,5 @@
 import { describe, expect, test } from '@jest/globals';
-import { render, screen } from '@testing-library/react';
+import { fireEvent, render, screen } from '@testing-library/react';
 import { PlaylistDisplay } from '../../components/common/Playlist/Playlist';
 import { mockPlaylist } from '../fixtures/mock-data';
 
@@ -210,5 +210,107 @@ describe('PlaylistDisplay Component', () => {
     expect(screen.getByText('10')).toBeDefined();
     expect(screen.getByText('11')).toBeDefined();
     expect(screen.getByText('12')).toBeDefined();
+  });
+});
+
+// The interactive props had no coverage at all, which is why a mutation run could
+// set `const interactive = false`, pass `onSelectTrack(index + 1)` and delete both
+// aria attributes with the suite staying green.
+describe('PlaylistDisplay interactive rows', () => {
+  const TRACKS = [
+    { name: 'One', singer: 'A', musicSrc: '/a.mp3', duration: 63, spotifyUri: 'spotify:track:a' },
+    { name: 'Two', singer: 'B', musicSrc: '', duration: 125, spotifyUri: null },
+    { name: 'Three', singer: 'C', musicSrc: '/c.mp3', duration: 30, spotifyUri: null },
+  ];
+
+  test('renders plain rows and no buttons without a select handler', () => {
+    render(<PlaylistDisplay tracks={TRACKS} />);
+    expect(screen.queryAllByRole('button')).toHaveLength(0);
+  });
+
+  test('renders a button per row when a select handler is supplied', () => {
+    render(<PlaylistDisplay tracks={TRACKS} onSelectTrack={() => {}} />);
+    expect(screen.getAllByRole('button')).toHaveLength(3);
+  });
+
+  test('reports the index of the row that was activated', () => {
+    const onSelectTrack = jest.fn();
+    render(<PlaylistDisplay tracks={TRACKS} onSelectTrack={onSelectTrack} />);
+
+    fireEvent.click(screen.getAllByRole('button')[2]);
+    expect(onSelectTrack).toHaveBeenCalledWith(2);
+    expect(onSelectTrack).toHaveBeenCalledTimes(1);
+  });
+
+  test('disables a row with no audio file', () => {
+    render(<PlaylistDisplay tracks={TRACKS} onSelectTrack={() => {}} />);
+    const rows = screen.getAllByRole('button');
+    expect(rows[0]).not.toBeDisabled();
+    expect(rows[1]).toBeDisabled();
+  });
+
+  test('marks the current row and nothing else', () => {
+    render(<PlaylistDisplay tracks={TRACKS} onSelectTrack={() => {}} currentIndex={2} />);
+    const rows = screen.getAllByRole('button');
+    expect(rows[2]).toHaveAttribute('aria-current', 'true');
+    expect(rows[0]).not.toHaveAttribute('aria-current');
+  });
+
+  test('carries playback state on the current row instead of in its name', () => {
+    const { rerender } = render(
+      <PlaylistDisplay tracks={TRACKS} onSelectTrack={() => {}} currentIndex={0} isPlaying />
+    );
+    expect(screen.getAllByRole('button')[0]).toHaveAttribute('aria-pressed', 'true');
+
+    rerender(
+      <PlaylistDisplay
+        tracks={TRACKS}
+        onSelectTrack={() => {}}
+        currentIndex={0}
+        isPlaying={false}
+      />
+    );
+    expect(screen.getAllByRole('button')[0]).toHaveAttribute('aria-pressed', 'false');
+    // A row that is not current carries no state at all.
+    expect(screen.getAllByRole('button')[1]).not.toHaveAttribute('aria-pressed');
+  });
+
+  test('the row name reaches the coverage marker and the duration', () => {
+    render(
+      <PlaylistDisplay
+        tracks={TRACKS}
+        onSelectTrack={() => {}}
+        coverage={{ matched: 1, total: 3 }}
+      />
+    );
+    // Row 2 is missing from Spotify, so its accessible name has to say so. An
+    // aria-label on the button used to override all of this.
+    const name = screen.getAllByRole('button')[1].textContent;
+    expect(name).toContain('Two');
+    expect(name).toContain('B');
+    expect(name).toContain('not on Spotify');
+    expect(name).toContain('2:05');
+  });
+
+  test('shows the coverage marker at every width', () => {
+    render(<PlaylistDisplay tracks={TRACKS} coverage={{ matched: 1, total: 3 }} />);
+    // `hidden sm:block` made this display:none on a phone, so the marker was lost
+    // visually as well as in the tree.
+    const markers = screen.getAllByText('not on Spotify');
+    expect(markers).toHaveLength(2);
+    for (const marker of markers) {
+      expect(marker.className).not.toMatch(/\bhidden\b/);
+    }
+  });
+
+  test('shows no marker when there is no coverage data', () => {
+    render(<PlaylistDisplay tracks={TRACKS} onSelectTrack={() => {}} />);
+    expect(screen.queryByText('not on Spotify')).toBeNull();
+  });
+
+  test('puts no heading inside a row', () => {
+    const { container } = render(<PlaylistDisplay tracks={TRACKS} onSelectTrack={() => {}} />);
+    // A button permits phrasing content only, and 30 rows meant 30 headings.
+    expect(container.querySelectorAll('button h4, button p')).toHaveLength(0);
   });
 });

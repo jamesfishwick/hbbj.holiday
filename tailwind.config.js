@@ -21,6 +21,16 @@ module.exports = {
   darkMode: 'class',
   theme: {
     extend: {
+      // 3px is the Memphis border weight this design uses everywhere, and
+      // Tailwind 3 ships no 3 key for either scale: borderWidth is
+      // {0,2,4,8,DEFAULT} and ringWidth is {0,1,2,4,8,DEFAULT}. So every
+      // `border-3` and `ring-3` in this codebase compiled to nothing and the
+      // element rendered with the preflight border-width of 0, which is why the
+      // player's transport buttons had no border and the seek slider had no
+      // focus ring. Declaring the key makes the existing classes mean what they
+      // say rather than rewriting nine call sites.
+      borderWidth: { 3: '3px' },
+      ringWidth: { 3: '3px' },
       colors: {
         // Semantic color roles for design system
         primary: {

@@ -1,0 +1,327 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 15,
+  "total": 23,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Variations On Carol of the Bells",
+        "artist": "The Mermen"
+      },
+      "uri": "spotify:track:4UvWrrmy2JRyDxs0Xoagji",
+      "name": "Variations On Carol of the Bells",
+      "artist": "The Mermen",
+      "durationMs": 313704,
+      "confidence": "exact",
+      "query": "track:\"Variations On Carol of the Bells\" artist:\"The Mermen\"",
+      "score": 1.25
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Silent Night",
+        "artist": "Nick Lowe"
+      },
+      "uri": "spotify:track:4Jy9EEB1vfJCHIR0tV0zcT",
+      "name": "Silent Night",
+      "artist": "Nick Lowe",
+      "durationMs": 158173,
+      "confidence": "exact",
+      "query": "track:\"Silent Night\" artist:\"Nick Lowe\"",
+      "score": 1.25
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "It's Christmas Time",
+        "artist": "Yo La Tengo"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "It's Christmas Time Yo La Tengo",
+      "score": 0.25
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Bethlehem",
+        "artist": "Vigilantes Of Love"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Bethlehem Vigilantes Of Love",
+      "score": 0.333
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Silver Bells",
+        "artist": "Chet Atkins"
+      },
+      "uri": "spotify:track:5FPoHct5lYWrCGhBsouCuV",
+      "name": "Silver Bells",
+      "artist": "Chet Atkins",
+      "durationMs": 129160,
+      "confidence": "exact",
+      "query": "track:\"Silver Bells\" artist:\"Chet Atkins\"",
+      "score": 1.25
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Christmas Day Is Coming",
+        "artist": "The Blue Diamonds & Jack Bulterman Orchestra & Chorus"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:149nYuNSxKF3rPGpReOjtv",
+        "name": "Christmas Is Coming",
+        "artist": "Isac Solo Trio",
+        "durationMs": 184167
+      },
+      "confidence": "missing",
+      "query": "Christmas Day Is Coming The Blue Diamonds & Jack Bulterman Orchestra & Chorus",
+      "score": 0
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "Sy Mann with Jean-Jacques Perrey"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:6gCFYJafRU0DlDzXmB7rKF",
+        "name": "Jingle Bells",
+        "artist": "Dean Martin",
+        "durationMs": 141421
+      },
+      "confidence": "missing",
+      "query": "Jingle Bells Sy Mann with Jean-Jacques Perrey",
+      "score": 0
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Free Christmas",
+        "artist": "Johnny Marr and The Healers"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Free Christmas Johnny Marr and The Healers",
+      "score": 0.133
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Cry Of A Tiny Babe (Live Version)",
+        "artist": "Bruce Cockburn with Lou Reed, Rosanne Cash & Rob Wasserman"
+      },
+      "uri": "spotify:track:1ni1dIBUlxu2DBpbVHufy0",
+      "name": "Cry Of A Tiny Babe (with Lou Reed, Rosanne Cash & Rob Wasserman) - Live Version",
+      "artist": "Bruce Cockburn, Lou Reed, Rosanne Cash, Rob Wasserman",
+      "durationMs": 461800,
+      "confidence": "exact",
+      "query": "Cry Of A Tiny Babe (Live Version) Bruce Cockburn with Lou Reed, Rosanne Cash & Rob Wasserman",
+      "score": 1
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Hurray for Santa Claus",
+        "artist": "The Fleshtones"
+      },
+      "uri": "spotify:track:5utvjQjtwmsNU6UyHSZu3b",
+      "name": "Hooray for Santa Claus",
+      "artist": "The Fleshtones",
+      "durationMs": 117720,
+      "confidence": "exact",
+      "query": "Hurray for Santa Claus The Fleshtones",
+      "score": 1.125
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Little Drummer Boy (Up the Khyber)",
+        "artist": "Hoodoo Gurus"
+      },
+      "uri": "spotify:track:7A6I19TKNaMQ3ddf7S7sCL",
+      "name": "Little Drummer Boy (Up The Kyber)",
+      "artist": "Hoodoo Gurus",
+      "durationMs": 141173,
+      "confidence": "exact",
+      "query": "Little Drummer Boy (Up the Khyber) Hoodoo Gurus",
+      "score": 1.167
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "O Come, O Come Emmanuel",
+        "artist": "Bad Religion"
+      },
+      "uri": "spotify:track:16qtpiIyiTmsN2Dnl5ZPj9",
+      "name": "O Come, O Come Emmanuel",
+      "artist": "Bad Religion",
+      "durationMs": 127733,
+      "confidence": "exact",
+      "query": "track:\"O Come, O Come Emmanuel\" artist:\"Bad Religion\"",
+      "score": 1.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "White Christmas (Guitar Stooge Version)",
+        "artist": "Iggy Pop"
+      },
+      "uri": "spotify:track:2qKvUrLm4G4p3zf8KJ69oa",
+      "name": "White Christmas (Guitar Stooge Version)",
+      "artist": "Iggy Pop",
+      "durationMs": 224416,
+      "confidence": "exact",
+      "query": "track:\"White Christmas (Guitar Stooge Version)\" artist:\"Iggy Pop\"",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "14-Punch-Bowl-Full-of-Joy",
+        "artist": "Sonny Columbus & the Del Fuegos"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Christmas Night",
+        "artist": "Dwight Twilley"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Christmas Night Dwight Twilley",
+      "score": 0.267
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Mary's Little Boy Child",
+        "artist": "Jim Reeves"
+      },
+      "uri": "spotify:track:5CNbbh6D33MnuXPRFeeGn1",
+      "name": "Mary's Little Boy Child",
+      "artist": "Jim Reeves",
+      "durationMs": 188666,
+      "confidence": "exact",
+      "query": "track:\"Mary's Little Boy Child\" artist:\"Jim Reeves\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Merry Christmas",
+        "artist": "The Cameos"
+      },
+      "uri": "spotify:track:4Z4XZ5yu9ebE2ET6Ty49nu",
+      "name": "Merry Christmas",
+      "artist": "The Cameos",
+      "durationMs": 115093,
+      "confidence": "exact",
+      "query": "track:\"Merry Christmas\" artist:\"The Cameos\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "I'll Be Your Santa Baby",
+        "artist": "Rufus Thomas"
+      },
+      "uri": "spotify:track:01xFD1VVeCgzVricCPWgYU",
+      "name": "I'll Be Your Santa Baby",
+      "artist": "Rufus Thomas",
+      "durationMs": 215426,
+      "confidence": "exact",
+      "query": "track:\"I'll Be Your Santa Baby\" artist:\"Rufus Thomas\"",
+      "score": 1
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Christmas in the City",
+        "artist": "King Sun feat. D Moët"
+      },
+      "uri": "spotify:track:4Yq8JPA1UFx05KGe719NQ5",
+      "name": "Christmas in the City",
+      "artist": "King Sun",
+      "durationMs": 316013,
+      "confidence": "exact",
+      "query": "Christmas in the City King Sun feat. D Moët",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Le Cantique de Noël",
+        "artist": "Royksopp"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:2WnkEW8F20IfnZjHToKh9V",
+        "name": "Cantique De Noël",
+        "artist": "Anthony Jacobus",
+        "durationMs": 228413
+      },
+      "confidence": "missing",
+      "query": "Le Cantique de Noël Royksopp",
+      "score": 0
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Home for the Season",
+        "artist": "Neil Halstead"
+      },
+      "uri": "spotify:track:5T5FkiC6rR5G6853YPeIZj",
+      "name": "Home For The Season",
+      "artist": "Neil Halstead",
+      "durationMs": 253360,
+      "confidence": "exact",
+      "query": "track:\"Home for the Season\" artist:\"Neil Halstead\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Christmas Eve Can Kill You",
+        "artist": "Dawn McCarthy and Bonnie \"Prince\" Billy"
+      },
+      "uri": "spotify:track:5MfEjLQD22TvsFA95mrqQ8",
+      "name": "Christmas Eve Can Kill You",
+      "artist": "Dawn McCarthy & Bonnie 'Prince' Billy",
+      "durationMs": 206733,
+      "confidence": "exact",
+      "query": "Christmas Eve Can Kill You Dawn McCarthy and Bonnie \"Prince\" Billy",
+      "score": 1.25
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Gaudete",
+        "artist": "Steeleye Span"
+      },
+      "uri": "spotify:track:0jrbI4DO0XYwSSeGhfd6FJ",
+      "name": "Gaudete",
+      "artist": "Steeleye Span",
+      "durationMs": 152093,
+      "confidence": "exact",
+      "query": "track:\"Gaudete\" artist:\"Steeleye Span\"",
+      "score": 1.25
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

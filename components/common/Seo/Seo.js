@@ -150,7 +150,7 @@ export function SEO({
             name: 'Can I listen to the playlists on Spotify?',
             acceptedAnswer: {
               '@type': 'Answer',
-              text: 'Yes! Most of our Christmas music playlists are available on Spotify. You can find embedded Spotify players on each mix page, making it easy to stream the complete holiday playlist directly.',
+              text: 'Some of them. Where a year has a Spotify playlist, that mix page embeds it, and the years built from local audio play in the player on this site instead.',
             },
           },
           {
@@ -233,15 +233,6 @@ export function SEO({
       {/* Icons and Resources */}
       <link rel="icon" href="/favicon.ico" sizes="any" />
       <link rel="apple-touch-icon" href="/favicon.ico" />
-      <link
-        rel="preload"
-        href="https://unpkg.com/react-jinke-music-player@4.18.1/assets/index.css"
-        as="style"
-      />
-      <link
-        rel="stylesheet"
-        href="https://unpkg.com/react-jinke-music-player@4.18.1/assets/index.css"
-      />
 
       {/* Analytics - Plausible (privacy-friendly) */}
       {process.env.NODE_ENV === 'production' && (

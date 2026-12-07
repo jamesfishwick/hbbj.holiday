@@ -6,6 +6,8 @@ export * from './Layout';
 export * from './MemphisShape';
 export * from './MetadataBadge';
 export * from './MixCardSkeleton';
+export * from './MixPlayer';
 export * from './Playlist';
 export * from './Search';
 export * from './Seo';
+export * from './SpotifyEmbed';

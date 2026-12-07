@@ -1,0 +1,375 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 18,
+  "total": 26,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "The Dumbells (aka Roxy Music)",
+        "artist": "Giddie Up"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "The Dumbells (aka Roxy Music) Giddie Up",
+      "score": 0.1
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Three Ships",
+        "artist": "Jon Anderson"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "track:\"Three Ships\" artist:\"Jon Anderson\"",
+      "score": 0.225
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Please Come Home For Christmas",
+        "artist": "The Insight (featuring Johnny & Edgar Winter)"
+      },
+      "uri": null,
+      "name": "Christmas (Baby Please Come Home)",
+      "artist": "Chris Young",
+      "durationMs": 162364,
+      "confidence": "missing",
+      "query": "Please Come Home For Christmas The Insight (featuring Johnny & Edgar Winter)",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:2jjTpxLZ7rjVFgwgjKbUjk",
+        "name": "Christmas (Baby Please Come Home)",
+        "artist": "Chris Young",
+        "durationMs": 162364
+      }
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Christmas Time In Motor City",
+        "artist": "Was (Not Was)"
+      },
+      "uri": "spotify:track:0YIk2w8ZKW7QpkeaGV0UJl",
+      "name": "Christmas Time In Motor City",
+      "artist": "Was (Not Was)",
+      "durationMs": 179773,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time In Motor City\" artist:\"Was (Not Was)\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Let’s Get It Together This Christmas",
+        "artist": "Harvey Averne Band"
+      },
+      "uri": "spotify:track:6cx7h0AuFBux7JTtj91GnX",
+      "name": "Let’s Get It Together This Christmas",
+      "artist": "The Harvey Averne Band",
+      "durationMs": 151226,
+      "confidence": "exact",
+      "query": "track:\"Let’s Get It Together This Christmas\" artist:\"Harvey Averne Band\"",
+      "score": 1.25
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Winter Wonderland",
+        "artist": "Byron Lee & The Dragonaires"
+      },
+      "uri": "spotify:track:3neM2gGy5dtkElHA1FQOAq",
+      "name": "Winter Wonderland Reggae",
+      "artist": "Byron Lee & The Dragonaires",
+      "durationMs": 150600,
+      "confidence": "exact",
+      "query": "track:\"Winter Wonderland\" artist:\"Byron Lee & The Dragonaires\"",
+      "score": 1.083
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Mele Kalikimaka",
+        "artist": "Arthur Lyman"
+      },
+      "uri": "spotify:track:121FnYc6QXcVS0z3WLxdqa",
+      "name": "Mele Kalikimaka - Jingle Bells",
+      "artist": "Arthur Lyman",
+      "durationMs": 106786,
+      "confidence": "likely",
+      "query": "track:\"Mele Kalikimaka\" artist:\"Arthur Lyman\"",
+      "score": 0.75
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Merry Christmas Baby",
+        "artist": "Dr. John"
+      },
+      "uri": null,
+      "name": "Merry Christmas Baby",
+      "artist": "Train",
+      "durationMs": 201200,
+      "confidence": "missing",
+      "query": "Merry Christmas Baby Dr. John",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:0qdvSONhMber4rXbXlDvYz",
+        "name": "Merry Christmas Baby",
+        "artist": "Train",
+        "durationMs": 201200
+      }
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Hey Santa Claus",
+        "artist": "The Moonglows"
+      },
+      "uri": "spotify:track:2SVUJQfhNxFx6dMK1JivFw",
+      "name": "Hey Santa Claus",
+      "artist": "The Moonglows",
+      "durationMs": 143800,
+      "confidence": "exact",
+      "query": "track:\"Hey Santa Claus\" artist:\"The Moonglows\"",
+      "score": 1.25
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "The Wildest Christmas",
+        "artist": "The Boys Next Door"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "The Wildest Christmas The Boys Next Door",
+      "score": 0.267
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Metal Mike, Alison & Julia",
+        "artist": "Deck The Halls"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:4E4YRXUc2d917HtEYSr02k",
+        "name": "Deck The Halls",
+        "artist": "Naeleck, Sound Of Legend",
+        "durationMs": 137368
+      },
+      "confidence": "missing",
+      "query": "Metal Mike, Alison & Julia Deck The Halls",
+      "score": 0
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Merry Christmas Will Do",
+        "artist": "Material Issue"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Merry Christmas Will Do Material Issue",
+      "score": 0.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Please Leave Me Home For Christmas",
+        "artist": "Imperial Drag"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Please Leave Me Home For Christmas Imperial Drag",
+      "score": 0.333
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Ghost of Christmas",
+        "artist": "Manic Street Preachers"
+      },
+      "uri": "spotify:track:7CLYsd0L21GQigLZ9myRCo",
+      "name": "Ghost of Christmas - Remastered",
+      "artist": "Manic Street Preachers",
+      "durationMs": 222013,
+      "confidence": "exact",
+      "query": "track:\"Ghost of Christmas\" artist:\"Manic Street Preachers\"",
+      "score": 1.125
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Christmas, Bring Us",
+        "artist": "The Grip Weeds"
+      },
+      "uri": "spotify:track:61U3Pz4Qak9NdkmDvFKVji",
+      "name": "Christmas, Bring Us",
+      "artist": "The Grip Weeds",
+      "durationMs": 224918,
+      "confidence": "exact",
+      "query": "track:\"Christmas, Bring Us\" artist:\"The Grip Weeds\"",
+      "score": 1.25
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Christmas Was Better In The 80s",
+        "artist": "The Futureheads"
+      },
+      "uri": "spotify:track:6nOUk0250b3IAZh5dBn2Zl",
+      "name": "Christmas Was Better in the 80s",
+      "artist": "The Futureheads",
+      "durationMs": 191615,
+      "confidence": "exact",
+      "query": "track:\"Christmas Was Better In The 80s\" artist:\"The Futureheads\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "White Christmas",
+        "artist": "The Wedding Present"
+      },
+      "uri": "spotify:track:7K4DkkhIgXWSvI7N2PSYrc",
+      "name": "White Christmas",
+      "artist": "The Wedding Present",
+      "durationMs": 195746,
+      "confidence": "exact",
+      "query": "track:\"White Christmas\" artist:\"The Wedding Present\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Christmas Spirit",
+        "artist": "The Wailers"
+      },
+      "uri": "spotify:track:6ebmzD64SlFCFRwio7AOFz",
+      "name": "Christmas Spirit??",
+      "artist": "The Wailers",
+      "durationMs": 195760,
+      "confidence": "exact",
+      "query": "track:\"Christmas Spirit\" artist:\"The Wailers\"",
+      "score": 1
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Christmas in Prison (Live)",
+        "artist": "John Prine"
+      },
+      "uri": "spotify:track:6IHbFdq2JtQUmwvfDJN7mD",
+      "name": "Christmas In Prison - Live",
+      "artist": "John Prine",
+      "durationMs": 240306,
+      "confidence": "exact",
+      "query": "track:\"Christmas in Prison (Live)\" artist:\"John Prine\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Christmas '83",
+        "artist": "Centro-matic"
+      },
+      "uri": "spotify:track:1En7tul7rWXdkUZk6n2JY0",
+      "name": "Christmas '83",
+      "artist": "Centro-matic + South San Gabriel",
+      "durationMs": 146844,
+      "confidence": "exact",
+      "query": "track:\"Christmas '83\" artist:\"Centro-matic\"",
+      "score": 1.25
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Silver Bells",
+        "artist": "Arlo Guthrie & Ed Gerhard"
+      },
+      "uri": "spotify:track:1JNicAMg4P54I71et9DRnE",
+      "name": "Silver Bells",
+      "artist": "Ed Gerhard, Arlo Guthrie",
+      "durationMs": 259733,
+      "confidence": "exact",
+      "query": "track:\"Silver Bells\" artist:\"Arlo Guthrie & Ed Gerhard\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "God Rest Ye Merry Gentleman",
+        "artist": "Jethro Tull"
+      },
+      "uri": "spotify:track:7kchw4l5h4H6xRR9CNXAMQ",
+      "name": "God Rest Ye Merry Gentleman",
+      "artist": "Jethro Tull",
+      "durationMs": 274773,
+      "confidence": "exact",
+      "query": "track:\"God Rest Ye Merry Gentleman\" artist:\"Jethro Tull\"",
+      "score": 1.25
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Christmas Must Be Tonight",
+        "artist": "The Band"
+      },
+      "uri": "spotify:track:6KmxcEAnmYJaa5sMThArsa",
+      "name": "Christmas Must Be Tonight",
+      "artist": "The Band",
+      "durationMs": 215800,
+      "confidence": "exact",
+      "query": "track:\"Christmas Must Be Tonight\" artist:\"The Band\"",
+      "score": 1.25
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Children Go Where I Send Thee",
+        "artist": "Odetta"
+      },
+      "uri": "spotify:track:7eBUS32FUqTxD0w89bnmiX",
+      "name": "Children Go Where I Send Thee",
+      "artist": "Odetta",
+      "durationMs": 121933,
+      "confidence": "exact",
+      "query": "track:\"Children Go Where I Send Thee\" artist:\"Odetta\"",
+      "score": 1.25
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "River",
+        "artist": "Cee Lo Green"
+      },
+      "uri": "spotify:track:3oARKlODtPZuY7DEesp0Jk",
+      "name": "River",
+      "artist": "CeeLo Green",
+      "durationMs": 242333,
+      "confidence": "exact",
+      "query": "track:\"River\" artist:\"Cee Lo Green\"",
+      "score": 1
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "Thank You for Christmas",
+        "artist": "Bee Gees"
+      },
+      "uri": "spotify:track:6gYlN0WCJfIMcVyTlD4IAt",
+      "name": "Thank You For Christmas",
+      "artist": "Bee Gees",
+      "durationMs": 114386,
+      "confidence": "exact",
+      "query": "track:\"Thank You for Christmas\" artist:\"Bee Gees\"",
+      "score": 1.25
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

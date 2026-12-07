@@ -1,0 +1,309 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 9,
+  "total": 20,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "A Minor Key Christmas Medley",
+        "artist": "Chilly Gonzales"
+      },
+      "uri": null,
+      "name": "White Christmas",
+      "artist": "Chilly Gonzales",
+      "durationMs": 143133,
+      "confidence": "missing",
+      "query": "A Minor Key Christmas Medley Chilly Gonzales",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:7dGh1X8BZ5BGeF2d5QCwcy",
+        "name": "White Christmas",
+        "artist": "Chilly Gonzales",
+        "durationMs": 143133
+      }
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Jólakotturinn (Christmas Cat)",
+        "artist": "Björk"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:3vEmpJQC2p8h0U3OiBufQm",
+        "name": "Army of Me",
+        "artist": "Björk",
+        "durationMs": 234333
+      },
+      "confidence": "missing",
+      "query": "Jólakotturinn (Christmas Cat) Björk",
+      "score": 0
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "The Snow Goose",
+        "artist": "Camel"
+      },
+      "uri": "spotify:track:30yqK9uSBaV0OXkRVwJmva",
+      "name": "The Snow Goose",
+      "artist": "Camel",
+      "durationMs": 192093,
+      "confidence": "exact",
+      "query": "track:\"The Snow Goose\" artist:\"Camel\"",
+      "score": 1.25
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Hooked On Christmas",
+        "artist": "The Royal Philharmonic Orch. & David Arnold"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Hooked On Christmas The Royal Philharmonic Orch. & David Arnold",
+      "score": 0.167
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Chestnuts Roasting On An Open Fire",
+        "artist": "Rob Schwimmer"
+      },
+      "uri": null,
+      "name": "Chestnuts Roasting On An Open Fire / Rob Schwimmer",
+      "artist": "Various Artists",
+      "durationMs": 190573,
+      "confidence": "missing",
+      "query": "Chestnuts Roasting On An Open Fire Rob Schwimmer",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:41OR6H6Hoa7YEau6LNbhdw",
+        "name": "Chestnuts Roasting On An Open Fire / Rob Schwimmer",
+        "artist": "Various Artists",
+        "durationMs": 190573
+      }
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Lil' Funky Drummer Boy",
+        "artist": "Amerigo Gazaway"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:1FqtnQf5n5KMWy3KCasMUn",
+        "name": "Blow Me",
+        "artist": "Funky Fella",
+        "durationMs": 130898
+      },
+      "confidence": "missing",
+      "query": "Lil' Funky Drummer Boy Amerigo Gazaway",
+      "score": 0
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Silent Night (Re-Recorded Version)",
+        "artist": "The Temptations"
+      },
+      "uri": "spotify:track:6YFCQ8xu1GQicbK8EN756T",
+      "name": "Silent Night - Re-Recorded Version",
+      "artist": "The Temptations",
+      "durationMs": 364946,
+      "confidence": "exact",
+      "query": "track:\"Silent Night (Re-Recorded Version)\" artist:\"The Temptations\"",
+      "score": 1.25
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "This Christmas",
+        "artist": "Donny Hathaway"
+      },
+      "uri": "spotify:track:38xhBO2AKrJnjdjVnhJES6",
+      "name": "This Christmas",
+      "artist": "Donny Hathaway",
+      "durationMs": 231173,
+      "confidence": "exact",
+      "query": "track:\"This Christmas\" artist:\"Donny Hathaway\"",
+      "score": 1
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Christmas Time",
+        "artist": "Jan Bradley"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Christmas Time Jan Bradley",
+      "score": 0.167
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Delicate Steve"
+      },
+      "uri": "spotify:track:2dQHOwrQwkJIM9N2NVvcf6",
+      "name": "White Christmas",
+      "artist": "Delicate Steve",
+      "durationMs": 198032,
+      "confidence": "exact",
+      "query": "track:\"White Christmas\" artist:\"Delicate Steve\"",
+      "score": 1.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Children Of Peace",
+        "artist": "Robert Long, Unit Gloria"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Children Of Peace Robert Long, Unit Gloria",
+      "score": 0.2
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "White Christmas",
+        "artist": "I New Dada, Gianni Pettenati, The Motowns"
+      },
+      "uri": null,
+      "name": "White Christmas",
+      "artist": "Irving Berlin, Boston Pops Orchestra, Arthur Fiedler",
+      "durationMs": 203000,
+      "confidence": "missing",
+      "query": "White Christmas I New Dada, Gianni Pettenati, The Motowns",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:16CUCqzVir1o0TPnDZRScr",
+        "name": "White Christmas",
+        "artist": "Irving Berlin, Boston Pops Orchestra, Arthur Fiedler",
+        "durationMs": 203000
+      }
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Amazing Grace",
+        "artist": "Jeff Beck"
+      },
+      "uri": "spotify:track:0WKNW7g0aTpenB8jdsxlfD",
+      "name": "Amazing Grace",
+      "artist": "Jeff Beck",
+      "durationMs": 194266,
+      "confidence": "exact",
+      "query": "track:\"Amazing Grace\" artist:\"Jeff Beck\"",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Christmas Is Coming (for Shelter)",
+        "artist": "Syd Kemp"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Christmas Is Coming (for Shelter) Syd Kemp",
+      "score": 0.15
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Egg Nog (Remastered)",
+        "artist": "Luna"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:1C9H0W7PNwpvZGsWf5z99r",
+        "name": "Luna Inn",
+        "artist": "Nathan Hollis",
+        "durationMs": 124112
+      },
+      "confidence": "missing",
+      "query": "Egg Nog (Remastered) Luna",
+      "score": 0
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Silver Bells",
+        "artist": "The Flaming Lips"
+      },
+      "uri": "spotify:track:0c5BDnmfZrV5fr8S4hB1Mj",
+      "name": "Silver Bells",
+      "artist": "The Flaming Lips",
+      "durationMs": 158386,
+      "confidence": "exact",
+      "query": "track:\"Silver Bells\" artist:\"The Flaming Lips\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "La Nuit",
+        "artist": "Superbravo:"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:2LmDUZ8rNNEkKiMJJosuEW",
+        "name": "La Nuit",
+        "artist": "Supernova",
+        "durationMs": 215535
+      },
+      "confidence": "missing",
+      "query": "La Nuit Superbravo:",
+      "score": 0
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "The Holly And The Ivy",
+        "artist": "The Roches"
+      },
+      "uri": "spotify:track:06KKh4Gyj2DWMbiFqbWD1k",
+      "name": "The Holly And The Ivy",
+      "artist": "The Roches",
+      "durationMs": 112933,
+      "confidence": "exact",
+      "query": "track:\"The Holly And The Ivy\" artist:\"The Roches\"",
+      "score": 1.25
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Silent Night",
+        "artist": "Sinéad O'Connor"
+      },
+      "uri": "spotify:track:7xCJ4D6ka7bXhGbL4NsEEi",
+      "name": "Silent Night",
+      "artist": "Sinéad O'Connor",
+      "durationMs": 225120,
+      "confidence": "exact",
+      "query": "track:\"Silent Night\" artist:\"Sinéad O'Connor\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Happy New Year Darling",
+        "artist": "Lonnie Johnson"
+      },
+      "uri": "spotify:track:4Z03DQTYjNEEH86oNL0yn0",
+      "name": "Happy New Year, Darling",
+      "artist": "Lonnie Johnson",
+      "durationMs": 159360,
+      "confidence": "exact",
+      "query": "track:\"Happy New Year Darling\" artist:\"Lonnie Johnson\"",
+      "score": 1.25
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

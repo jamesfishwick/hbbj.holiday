@@ -143,7 +143,7 @@ p {
   nav,
   button,
   [role="search"],
-  .react-jinke-music-player,
+  .mix-player,
   .no-print {
     display: none !important;
   }

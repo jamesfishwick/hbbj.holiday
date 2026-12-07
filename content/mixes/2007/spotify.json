@@ -1,0 +1,353 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 18,
+  "total": 24,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Ring out the bells for Christmas",
+        "artist": "Edison Concert Band"
+      },
+      "uri": "spotify:track:0DTse7cfFpePPT39QNVMyT",
+      "name": "Ring out the Bells for Christmas",
+      "artist": "Edison Concert Band",
+      "durationMs": 131239,
+      "confidence": "exact",
+      "query": "track:\"Ring out the bells for Christmas\" artist:\"Edison Concert Band\"",
+      "score": 1.25
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Let It Snow!  Let It Snow!  Let It Snow!",
+        "artist": "Vaughn Monroe"
+      },
+      "uri": "spotify:track:75Sx3XuVfvyOL9k02ylrA0",
+      "name": "Let It Snow! Let It Snow! Let It Snow!",
+      "artist": "Vaughn Monroe",
+      "durationMs": 188280,
+      "confidence": "exact",
+      "query": "track:\"Let It Snow! Let It Snow! Let It Snow!\" artist:\"Vaughn Monroe\"",
+      "score": 1.25
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Parade Of The Wooden Soldiers",
+        "artist": "The Crystals"
+      },
+      "uri": "spotify:track:0Gpe1adi0TJL4X1c6wIFwM",
+      "name": "Parade Of The Wooden Soldiers",
+      "artist": "The Crystals",
+      "durationMs": 178968,
+      "confidence": "exact",
+      "query": "track:\"Parade Of The Wooden Soldiers\" artist:\"The Crystals\"",
+      "score": 1.25
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Christmas in Jail",
+        "artist": "The Youngsters"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:2TOsFKN5TTtuYmx7TbFGB5",
+        "name": "Christmas Time In Hell",
+        "artist": "Satan, The Dark Prince",
+        "durationMs": 133466
+      },
+      "confidence": "rejected",
+      "query": "Christmas in Jail The Youngsters",
+      "score": 0.5
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "God Rest Ye Merry Gentlemen",
+        "artist": "Jimmy Smith"
+      },
+      "uri": "spotify:track:4ZaRSLCCNOYUGp9jFUHx9r",
+      "name": "God Rest Ye Merry Gentlemen - Big Band Version",
+      "artist": "Jimmy Smith",
+      "durationMs": 259839,
+      "confidence": "exact",
+      "query": "track:\"God Rest Ye Merry Gentlemen\" artist:\"Jimmy Smith\"",
+      "score": 1.063
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Gift X-change",
+        "artist": "Calexico"
+      },
+      "uri": "spotify:track:3dNkRLONht0K30euj0svV4",
+      "name": "Gift X-Change",
+      "artist": "Calexico",
+      "durationMs": 191373,
+      "confidence": "exact",
+      "query": "track:\"Gift X-change\" artist:\"Calexico\"",
+      "score": 1.25
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Listening to Otis Redding at Home During Christmas",
+        "artist": "Okkervil River"
+      },
+      "uri": "spotify:track:5RjWj5pWHegnAWqdbVscar",
+      "name": "Listening To Otis Redding At Home During Christmas",
+      "artist": "Okkervil River",
+      "durationMs": 396760,
+      "confidence": "exact",
+      "query": "track:\"Listening to Otis Redding at Home During Christmas\" artist:\"Okkervil River\"",
+      "score": 1.25
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Merry Christmas, Baby",
+        "artist": "Otis Redding"
+      },
+      "uri": "spotify:track:4STCTQ1h0VuWfvDyhGOxkv",
+      "name": "Merry Christmas Baby",
+      "artist": "Otis Redding",
+      "durationMs": 155560,
+      "confidence": "exact",
+      "query": "track:\"Merry Christmas, Baby\" artist:\"Otis Redding\"",
+      "score": 1
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Purple Snowflakes",
+        "artist": "Marvin Gaye"
+      },
+      "uri": "spotify:track:6mqnCXNvLnIWNQE5O4NoIN",
+      "name": "Purple Snowflakes",
+      "artist": "Marvin Gaye",
+      "durationMs": 169760,
+      "confidence": "exact",
+      "query": "track:\"Purple Snowflakes\" artist:\"Marvin Gaye\"",
+      "score": 1.25
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "A Merry Christmas Everybody",
+        "artist": "Slade"
+      },
+      "uri": "spotify:track:3noyDtJyrCdjFy2sPTqS8p",
+      "name": "Merry Xmas Everybody",
+      "artist": "Slade",
+      "durationMs": 223720,
+      "confidence": "exact",
+      "query": "A Merry Christmas Everybody Slade",
+      "score": 1
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Hooray for Santy Claus!",
+        "artist": "Milton DeLugg & The Little Eskimos"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Hooray for Santy Claus! Milton DeLugg & The Little Eskimos",
+      "score": 0.225
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Just Like Christmas",
+        "artist": "Low"
+      },
+      "uri": "spotify:track:4zMP6aieSmWQNFdp3O4Owv",
+      "name": "Just Like Christmas",
+      "artist": "Low",
+      "durationMs": 188720,
+      "confidence": "exact",
+      "query": "track:\"Just Like Christmas\" artist:\"Low\"",
+      "score": 1.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "in the bleak midwinter",
+        "artist": "the blind boys of alabama w. chrissie hynde & richard thompson"
+      },
+      "uri": "spotify:track:4ndK0kdKcWro9SM1fLfbEf",
+      "name": "In The Bleak Midwinter",
+      "artist": "The Blind Boys Of Alabama, Chrissie Hynde",
+      "durationMs": 289493,
+      "confidence": "exact",
+      "query": "in the bleak midwinter the blind boys of alabama w. chrissie hynde & richard thompson",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Frosty the Snowman",
+        "artist": "The Cocteau Twins"
+      },
+      "uri": "spotify:track:5lrziVtAiX5olTaTmmSNGq",
+      "name": "Frosty The Snowman",
+      "artist": "Cocteau Twins, Robin Guthrie, Elizabeth Fraser, Simon Raymonde",
+      "durationMs": 175173,
+      "confidence": "exact",
+      "query": "Frosty the Snowman The Cocteau Twins",
+      "score": 1.083
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "I'll Be Home for Christmas",
+        "artist": "Starflyer 59"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:3F1Fpjt9EksbXyF88kwlvc",
+        "name": "I'll Be Home for Christmas",
+        "artist": "Corner Table Trio",
+        "durationMs": 154031
+      },
+      "confidence": "missing",
+      "query": "I'll Be Home for Christmas Starflyer 59",
+      "score": 0
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Christmas Calling",
+        "artist": "The Valerie Masters"
+      },
+      "uri": "spotify:track:1O1Mnu1wMjZDXq0fSpAjYK",
+      "name": "Christmas Calling",
+      "artist": "Valerie Masters",
+      "durationMs": 154866,
+      "confidence": "exact",
+      "query": "Christmas Calling The Valerie Masters",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "Booker T. & The MG's"
+      },
+      "uri": "spotify:track:73jqhDjl9kMYpAWEJIp8WE",
+      "name": "Jingle Bells",
+      "artist": "Booker T. & the M.G.'s",
+      "durationMs": 158906,
+      "confidence": "exact",
+      "query": "track:\"Jingle Bells\" artist:\"Booker T. & The MG's\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "lo, how a rose e're blooming",
+        "artist": "Feist"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:5UjM0Y6EZxS63o1Ntqo7jR",
+        "name": "Lo! How A Rose E'er Blooming",
+        "artist": "Sufjan Stevens",
+        "durationMs": 202186
+      },
+      "confidence": "missing",
+      "query": "lo, how a rose e're blooming Feist",
+      "score": 0
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Christmas Wrapping",
+        "artist": "The Waitresses"
+      },
+      "uri": "spotify:track:3nhzTOc939C4v4ecTEZTPl",
+      "name": "Christmas Wrapping",
+      "artist": "The Waitresses",
+      "durationMs": 320800,
+      "confidence": "exact",
+      "query": "track:\"Christmas Wrapping\" artist:\"The Waitresses\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "little drummer boy",
+        "artist": "Bing Crosby & David Bowie"
+      },
+      "uri": "spotify:track:66I8v8FSzQypE2MUBLN6yY",
+      "name": "Peace on Earth / Little Drummer Boy - With Dialogue",
+      "artist": "Bing Crosby, David Bowie",
+      "durationMs": 264000,
+      "confidence": "exact",
+      "query": "track:\"little drummer boy\" artist:\"Bing Crosby & David Bowie\"",
+      "score": 0.938
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Mark Kozelek"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:2WHs44OU12pa3ehBRqyf3g",
+        "name": "O Christmas Tree",
+        "artist": "Mark Kozelek",
+        "durationMs": 175813
+      },
+      "confidence": "missing",
+      "query": "White Christmas Mark Kozelek",
+      "score": 0
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Have Yourself A Merry Little Christmas",
+        "artist": "Ruth Brown"
+      },
+      "uri": "spotify:track:0czkxJwP3W4ZW5g2NlyC5K",
+      "name": "Have Yourself A Merry Little Christmas",
+      "artist": "Ruth Brown",
+      "durationMs": 328066,
+      "confidence": "exact",
+      "query": "track:\"Have Yourself A Merry Little Christmas\" artist:\"Ruth Brown\"",
+      "score": 1.25
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "je & tu ne croient plus au père noël",
+        "artist": "Marianne Dissard & Amaro Sanchez"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "je & tu ne croient plus au père noël Marianne Dissard & Amaro Sanchez",
+      "score": 0.125
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Exotic Night",
+        "artist": "Martin Denny"
+      },
+      "uri": "spotify:track:17TgOJhclRtkW3KaGK6dnq",
+      "name": "Exotic Night",
+      "artist": "Martin Denny",
+      "durationMs": 140333,
+      "confidence": "exact",
+      "query": "track:\"Exotic Night\" artist:\"Martin Denny\"",
+      "score": 1.25
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

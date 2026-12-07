@@ -46,3 +46,7 @@ yarn.lock
 playwright-report/
 test-results/
 
+# nightly matcher logs, and the lockfile that stops two nights overlapping
+scripts/spotify/nightly*.log
+scripts/spotify/.nightly.lock
+.spotify-token.json

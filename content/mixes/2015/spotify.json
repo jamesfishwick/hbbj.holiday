@@ -1,0 +1,370 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 21,
+  "total": 25,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Jesus Christ the Apple Tree",
+        "artist": "Nico Muhly"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:0cVbF7gJjVjb8acJqjElsU",
+        "name": "Jesus Christ the Apple Tree",
+        "artist": "Elizabeth Poston, The Cambridge Singers, John Rutter",
+        "durationMs": 157480
+      },
+      "confidence": "missing",
+      "query": "Jesus Christ the Apple Tree Nico Muhly",
+      "score": 0
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Happy Birthday Jesus",
+        "artist": "Sam Sweetsinger Bell"
+      },
+      "uri": "spotify:track:2upG82UCMAuvOk9IUJqtKZ",
+      "name": "Happy Birthday Jesus",
+      "artist": "Sam Sweetsinger Bell",
+      "durationMs": 180871,
+      "confidence": "exact",
+      "query": "track:\"Happy Birthday Jesus\" artist:\"Sam Sweetsinger Bell\"",
+      "score": 1.25
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Groovy Christmas & New Year",
+        "artist": "Pee Pee Dynamite"
+      },
+      "uri": "spotify:track:2QWPzXpQ1i6sOWWPrWwmXT",
+      "name": "A Groovy Christmas and New Year",
+      "artist": "Kojo Donkoh, Pee Pee Dynamite, Led by El Gran Koffie",
+      "durationMs": 206679,
+      "confidence": "exact",
+      "query": "track:\"Groovy Christmas & New Year\" artist:\"Pee Pee Dynamite\"",
+      "score": 1.083
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Esta Navidad",
+        "artist": "Hector Lavoe & Willie Colon"
+      },
+      "uri": "spotify:track:101Q3ixoTRBwkQqxISFzr8",
+      "name": "Esta Navidad",
+      "artist": "Héctor Lavoe, Willie Colón, Yomo Toro",
+      "durationMs": 317640,
+      "confidence": "exact",
+      "query": "track:\"Esta Navidad\" artist:\"Hector Lavoe & Willie Colon\"",
+      "score": 1
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Christmas Keeps on Coming (Part 1)",
+        "artist": "Johnny Acey & The Esquires LTD"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Christmas Keeps on Coming (Part 1) Johnny Acey & The Esquires LTD",
+      "score": 0.133
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Soul Christmas",
+        "artist": "King Curtis"
+      },
+      "uri": null,
+      "name": "The Christmas Song",
+      "artist": "King Curtis",
+      "durationMs": 190733,
+      "confidence": "missing",
+      "query": "Soul Christmas King Curtis",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:6Ujum7JsCPLVysGSAd2gGD",
+        "name": "The Christmas Song",
+        "artist": "King Curtis",
+        "durationMs": 190733
+      }
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "The Bell That Couldn't Jingle",
+        "artist": "Bobby Vinton"
+      },
+      "uri": "spotify:track:2ZRPJQGHl5XTw3TLNa11fn",
+      "name": "The Bell That Couldn't Jingle",
+      "artist": "Bobby Vinton",
+      "durationMs": 140453,
+      "confidence": "exact",
+      "query": "track:\"The Bell That Couldn't Jingle\" artist:\"Bobby Vinton\"",
+      "score": 1.25
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Santa's Gonna Shut 'em Down",
+        "artist": "Untamed Youth"
+      },
+      "uri": "spotify:track:1WwflKU2aobNa3pcKwq7wx",
+      "name": "Santa's Gonna Shut 'Em Down",
+      "artist": "The Untamed Youth",
+      "durationMs": 137733,
+      "confidence": "exact",
+      "query": "track:\"Santa's Gonna Shut 'em Down\" artist:\"Untamed Youth\"",
+      "score": 1.25
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Santa Claus",
+        "artist": "The Woggles"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:0EwuAHdON2ma8UBa7Flpee",
+        "name": "I Saw Mommy Kissing Santa Claus",
+        "artist": "The Ronettes",
+        "durationMs": 161450
+      },
+      "confidence": "missing",
+      "query": "Santa Claus The Woggles",
+      "score": 0
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Teenage Christmas",
+        "artist": "Jacobites"
+      },
+      "uri": "spotify:track:1zXKvks4fMle9anZvvD0EM",
+      "confidence": "promoted",
+      "query": "track:\"Teenage Christmas\" artist:\"Jacobites\"",
+      "score": 0.45,
+      "name": "Teenage Christmas",
+      "artist": "Jacobites, Nikki Sudden, Dave Kusworth",
+      "durationMs": 266066
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Red Lights (Merry Christmas)",
+        "artist": "Dreams So Real"
+      },
+      "uri": "spotify:track:6eB2oMa041bnhzfNk4ibLF",
+      "name": "Red Lights (Merry Christmas)",
+      "artist": "Dreams So Real",
+      "durationMs": 138173,
+      "confidence": "exact",
+      "query": "track:\"Red Lights (Merry Christmas)\" artist:\"Dreams So Real\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Snails Christmas (I Want A New Shell)",
+        "artist": "The Snails"
+      },
+      "uri": "spotify:track:5hVOJ6CgYJWf8gnGkV047m",
+      "name": "Snails Christmas (I Want a New Shell)",
+      "artist": "The Snails",
+      "durationMs": 224225,
+      "confidence": "exact",
+      "query": "track:\"Snails Christmas (I Want A New Shell)\" artist:\"The Snails\"",
+      "score": 1.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Christmas on TV",
+        "artist": "Chris Isaak"
+      },
+      "uri": "spotify:track:51mGaJr2q8RLZvbNcXwwU3",
+      "name": "Christmas On TV",
+      "artist": "Chris Isaak",
+      "durationMs": 138946,
+      "confidence": "exact",
+      "query": "track:\"Christmas on TV\" artist:\"Chris Isaak\"",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Children Go Where I Send Thee (Live)",
+        "artist": "Nick Lowe & Los Straitjackets"
+      },
+      "uri": "spotify:track:6yvlavNq1a2LU3HGEoxPxh",
+      "name": "Children Go Where I Send Thee (Live)",
+      "artist": "Nick Lowe, Los Straitjackets",
+      "durationMs": 178560,
+      "confidence": "exact",
+      "query": "track:\"Children Go Where I Send Thee (Live)\" artist:\"Nick Lowe & Los Straitjackets\"",
+      "score": 1.25
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Little Red Nose",
+        "artist": "Otis Gibbs"
+      },
+      "uri": "spotify:track:2nokZ5DKhV29VLb07xEY14",
+      "name": "Little Red Nose",
+      "artist": "Otis Gibbs",
+      "durationMs": 146104,
+      "confidence": "exact",
+      "query": "track:\"Little Red Nose\" artist:\"Otis Gibbs\"",
+      "score": 1
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Just Me and these Ponies (for Christmas this Year)",
+        "artist": "Corb Lund"
+      },
+      "uri": "spotify:track:5m8NRhEdmgWQZuOfPxYsjc",
+      "name": "Just Me and These Ponies (For Christmas This Year)",
+      "artist": "Corb Lund",
+      "durationMs": 222666,
+      "confidence": "exact",
+      "query": "track:\"Just Me and these Ponies (for Christmas this Year)\" artist:\"Corb Lund\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Santa Can't Stay",
+        "artist": "Dwight Yoakam"
+      },
+      "uri": "spotify:track:4DADFvQqDnIskPsRjhwM8Y",
+      "name": "Santa Can't Stay",
+      "artist": "Dwight Yoakam",
+      "durationMs": 208066,
+      "confidence": "exact",
+      "query": "track:\"Santa Can't Stay\" artist:\"Dwight Yoakam\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Lonesome Christmas",
+        "artist": "Lowell Fulson"
+      },
+      "uri": "spotify:track:6JlqhNk7B9C3t4PZNNmBD6",
+      "name": "Lonesome Christmas",
+      "artist": "Lowell Fulson",
+      "durationMs": 150733,
+      "confidence": "exact",
+      "query": "track:\"Lonesome Christmas\" artist:\"Lowell Fulson\"",
+      "score": 1
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Dance of the Sugar Plum Fairy",
+        "artist": "Etienne Charles"
+      },
+      "uri": "spotify:track:4QTFU7BukoyDtyyemGPNCX",
+      "confidence": "promoted",
+      "query": "Dance of the Sugar Plum Fairy Etienne Charles",
+      "score": 0.35,
+      "name": "Dance of the Sugar Plum Fairy",
+      "artist": "Pyotr Ilyich Tchaikovsky, Lior Rosner, Scott Dunn, Royal Philharmonic Orchestra",
+      "durationMs": 124104
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Christmas Time Again",
+        "artist": "Reuben Anderson"
+      },
+      "uri": "spotify:track:6MXymplydDlUxO3FezqXCe",
+      "name": "Christmas Time Again",
+      "artist": "Reuben Anderson",
+      "durationMs": 170266,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time Again\" artist:\"Reuben Anderson\"",
+      "score": 1.25
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Christmas Is",
+        "artist": "Lou Rawls"
+      },
+      "uri": "spotify:track:3CIpWREfMDslBcFrMUDjPA",
+      "name": "Christmas Is",
+      "artist": "Lou Rawls",
+      "durationMs": 197666,
+      "confidence": "exact",
+      "query": "track:\"Christmas Is\" artist:\"Lou Rawls\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Christmas Love",
+        "artist": "Rotary Connection"
+      },
+      "uri": "spotify:track:2vETTjXh0QRlkUETTlcbOg",
+      "name": "Christmas Love",
+      "artist": "Rotary Connection",
+      "durationMs": 191400,
+      "confidence": "exact",
+      "query": "track:\"Christmas Love\" artist:\"Rotary Connection\"",
+      "score": 1
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Disco Claus",
+        "artist": "THE BIONIC I"
+      },
+      "uri": "spotify:track:6sJOIOTHimdjhhHdrdWOLU",
+      "name": "Disco Claus",
+      "artist": "The Bionic I",
+      "durationMs": 226489,
+      "confidence": "exact",
+      "query": "track:\"Disco Claus\" artist:\"THE BIONIC I\"",
+      "score": 1.25
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Wonderful Christmastime",
+        "artist": "Cassie Ramone"
+      },
+      "uri": "spotify:track:1pFmFY6adzWSkg7N5SQVt0",
+      "name": "Wonderful Christmastime",
+      "artist": "Cassie Ramone",
+      "durationMs": 195480,
+      "confidence": "exact",
+      "query": "track:\"Wonderful Christmastime\" artist:\"Cassie Ramone\"",
+      "score": 1.25
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Earth: The Story So Far",
+        "artist": "Prefab Sprout"
+      },
+      "uri": "spotify:track:1krlSbPcHCoOZrSSkmTS1g",
+      "name": "Earth, the Story So Far",
+      "artist": "Prefab Sprout",
+      "durationMs": 301473,
+      "confidence": "exact",
+      "query": "track:\"Earth: The Story So Far\" artist:\"Prefab Sprout\"",
+      "score": 1.25
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

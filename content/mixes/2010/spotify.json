@@ -1,0 +1,429 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 24,
+  "total": 29,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Santa & The Satellite Pt.1",
+        "artist": "Buchanan & Goodman"
+      },
+      "uri": "spotify:track:0fxZJdtXz2KJSBtXLkJJOw",
+      "name": "Santa & The Satellite - 1957",
+      "artist": "Dickie Goodman",
+      "durationMs": 101693,
+      "confidence": "exact",
+      "query": "Santa & The Satellite Pt.1 Buchanan & Goodman",
+      "score": 0.875
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Have Yourself A Merry Little Christmas",
+        "artist": "The Going Thing"
+      },
+      "uri": null,
+      "name": "Have Yourself A Merry Little Christmas",
+      "artist": "Judy Garland",
+      "durationMs": 162333,
+      "confidence": "missing",
+      "query": "Have Yourself A Merry Little Christmas The Going Thing",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:030mot3ZKR3oskfMsqDB2R",
+        "name": "Have Yourself A Merry Little Christmas",
+        "artist": "Judy Garland",
+        "durationMs": 162333
+      }
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Who Took The Merry Out Of Christmas?",
+        "artist": "The Staple Singers"
+      },
+      "uri": "spotify:track:6mwZCJbeM0yDF5JCDuEspV",
+      "name": "Who Took The Merry Out Of Christmas",
+      "artist": "The Staple Singers",
+      "durationMs": 150880,
+      "confidence": "exact",
+      "query": "track:\"Who Took The Merry Out Of Christmas?\" artist:\"The Staple Singers\"",
+      "score": 1.25
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "God Rest Ye Merry Gentlemen",
+        "artist": "Smokey Robinson & the Miracles"
+      },
+      "uri": "spotify:track:3F8wUyfnCVDBlNCoZOXnTh",
+      "name": "God Rest Ye Merry Gentlemen",
+      "artist": "Smokey Robinson & The Miracles",
+      "durationMs": 189026,
+      "confidence": "exact",
+      "query": "track:\"God Rest Ye Merry Gentlemen\" artist:\"Smokey Robinson & the Miracles\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Christmas Blues",
+        "artist": "Ramsey Lewis Trio"
+      },
+      "uri": "spotify:track:0KyArXxWFOxjKQOxl0P97i",
+      "name": "Christmas Blues",
+      "artist": "Ramsey Lewis Trio",
+      "durationMs": 167506,
+      "confidence": "exact",
+      "query": "track:\"Christmas Blues\" artist:\"Ramsey Lewis Trio\"",
+      "score": 1.25
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Merry Christmas, Baby",
+        "artist": "Charles Brown & Band"
+      },
+      "uri": "spotify:track:4GHG80QW7qKZZTjfMw1QTy",
+      "name": "Merry Christmas, Baby",
+      "artist": "Charles Brown",
+      "durationMs": 173826,
+      "confidence": "exact",
+      "query": "Merry Christmas, Baby Charles Brown & Band",
+      "score": 1.25
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Presents for Christmas",
+        "artist": "Solomon Burke"
+      },
+      "uri": "spotify:track:4fJkHmCq6M5tsbdI0VjKKQ",
+      "name": "Presents for Christmas",
+      "artist": "Solomon Burke",
+      "durationMs": 190733,
+      "confidence": "exact",
+      "query": "track:\"Presents for Christmas\" artist:\"Solomon Burke\"",
+      "score": 1.25
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Sleighride",
+        "artist": "Lloyd Glenn"
+      },
+      "uri": "spotify:track:6COYYRzMP7oibf7Yb7JlFy",
+      "name": "Sleighride",
+      "artist": "Lloyd Glenn Trio",
+      "durationMs": 161868,
+      "confidence": "exact",
+      "query": "track:\"Sleighride\" artist:\"Lloyd Glenn\"",
+      "score": 1.25
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Holiday On Skis",
+        "artist": "Al Caiola & Riz Ortolani"
+      },
+      "uri": "spotify:track:3ufAoiUe2qbqb48rjSgtuo",
+      "name": "Holiday On Skis - 1996 Remaster",
+      "artist": "Al Caiola, Riz Ortolani",
+      "durationMs": 152000,
+      "confidence": "exact",
+      "query": "track:\"Holiday On Skis\" artist:\"Al Caiola & Riz Ortolani\"",
+      "score": 1.05
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Christmas Day",
+        "artist": "Detroit Junior"
+      },
+      "uri": "spotify:track:0txgDYONbucXVWBGpZwvNH",
+      "name": "Christmas Day",
+      "artist": "Detroit Junior",
+      "durationMs": 138120,
+      "confidence": "exact",
+      "query": "track:\"Christmas Day\" artist:\"Detroit Junior\"",
+      "score": 1.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Baby, It's Cold Outside",
+        "artist": "Pearl Bailey & Hot Lips Page"
+      },
+      "uri": "spotify:track:5kvRC6ta4NLMvdtywLk6yD",
+      "name": "Baby, It's Cold Outside",
+      "artist": "Oran 'Hot Lips' Page, Pearl Bailey, Raymond Tunia, Raymond Tunia & His Quartet",
+      "durationMs": 179653,
+      "confidence": "exact",
+      "query": "track:\"Baby, It's Cold Outside\" artist:\"Pearl Bailey & Hot Lips Page\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Twistin' Bells",
+        "artist": "Santo & Johnny"
+      },
+      "uri": null,
+      "name": "Twistin'bells",
+      "artist": "Santo & Johnny",
+      "durationMs": 138019,
+      "confidence": "missing",
+      "query": "track:\"Twistin' Bells\" artist:\"Santo & Johnny\"",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:2ZoIGwdHUOILIsI2ZUeC9l",
+        "name": "Twistin'bells",
+        "artist": "Santo & Johnny",
+        "durationMs": 138019
+      }
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Jingle Bells Part 2",
+        "artist": "Pastor T.L. Barrett"
+      },
+      "uri": "spotify:track:2tPRTYyBDMD01f4YXboqQG",
+      "name": "Jingle Bells, Pt. 2",
+      "artist": "Rev. T.L. Barrett, The Youth For Christ Choir",
+      "durationMs": 191908,
+      "confidence": "exact",
+      "query": "Jingle Bells Part 2 Pastor T.L. Barrett",
+      "score": 0.958
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Holy Babe (edit)",
+        "artist": "Kelly Pace, Aaron Brown, Joe Green, Paul Hayes, Matthew Johnson"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Holy Babe (edit) Kelly Pace, Aaron Brown, Joe Green, Paul Hayes, Matthew Johnson",
+      "score": 0.283
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Santa & The Satellite Pt.2",
+        "artist": "Buchanan & Goodman"
+      },
+      "uri": "spotify:track:2NHinjh9jRIsSHE18mfIwz",
+      "name": "Santa & the Satellite Part 2 - Dickie Goodman Christmas",
+      "artist": "Dickie Goodman",
+      "durationMs": 87480,
+      "confidence": "likely",
+      "query": "Santa & The Satellite Pt.2 Buchanan & Goodman",
+      "score": 0.688
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Winter Wonderland",
+        "artist": "Ruth Welcome"
+      },
+      "uri": null,
+      "name": "Winter Wonderland",
+      "artist": "Amy Grant",
+      "durationMs": 137586,
+      "confidence": "missing",
+      "query": "Winter Wonderland Ruth Welcome",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:5kgjRPsAoCo5yPwgnqUSHI",
+        "name": "Winter Wonderland",
+        "artist": "Amy Grant",
+        "durationMs": 137586
+      }
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "We Four King (Little Drummer Boy)",
+        "artist": "The Blue Hawaiians"
+      },
+      "uri": "spotify:track:4QYdYr6UtBmk2jXhCHEqbB",
+      "name": "We Four King (Little Drummer Boy)",
+      "artist": "The Blue Hawaiians",
+      "durationMs": 169600,
+      "confidence": "exact",
+      "query": "track:\"We Four King (Little Drummer Boy)\" artist:\"The Blue Hawaiians\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Noelle A Hawaii",
+        "artist": "Antena"
+      },
+      "uri": "spotify:track:3Gr6zrfY2p8FZ5eXZFC8r4",
+      "name": "Noelle a Hawaii",
+      "artist": "Antena",
+      "durationMs": 207560,
+      "confidence": "exact",
+      "query": "track:\"Noelle A Hawaii\" artist:\"Antena\"",
+      "score": 1.25
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Time of the Season",
+        "artist": "Isobel Campbell & Mark Lanegan"
+      },
+      "uri": "spotify:track:68sMHECjzyhNRjlO86trXD",
+      "name": "Time of the Season",
+      "artist": "Isobel Campbell, Mark Lanegan",
+      "durationMs": 268253,
+      "confidence": "exact",
+      "query": "track:\"Time of the Season\" artist:\"Isobel Campbell & Mark Lanegan\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Got Something for You",
+        "artist": "Best Coast, Wavves"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Got Something for You Best Coast, Wavves",
+      "score": 0.05
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Must Be Santa",
+        "artist": "Bob Dylan"
+      },
+      "uri": "spotify:track:26H5lCAcFqSSZHGi5iFm71",
+      "name": "Must Be Santa",
+      "artist": "Bob Dylan",
+      "durationMs": 168520,
+      "confidence": "exact",
+      "query": "track:\"Must Be Santa\" artist:\"Bob Dylan\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "The Chipmunk Song",
+        "artist": "Canned Heat"
+      },
+      "uri": "spotify:track:3qBtnewRg6mK2FxXPENCMS",
+      "name": "The Chipmunk Song",
+      "artist": "Canned Heat",
+      "durationMs": 167946,
+      "confidence": "exact",
+      "query": "track:\"The Chipmunk Song\" artist:\"Canned Heat\"",
+      "score": 1
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "(I Want a) Rock and Roll Guitar",
+        "artist": "Johnny Preston"
+      },
+      "uri": "spotify:track:0gpTd8hNP0bLsSGRrRbwY0",
+      "name": "(I Want A) Rock and Roll Guitar",
+      "artist": "Johnny Preston",
+      "durationMs": 193920,
+      "confidence": "exact",
+      "query": "track:\"(I Want a) Rock and Roll Guitar\" artist:\"Johnny Preston\"",
+      "score": 1.25
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "One Of You (In Every Size)",
+        "artist": "Marty Robbins"
+      },
+      "uri": "spotify:track:0g9xfdcCtXs4c03llzjxuF",
+      "name": "One of You (In Every Size)",
+      "artist": "Marty Robbins",
+      "durationMs": 100733,
+      "confidence": "exact",
+      "query": "track:\"One Of You (In Every Size)\" artist:\"Marty Robbins\"",
+      "score": 1.25
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Santy's Movin' On",
+        "artist": "Homer & Jethro"
+      },
+      "uri": "spotify:track:1DPHmFZunCmsUWxklk3c8r",
+      "name": "Santa's Movin' On",
+      "artist": "Homer & Jethro",
+      "durationMs": 142053,
+      "confidence": "likely",
+      "query": "Santy's Movin' On Homer & Jethro",
+      "score": 0.833
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "Rockin' Santa Claus",
+        "artist": "The Moods"
+      },
+      "uri": "spotify:track:6kCTP4ZW19PdUtUiTzsnsO",
+      "name": "Rockin' Santa Claus",
+      "artist": "The Moods, Sarg",
+      "durationMs": 126502,
+      "confidence": "exact",
+      "query": "track:\"Rockin' Santa Claus\" artist:\"The Moods\"",
+      "score": 1.25
+    },
+    {
+      "index": 26,
+      "source": {
+        "name": "Santa Claus",
+        "artist": "Sonny Boy Williamson"
+      },
+      "uri": "spotify:track:2sO857dZy2FNfDGmSAoqW2",
+      "name": "Santa Claus",
+      "artist": "Sonny Boy Williamson II",
+      "durationMs": 162011,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus\" artist:\"Sonny Boy Williamson\"",
+      "score": 1.25
+    },
+    {
+      "index": 27,
+      "source": {
+        "name": "In the Bleak Mid Winter",
+        "artist": "Bert Jansch"
+      },
+      "uri": "spotify:track:1f5rkXB4AQCktkkzDA9YVf",
+      "name": "In The Bleak Mid Winter",
+      "artist": "Bert Jansch",
+      "durationMs": 144040,
+      "confidence": "exact",
+      "query": "track:\"In the Bleak Mid Winter\" artist:\"Bert Jansch\"",
+      "score": 1.25
+    },
+    {
+      "index": 28,
+      "source": {
+        "name": "Happy New Year Blues",
+        "artist": "Mary Harris"
+      },
+      "uri": "spotify:track:6KDqfUjaXiHnMrPEJvtvi7",
+      "name": "Happy New Year Blues",
+      "artist": "Charley Jordan, Mary Harris",
+      "durationMs": 193133,
+      "confidence": "exact",
+      "query": "track:\"Happy New Year Blues\" artist:\"Mary Harris\"",
+      "score": 1.25
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

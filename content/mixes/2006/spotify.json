@@ -1,0 +1,404 @@
+{
+  "playlistId": null,
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 18,
+  "total": 27,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Bright, Bright the Holly Berries",
+        "artist": "Fred Waring and The Pennsylvanians"
+      },
+      "uri": "spotify:track:4TZIC7EuLKyhzzCjtvMcyS",
+      "name": "Bright, Bright The Holly Berries",
+      "artist": "Fred Waring, The Pennsylvanians",
+      "durationMs": 141666,
+      "confidence": "exact",
+      "query": "Bright, Bright the Holly Berries Fred Waring and The Pennsylvanians",
+      "score": 0.85
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Welcome Christmas",
+        "artist": "Califone"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:57JghfzHziZPcEBlpjTssG",
+        "name": "Welcome Christmas",
+        "artist": "Walk off the Earth",
+        "durationMs": 107964
+      },
+      "confidence": "missing",
+      "query": "Welcome Christmas Califone",
+      "score": 0
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Christmas Time Is Here (alternate vocal take)",
+        "artist": "Vince Guaraldi"
+      },
+      "uri": "spotify:track:06Pfxmp9TtC2H00apclouT",
+      "confidence": "promoted",
+      "query": "Christmas Time Is Here (alternate vocal take) Vince Guaraldi",
+      "score": 0.54,
+      "name": "Christmas Time Is Here - Vocal",
+      "artist": "Vince Guaraldi Trio",
+      "durationMs": 166386
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Warm December",
+        "artist": "Julie London"
+      },
+      "uri": "spotify:track:3j1yAhJjqMpZZAWC0vzsFN",
+      "name": "Warm December",
+      "artist": "Julie London",
+      "durationMs": 116506,
+      "confidence": "exact",
+      "query": "track:\"Warm December\" artist:\"Julie London\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Santa Claus, Go Straight to the Ghetto",
+        "artist": "Belle & Sebastian"
+      },
+      "uri": null,
+      "name": "Santa Claus Never Comes to the Ghetto",
+      "artist": "Yellowman",
+      "durationMs": 208426,
+      "confidence": "missing",
+      "query": "Santa Claus, Go Straight to the Ghetto Belle & Sebastian",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:6jYst32bBytm0oBy5ceT7m",
+        "name": "Santa Claus Never Comes to the Ghetto",
+        "artist": "Yellowman",
+        "durationMs": 208426
+      }
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Child's Christmas In Wales",
+        "artist": "John Cale"
+      },
+      "uri": "spotify:track:15Pxddg8arVk79kkCWrQEV",
+      "name": "Child's Christmas in Wales - Remastered 2024",
+      "artist": "John Cale",
+      "durationMs": 200093,
+      "confidence": "exact",
+      "query": "track:\"Child's Christmas In Wales\" artist:\"John Cale\"",
+      "score": 1.083
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Someday At Christmas (Alternate Mix)",
+        "artist": "Stevie Wonder"
+      },
+      "uri": "spotify:track:26VnJhJmNkufkG2UsFfmo2",
+      "name": "Someday At Christmas - Alternate Mix",
+      "artist": "Stevie Wonder",
+      "durationMs": 168586,
+      "confidence": "exact",
+      "query": "track:\"Someday At Christmas (Alternate Mix)\" artist:\"Stevie Wonder\"",
+      "score": 1.25
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Dig That Crazy Santa Claus",
+        "artist": "Oscar McLollie & His Honey Jumpers"
+      },
+      "uri": "spotify:track:22o7sjwJkhActQUCnEWzxI",
+      "name": "Dig That Crazy Santa Claus",
+      "artist": "Oscar McLollie & His Honey Jumpers",
+      "durationMs": 155240,
+      "confidence": "exact",
+      "query": "track:\"Dig That Crazy Santa Claus\" artist:\"Oscar McLollie & His Honey Jumpers\"",
+      "score": 1.25
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "The Christmas Boogie",
+        "artist": "The Davis Sisters"
+      },
+      "uri": "spotify:track:2FvA4htwy5UmK7Heu2HTTV",
+      "name": "The Christmas Boogie",
+      "artist": "The Davis Sisters, Skeeter Davis",
+      "durationMs": 132960,
+      "confidence": "exact",
+      "query": "track:\"The Christmas Boogie\" artist:\"The Davis Sisters\"",
+      "score": 1.25
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "The Christmas Song",
+        "artist": "Jimmy Smith"
+      },
+      "uri": "spotify:track:01Xpn7kMfMWpWG9oEUVmyp",
+      "name": "The Christmas Song",
+      "artist": "Jimmy Smith",
+      "durationMs": 272440,
+      "confidence": "exact",
+      "query": "track:\"The Christmas Song\" artist:\"Jimmy Smith\"",
+      "score": 1.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "I've Got My Love To Keep Me Warm (Psapp's Lady Remix)",
+        "artist": "Les Brown And His Band Of Renown"
+      },
+      "uri": "spotify:track:4czsNybjziKcZQGVRMXSPh",
+      "name": "I've Got My Love To Keep Me Warm - Psapp's Lady Remix",
+      "artist": "Les Brown & His Band Of Renown",
+      "durationMs": 178626,
+      "confidence": "exact",
+      "query": "track:\"I've Got My Love To Keep Me Warm (Psapp's Lady Remix)\" artist:\"Les Brown And His Band Of Renown\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Another Lonely Christmas",
+        "artist": "Prince"
+      },
+      "uri": "spotify:track:26F1nzp6tCtXsiDcBCfZcg",
+      "name": "Another Lonely Christmas",
+      "artist": "Prince",
+      "durationMs": 293813,
+      "confidence": "exact",
+      "query": "track:\"Another Lonely Christmas\" artist:\"Prince\"",
+      "score": 1.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Driving Home for Xmas '95",
+        "artist": "Saint Etienne"
+      },
+      "uri": "spotify:track:5z7VAGliBQc7M0BrTCUpqR",
+      "name": "Driving Home For Christmas",
+      "artist": "Saint Etienne",
+      "durationMs": 150706,
+      "confidence": "exact",
+      "query": "Driving Home for Xmas '95 Saint Etienne",
+      "score": 1.05
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "One Christmas Catalogue",
+        "artist": "Captain Sensible"
+      },
+      "uri": null,
+      "name": "One Christmas Catalogue",
+      "artist": "VH X RR",
+      "durationMs": 242000,
+      "confidence": "missing",
+      "query": "One Christmas Catalogue Captain Sensible",
+      "score": 0,
+      "candidate": {
+        "uri": "spotify:track:6LlIjHDc2MUyMkiyjv79ig",
+        "name": "One Christmas Catalogue",
+        "artist": "VH X RR",
+        "durationMs": 242000
+      }
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "When I Get Home For Christmas",
+        "artist": "Snow Patrol"
+      },
+      "uri": "spotify:track:3KyVary6bJfAK5cZCWgW1j",
+      "name": "When I Get Home for Christmas",
+      "artist": "Snow Patrol",
+      "durationMs": 256773,
+      "confidence": "exact",
+      "query": "track:\"When I Get Home For Christmas\" artist:\"Snow Patrol\"",
+      "score": 1.25
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Last Christmas",
+        "artist": "Erlend Oye"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:7FKUHiRzTxQu0IJHgI3Gxk",
+        "name": "Last Christmas",
+        "artist": "Ernest Noah",
+        "durationMs": 187317
+      },
+      "confidence": "missing",
+      "query": "Last Christmas Erlend Oye",
+      "score": 0
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Sexy Christmas Baby Mine",
+        "artist": "morphine"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Sexy Christmas Baby Mine morphine",
+      "score": 0.2
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Christmas Card From A Hooker In Minneapolis",
+        "artist": "Tom Waits"
+      },
+      "uri": "spotify:track:6BRg8FpfpKUbXeE4Jv7U5u",
+      "name": "Christmas Card From A Hooker In Minneapolis",
+      "artist": "Tom Waits",
+      "durationMs": 272982,
+      "confidence": "exact",
+      "query": "track:\"Christmas Card From A Hooker In Minneapolis\" artist:\"Tom Waits\"",
+      "score": 1.25
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Santa Claus is Back in Town",
+        "artist": "Elvis Presley"
+      },
+      "uri": "spotify:track:5b1jXYUOgAX5QAHXPVHdld",
+      "name": "Santa Claus Is Back In Town",
+      "artist": "Elvis Presley",
+      "durationMs": 145532,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus is Back in Town\" artist:\"Elvis Presley\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Santa to the Moon",
+        "artist": "Sonny Cole"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Santa to the Moon Sonny Cole",
+      "score": 0.25
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Christmas on the Moon",
+        "artist": "Troy Hess"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:1JqoMqbhfpPGIgBqLEDeE3",
+        "name": "Christmas Morning",
+        "artist": "TROY",
+        "durationMs": 172297
+      },
+      "confidence": "missing",
+      "query": "Christmas on the Moon Troy Hess",
+      "score": 0
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "God Is My Santa Claus",
+        "artist": "Hank Snow"
+      },
+      "uri": "spotify:track:2M6SskEn5g6TdxOVMqDXXj",
+      "name": "God Is My Santa Claus",
+      "artist": "Hank Snow",
+      "durationMs": 179985,
+      "confidence": "exact",
+      "query": "track:\"God Is My Santa Claus\" artist:\"Hank Snow\"",
+      "score": 1.25
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Gloria (In Excelsis Deo)",
+        "artist": "The Tryfles"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:0aKUktm0u2VMJSKboCnUQA",
+        "name": "Gloria In Exelcis Deo",
+        "artist": "Jeroen Granneman",
+        "durationMs": 143881
+      },
+      "confidence": "missing",
+      "query": "Gloria (In Excelsis Deo) The Tryfles",
+      "score": 0
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Le Twist Du Père Noël",
+        "artist": "Les Chaussettes Noires"
+      },
+      "uri": "spotify:track:7fUTZCLNm1vKVhzlyBeanv",
+      "name": "Le twist du Père Noël",
+      "artist": "Les Chaussettes Noires",
+      "durationMs": 122626,
+      "confidence": "exact",
+      "query": "track:\"Le Twist Du Père Noël\" artist:\"Les Chaussettes Noires\"",
+      "score": 1.25
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Thanks For Christmas",
+        "artist": "The Three Wise Men (aka XTC)"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": "Thanks For Christmas The Three Wise Men (aka XTC)",
+      "score": 0.167
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "The Bells Of St. Mary",
+        "artist": "Bob B Soxx And the Blue Jeans"
+      },
+      "uri": "spotify:track:1ktQ6en7c8R42MNaTMS6kW",
+      "name": "The Bells of St. Mary",
+      "artist": "Bob B. Soxx & The Blue Jeans",
+      "durationMs": 178738,
+      "confidence": "exact",
+      "query": "track:\"The Bells Of St. Mary\" artist:\"Bob B Soxx And the Blue Jeans\"",
+      "score": 1.25
+    },
+    {
+      "index": 26,
+      "source": {
+        "name": "Merry Christmas You Suckers",
+        "artist": "Paddy Roberts"
+      },
+      "uri": "spotify:track:2aM6EQvKwXKcHuc316RRNa",
+      "name": "Merry Christmas You Suckers - Remastered",
+      "artist": "Paddy Roberts",
+      "durationMs": 150105,
+      "confidence": "exact",
+      "query": "track:\"Merry Christmas You Suckers\" artist:\"Paddy Roberts\"",
+      "score": 0.9
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

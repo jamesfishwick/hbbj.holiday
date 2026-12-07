@@ -1,0 +1,375 @@
+{
+  "playlistId": "5yCN0I5d1CNA16U6Mt298W",
+  "matchedAt": "2026-12-06",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 26,
+  "total": 26,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Zat You Santa Claus",
+        "artist": "Buster Poindexter And His Banshees Of Blue"
+      },
+      "uri": "spotify:track:7yWvfjHRAsf9QD48Nl6VpH",
+      "name": "Zat You Santa Claus",
+      "artist": "Buster Poindexter And His Banshees Of Blue",
+      "durationMs": 168280,
+      "confidence": "exact",
+      "query": "track:\"Zat You Santa Claus\" artist:\"Buster Poindexter And His Banshees Of Blue\"",
+      "score": 1
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Esta noche es Nochebuena",
+        "artist": "Los Chunguitos"
+      },
+      "uri": "spotify:track:6pC1M6oEqPwZ7qtVoAsMYm",
+      "name": "Esta noche es Nochebuena",
+      "artist": "Los Chunguitos",
+      "durationMs": 161040,
+      "confidence": "exact",
+      "query": "track:\"Esta noche es Nochebuena\" artist:\"Los Chunguitos\"",
+      "score": 1
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Santa's Gone Surfin'",
+        "artist": "The Malibooz"
+      },
+      "uri": "spotify:track:6iCrAz0B1qECjQ38IeueKo",
+      "name": "Santa's Gone Surfin'",
+      "artist": "The Malibooz",
+      "durationMs": 198693,
+      "confidence": "exact",
+      "query": "track:\"Santa's Gone Surfin'\" artist:\"The Malibooz\"",
+      "score": 1
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Merry Merry Christmas Time (For My Baby)",
+        "artist": "Ronnie Martin"
+      },
+      "uri": "spotify:track:3DHmsES05u3fv0tvXNFWj1",
+      "name": "Merry Merry Christmas Time (For My Baby)",
+      "artist": "Ronnie Martin",
+      "durationMs": 200000,
+      "confidence": "exact",
+      "query": "track:\"Merry Merry Christmas Time (For My Baby)\" artist:\"Ronnie Martin\"",
+      "score": 1
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Love-In (December)",
+        "artist": "Hal Blaine"
+      },
+      "uri": "spotify:track:30sSbZ9qQRNm9PDkwUsVDR",
+      "name": "Love-In (December)",
+      "artist": "Hal Blaine",
+      "durationMs": 144293,
+      "confidence": "exact",
+      "query": "track:\"Love-In (December)\" artist:\"Hal Blaine\"",
+      "score": 1
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Little Christmas Tree",
+        "artist": "Kadhja Bonet"
+      },
+      "uri": "spotify:track:4iV06UBcBJuU1ENSAHIsZF",
+      "name": "Little Christmas Tree",
+      "artist": "Kadhja Bonet",
+      "durationMs": 190561,
+      "confidence": "exact",
+      "query": "track:\"Little Christmas Tree\" artist:\"Kadhja Bonet\"",
+      "score": 1
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "In the Bleak Midwinter",
+        "artist": "Marika Hackman"
+      },
+      "uri": "spotify:track:7sTwoM2TmxKUWkO1JcHAU8",
+      "name": "In the Bleak Midwinter",
+      "artist": "Marika Hackman",
+      "durationMs": 169253,
+      "confidence": "exact",
+      "query": "track:\"In the Bleak Midwinter\" artist:\"Marika Hackman\"",
+      "score": 1
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Rudolph the Red Nosed Reindeer",
+        "artist": "Galaxies"
+      },
+      "uri": "spotify:track:4Zs3kCbV56mllpexLdztUQ",
+      "name": "Rudolph the Red Nosed Reindeer",
+      "artist": "Galaxies",
+      "durationMs": 158800,
+      "confidence": "exact",
+      "query": "track:\"Rudolph the Red Nosed Reindeer\" artist:\"Galaxies\"",
+      "score": 1
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Uncomfortable Christmas",
+        "artist": "CMAT, Junior Brother"
+      },
+      "uri": "spotify:track:4QlHoSsiAz00ycfoYZWPGp",
+      "name": "Uncomfortable Christmas",
+      "artist": "CMAT, Junior Brother",
+      "durationMs": 191672,
+      "confidence": "exact",
+      "query": "track:\"Uncomfortable Christmas\" artist:\"CMAT, Junior Brother\"",
+      "score": 1
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Joy to the World",
+        "artist": "R. Stevie Moore"
+      },
+      "uri": "spotify:track:6uKc6p89r5W60SF7yfWcYs",
+      "name": "Joy to the World",
+      "artist": "R. Stevie Moore",
+      "durationMs": 117388,
+      "confidence": "exact",
+      "query": "track:\"Joy to the World\" artist:\"R. Stevie Moore\"",
+      "score": 1
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Christmas Vacation",
+        "artist": "Descendents"
+      },
+      "uri": "spotify:track:4RYoD9TS5gUbYsTTsHZuZx",
+      "name": "Christmas Vacation",
+      "artist": "Descendents",
+      "durationMs": 159266,
+      "confidence": "exact",
+      "query": "track:\"Christmas Vacation\" artist:\"Descendents\"",
+      "score": 1
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Hello Santa",
+        "artist": "Gail Angelos"
+      },
+      "uri": "spotify:track:0FLVWymF6lxtmSamgTFz4t",
+      "name": "Hello Santa",
+      "artist": "Gail Angelos",
+      "durationMs": 178760,
+      "confidence": "exact",
+      "query": "track:\"Hello Santa\" artist:\"Gail Angelos\"",
+      "score": 1
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Christmas Without Daddy",
+        "artist": "Loretta Lynn"
+      },
+      "uri": "spotify:track:44ola4rfa3P10yzhHuerVc",
+      "name": "Christmas Without Daddy",
+      "artist": "Loretta Lynn",
+      "durationMs": 129692,
+      "confidence": "exact",
+      "query": "track:\"Christmas Without Daddy\" artist:\"Loretta Lynn\"",
+      "score": 1
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Blue Christmas",
+        "artist": "Joel Paterson"
+      },
+      "uri": "spotify:track:45IRXSJkD2JobyVOw3X58h",
+      "name": "Blue Christmas",
+      "artist": "Joel Paterson",
+      "durationMs": 176821,
+      "confidence": "exact",
+      "query": "track:\"Blue Christmas\" artist:\"Joel Paterson\"",
+      "score": 1
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "LAST CHRISTMAS - cumbia",
+        "artist": "FACHOSO"
+      },
+      "uri": "spotify:track:6Sae0btC8MAYQnGTjEvBaW",
+      "name": "LAST CHRISTMAS - cumbia",
+      "artist": "FACHOSO",
+      "durationMs": 272747,
+      "confidence": "exact",
+      "query": "track:\"LAST CHRISTMAS - cumbia\" artist:\"FACHOSO\"",
+      "score": 1
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Ce monde en bonbon",
+        "artist": "Paolo NoËl"
+      },
+      "uri": "spotify:track:6ZMBbTPynf0ZLBCZRvOb85",
+      "name": "Ce monde en bonbon",
+      "artist": "Paolo NoËl",
+      "durationMs": 156066,
+      "confidence": "exact",
+      "query": "track:\"Ce monde en bonbon\" artist:\"Paolo NoËl\"",
+      "score": 1
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Christmas Vibes",
+        "artist": "Half Pint"
+      },
+      "uri": "spotify:track:4Ad6MRhnQxwC2VyilaMZa2",
+      "name": "Christmas Vibes",
+      "artist": "Half Pint",
+      "durationMs": 291133,
+      "confidence": "exact",
+      "query": "track:\"Christmas Vibes\" artist:\"Half Pint\"",
+      "score": 1
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Get Down Santa",
+        "artist": "The Jive Turkeys"
+      },
+      "uri": "spotify:track:5LCxhiTXNJALFfk8r7tVKe",
+      "name": "Get Down Santa",
+      "artist": "The Jive Turkeys, Leroi Conroy",
+      "durationMs": 180998,
+      "confidence": "exact",
+      "query": "track:\"Get Down Santa\" artist:\"The Jive Turkeys\"",
+      "score": 1
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Santa Claus Got Stuck (In My Chimney)",
+        "artist": "Ella Fitzgerald"
+      },
+      "uri": "spotify:track:65GFlQmAlCGFOhKHQUxWEJ",
+      "name": "Santa Claus Got Stuck (In My Chimney)",
+      "artist": "Ella Fitzgerald",
+      "durationMs": 189497,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus Got Stuck (In My Chimney)\" artist:\"Ella Fitzgerald\"",
+      "score": 1
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Sock It to 'em Santa",
+        "artist": "Joe Shinall"
+      },
+      "uri": "spotify:track:3Icxaq0vCq2WGseZRkgwEO",
+      "name": "Sock It to 'em Santa",
+      "artist": "Joe Shinall",
+      "durationMs": 137926,
+      "confidence": "exact",
+      "query": "track:\"Sock It to 'em Santa\" artist:\"Joe Shinall\"",
+      "score": 1
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Christmas Time",
+        "artist": "Sugar Minott"
+      },
+      "uri": "spotify:track:3WvqLquYqiOEPnL0p9jdUM",
+      "name": "Christmas Time",
+      "artist": "Sugar Minott",
+      "durationMs": 223693,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time\" artist:\"Sugar Minott\"",
+      "score": 1
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Party for Santa Claus",
+        "artist": "Lord Nelson"
+      },
+      "uri": "spotify:track:2BYMfnNmng9E0e1YpsBToD",
+      "name": "Party for Santa Claus",
+      "artist": "Lord Nelson",
+      "durationMs": 169466,
+      "confidence": "exact",
+      "query": "track:\"Party for Santa Claus\" artist:\"Lord Nelson\"",
+      "score": 1
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Snow - Alternate Version",
+        "artist": "Harry Nilsson"
+      },
+      "uri": "spotify:track:6SqJRpTsQgQ0PAtWtjI82B",
+      "name": "Snow - Alternate Version",
+      "artist": "Harry Nilsson",
+      "durationMs": 147066,
+      "confidence": "exact",
+      "query": "track:\"Snow - Alternate Version\" artist:\"Harry Nilsson\"",
+      "score": 1
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Winter Song - 2004 Digital Remaster",
+        "artist": "Lindisfarne"
+      },
+      "uri": "spotify:track:33abL75aBh0K0zUEeIs99p",
+      "name": "Winter Song",
+      "artist": "Lindisfarne",
+      "durationMs": 309786,
+      "confidence": "likely",
+      "query": "track:\"Winter Song\" artist:\"Lindisfarne\"",
+      "score": 0.7
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Christmas Day",
+        "artist": "Jim White"
+      },
+      "uri": "spotify:track:4kB3zFiHZbsjKlwXcKldzb",
+      "name": "Christmas Day",
+      "artist": "Jim White",
+      "durationMs": 436306,
+      "confidence": "exact",
+      "query": "track:\"Christmas Day\" artist:\"Jim White\"",
+      "score": 1
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "Welcome Christmas - 2021 Remaster",
+        "artist": "Love Spirals Downwards"
+      },
+      "uri": "spotify:track:2RFRU8yVtGvSqTPV2yLfG9",
+      "name": "Welcome Christmas",
+      "artist": "Love Spirals Downwards",
+      "durationMs": 221000,
+      "confidence": "likely",
+      "query": "track:\"Welcome Christmas\" artist:\"Love Spirals Downwards\"",
+      "score": 0.75
+    }
+  ],
+  "scorer": 2,
+  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+}

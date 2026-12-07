@@ -4,6 +4,7 @@
   "description": "A Next.js template for a blog website.",
   "private": true,
   "scripts": {
+    "prepare": "husky",
     "dev": "next dev",
     "build": "pnpm exec biome check . && next build",
     "start": "npx serve out",
@@ -16,13 +17,15 @@
     "lint": "biome check .",
     "lint:fix": "biome check --write .",
     "format": "biome format --write .",
-    "prebuild": "node scripts/generate-search-data.mjs && node scripts/generate-sitemap.mjs"
+    "prebuild": "node scripts/generate-search-data.mjs && node scripts/generate-sitemap.mjs",
+    "spotify:match": "node --env-file=.env scripts/spotify/match-tracks.mjs",
+    "spotify:report": "node scripts/spotify/match-tracks.mjs --report",
+    "peaks": "node scripts/generate-waveform-peaks.mjs"
   },
   "dependencies": {
     "caniuse-lite": "^1.0.30001830",
     "clsx": "^1.1.1",
     "feed": "^4.2.2",
-    "husky": "^7.0.4",
     "lint-staged": "^13.1.0",
     "m3u8-parser": "^7.1.0",
     "next": "^15.5.4",
@@ -30,25 +33,26 @@
     "prop-types": "^15.8.1",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-jinke-music-player": "^4.19.1",
     "react-markdown": "^5.0.3",
     "typeface-merriweather": "^1.1.13",
-    "typeface-open-sans": "^1.1.13"
+    "typeface-open-sans": "^1.1.13",
+    "wavesurfer.js": "^8.1.1"
   },
   "devDependencies": {
     "@biomejs/biome": "^2.3.8",
     "@playwright/test": "^1.48.2",
     "@tailwindcss/typography": "^0.5.15",
+    "@testing-library/dom": "^10.4.0",
     "@testing-library/jest-dom": "^6.9.1",
     "@testing-library/react": "^16.1.0",
     "@types/react": "^18.3.12",
     "autoprefixer": "^10.4.22",
     "gray-matter": "^4.0.3",
+    "husky": "^9.1.7",
     "jest": "^30.2.0",
     "jest-environment-jsdom": "^30.2.0",
     "postcss": "^8.5.6",
-    "tailwindcss": "^3.4.17",
-    "@testing-library/dom": "^10.4.0"
+    "tailwindcss": "^3.4.17"
   },
   "husky": {
     "hooks": {
