@@ -39,7 +39,10 @@ function plan(args) {
   return r;
 }
 
-function writeYear(year, { scorer, uri = true, weak = false, playlistId = null }) {
+function writeYear(
+  year,
+  { scorer, uri = true, weak = false, rejected = false, playlistId = null }
+) {
   const d = path.join(dir, 'content/mixes', year);
   fs.mkdirSync(d, { recursive: true });
   fs.writeFileSync(
@@ -54,7 +57,7 @@ function writeYear(year, { scorer, uri = true, weak = false, playlistId = null }
       index: 0,
       source: { name: 'One', artist: 'A' },
       uri: uri ? 'spotify:track:aaa' : null,
-      confidence: weak ? 'weak' : 'exact',
+      confidence: rejected ? 'rejected' : weak ? 'weak' : 'exact',
     },
   ];
   fs.writeFileSync(path.join(d, 'spotify.json'), `${JSON.stringify(sidecar, null, 2)}\n`);
@@ -68,6 +71,8 @@ beforeAll(() => {
   writeYear('2003', { scorer: 2, playlistId: 'abc123' });
   writeYear('2004', { scorer: 2, uri: false });
   writeYear('2005', { scorer: 2, weak: true, uri: false });
+  // A reviewed non-match: rejected, no uri, and it must not block.
+  writeYear('2006', { scorer: 2, rejected: true, uri: false });
 });
 
 afterAll(() => {
@@ -121,6 +126,14 @@ describe('create-playlists plan output', () => {
 
   test('--replace does not waive an unreviewed weak row', () => {
     expect(plan(['2005', '--replace']).out).toMatch(/2005\s+.*BLOCKED/);
+  });
+
+  test('a rejected row does not block, so a reviewed year can publish', () => {
+    // 2006's only row is a reviewed non-match, so there is nothing to publish
+    // and nothing unreviewed either. It reads BLOCKED on `empty`, never `weak`.
+    const out = plan(['2006']).out;
+    expect(out).toContain('no matched tracks');
+    expect(out).not.toContain('weak match');
   });
 
   test('a year with no sidecar at all is refused before any network call', () => {

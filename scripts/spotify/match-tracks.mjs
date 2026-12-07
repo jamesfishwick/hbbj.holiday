@@ -10,7 +10,8 @@
 //   node --env-file=.env scripts/spotify/match-tracks.mjs --force       # ignore resume
 //   node --env-file=.env scripts/spotify/match-tracks.mjs --list        # no network
 //   node --env-file=.env scripts/spotify/match-tracks.mjs --report      # review misses
-//   node scripts/spotify/match-tracks.mjs --promote 2006 2 <uri>        # resolve one row
+//   node scripts/spotify/match-tracks.mjs --promote 2006 2 <uri>        # accept one row
+//   node scripts/spotify/match-tracks.mjs --reject 2006 2               # refuse one row
 //
 // Writes content/mixes/<year>/spotify.json. Re-running RESUMES rather than
 // overwriting: a year whose sidecar already carries the current SCORER_VERSION is
@@ -288,7 +289,10 @@ function report() {
         // next matcher run overwrites the uri a person chose.
         console.log(`      promote with: "uri": "${r.candidate.uri}", "confidence": "promoted"`);
         console.log(
-          `      or run: node scripts/spotify/match-tracks.mjs --promote ${year} ${r.index} ${r.candidate.uri}`
+          `      accept: node scripts/spotify/match-tracks.mjs --promote ${year} ${r.index} ${r.candidate.uri}`
+        );
+        console.log(
+          `      refuse: node scripts/spotify/match-tracks.mjs --reject ${year} ${r.index}`
         );
       }
     }
@@ -318,10 +322,17 @@ function report() {
   }
 }
 
+// The two human verdicts on a reviewed row. 'promoted' accepts the candidate,
+// 'rejected' records that it is not the recording. Both are carried across a
+// re-match and neither counts as an unreviewed weak row, so a reviewer can
+// actually clear a year. Without the refusing half, a correctly reviewed
+// non-match stayed `weak` and blocked its year forever.
+const HUMAN_VERDICTS = ['promoted', 'rejected'];
+
 // Resolve one reviewed row. The contract is that a promotion sets BOTH the uri
 // and confidence: 'promoted', because the publish guard counts rows by
 // confidence and the matcher only carries a row across a re-match when it reads
-// 'promoted'. Doing it here means a reviewer cannot perform half of it.
+// a human verdict. Doing it here means a reviewer cannot perform half of it.
 function promoteRow(year, index, uri) {
   const p = path.join(MIXES_DIR, year, 'spotify.json');
   const { data, unreadable } = readSidecar(year);
@@ -367,8 +378,62 @@ function promoteRow(year, index, uri) {
   console.log(`  ${year} now ${data.matched}/${data.tracks.length} matched`);
 }
 
+// Record that a candidate is NOT the recording. Keeps the candidate for the
+// record, so the decision names a specific rejected recording, and drops the uri.
+function rejectRow(year, index) {
+  const p = path.join(MIXES_DIR, year, 'spotify.json');
+  const { data, unreadable } = readSidecar(year);
+  if (unreadable) {
+    console.error(`${p}: unreadable, refusing to edit it`);
+    process.exit(1);
+  }
+  if (data === null) {
+    console.error(`${p}: no sidecar for ${year}; match it first`);
+    process.exit(1);
+  }
+  const row = data.tracks.find((t) => t.index === Number(index));
+  if (row === undefined) {
+    console.error(`${year} has no row at index ${index}`);
+    process.exit(1);
+  }
+
+  const was = row.confidence;
+  if (row.uri && !row.candidate) {
+    row.candidate = {
+      uri: row.uri,
+      name: row.name,
+      artist: row.artist,
+      durationMs: row.durationMs,
+    };
+  }
+  row.uri = null;
+  row.confidence = 'rejected';
+  data.matched = data.tracks.filter((t) => t.uri).length;
+  fs.writeFileSync(p, `${JSON.stringify(data, null, 2)}\n`);
+
+  const after = readSidecar(year).data.tracks.find((t) => t.index === Number(index));
+  if (after.confidence !== 'rejected' || after.uri !== null) {
+    console.error(`${p}: write did not take effect`);
+    process.exit(1);
+  }
+  console.log(`${year}[${index}] ${was} -> rejected`);
+  console.log(`  ${after.source.name} - ${after.source.artist}`);
+  console.log(
+    `  refused: ${after.candidate?.name ?? '(nothing)'} - ${after.candidate?.artist ?? ''}`
+  );
+  console.log(`  ${year} now ${data.matched}/${data.tracks.length} matched`);
+}
+
 const args = process.argv.slice(2);
-if (args.includes('--promote')) {
+if (args.includes('--reject')) {
+  const at = args.indexOf('--reject');
+  const [year, index] = args.slice(at + 1, at + 3);
+  if (!year || index === undefined) {
+    console.error('usage: --reject <year> <index>');
+    process.exit(1);
+  }
+  rejectRow(year, index);
+} else if (args.includes('--promote')) {
   const at = args.indexOf('--promote');
   const [year, index, uri] = args.slice(at + 1, at + 4);
   if (!year || index === undefined || !uri) {
@@ -451,7 +516,7 @@ if (args.includes('--promote')) {
     // matcher must not silently throw those away, so they are carried across.
     const promoted = new Map();
     for (const row of existing?.tracks ?? []) {
-      if (row.confidence === 'promoted') promoted.set(row.index, row);
+      if (HUMAN_VERDICTS.includes(row.confidence)) promoted.set(row.index, row);
     }
 
     process.stdout.write(`${year}: ${tracks.length} tracks `);

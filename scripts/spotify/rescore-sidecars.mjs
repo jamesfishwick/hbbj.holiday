@@ -82,8 +82,9 @@ for (const year of fs.readdirSync(MIXES_DIR).sort()) {
   let dropped = 0;
   for (const [index, row] of data.tracks.entries()) {
     // A promotion is a person's decision and outranks any rule.
-    if (row.confidence === 'promoted') {
-      kept += 1;
+    // A human verdict in either direction outranks any rule and is left alone.
+    if (row.confidence === 'promoted' || row.confidence === 'rejected') {
+      if (row.uri) kept += 1;
       continue;
     }
 

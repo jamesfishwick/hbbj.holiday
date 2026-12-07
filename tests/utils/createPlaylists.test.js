@@ -71,6 +71,45 @@ describe('blockersFor', () => {
     expect(found.map((b) => b.kind).sort()).toEqual(['empty', 'has-id', 'scorer', 'weak']);
   });
 
+  test('a reviewed row does not block, in either verdict', () => {
+    // The publish gate counts `weak`, which is what an UNREVIEWED ambiguous row
+    // reads. A reviewer's decision has to clear it in both directions: without
+    // the refusing half, a correctly rejected non-match blocked its year forever.
+    for (const verdict of ['promoted', 'rejected']) {
+      const found = blockersFor({
+        sidecar: {
+          scorer: SCORER,
+          tracks: [
+            { index: 0, uri: 'spotify:track:a', confidence: 'exact' },
+            {
+              index: 1,
+              uri: verdict === 'promoted' ? 'spotify:track:b' : null,
+              confidence: verdict,
+            },
+          ],
+        },
+        playlistId: null,
+        scorerVersion: SCORER,
+      });
+      expect(found.map((b) => b.kind)).toEqual([]);
+    }
+  });
+
+  test('an unreviewed weak row still blocks', () => {
+    const found = blockersFor({
+      sidecar: {
+        scorer: SCORER,
+        tracks: [
+          { index: 0, uri: 'spotify:track:a', confidence: 'exact' },
+          { index: 1, uri: null, confidence: 'weak' },
+        ],
+      },
+      playlistId: null,
+      scorerVersion: SCORER,
+    });
+    expect(found.map((b) => b.kind)).toEqual(['weak']);
+  });
+
   test('a sidecar with no tracks array does not throw', () => {
     expect(() =>
       blockersFor({ sidecar: { scorer: SCORER }, playlistId: null, scorerVersion: SCORER })
