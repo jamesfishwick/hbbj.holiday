@@ -17,48 +17,132 @@ export function Layout({ children }) {
 
       {/* Christmas lights */}
       <ul className="lightrope" aria-hidden="true">
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
-        <li></li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
+        <li>
+          <span />
+        </li>
       </ul>
       {/* ... end lights */}
 

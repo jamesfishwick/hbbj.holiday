@@ -4,18 +4,22 @@ import PropTypes from 'prop-types';
 /**
  * Thin wrapper over `next/image`.
  *
- * This replaced a hand-rolled <picture> built on next-optimized-images, where
- * webp conversion, the blur placeholder and the srcset each came from a separate
- * webpack loader. next/image does all three from one static import, so callers
- * now pass a single `src` instead of the old src/webpSrc/previewSrc trio.
+ * Takes a single static image import. Its intrinsic width and height come from
+ * that object, which is what keeps the card from reflowing when the image
+ * arrives. Resizing happens in the loader configured in next.config.js.
  */
 export function Image({ alt, src, className, sizes, priority = false }) {
-  // A `require()`d asset arrives as an ES module namespace under some configs
-  // and as the bare object under others.
+  // A `require()`d asset arrives as an ES module namespace when webpack emits
+  // ES module syntax for it, and as the bare object when it does not.
   const image = src?.default ?? src;
 
   if (!image?.src) {
-    return null;
+    // next/image needs intrinsic dimensions, and only a static import object
+    // carries them. Returning nothing here is an invisible hole in the page,
+    // so fail at build time where every call site is resolved.
+    throw new Error(
+      `Image: expected a static image import for alt="${alt}", received ${typeof image}.`
+    );
   }
 
   return (
@@ -25,16 +29,21 @@ export function Image({ alt, src, className, sizes, priority = false }) {
       className={className}
       sizes={sizes}
       priority={priority}
-      // Width and height come from the static import, which is what stops the
-      // card reflowing when the image arrives.
-      placeholder={image.blurDataURL ? 'blur' : 'empty'}
+      // A blur placeholder is inline base64 in the document, so it only earns
+      // its bytes above the fold. Passing 'blur' without a blurDataURL throws.
+      placeholder={priority && image.blurDataURL ? 'blur' : 'empty'}
     />
   );
 }
 
 Image.propTypes = {
   alt: PropTypes.string.isRequired,
-  src: PropTypes.oneOfType([PropTypes.string, PropTypes.object]).isRequired,
+  // A static import object, bare or as an ES module namespace. A string is not
+  // accepted: it carries no intrinsic dimensions for next/image to size from.
+  src: PropTypes.oneOfType([
+    PropTypes.shape({ src: PropTypes.string.isRequired }),
+    PropTypes.shape({ default: PropTypes.shape({ src: PropTypes.string.isRequired }).isRequired }),
+  ]).isRequired,
   className: PropTypes.string,
   sizes: PropTypes.string,
   priority: PropTypes.bool,

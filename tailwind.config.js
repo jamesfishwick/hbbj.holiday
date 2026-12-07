@@ -18,7 +18,6 @@ const defaultSerif = ['Georgia', 'Cambria', '"Times New Roman"', 'Times', 'serif
 
 module.exports = {
   content: ['./components/**/*.{js,ts,jsx,tsx,css}', './pages/**/*.{js,ts,jsx,tsx}'],
-  safelist: [{ pattern: /blur$/ }],
   darkMode: 'class',
   theme: {
     extend: {

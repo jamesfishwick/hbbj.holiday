@@ -7,7 +7,7 @@
     "prepare": "husky",
     "dev": "next dev",
     "build": "pnpm exec biome check . && next build",
-    "start": "next start",
+    "start": "npx serve out",
     "cache-posts": "node utils/cache.js",
     "generate-search": "node scripts/generate-search-data.mjs",
     "test": "jest --coverage",
@@ -34,7 +34,6 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "react-markdown": "^5.0.3",
-    "sharp": "^0.33.5",
     "typeface-merriweather": "^1.1.13",
     "typeface-open-sans": "^1.1.13",
     "wavesurfer.js": "^8.1.1"
@@ -53,8 +52,7 @@
     "jest": "^30.2.0",
     "jest-environment-jsdom": "^30.2.0",
     "postcss": "^8.5.6",
-    "tailwindcss": "^3.4.17",
-    "webpack": "^5.0.0"
+    "tailwindcss": "^3.4.17"
   },
   "husky": {
     "hooks": {
@@ -72,14 +70,6 @@
     "blog",
     "template"
   ],
-  "resolutions": {
-    "sharp": "^0.33.5"
-  },
-  "pnpm": {
-    "overrides": {
-      "sharp": "^0.33.5"
-    }
-  },
   "volta": {
     "node": "20.18.2"
   },

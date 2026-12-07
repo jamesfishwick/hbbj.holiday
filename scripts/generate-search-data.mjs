@@ -5,7 +5,7 @@ import { getSortedMixes } from '../utils/mixes.mjs';
 /**
  * Generate search data from all mixes for client-side search
  */
-async function generateSearchData() {
+export async function generateSearchData() {
   try {
     const mixes = await getSortedMixes();
 
@@ -31,14 +31,19 @@ async function generateSearchData() {
       process.env.SEARCH_DATA_OUTPUT || path.join(process.cwd(), 'public', 'search-data.json');
     fs.writeFileSync(outputPath, JSON.stringify(searchData, null, 2), 'utf8');
 
-    if (process.env.NODE_ENV !== 'production') {
-      console.log(`✓ Search data generated: ${searchData.length} mixes indexed`);
-      console.log(`  Output: ${outputPath}`);
-    }
+    // Logged unconditionally: a redirected destination is exactly the thing a
+    // build log needs to show, and gating it on NODE_ENV hid it in production.
+    console.log(`Search data generated: ${searchData.length} mixes indexed`);
+    console.log(`  Output: ${outputPath}`);
+
+    return { outputPath, count: searchData.length };
   } catch (err) {
     console.error('Error generating search data:', err);
     process.exit(1);
   }
 }
 
-generateSearchData();
+// Only self-run as a script. Importing it (from a test) should not write.
+if (import.meta.url === `file://${process.argv[1]}`) {
+  generateSearchData();
+}

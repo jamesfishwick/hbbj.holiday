@@ -13,8 +13,9 @@ jest.mock('../../utils/mixes.mjs', () => ({
 
 describe('Search Data Generation', () => {
   let getSortedMixes;
-  // Never the real public/search-data.json: this suite unlinks the file it
-  // points at, and deleting the live search index is not the test's business.
+  // The generator writes wherever SEARCH_DATA_OUTPUT points. Aim it at a temp
+  // directory so the suite exercises the real script without overwriting the
+  // committed index.
   const outputDir = fs.mkdtempSync(path.join(os.tmpdir(), 'search-data-'));
   const outputPath = path.join(outputDir, 'search-data.json');
   process.env.SEARCH_DATA_OUTPUT = outputPath;
@@ -67,23 +68,9 @@ describe('Search Data Generation', () => {
 
     getSortedMixes.mockResolvedValue(mockMixes);
 
-    // Dynamically import and run the generation script logic
-    const { getSortedMixes: getMixes } = await import('../../utils/mixes.mjs');
-    const mixes = await getMixes();
-
-    // Generate search data
-    const searchData = mixes.map((mix) => ({
-      id: mix.slug,
-      title: mix.frontmatter.title,
-      description: mix.frontmatter.description || '',
-      contentPreview: mix.content ? mix.content.substring(0, 500) : '',
-      tracks: mix.playlist
-        ? mix.playlist.map((track) => ({
-            name: track.name,
-            artist: track.singer,
-          }))
-        : [],
-    }));
+    const { generateSearchData } = await import('../../scripts/generate-search-data.mjs');
+    await generateSearchData();
+    const searchData = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
 
     // Verify structure
     expect(searchData).toHaveLength(2);
@@ -114,21 +101,9 @@ describe('Search Data Generation', () => {
 
     getSortedMixes.mockResolvedValue(mockMixes);
 
-    const { getSortedMixes: getMixes } = await import('../../utils/mixes.mjs');
-    const mixes = await getMixes();
-
-    const searchData = mixes.map((mix) => ({
-      id: mix.slug,
-      title: mix.frontmatter.title,
-      description: mix.frontmatter.description || '',
-      contentPreview: mix.content ? mix.content.substring(0, 500) : '',
-      tracks: mix.playlist
-        ? mix.playlist.map((track) => ({
-            name: track.name,
-            artist: track.singer,
-          }))
-        : [],
-    }));
+    const { generateSearchData } = await import('../../scripts/generate-search-data.mjs');
+    await generateSearchData();
+    const searchData = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
 
     expect(searchData[0].tracks).toEqual([]);
   });
@@ -149,21 +124,9 @@ describe('Search Data Generation', () => {
 
     getSortedMixes.mockResolvedValue(mockMixes);
 
-    const { getSortedMixes: getMixes } = await import('../../utils/mixes.mjs');
-    const mixes = await getMixes();
-
-    const searchData = mixes.map((mix) => ({
-      id: mix.slug,
-      title: mix.frontmatter.title,
-      description: mix.frontmatter.description || '',
-      contentPreview: mix.content ? mix.content.substring(0, 500) : '',
-      tracks: mix.playlist
-        ? mix.playlist.map((track) => ({
-            name: track.name,
-            artist: track.singer,
-          }))
-        : [],
-    }));
+    const { generateSearchData } = await import('../../scripts/generate-search-data.mjs');
+    await generateSearchData();
+    const searchData = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
 
     expect(searchData[0].contentPreview).toHaveLength(500);
   });
@@ -171,21 +134,9 @@ describe('Search Data Generation', () => {
   test('should handle empty mixes array', async () => {
     getSortedMixes.mockResolvedValue([]);
 
-    const { getSortedMixes: getMixes } = await import('../../utils/mixes.mjs');
-    const mixes = await getMixes();
-
-    const searchData = mixes.map((mix) => ({
-      id: mix.slug,
-      title: mix.frontmatter.title,
-      description: mix.frontmatter.description || '',
-      contentPreview: mix.content ? mix.content.substring(0, 500) : '',
-      tracks: mix.playlist
-        ? mix.playlist.map((track) => ({
-            name: track.name,
-            artist: track.singer,
-          }))
-        : [],
-    }));
+    const { generateSearchData } = await import('../../scripts/generate-search-data.mjs');
+    await generateSearchData();
+    const searchData = JSON.parse(fs.readFileSync(outputPath, 'utf8'));
 
     expect(searchData).toEqual([]);
   });

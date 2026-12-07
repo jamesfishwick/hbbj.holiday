@@ -229,7 +229,7 @@ export async function getStaticProps({ params: { slug } }) {
   return { props: postData };
 }
 
-const MarkdownImage = ({ alt, src }) => (
+export const MarkdownImage = ({ alt, src }) => (
   <Image
     alt={alt}
     src={require(`../../content/assets/${src}`)}

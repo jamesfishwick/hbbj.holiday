@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "ignoreUnknown": true,
+    "ignoreUnknown": false,
     "includes": [
       "**/*.js",
       "**/*.jsx",
@@ -47,7 +47,7 @@
         "noSvgWithoutTitle": "warn",
         "useSemanticElements": "warn",
         "useAriaPropsSupportedByRole": "warn",
-        "noNoninteractiveElementToInteractiveRole": "off"
+        "noNoninteractiveElementToInteractiveRole": "warn"
       },
       "complexity": {
         "recommended": true

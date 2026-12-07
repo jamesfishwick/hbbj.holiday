@@ -172,7 +172,8 @@ function ImagePlayground() {
   return (
     <div className="space-y-4">
       <p className="text-cream text-opacity-80 text-sm mb-4">
-        Optimized image component with lazy loading, WebP support, and LQIP preview.
+        Image component built on next/image. Intrinsic sizing from a static import, with resizing
+        delegated to the CDN loader.
       </p>
       <div className="max-w-sm">
         <Image
@@ -180,12 +181,13 @@ function ImagePlayground() {
           src={require('../content/assets/2025.jpg')}
           sizes="(max-width: 768px) 100vw, 736px"
           className="rounded-lg"
+          priority
         />
       </div>
       <div className="text-xs text-gray-500 dark:text-gray-400 mt-4">
-        <p>✅ Progressive loading with LQIP</p>
-        <p>✅ WebP format with PNG/JPEG fallback</p>
-        <p>✅ Lazy loading via lazysizes</p>
+        <p>✅ Blur placeholder, which this demo gets by passing priority</p>
+        <p>✅ Format negotiation at the image CDN</p>
+        <p>✅ Native loading="lazy" below the fold</p>
       </div>
     </div>
   );

@@ -1,46 +1,44 @@
-import { render, screen } from '@testing-library/react';
 import '@testing-library/jest-dom';
+import { render, screen } from '@testing-library/react';
 
-// Mock the Image component
+// Stand in for the Image wrapper so this suite stays about MarkdownImage's own
+// contract: the props it forwards. The real wrapper is covered by next/image.
 jest.mock('../../components/common', () => ({
-  Image: ({ alt, className }) => (
-    <img alt={alt} className={className} data-testid="markdown-image" />
+  Image: ({ alt, className, sizes }) => (
+    <span
+      role="img"
+      aria-label={alt}
+      className={className}
+      data-sizes={sizes}
+      data-testid="markdown-image"
+    />
   ),
 }));
 
-// Import after mocking
-const _MarkdownImageModule = require('../../pages/mix/[slug]');
+// The component under test, not a local copy of it. A test that builds its own
+// subject asserts nothing about the shipped one.
+const { MarkdownImage } = require('../../pages/mix/[slug]');
 
-// Extract MarkdownImage from module exports
-let MarkdownImage;
-beforeAll(() => {
-  // The component is not exported, so we need to test it indirectly
-  // or export it for testing purposes
-  // For now, we'll create a simple test version
-  MarkdownImage = ({ alt, src }) => {
-    const { Image } = require('../../components/common');
-    return <Image alt={alt} src={src} webpSrc={src} previewSrc={src} className="w-full" />;
-  };
-});
-
-describe('MarkdownImage Component', () => {
-  test('renders with alt text', () => {
-    render(<MarkdownImage alt="Test Image" src="test.jpg" />);
-    const img = screen.getByAltText('Test Image');
-    expect(img).toBeInTheDocument();
+describe('MarkdownImage', () => {
+  test('is the component the mix page exports', () => {
+    expect(typeof MarkdownImage).toBe('function');
   });
 
-  test('applies full width className', () => {
-    render(<MarkdownImage alt="Test" src="test.jpg" />);
-    const img = screen.getByTestId('markdown-image');
-    expect(img).toHaveClass('w-full');
+  test('forwards alt text', () => {
+    render(<MarkdownImage alt="Test Image" src="2025.jpg" />);
+    expect(screen.getByLabelText('Test Image')).toBeInTheDocument();
   });
 
-  test('handles different image sources', () => {
-    const { rerender } = render(<MarkdownImage alt="Image 1" src="image1.jpg" />);
-    expect(screen.getByAltText('Image 1')).toBeInTheDocument();
+  test('forwards the className the mix page sets', () => {
+    render(<MarkdownImage alt="Test" src="2025.jpg" />);
+    expect(screen.getByTestId('markdown-image')).toHaveClass('w-full', 'h-auto');
+  });
 
-    rerender(<MarkdownImage alt="Image 2" src="image2.png" />);
-    expect(screen.getByAltText('Image 2')).toBeInTheDocument();
+  test('forwards responsive sizes so the loader is asked for narrow widths', () => {
+    render(<MarkdownImage alt="Test" src="2025.jpg" />);
+    expect(screen.getByTestId('markdown-image')).toHaveAttribute(
+      'data-sizes',
+      '(max-width: 768px) 100vw, 736px'
+    );
   });
 });
