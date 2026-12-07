@@ -3,7 +3,7 @@
   "scorer": 2,
   "matchedAt": "2026-12-07",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 19,
+  "matched": 18,
   "total": 26,
   "tracks": [
     {
@@ -48,14 +48,14 @@
         "name": "Soulful Christmas (DJ Catalist Remix)",
         "artist": "James Brown"
       },
-      "uri": "spotify:track:1DPsX971DJx0ntFazxzL6B",
+      "uri": null,
       "candidate": {
         "uri": "spotify:track:1DPsX971DJx0ntFazxzL6B",
         "name": "Soulful Christmas",
         "artist": "James Brown",
         "durationMs": 189133
       },
-      "confidence": "promoted",
+      "confidence": "rejected",
       "query": "Soulful Christmas (DJ Catalist Remix) James Brown",
       "score": 0.55,
       "name": "Soulful Christmas",
