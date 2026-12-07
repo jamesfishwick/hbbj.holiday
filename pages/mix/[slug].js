@@ -140,18 +140,38 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
                 below is part of the document flow and reads as a sibling of the
                 tracklist. */}
             {post.players.native && <MixPlayer tracks={post.playlist} player={player} />}
-            {/* Only one player mounts. The two are cross-origin with no
-                postMessage channel, so neither could ever pause the other, and a
-                year with both audio and a playlist id would have played two mixes
-                over each other the moment create-playlists.mjs wrote an id onto
-                one of the 16 years that have audio. The site's own player wins
-                where a year has both, because it is the complete mix. */}
-            {!post.players.native && post.players.spotify && (
-              <SpotifyEmbed
-                playlistId={frontmatter.spotifyPlaylistId}
-                title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
-              />
-            )}
+            {/* Both players are offered where a year has both, which is the
+                point of this page. They are cross-origin with no postMessage
+                channel, so neither can pause the other, and mounting both open
+                would have played two mixes over each other the moment a playlist
+                id landed on one of the 16 years that have audio. So a year with
+                audio gets the embed collapsed, and the iframe asks for no
+                autoplay: hearing both at once takes opening this and pressing
+                play while the mix is already running. A Spotify-only year has
+                nothing to collide with and renders the embed directly. */}
+            {post.players.spotify &&
+              (post.players.native ? (
+                <details className="mt-6 rounded border-3 border-teal border-opacity-25 p-4">
+                  <summary className="cursor-pointer font-bold text-dark-blue dark:text-cream">
+                    {`Listen on Spotify instead${
+                      post.spotifyCoverage
+                        ? ` (${post.spotifyCoverage.matched} of ${post.spotifyCoverage.total} tracks)`
+                        : ''
+                    }`}
+                  </summary>
+                  <div className="mt-4">
+                    <SpotifyEmbed
+                      playlistId={frontmatter.spotifyPlaylistId}
+                      title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
+                    />
+                  </div>
+                </details>
+              ) : (
+                <SpotifyEmbed
+                  playlistId={frontmatter.spotifyPlaylistId}
+                  title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
+                />
+              ))}
             <PlaylistDisplay
               tracks={post.playlist}
               currentIndex={player.hasPlayable ? player.currentIndex : null}
