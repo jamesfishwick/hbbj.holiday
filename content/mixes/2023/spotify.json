@@ -1,0 +1,359 @@
+{
+  "playlistId": null,
+  "scorer": 2,
+  "matchedAt": "2026-12-07",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 19,
+  "total": 26,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Jingle Bells on Trombone",
+        "artist": "Jarvis Fishwick"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "I Like Christmas",
+        "artist": "Bruce Haak"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Ding Dong Dandy Christmas",
+        "artist": "The Three Suns"
+      },
+      "uri": "spotify:track:16MoZc8J38cprvUGYQkBu1",
+      "name": "Ding Dong Dandy Christmas",
+      "artist": "The Three Suns",
+      "durationMs": 174949,
+      "confidence": "exact",
+      "query": "track:\"Ding Dong Dandy Christmas\" artist:\"The Three Suns\"",
+      "score": 1.25
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Soulful Christmas (DJ Catalist Remix)",
+        "artist": "James Brown"
+      },
+      "uri": "spotify:track:1DPsX971DJx0ntFazxzL6B",
+      "candidate": {
+        "uri": "spotify:track:1DPsX971DJx0ntFazxzL6B",
+        "name": "Soulful Christmas",
+        "artist": "James Brown",
+        "durationMs": 189133
+      },
+      "confidence": "promoted",
+      "query": "Soulful Christmas (DJ Catalist Remix) James Brown",
+      "score": 0.55,
+      "name": "Soulful Christmas",
+      "artist": "James Brown",
+      "durationMs": 189133
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Santa's Got A Bag Of Soul",
+        "artist": "The Soul Saints Orchestra"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Funky Christmas feat. Big Freedia",
+        "artist": "Too Many Zooz"
+      },
+      "uri": "spotify:track:3WAr1cjsOMEA6nePz6hsc4",
+      "name": "Funky Christmas",
+      "artist": "Too Many Zooz, Big Freedia",
+      "durationMs": 121666,
+      "confidence": "exact",
+      "query": "Funky Christmas feat. Big Freedia Too Many Zooz",
+      "score": 0.95
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "We Three Kings (2016 Remaster)",
+        "artist": "Book Of Love"
+      },
+      "uri": "spotify:track:6RYlRoXiTz2nMvBJh4GYKy",
+      "name": "We Three Kings - 2016 Remaster",
+      "artist": "Book Of Love",
+      "durationMs": 199849,
+      "confidence": "exact",
+      "query": "track:\"We Three Kings\" artist:\"Book Of Love\"",
+      "score": 1.05
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "I'm Gonna Spend My Christmas With A Dalek",
+        "artist": "The Go Go's"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "The Christmas Song",
+        "artist": "Jørgen Ingmann"
+      },
+      "uri": "spotify:track:10vSf9Oi1ChiLq29n22ik5",
+      "name": "The Christmas Song",
+      "artist": "Jørgen Ingmann",
+      "durationMs": 148857,
+      "confidence": "exact",
+      "query": "track:\"The Christmas Song\" artist:\"Jørgen Ingmann\"",
+      "score": 1.25
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Jungle Bells",
+        "artist": "Frankie Valli & The Four Seasons"
+      },
+      "uri": "spotify:track:2cydGQkqtjQlL7tKjHsgwZ",
+      "name": "Jungle Bells",
+      "artist": "Frankie Valli & The Four Seasons",
+      "durationMs": 177333,
+      "confidence": "exact",
+      "query": "track:\"Jungle Bells\" artist:\"Frankie Valli & The Four Seasons\"",
+      "score": 1.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Close Your Mouth (It's Christmas)",
+        "artist": "The Free Design"
+      },
+      "uri": "spotify:track:0eQ8XYM5ZLbr6i5dgcE5OM",
+      "name": "Close Your Mouth (It's Christmas)",
+      "artist": "The Free Design",
+      "durationMs": 127346,
+      "confidence": "exact",
+      "query": "track:\"Close Your Mouth (It's Christmas)\" artist:\"The Free Design\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "It was a Silent Night at least until Jeff Lynne arrived",
+        "artist": "Grandaddy"
+      },
+      "uri": "spotify:track:1ZKLZDDAj80BclDrlL3MYF",
+      "name": "It was a Silent Night at least until Jeff Lynne arrived",
+      "artist": "Grandaddy",
+      "durationMs": 213077,
+      "confidence": "exact",
+      "query": "track:\"It was a Silent Night at least until Jeff Lynne arrived\" artist:\"Grandaddy\"",
+      "score": 1.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Sock It To Me Santa",
+        "artist": "Bob Seger and The Last Heard"
+      },
+      "uri": "spotify:track:1RA4Gcs1qLFH9SeHgYNnnX",
+      "name": "Sock It To Me Santa",
+      "artist": "Bob Seger",
+      "durationMs": 134120,
+      "confidence": "exact",
+      "query": "track:\"Sock It To Me Santa\" artist:\"Bob Seger and The Last Heard\"",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Merry Christmas, Happy New Year",
+        "artist": "The Chambers Brothers"
+      },
+      "uri": "spotify:track:1qnmbzhAsG03FTLpSOJSAZ",
+      "name": "Merry Christmas, Happy New Year",
+      "artist": "The Chambers Brothers",
+      "durationMs": 181153,
+      "confidence": "exact",
+      "query": "track:\"Merry Christmas, Happy New Year\" artist:\"The Chambers Brothers\"",
+      "score": 1
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "A Working Man's Prayer",
+        "artist": "Arthur Prysock"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Blue Christmas",
+        "artist": "Esquivel And His Orchestra"
+      },
+      "uri": "spotify:track:1y8A0PbE3aZV50QpbTEWQP",
+      "name": "Blue Christmas",
+      "artist": "Billy Hayes, Jay Johnson, Esquivel And His Orchestra",
+      "durationMs": 148066,
+      "confidence": "exact",
+      "query": "track:\"Blue Christmas\" artist:\"Esquivel And His Orchestra\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Christmas Song",
+        "artist": "Arthur Lyman"
+      },
+      "uri": "spotify:track:1WkH0MvApZTyB20zRZO9AA",
+      "name": "Christmas Song",
+      "artist": "Arthur Lyman",
+      "durationMs": 158013,
+      "confidence": "exact",
+      "query": "track:\"Christmas Song\" artist:\"Arthur Lyman\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Home On Christmas Day",
+        "artist": "Captain Elmo Mckenzie & The Roosters"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Old Hippie Christmas",
+        "artist": "Bellamy Bros"
+      },
+      "uri": "spotify:track:4gq4rq9K5zN1wKwLjo8e2y",
+      "name": "Old Hippie Christmas",
+      "artist": "The Bellamy Brothers",
+      "durationMs": 198373,
+      "confidence": "likely",
+      "query": "Old Hippie Christmas Bellamy Bros",
+      "score": 0.75
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "The Wassailing Song",
+        "artist": "Blur"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Is It Christmas Tonight?",
+        "artist": "J Roddy Walston"
+      },
+      "uri": "spotify:track:2oYXAQ4jjxktuEMyFJnoX9",
+      "name": "Is It Christmas Tonight?",
+      "artist": "J. Roddy Walston",
+      "durationMs": 247518,
+      "confidence": "exact",
+      "query": "track:\"Is It Christmas Tonight?\" artist:\"J Roddy Walston\"",
+      "score": 0.85
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Christmas On My Mind",
+        "artist": "Hep Stars"
+      },
+      "uri": "spotify:track:68UqBO1rSPu86t4n4bFEIr",
+      "name": "Christmas On My Mind",
+      "artist": "Hep Stars",
+      "durationMs": 115773,
+      "confidence": "exact",
+      "query": "track:\"Christmas On My Mind\" artist:\"Hep Stars\"",
+      "score": 1
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Christmas Present Blues",
+        "artist": "J. Reed"
+      },
+      "uri": "spotify:track:6czLW3QidcWvP0sXiWtC5h",
+      "name": "Christmas Present Blues",
+      "artist": "Jimmy Reed",
+      "durationMs": 154106,
+      "confidence": "exact",
+      "query": "track:\"Christmas Present Blues\" artist:\"J. Reed\"",
+      "score": 1
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Christmas is the Time to Be with Your Baby",
+        "artist": "Orchids"
+      },
+      "uri": "spotify:track:2KckQ27esijCN1tNbhvmgN",
+      "name": "Christmas Is The Time To Be With Your Baby",
+      "artist": "The Orchids",
+      "durationMs": 163309,
+      "confidence": "exact",
+      "query": "track:\"Christmas is the Time to Be with Your Baby\" artist:\"Orchids\"",
+      "score": 1
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Sleigh Bell Rock",
+        "artist": "Three Aces and a Joker"
+      },
+      "uri": "spotify:track:5XPRcjJhIJvKO9t58WPVxz",
+      "name": "Sleigh Bell Rock",
+      "artist": "Three Aces & A Joker",
+      "durationMs": 114600,
+      "confidence": "exact",
+      "query": "track:\"Sleigh Bell Rock\" artist:\"Three Aces and a Joker\"",
+      "score": 1.25
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "Christmas Is for the Birds",
+        "artist": "Ira Ironstrings"
+      },
+      "uri": "spotify:track:18IGXaccf2dJInPNUrnv08",
+      "name": "Christmas Is for the Birds",
+      "artist": "Ira Ironstrings",
+      "durationMs": 161013,
+      "confidence": "exact",
+      "query": "track:\"Christmas Is for the Birds\" artist:\"Ira Ironstrings\"",
+      "score": 1.25
+    }
+  ]
+}

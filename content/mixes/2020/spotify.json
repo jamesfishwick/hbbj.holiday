@@ -1,0 +1,330 @@
+{
+  "playlistId": null,
+  "scorer": 2,
+  "matchedAt": "2026-12-07",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 13,
+  "total": 25,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Wexford Carole",
+        "artist": "David Frost And Billy Taylor"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Santa Claus Wants Some Lovin'",
+        "artist": "Mack Rice"
+      },
+      "uri": "spotify:track:4OvAtWQkd0qwvcCITXyGut",
+      "name": "Santa Claus Wants Some Lovin'",
+      "artist": "Mack Rice",
+      "durationMs": 163586,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus Wants Some Lovin'\" artist:\"Mack Rice\"",
+      "score": 1.25
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Dans Des Mirlitons",
+        "artist": "R. Stevie Moore"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Coldest Night Of The Year (feat. Twice As Much)",
+        "artist": "Vashti Bunyan"
+      },
+      "uri": "spotify:track:6VJM7VjLRQYfsmAqaAWFqI",
+      "name": "Coldest Night of the Year",
+      "artist": "Vashti Bunyan",
+      "durationMs": 210826,
+      "confidence": "exact",
+      "query": "Coldest Night Of The Year (feat. Twice As Much) Vashti Bunyan",
+      "score": 1.028
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Virgin Mary Had a One Son",
+        "artist": "The Retreat Singers"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Psychedelic Visions",
+        "artist": "The Underground"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "Floral Pops 70"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "All I Want For Christmas Is You (Gayageum ver.)",
+        "artist": "Luna Lee"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Joy Joy",
+        "artist": "Jackie Mitoo"
+      },
+      "uri": "spotify:track:36mWdc43YiylaJr4i9rpVy",
+      "name": "Joy Joy",
+      "artist": "Jackie Mittoo",
+      "durationMs": 215113,
+      "confidence": "exact",
+      "query": "Joy Joy Jackie Mitoo",
+      "score": 1
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Silent Night (acapella)",
+        "artist": "Eddie Kendricks"
+      },
+      "uri": null,
+      "candidate": {
+        "uri": "spotify:track:3LMo5lBe4xBeTq50eTpids",
+        "name": "Silent Night",
+        "artist": "Eddie Berman",
+        "durationMs": 207619
+      },
+      "confidence": "rejected",
+      "query": "Silent Night (acapella) Eddie Kendricks",
+      "score": 0.433
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Variations on a Christmas Theme",
+        "artist": "Modern Jazz Quartet"
+      },
+      "uri": "spotify:track:4FQr73oehcGB48jrzfABN6",
+      "name": "Variations on a Christmas Theme",
+      "artist": "The Modern Jazz Quartet",
+      "durationMs": 266720,
+      "confidence": "exact",
+      "query": "track:\"Variations on a Christmas Theme\" artist:\"Modern Jazz Quartet\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Sleigh Ride",
+        "artist": "The Salsoul Orchestra"
+      },
+      "uri": "spotify:track:5S6hdP1uhbW0SlGfM4xBXL",
+      "name": "Sleigh Ride (Tom Moulton Remix)",
+      "artist": "The Salsoul Orchestra, Tom Moulton",
+      "durationMs": 183173,
+      "confidence": "exact",
+      "query": "track:\"Sleigh Ride\" artist:\"The Salsoul Orchestra\"",
+      "score": 0.95
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Ringing Bells (Sweet Music)",
+        "artist": "The Young Senators"
+      },
+      "uri": "spotify:track:485KQ1xBaSMGTYXZpq1kuK",
+      "name": "Ringing Bells (Sweet Music), Pt. 1",
+      "artist": "Young Senators",
+      "durationMs": 171026,
+      "confidence": "exact",
+      "query": "track:\"Ringing Bells (Sweet Music)\" artist:\"The Young Senators\"",
+      "score": 1.083
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Raindeer Runners",
+        "artist": "Pull My Sled"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Christmas Morning Part I",
+        "artist": "Zebra"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "God Rest Ye Merry Gentlemen",
+        "artist": "Marcel"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "There's No Lights On The Christmas Tree, Mother...",
+        "artist": "Sensational Alex Harvey Band"
+      },
+      "uri": "spotify:track:7AVqwENQrOQA7kMWSb8DWF",
+      "name": "There's No Lights On The Christmas Tree Mother, They're Burning Big Louie Tonight - Remastered 2002",
+      "artist": "The Sensational Alex Harvey Band",
+      "durationMs": 225720,
+      "confidence": "exact",
+      "query": "track:\"There's No Lights On The Christmas Tree, Mother...\" artist:\"Sensational Alex Harvey Band\"",
+      "score": 1.017
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "The Christmas Song",
+        "artist": "Angel"
+      },
+      "uri": "spotify:track:3mTx3MCtp2FA8c1m7o1h3J",
+      "name": "The Christmas Song",
+      "artist": "Angel",
+      "durationMs": 242240,
+      "confidence": "exact",
+      "query": "track:\"The Christmas Song\" artist:\"Angel\"",
+      "score": 1.25
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Silent Night",
+        "artist": "Nik Turner"
+      },
+      "uri": "spotify:track:4I8mWvVmYDN1X8TWKuPlyp",
+      "name": "Silent Night",
+      "artist": "Nik Turner, Simon House",
+      "durationMs": 333968,
+      "confidence": "exact",
+      "query": "track:\"Silent Night\" artist:\"Nik Turner\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "クリスマス・イブ (Christmas Eve)",
+        "artist": "Tatsuro Yamashita"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Christmas Ain't Christmas, New Years Ain't New Years Without The One You Love",
+        "artist": "O'Jays"
+      },
+      "uri": "spotify:track:008jV19kcVfCSJVnJ3iduz",
+      "name": "Christmas Ain't Christmas, New Years Ain't New Years Without The One You Love - Single Version",
+      "artist": "The O'Jays",
+      "durationMs": 123706,
+      "confidence": "exact",
+      "query": "track:\"Christmas Ain't Christmas, New Years Ain't New Years Without The One You Love\" artist:\"O'Jays\"",
+      "score": 0.909
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Christmas Will Really Be Christmas",
+        "artist": "Lou Rawls"
+      },
+      "uri": "spotify:track:1theLmBPZ7zmShuvn2rNse",
+      "name": "Christmas Will Really Be Christmas",
+      "artist": "Lou Rawls",
+      "durationMs": 148520,
+      "confidence": "exact",
+      "query": "track:\"Christmas Will Really Be Christmas\" artist:\"Lou Rawls\"",
+      "score": 1.25
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Cristo Redentor",
+        "artist": "Donald Byrd"
+      },
+      "uri": "spotify:track:0Xfq6BeOHdzf16gk9y8a1P",
+      "name": "Cristo Redentor - Remastered",
+      "artist": "Donald Byrd",
+      "durationMs": 343280,
+      "confidence": "exact",
+      "query": "track:\"Cristo Redentor\" artist:\"Donald Byrd\"",
+      "score": 1.083
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "They Stood In Silent Prayer",
+        "artist": "Charley Pride"
+      },
+      "uri": "spotify:track:4ud32i87FJondAYpnVphFD",
+      "name": "They Stood In Silent Prayer",
+      "artist": "Charley Pride",
+      "durationMs": 243360,
+      "confidence": "exact",
+      "query": "track:\"They Stood In Silent Prayer\" artist:\"Charley Pride\"",
+      "score": 1.25
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Every Christmas We Know",
+        "artist": "Lois Lynn"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    }
+  ]
+}

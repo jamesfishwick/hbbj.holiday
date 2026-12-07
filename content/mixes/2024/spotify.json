@@ -1,0 +1,374 @@
+{
+  "playlistId": "7rKQy31YXcLRYtqakWiAqp",
+  "scorer": 2,
+  "matchedAt": "2026-12-07",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 26,
+  "total": 26,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Santa's Beard",
+        "artist": "They Might Be Giants"
+      },
+      "uri": "spotify:track:3pFkArfNGaU29lHtrPXzEm",
+      "name": "Santa's Beard",
+      "artist": "They Might Be Giants",
+      "durationMs": 115400,
+      "confidence": "exact",
+      "query": "track:\"Santa's Beard\" artist:\"They Might Be Giants\"",
+      "score": 1
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Ms. Claus",
+        "artist": "The Grapes & Friends"
+      },
+      "uri": "spotify:track:5QPjrTnEUHz7rG48CV54qh",
+      "name": "Ms. Claus",
+      "artist": "The Grapes & Friends",
+      "durationMs": 280961,
+      "confidence": "exact",
+      "query": "track:\"Ms. Claus\" artist:\"The Grapes & Friends\"",
+      "score": 1
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Santa Claus Is Coming To Town - 2002 Version",
+        "artist": "The Revillos"
+      },
+      "uri": "spotify:track:7fuRqUWTljIlkesDBeZqOR",
+      "name": "Santa Claus Is Coming To Town - 2002 Version",
+      "artist": "The Revillos",
+      "durationMs": 233586,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus Is Coming To Town - 2002 Version\" artist:\"The Revillos\"",
+      "score": 1
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Comanche (Link Wray's Christmas)",
+        "artist": "Wild Billy Childish & The Musicians Of The British Empire"
+      },
+      "uri": "spotify:track:0UCKim04fTz9pQrdENTaxr",
+      "name": "Comanche (Link Wray's Christmas)",
+      "artist": "Wild Billy Childish & The Musicians Of The British Empire",
+      "durationMs": 100853,
+      "confidence": "exact",
+      "query": "track:\"Comanche (Link Wray's Christmas)\" artist:\"Wild Billy Childish & The Musicians Of The British Empire\"",
+      "score": 1
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "Glammy Little Christmas",
+        "artist": "The Cleaners From Venus"
+      },
+      "uri": "spotify:track:0lzzDCoqvRhYZhGTMGZ2Fx",
+      "name": "Glammy Little Christmas",
+      "artist": "The Cleaners From Venus",
+      "durationMs": 140666,
+      "confidence": "exact",
+      "query": "track:\"Glammy Little Christmas\" artist:\"The Cleaners From Venus\"",
+      "score": 1
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Donde Esta Santa Claus",
+        "artist": "張露"
+      },
+      "uri": "spotify:track:2OurbHTosLeGlhIvp3TTPZ",
+      "name": "Donde Esta Santa Claus",
+      "artist": "張露",
+      "durationMs": 170453,
+      "confidence": "exact",
+      "query": "track:\"Donde Esta Santa Claus\" artist:\"張露\"",
+      "score": 1
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Santa Miss Those Missiles",
+        "artist": "Reece Shipley"
+      },
+      "uri": "spotify:track:1wQi7gasNNBA2SpD1OyHcd",
+      "name": "Santa Miss Those Missiles",
+      "artist": "Reece Shipley",
+      "durationMs": 132133,
+      "confidence": "exact",
+      "query": "track:\"Santa Miss Those Missiles\" artist:\"Reece Shipley\"",
+      "score": 1
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "The Brute Force Steel Band"
+      },
+      "uri": "spotify:track:7dmVbmIKkLYYhcaFE1zvUy",
+      "name": "Jingle Bells",
+      "artist": "The Brute Force Steel Band",
+      "durationMs": 124413,
+      "confidence": "exact",
+      "query": "track:\"Jingle Bells\" artist:\"The Brute Force Steel Band\"",
+      "score": 1
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Secret Santa",
+        "artist": "The Flirtations"
+      },
+      "uri": "spotify:track:549btv3ilf2equ82UIZctO",
+      "name": "Secret Santa",
+      "artist": "The Flirtations",
+      "durationMs": 216000,
+      "confidence": "exact",
+      "query": "track:\"Secret Santa\" artist:\"The Flirtations\"",
+      "score": 1
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Santa Knows (I've Been Bad)",
+        "artist": "Kim Gray"
+      },
+      "uri": "spotify:track:6zCe97jI5DB3ICwZo6dChR",
+      "name": "Santa Knows (I've Been Bad)",
+      "artist": "Kim Gray",
+      "durationMs": 185628,
+      "confidence": "exact",
+      "query": "track:\"Santa Knows (I've Been Bad)\" artist:\"Kim Gray\"",
+      "score": 1
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Imagine Christmas",
+        "artist": "Alan Bernhoft"
+      },
+      "uri": "spotify:track:2Ze08ams7fO7wSsGKyIsqk",
+      "name": "Imagine Christmas",
+      "artist": "Alan Bernhoft",
+      "durationMs": 239026,
+      "confidence": "exact",
+      "query": "track:\"Imagine Christmas\" artist:\"Alan Bernhoft\"",
+      "score": 1
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Christmas Morning - 2018 master",
+        "artist": "Nikki Sudden, Johnny Fean, Simon Carmody"
+      },
+      "uri": "spotify:track:3P2L8iKxH7U7uWh1WZq9KL",
+      "name": "Christmas Morning - 2018 master",
+      "artist": "Nikki Sudden, Johnny Fean, Simon Carmody",
+      "durationMs": 261874,
+      "confidence": "exact",
+      "query": "track:\"Christmas Morning - 2018 master\" artist:\"Nikki Sudden, Johnny Fean, Simon Carmody\"",
+      "score": 1
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "All I Want for Christmas Is You",
+        "artist": "The Dollyrots"
+      },
+      "uri": "spotify:track:3hAGy99BXO253ldsPpyy08",
+      "name": "All I Want for Christmas Is You",
+      "artist": "The Dollyrots",
+      "durationMs": 164655,
+      "confidence": "exact",
+      "query": "track:\"All I Want for Christmas Is You\" artist:\"The Dollyrots\"",
+      "score": 1
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "Santa's Got a GTO",
+        "artist": "The Ramonas"
+      },
+      "uri": "spotify:track:6wa4Qxbe9Rrv4j4OUDmSTR",
+      "name": "Santa's Got a GTO",
+      "artist": "The Ramonas",
+      "durationMs": 119628,
+      "confidence": "exact",
+      "query": "track:\"Santa's Got a GTO\" artist:\"The Ramonas\"",
+      "score": 1
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Holiday Tears",
+        "artist": "Jenny Don't And The Spurs"
+      },
+      "uri": "spotify:track:3BhKFdSgaEN5yBO3B30aHc",
+      "name": "Holiday Tears",
+      "artist": "Jenny Don't And The Spurs",
+      "durationMs": 120490,
+      "confidence": "exact",
+      "query": "track:\"Holiday Tears\" artist:\"Jenny Don't And The Spurs\"",
+      "score": 1
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "Roger Sprung"
+      },
+      "uri": "spotify:track:3ePtcEee1oihMzCZqSX6GH",
+      "name": "Jingle Bells",
+      "artist": "Roger Sprung",
+      "durationMs": 116173,
+      "confidence": "exact",
+      "query": "track:\"Jingle Bells\" artist:\"Roger Sprung\"",
+      "score": 1
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Merry Christmas Baby",
+        "artist": "Luther \\\"Guitar Junior\\\" Johnson & The Magic Rockers"
+      },
+      "uri": "spotify:track:6XTkni8nSAHWRa0YGTTwJ9",
+      "name": "Merry Christmas Baby",
+      "artist": "Luther \"Guitar Junior\" Johnson & The Magic Rockers",
+      "durationMs": 227000,
+      "confidence": "exact",
+      "query": "Merry Christmas Baby Luther \\\"Guitar Junior\\\" Johnson & The Magic Rockers",
+      "score": 1
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "baby jesus is nobody's baby now",
+        "artist": "Julia Jacklin"
+      },
+      "uri": "spotify:track:6HwsLuTeG7W4BYeuvSPTsr",
+      "name": "baby jesus is nobody’s baby now",
+      "artist": "Julia Jacklin",
+      "durationMs": 215065,
+      "confidence": "exact",
+      "query": "track:\"baby jesus is nobody's baby now\" artist:\"Julia Jacklin\"",
+      "score": 1
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "You Trashed My Christmas",
+        "artist": "The Primitives"
+      },
+      "uri": "spotify:track:4GDfMNGsSyeFze3byMgJnj",
+      "name": "You Trashed My Christmas",
+      "artist": "The Primitives",
+      "durationMs": 143199,
+      "confidence": "exact",
+      "query": "track:\"You Trashed My Christmas\" artist:\"The Primitives\"",
+      "score": 1
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Winter Wooskie",
+        "artist": "Belle and Sebastian"
+      },
+      "uri": "spotify:track:4HN0mKYqGVlYxlh4QF5xsU",
+      "name": "Winter Wooskie",
+      "artist": "Belle and Sebastian",
+      "durationMs": 161960,
+      "confidence": "exact",
+      "query": "track:\"Winter Wooskie\" artist:\"Belle and Sebastian\"",
+      "score": 1
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "Fairy On The Christmas Tree",
+        "artist": "The Low Anthem"
+      },
+      "uri": "spotify:track:1cCYPSm2813dduKwVnVx5Z",
+      "name": "Fairy On The Christmas Tree",
+      "artist": "The Low Anthem",
+      "durationMs": 151502,
+      "confidence": "exact",
+      "query": "track:\"Fairy On The Christmas Tree\" artist:\"The Low Anthem\"",
+      "score": 1
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "The Loneliest Christmas Tree",
+        "artist": "Lisa Miller"
+      },
+      "uri": "spotify:track:5ojo15m0qvdYpF3DhHPwqL",
+      "name": "The Loneliest Christmas Tree",
+      "artist": "Lisa Miller",
+      "durationMs": 135413,
+      "confidence": "exact",
+      "query": "track:\"The Loneliest Christmas Tree\" artist:\"Lisa Miller\"",
+      "score": 1
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "The Blizzard",
+        "artist": "Camera Obscura"
+      },
+      "uri": "spotify:track:4iykPMYOPGgIRu3G8oicHo",
+      "name": "The Blizzard",
+      "artist": "Camera Obscura",
+      "durationMs": 254057,
+      "confidence": "exact",
+      "query": "track:\"The Blizzard\" artist:\"Camera Obscura\"",
+      "score": 1
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "December Skies",
+        "artist": "Steven Wilson"
+      },
+      "uri": "spotify:track:24mCLbfQCKborapnK5Fqm4",
+      "name": "December Skies",
+      "artist": "Steven Wilson",
+      "durationMs": 214928,
+      "confidence": "exact",
+      "query": "track:\"December Skies\" artist:\"Steven Wilson\"",
+      "score": 1
+    },
+    {
+      "index": 24,
+      "source": {
+        "name": "Old Toy Trains",
+        "artist": "Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips"
+      },
+      "uri": "spotify:track:3rNKPkanFq0SMiwvrUELf2",
+      "name": "Old Toy Trains",
+      "artist": "Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips",
+      "durationMs": 181985,
+      "confidence": "exact",
+      "query": "track:\"Old Toy Trains\" artist:\"Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips\"",
+      "score": 1
+    },
+    {
+      "index": 25,
+      "source": {
+        "name": "River (It's Coming On Christmas)",
+        "artist": "Max Richter"
+      },
+      "uri": "spotify:track:3CQRItEPfTkBTbr6QJoY8n",
+      "name": "River (It's Coming On Christmas)",
+      "artist": "Max Richter",
+      "durationMs": 162392,
+      "confidence": "exact",
+      "query": "track:\"River (It's Coming On Christmas)\" artist:\"Max Richter\"",
+      "score": 1
+    }
+  ]
+}

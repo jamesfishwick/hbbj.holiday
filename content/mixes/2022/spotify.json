@@ -1,0 +1,346 @@
+{
+  "playlistId": "6jkANRACBJJ0esLdmtQY7T",
+  "scorer": 2,
+  "matchedAt": "2026-12-07",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 24,
+  "total": 24,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Snoopy's Christmas",
+        "artist": "The Royal Guardsmen"
+      },
+      "uri": "spotify:track:5UFjc1THXKIRYcMWihvNm0",
+      "name": "Snoopy's Christmas",
+      "artist": "The Royal Guardsmen",
+      "durationMs": 190533,
+      "confidence": "exact",
+      "query": "track:\"Snoopy's Christmas\" artist:\"The Royal Guardsmen\"",
+      "score": 1
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "Ringing Bells (Sweet Music), Pt. 2",
+        "artist": "Young Senators"
+      },
+      "uri": "spotify:track:6sQqWRyrzTpLMvlnDEPbbd",
+      "name": "Ringing Bells (Sweet Music), Pt. 2",
+      "artist": "Young Senators",
+      "durationMs": 177932,
+      "confidence": "exact",
+      "query": "track:\"Ringing Bells (Sweet Music), Pt. 2\" artist:\"Young Senators\"",
+      "score": 1
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Christmas Day",
+        "artist": "Squeeze"
+      },
+      "uri": "spotify:track:4juexxz2f5k8ItGQY1OGNi",
+      "name": "Christmas Day",
+      "artist": "Squeeze",
+      "durationMs": 231906,
+      "confidence": "exact",
+      "query": "track:\"Christmas Day\" artist:\"Squeeze\"",
+      "score": 1
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Stop The Cavalry",
+        "artist": "Jona Lewie"
+      },
+      "uri": "spotify:track:2bPQuniBB9x0fRtxDly0kr",
+      "name": "Stop The Cavalry",
+      "artist": "Jona Lewie",
+      "durationMs": 176360,
+      "confidence": "exact",
+      "query": "track:\"Stop The Cavalry\" artist:\"Jona Lewie\"",
+      "score": 1
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "O Little Town Of Bethlehem",
+        "artist": "Sister Rosetta Tharpe"
+      },
+      "uri": "spotify:track:6V23uUPhBn3NZuUVq1aOlz",
+      "name": "O Little Town Of Bethlehem",
+      "artist": "Sister Rosetta Tharpe",
+      "durationMs": 146022,
+      "confidence": "exact",
+      "query": "track:\"O Little Town Of Bethlehem\" artist:\"Sister Rosetta Tharpe\"",
+      "score": 1
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "The Bells of St. Mary's - 45 Version",
+        "artist": "The Drifters"
+      },
+      "uri": "spotify:track:2W7S8BIesug04Wr1AdAalQ",
+      "name": "The Bells of St. Mary's - 45 Version",
+      "artist": "The Drifters",
+      "durationMs": 160640,
+      "confidence": "exact",
+      "query": "track:\"The Bells of St. Mary's - 45 Version\" artist:\"The Drifters\"",
+      "score": 1
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Merry Christmas Baby",
+        "artist": "Vernon Garrett"
+      },
+      "uri": "spotify:track:2t5RmKnKJFyC4zdPGZNyun",
+      "name": "Merry Christmas Baby",
+      "artist": "Vernon Garrett with Sir Stan & The Counts",
+      "durationMs": 163466,
+      "confidence": "exact",
+      "query": "track:\"Merry Christmas Baby\" artist:\"Vernon Garrett\"",
+      "score": 1
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "I Want To Come Home For Christmas - Long Version",
+        "artist": "Marvin Gaye"
+      },
+      "uri": "spotify:track:7m260tPgfY0GCbUBnJrz3S",
+      "name": "I Want To Come Home For Christmas - Long Version",
+      "artist": "Marvin Gaye",
+      "durationMs": 286401,
+      "confidence": "exact",
+      "query": "track:\"I Want To Come Home For Christmas - Long Version\" artist:\"Marvin Gaye\"",
+      "score": 1
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Player's Ball",
+        "artist": "Outkast"
+      },
+      "uri": "spotify:track:1RXEb6UTxJ05RffnAWfUOE",
+      "name": "Player's Ball",
+      "artist": "Outkast",
+      "durationMs": 261266,
+      "confidence": "exact",
+      "query": "track:\"Player's Ball\" artist:\"Outkast\"",
+      "score": 1
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "Llegó Navidad",
+        "artist": "Los Lobos"
+      },
+      "uri": "spotify:track:2jLTyiQc2feKpFu3Ts325e",
+      "name": "Llegó Navidad",
+      "artist": "Los Lobos",
+      "durationMs": 240078,
+      "confidence": "exact",
+      "query": "track:\"Llegó Navidad\" artist:\"Los Lobos\"",
+      "score": 1
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Auld Lang Syne - Live at the Fillmore East, NY - 12/31/69 - 2nd Set",
+        "artist": "Jimi Hendrix"
+      },
+      "uri": "spotify:track:3AqVSxLsEpGtg1NbqOiid9",
+      "name": "Auld Lang Syne - Live at the Fillmore East, NY - 12/31/69 - 2nd Set",
+      "artist": "Jimi Hendrix",
+      "durationMs": 234312,
+      "confidence": "exact",
+      "query": "track:\"Auld Lang Syne - Live at the Fillmore East, NY - 12/31/69 - 2nd Set\" artist:\"Jimi Hendrix\"",
+      "score": 1
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "Jingle Bells",
+        "artist": "The Brute Force Steel Band"
+      },
+      "uri": "spotify:track:7dmVbmIKkLYYhcaFE1zvUy",
+      "name": "Jingle Bells",
+      "artist": "The Brute Force Steel Band",
+      "durationMs": 124413,
+      "confidence": "exact",
+      "query": "track:\"Jingle Bells\" artist:\"The Brute Force Steel Band\"",
+      "score": 1
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "Le petit renne au nez rouge",
+        "artist": "Danièle & Michèle"
+      },
+      "uri": "spotify:track:2KnEwolmX6iR7ms4JrwoHC",
+      "name": "Le petit renne au nez rouge",
+      "artist": "Danièle & Michèle",
+      "durationMs": 154813,
+      "confidence": "exact",
+      "query": "track:\"Le petit renne au nez rouge\" artist:\"Danièle & Michèle\"",
+      "score": 1
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "The Last Time I Saw You (O Christmas)",
+        "artist": "Porridge Radio"
+      },
+      "uri": "spotify:track:34vqAyYdUVPICi3sRugWos",
+      "name": "The Last Time I Saw You (O Christmas)",
+      "artist": "Porridge Radio",
+      "durationMs": 219560,
+      "confidence": "exact",
+      "query": "track:\"The Last Time I Saw You (O Christmas)\" artist:\"Porridge Radio\"",
+      "score": 1
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "Listen, The Snow Is Falling",
+        "artist": "Harry Nilsson"
+      },
+      "uri": "spotify:track:0CNRErTWnDGVWnRUhPMaZf",
+      "name": "Listen, The Snow Is Falling",
+      "artist": "Harry Nilsson",
+      "durationMs": 240533,
+      "confidence": "exact",
+      "query": "track:\"Listen, The Snow Is Falling\" artist:\"Harry Nilsson\"",
+      "score": 1
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "Santa Claus Is Coming to Town",
+        "artist": "The Shades"
+      },
+      "uri": "spotify:track:492KASBXfzxI2AticH3Iff",
+      "name": "Santa Claus Is Coming to Town",
+      "artist": "The Shades",
+      "durationMs": 160360,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus Is Coming to Town\" artist:\"The Shades\"",
+      "score": 1
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Santa Claus Blues",
+        "artist": "Black Ace"
+      },
+      "uri": "spotify:track:1Uxw1FbgHmN8UmEzOXEL3l",
+      "name": "Santa Claus Blues",
+      "artist": "Black Ace",
+      "durationMs": 195773,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus Blues\" artist:\"Black Ace\"",
+      "score": 1
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Jesus' Birthday",
+        "artist": "Joseph Washington Jr."
+      },
+      "uri": "spotify:track:7nNcjX6jnm1PjmizTiPw1c",
+      "name": "Jesus' Birthday",
+      "artist": "Joseph Washington Jr.",
+      "durationMs": 162466,
+      "confidence": "exact",
+      "query": "track:\"Jesus' Birthday\" artist:\"Joseph Washington Jr.\"",
+      "score": 1
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "The Loneliest Christmas Tree",
+        "artist": "Lisa Miller"
+      },
+      "uri": "spotify:track:5ojo15m0qvdYpF3DhHPwqL",
+      "name": "The Loneliest Christmas Tree",
+      "artist": "Lisa Miller",
+      "durationMs": 135413,
+      "confidence": "exact",
+      "query": "track:\"The Loneliest Christmas Tree\" artist:\"Lisa Miller\"",
+      "score": 1
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Santa Claus Ain't A Hippie",
+        "artist": "Charlie Stewart"
+      },
+      "uri": "spotify:track:6WNmmGG1lTX1s2YplTX1XL",
+      "name": "Santa Claus Ain't A Hippie",
+      "artist": "Charlie Stewart",
+      "durationMs": 165746,
+      "confidence": "exact",
+      "query": "track:\"Santa Claus Ain't A Hippie\" artist:\"Charlie Stewart\"",
+      "score": 1
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "White Christmas",
+        "artist": "Jo Stafford"
+      },
+      "uri": "spotify:track:59mvxvdzZYsK0c92yE7uo7",
+      "name": "White Christmas",
+      "artist": "Jo Stafford",
+      "durationMs": 173333,
+      "confidence": "exact",
+      "query": "track:\"White Christmas\" artist:\"Jo Stafford\"",
+      "score": 1
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Just a Sad Xmas",
+        "artist": "The Soul Duo"
+      },
+      "uri": "spotify:track:1EzAJujJRC0ERY2Aqtyr4l",
+      "name": "Just a Sad Xmas",
+      "artist": "The Soul Duo",
+      "durationMs": 235681,
+      "confidence": "exact",
+      "query": "track:\"Just a Sad Xmas\" artist:\"The Soul Duo\"",
+      "score": 1
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "(It's Gonna Be A) Lonely Christmas",
+        "artist": "The Orioles"
+      },
+      "uri": "spotify:track:1vnHeCKmblTAurMTVGVbKV",
+      "name": "(It's Gonna Be A) Lonely Christmas",
+      "artist": "The Orioles",
+      "durationMs": 200933,
+      "confidence": "exact",
+      "query": "track:\"(It's Gonna Be A) Lonely Christmas\" artist:\"The Orioles\"",
+      "score": 1
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Jingle Bells - Remastered",
+        "artist": "The Gladiators"
+      },
+      "uri": "spotify:track:4iyrXpbhzpOGi58de34rhc",
+      "name": "Jingle Bells - Remastered",
+      "artist": "The Gladiators",
+      "durationMs": 186480,
+      "confidence": "exact",
+      "query": "track:\"Jingle Bells - Remastered\" artist:\"The Gladiators\"",
+      "score": 1
+    }
+  ]
+}

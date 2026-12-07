@@ -1,0 +1,343 @@
+{
+  "playlistId": null,
+  "scorer": 2,
+  "matchedAt": "2026-12-07",
+  "generatedBy": "scripts/spotify/match-tracks.mjs",
+  "matched": 23,
+  "total": 24,
+  "tracks": [
+    {
+      "index": 0,
+      "source": {
+        "name": "Lonesome Christmas, Pt. 1",
+        "artist": "Lowell Fulson"
+      },
+      "uri": "spotify:track:13lio3S1B0xTUyXbmgZnNL",
+      "name": "Lonesome Christmas, Pt. 1",
+      "artist": "Lowell Fulson",
+      "durationMs": 180039,
+      "confidence": "exact",
+      "query": "track:\"Lonesome Christmas, Pt. 1\" artist:\"Lowell Fulson\"",
+      "score": 1.25
+    },
+    {
+      "index": 1,
+      "source": {
+        "name": "It's Christmas",
+        "artist": "Pilot"
+      },
+      "uri": "spotify:track:0RM85UyiZ8DQNIkDyvKzrw",
+      "name": "It's Christmas",
+      "artist": "Pilot",
+      "durationMs": 179763,
+      "confidence": "exact",
+      "query": "track:\"It's Christmas\" artist:\"Pilot\"",
+      "score": 1.25
+    },
+    {
+      "index": 2,
+      "source": {
+        "name": "Christmas Time is Here Again",
+        "artist": "Spoon"
+      },
+      "uri": "spotify:track:2jNdOB7P8haPjgvPoYBzkY",
+      "name": "Christmas Time (Is Here Again)",
+      "artist": "Spoon",
+      "durationMs": 236305,
+      "confidence": "exact",
+      "query": "track:\"Christmas Time is Here Again\" artist:\"Spoon\"",
+      "score": 1
+    },
+    {
+      "index": 3,
+      "source": {
+        "name": "Christmas Will Really Be Christmas",
+        "artist": "Black Pumas"
+      },
+      "uri": "spotify:track:7h0GLxNjJMaED7za59Fyzh",
+      "name": "Christmas Will Really Be Christmas",
+      "artist": "Black Pumas",
+      "durationMs": 160085,
+      "confidence": "exact",
+      "query": "track:\"Christmas Will Really Be Christmas\" artist:\"Black Pumas\"",
+      "score": 1.25
+    },
+    {
+      "index": 4,
+      "source": {
+        "name": "What Do The Lonely Do At Christmas?",
+        "artist": "The Emotions"
+      },
+      "uri": "spotify:track:3sXl6SoKsHjCLKyrXu9HlD",
+      "name": "What Do The Lonely Do At Christmas?",
+      "artist": "The Emotions",
+      "durationMs": 208000,
+      "confidence": "exact",
+      "query": "track:\"What Do The Lonely Do At Christmas?\" artist:\"The Emotions\"",
+      "score": 1.25
+    },
+    {
+      "index": 5,
+      "source": {
+        "name": "Santa Stay Home",
+        "artist": "U.S. Girls/Rich Morel"
+      },
+      "uri": "spotify:track:2VzSeBsCm5lqbIHEUvM9UQ",
+      "name": "Santa Stay Home",
+      "artist": "U.S. Girls, Rich Morel",
+      "durationMs": 240800,
+      "confidence": "exact",
+      "query": "track:\"Santa Stay Home\" artist:\"U.S. Girls/Rich Morel\"",
+      "score": 1.083
+    },
+    {
+      "index": 6,
+      "source": {
+        "name": "Yuletide Throwdown - Cut Chemist Remix",
+        "artist": "Blondie/Fab 5 Freddy/Cut Chemist"
+      },
+      "uri": "spotify:track:5GnRCzIM5mdINbKDAXlLi2",
+      "name": "Yuletide Throwdown - Cut Chemist Remix",
+      "artist": "Blondie, Fab 5 Freddy, Cut Chemist",
+      "durationMs": 287520,
+      "confidence": "exact",
+      "query": "track:\"Yuletide Throwdown - Cut Chemist Remix\" artist:\"Blondie/Fab 5 Freddy/Cut Chemist\"",
+      "score": 1
+    },
+    {
+      "index": 7,
+      "source": {
+        "name": "Christmas Is Coming",
+        "artist": "Love Tractor"
+      },
+      "uri": "spotify:track:7eHSM0jVB68tahpZSInbji",
+      "name": "Christmas Is Coming",
+      "artist": "Love Tractor",
+      "durationMs": 130120,
+      "confidence": "exact",
+      "query": "track:\"Christmas Is Coming\" artist:\"Love Tractor\"",
+      "score": 1.25
+    },
+    {
+      "index": 8,
+      "source": {
+        "name": "Hawaiian Christmas Song",
+        "artist": "Kalua Beach Boys"
+      },
+      "uri": "spotify:track:3konvmqRoHW4vrJGq3vndS",
+      "name": "Hawaiian Christmas Song",
+      "artist": "Kalua Beach Boys",
+      "durationMs": 147023,
+      "confidence": "exact",
+      "query": "track:\"Hawaiian Christmas Song\" artist:\"Kalua Beach Boys\"",
+      "score": 1.25
+    },
+    {
+      "index": 9,
+      "source": {
+        "name": "For Whom the Bell Tolls",
+        "artist": "Santa Claws and the Naughty But Nice Orchestra"
+      },
+      "uri": "spotify:track:6Jbo9VwkNKnSABwO4Aj754",
+      "name": "For Whom the Bell Tolls",
+      "artist": "Santa Claws and the Naughty But Nice Orchestra",
+      "durationMs": 264133,
+      "confidence": "exact",
+      "query": "track:\"For Whom the Bell Tolls\" artist:\"Santa Claws and the Naughty But Nice Orchestra\"",
+      "score": 1.25
+    },
+    {
+      "index": 10,
+      "source": {
+        "name": "Little Drummer Boy",
+        "artist": "Sparks"
+      },
+      "uri": "spotify:track:4F1lKyXlBEyaTxR3UxzN9K",
+      "name": "Little Drummer Boy",
+      "artist": "Sparks",
+      "durationMs": 183259,
+      "confidence": "exact",
+      "query": "track:\"Little Drummer Boy\" artist:\"Sparks\"",
+      "score": 1.25
+    },
+    {
+      "index": 11,
+      "source": {
+        "name": "No Cure for the Common Christmas",
+        "artist": "Saint Etienne"
+      },
+      "uri": "spotify:track:1sNzshJGEQwuXjv0pupko5",
+      "name": "No Cure for the Common Christmas",
+      "artist": "Saint Etienne",
+      "durationMs": 271333,
+      "confidence": "exact",
+      "query": "track:\"No Cure for the Common Christmas\" artist:\"Saint Etienne\"",
+      "score": 1.25
+    },
+    {
+      "index": 12,
+      "source": {
+        "name": "A Spaceman Came Travelling",
+        "artist": "Chris de Burgh"
+      },
+      "uri": "spotify:track:5hO2SJYP4vsO6h7ms8Rvyg",
+      "name": "A Spaceman Came Travelling",
+      "artist": "Chris de Burgh",
+      "durationMs": 311573,
+      "confidence": "exact",
+      "query": "track:\"A Spaceman Came Travelling\" artist:\"Chris de Burgh\"",
+      "score": 1.25
+    },
+    {
+      "index": 13,
+      "source": {
+        "name": "In Dulce Jubilo",
+        "artist": "Mike Oldfield"
+      },
+      "uri": "spotify:track:3cbEoHzeiebNIZLpaeC0jB",
+      "name": "In Dulce Jubilo",
+      "artist": "Mike Oldfield",
+      "durationMs": 171226,
+      "confidence": "exact",
+      "query": "track:\"In Dulce Jubilo\" artist:\"Mike Oldfield\"",
+      "score": 1.25
+    },
+    {
+      "index": 14,
+      "source": {
+        "name": "una canción muy corta de navidad",
+        "artist": "Bratty"
+      },
+      "uri": "spotify:track:4NaMOmx69sEg57ArhZ6y6L",
+      "name": "una canción muy corta de navidad",
+      "artist": "Bratty",
+      "durationMs": 155920,
+      "confidence": "exact",
+      "query": "track:\"una canción muy corta de navidad\" artist:\"Bratty\"",
+      "score": 1.25
+    },
+    {
+      "index": 15,
+      "source": {
+        "name": "It's Christmas Time",
+        "artist": "The Louvin Brothers"
+      },
+      "uri": "spotify:track:4ZyC11c4yTjhlFYas5QB1i",
+      "name": "It's Christmas Time",
+      "artist": "The Louvin Brothers",
+      "durationMs": 177866,
+      "confidence": "exact",
+      "query": "track:\"It's Christmas Time\" artist:\"The Louvin Brothers\"",
+      "score": 1.25
+    },
+    {
+      "index": 16,
+      "source": {
+        "name": "Christmas Tree On Fire",
+        "artist": "Holly Golightly"
+      },
+      "uri": "spotify:track:14xFTjgtcaZveyBy04HzMg",
+      "name": "Christmas Tree On Fire",
+      "artist": "Holly Golightly",
+      "durationMs": 173826,
+      "confidence": "exact",
+      "query": "track:\"Christmas Tree On Fire\" artist:\"Holly Golightly\"",
+      "score": 1.25
+    },
+    {
+      "index": 17,
+      "source": {
+        "name": "Rock and Roll Christmas",
+        "artist": "Cordell Jackson"
+      },
+      "uri": null,
+      "confidence": "missing",
+      "query": null,
+      "score": 0
+    },
+    {
+      "index": 18,
+      "source": {
+        "name": "Santa Mouse",
+        "artist": "Bob Morrison"
+      },
+      "uri": "spotify:track:2EpztrKTdiGsijYWU9C0Fs",
+      "name": "Santa Mouse",
+      "artist": "Bob Morrison",
+      "durationMs": 132372,
+      "confidence": "exact",
+      "query": "track:\"Santa Mouse\" artist:\"Bob Morrison\"",
+      "score": 1.25
+    },
+    {
+      "index": 19,
+      "source": {
+        "name": "Rock 'n' Roll Santa",
+        "artist": "Jr. and His Soulettes"
+      },
+      "uri": "spotify:track:5EzibsWjz9mBIR7v1doabe",
+      "name": "Rock 'n' Roll Santa",
+      "artist": "Jr. and His Soulettes",
+      "durationMs": 205414,
+      "confidence": "exact",
+      "query": "track:\"Rock 'n' Roll Santa\" artist:\"Jr. and His Soulettes\"",
+      "score": 1.25
+    },
+    {
+      "index": 20,
+      "source": {
+        "name": "This Christmas - Alternate Version",
+        "artist": "Diana Ross"
+      },
+      "uri": "spotify:track:6cMnUi4bQN6lbUOVKd7Bve",
+      "name": "This Christmas - Alternate Version",
+      "artist": "Diana Ross",
+      "durationMs": 250146,
+      "confidence": "exact",
+      "query": "track:\"This Christmas - Alternate Version\" artist:\"Diana Ross\"",
+      "score": 1.25
+    },
+    {
+      "index": 21,
+      "source": {
+        "name": "Christmas Man Blues",
+        "artist": "Bertha \"Chippie\" Hill"
+      },
+      "uri": "spotify:track:09ahIyhEU3R3UexFSMeRKo",
+      "name": "Christmas Man Blues",
+      "artist": "Bertha \"Chippie\" Hill",
+      "durationMs": 172800,
+      "confidence": "exact",
+      "query": "Christmas Man Blues Bertha \"Chippie\" Hill",
+      "score": 1.25
+    },
+    {
+      "index": 22,
+      "source": {
+        "name": "Candle Song 3",
+        "artist": "Mojave 3"
+      },
+      "uri": "spotify:track:4ZKfoc9tHgzRey7s5SQtZd",
+      "name": "Candle Song 3",
+      "artist": "Mojave 3",
+      "durationMs": 326933,
+      "confidence": "exact",
+      "query": "track:\"Candle Song 3\" artist:\"Mojave 3\"",
+      "score": 1.25
+    },
+    {
+      "index": 23,
+      "source": {
+        "name": "Lonesome Christmas, Pt. 2",
+        "artist": "Lowell Fulson"
+      },
+      "uri": "spotify:track:0AaU2G3DKsRCUP47a0Y5P8",
+      "name": "Lonesome Christmas, Pt. 2",
+      "artist": "Lowell Fulson",
+      "durationMs": 149146,
+      "confidence": "exact",
+      "query": "track:\"Lonesome Christmas, Pt. 2\" artist:\"Lowell Fulson\"",
+      "score": 1.25
+    }
+  ]
+}
