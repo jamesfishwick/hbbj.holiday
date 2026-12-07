@@ -118,10 +118,12 @@ describe('getSortedMixes', () => {
       content: '# HBBJ 2024\n\nWelcome to the 2024 holiday mix!',
     });
 
+    // An EXTINF title reads "Song - Artist", the orientation every m3u8 under
+    // content/mixes uses.
     mockParserManifest = {
       segments: [
-        { title: 'Bing Crosby - Silent Night', uri: 'track1.mp3' },
-        { title: 'Frank Sinatra - White Christmas', uri: 'track2.mp3' },
+        { title: 'Silent Night - Bing Crosby', uri: 'track1.mp3', duration: 180 },
+        { title: 'White Christmas - Frank Sinatra', uri: 'track2.mp3', duration: 200 },
       ],
     };
 
@@ -133,8 +135,8 @@ describe('getSortedMixes', () => {
     expect(result[0]).toHaveProperty('frontmatter');
     expect(result[0]).toHaveProperty('playlist');
     expect(result[0].playlist).toHaveLength(2);
-    expect(result[0].playlist[0].name).toBe('Bing Crosby');
-    expect(result[0].playlist[0].singer).toBe('Silent Night');
+    expect(result[0].playlist[0].name).toBe('Silent Night');
+    expect(result[0].playlist[0].singer).toBe('Bing Crosby');
   });
 
   test('falls back to Spotify tracks when M3U8 file not found', async () => {
@@ -352,9 +354,9 @@ describe('getSortedMixes', () => {
 
     mockParserManifest = {
       segments: [
-        { title: ' - Artist Name', uri: 'track1.mp3' }, // Empty artist part
-        { title: 'Song Name - ', uri: 'track2.mp3' }, // Empty song part
-        { title: 'Valid Artist - Valid Song', uri: 'track3.mp3' },
+        { title: ' - Artist Name', uri: 'track1.mp3' }, // Empty song part
+        { title: 'Song Name - ', uri: 'track2.mp3' }, // Empty artist part
+        { title: 'Valid Song - Valid Artist', uri: 'track3.mp3' },
       ],
     };
 
@@ -366,8 +368,137 @@ describe('getSortedMixes', () => {
     expect(result[0].playlist[0].singer).toBe('Artist Name');
     expect(result[0].playlist[1].name).toBe('Song Name');
     expect(result[0].playlist[1].singer).toBe(''); // Empty string after trim stays empty (truthy check passes)
-    expect(result[0].playlist[2].name).toBe('Valid Artist');
-    expect(result[0].playlist[2].singer).toBe('Valid Song');
+    expect(result[0].playlist[2].name).toBe('Valid Song');
+    expect(result[0].playlist[2].singer).toBe('Valid Artist');
+  });
+
+  test('keeps a hyphen that belongs to the song title or the artist name', async () => {
+    mockReaddirSync.mockReturnValue(['2019']);
+    mockExistsSync.mockReturnValue(true);
+    mockReadFileSync.mockImplementation((path) =>
+      path.includes('.md') ? Buffer.from(mockMarkdownContent) : '#EXTM3U'
+    );
+    mockMatter.mockReturnValue({
+      data: { title: 2019, date: new Date('2019-12-25') },
+      excerpt: '',
+      content: '',
+    });
+
+    // Every one of these is a real title from content/mixes. Splitting on each
+    // hyphen truncated the artist or dropped it outright.
+    mockParserManifest = {
+      segments: [
+        { title: 'Gift X-change - Calexico', uri: 'a.mp3', duration: 193 },
+        { title: 'The Night Before Christmas - Eek-A-Mouse', uri: 'b.mp3', duration: 326 },
+        {
+          title: 'Silent Night (Re-Recorded Version) - The Temptations',
+          uri: 'c.mp3',
+          duration: 363,
+        },
+        {
+          title: '14-Punch-Bowl-Full-of-Joy - Sonny Columbus & the Del Fuegos',
+          uri: 'd.mp3',
+          duration: 214,
+        },
+      ],
+    };
+
+    const { playlist } = (await getSortedMixes())[0];
+
+    expect(playlist.map((t) => [t.name, t.singer])).toEqual([
+      ['Gift X-change', 'Calexico'],
+      ['The Night Before Christmas', 'Eek-A-Mouse'],
+      ['Silent Night (Re-Recorded Version)', 'The Temptations'],
+      ['14-Punch-Bowl-Full-of-Joy', 'Sonny Columbus & the Del Fuegos'],
+    ]);
+  });
+
+  test('splits on the last separator, so a remix suffix stays with the song', async () => {
+    mockReaddirSync.mockReturnValue(['2021']);
+    mockExistsSync.mockReturnValue(true);
+    mockReadFileSync.mockImplementation((path) =>
+      path.includes('.md') ? Buffer.from(mockMarkdownContent) : '#EXTM3U'
+    );
+    mockMatter.mockReturnValue({
+      data: { title: 2021, date: new Date('2021-12-25') },
+      excerpt: '',
+      content: '',
+    });
+
+    mockParserManifest = {
+      segments: [
+        {
+          title: 'Yuletide Throwdown - Cut Chemist Remix - Blondie/Fab 5 Freddy/Cut Chemist',
+          uri: 'a.mp3',
+          duration: 287,
+        },
+        { title: 'This Christmas - Alternate Version - Diana Ross', uri: 'b.mp3', duration: 250 },
+      ],
+    };
+
+    const { playlist } = (await getSortedMixes())[0];
+
+    expect(playlist[0].name).toBe('Yuletide Throwdown - Cut Chemist Remix');
+    expect(playlist[0].singer).toBe('Blondie/Fab 5 Freddy/Cut Chemist');
+    expect(playlist[1].name).toBe('This Christmas - Alternate Version');
+    expect(playlist[1].singer).toBe('Diana Ross');
+  });
+
+  test('carries the EXTINF duration through, rounded, and nulls it when absent', async () => {
+    mockReaddirSync.mockReturnValue(['2016']);
+    mockExistsSync.mockReturnValue(true);
+    mockReadFileSync.mockImplementation((path) =>
+      path.includes('.md') ? Buffer.from(mockMarkdownContent) : '#EXTM3U'
+    );
+    mockMatter.mockReturnValue({
+      data: { title: 2016, date: new Date('2016-12-25') },
+      excerpt: '',
+      content: '',
+    });
+
+    mockParserManifest = {
+      segments: [
+        { title: 'Whole - Artist', uri: 'a.mp3', duration: 143 },
+        { title: 'Fractional - Artist', uri: 'b.mp3', duration: 172.6 },
+        { title: 'Missing - Artist', uri: 'c.mp3' },
+      ],
+    };
+
+    const { playlist } = (await getSortedMixes())[0];
+
+    expect(playlist[0].duration).toBe(143);
+    expect(playlist[1].duration).toBe(173);
+    // null rather than undefined, because this value reaches page props through
+    // getStaticProps, which refuses undefined outright.
+    expect(playlist[2].duration).toBeNull();
+  });
+
+  test('drops a dangling hyphen left after the artist', async () => {
+    mockReaddirSync.mockReturnValue(['2020']);
+    mockExistsSync.mockReturnValue(true);
+    mockReadFileSync.mockImplementation((path) =>
+      path.includes('.md') ? Buffer.from(mockMarkdownContent) : '#EXTM3U'
+    );
+    mockMatter.mockReturnValue({
+      data: { title: 2020, date: new Date('2020-12-25') },
+      excerpt: '',
+      content: '',
+    });
+
+    mockParserManifest = {
+      segments: [
+        {
+          title: 'クリスマス・イブ (Christmas Eve) - Tatsuro Yamashita -',
+          uri: 'a.mp3',
+          duration: 255,
+        },
+      ],
+    };
+
+    const { playlist } = (await getSortedMixes())[0];
+
+    expect(playlist[0].name).toBe('クリスマス・イブ (Christmas Eve)');
+    expect(playlist[0].singer).toBe('Tatsuro Yamashita');
   });
 });
 

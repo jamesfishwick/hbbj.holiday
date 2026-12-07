@@ -76,12 +76,13 @@ export const mockMixWithSpotifyTracks = {
   ],
 };
 
+// "Song - Artist", matching every m3u8 under content/mixes.
 export const mockM3U8Content = `#EXTM3U
-#EXTINF:180,Bing Crosby - Silent Night
+#EXTINF:180,Silent Night - Bing Crosby
 track1.mp3
-#EXTINF:200,Frank Sinatra - White Christmas
+#EXTINF:200,White Christmas - Frank Sinatra
 track2.mp3
-#EXTINF:150,Ella Fitzgerald - Jingle Bells
+#EXTINF:150,Jingle Bells - Ella Fitzgerald
 track3.mp3`;
 
 export const mockMarkdownContent = `---

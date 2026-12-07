@@ -113,6 +113,45 @@ jobs:
             exit 1
           fi
 
+      - name: Verify the image pipeline
+        run: |
+          echo "🖼  Verifying images are served through the CDN..."
+
+          # Without NEXT_PUBLIC_IMAGE_CDN the loader returns every asset
+          # untouched, so each srcset candidate points at the same full-size
+          # original. That renders correctly and weighs several times what it
+          # should, which the content check above cannot see.
+          content=$(curl -s https://hbbj.holiday)
+
+          count=$(echo "$content" | grep -o '/\.netlify/images' | wc -l | tr -d ' ')
+          if [ "$count" -eq 0 ]; then
+            echo "❌ No CDN image urls in the deployed page."
+            echo "   NEXT_PUBLIC_IMAGE_CDN is probably unset for this build."
+            exit 1
+          fi
+          echo "✅ $count CDN image urls present"
+
+          # Emitting the url is not the same as the endpoint resolving it.
+          #
+          # Extract outside a pipeline, because a pipeline's exit status comes
+          # from its last command: a missed match there is invisible, and the
+          # fetch then falls back to the site root, which answers 200. That
+          # turns this half of the step into a pass it cannot fail.
+          matches=$(echo "$content" | grep -oE '/\.netlify/images\?url=[^ "&]*&amp;w=[0-9]+&amp;q=[0-9]+' || true)
+          sample=${matches%%$'\n'*}
+          sample=${sample//&amp;/&}
+          if [ -z "$sample" ]; then
+            echo "❌ Found $count CDN urls but could not extract one to fetch."
+            echo "   The srcset format changed, so this step is no longer measuring the endpoint."
+            exit 1
+          fi
+          sample_status=$(curl -s -o /dev/null -w "%{http_code}" "https://hbbj.holiday${sample}")
+          if [ "$sample_status" != "200" ]; then
+            echo "❌ A CDN image url returned HTTP $sample_status: $sample"
+            exit 1
+          fi
+          echo "✅ CDN image url resolves (HTTP 200)"
+
       - name: Check build performance
         if: success()
         run: |

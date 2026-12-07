@@ -219,6 +219,7 @@ export default function Search() {
       {active && !error && results.length > 0 && (
         <ul
           id="search-results"
+          // biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: ul plus li carrying listbox plus option is the combobox pattern in the W3C ARIA Authoring Practices Guide
           role="listbox"
           aria-label="Search results"
           className="absolute w-full mt-2 bg-white border border-gray-300 rounded-lg shadow-xl dark:bg-dark-blue dark:border-gray-600 overflow-hidden z-50 animate-slideIn"
@@ -230,6 +231,7 @@ export default function Search() {
             <li
               key={id}
               id={`result-${id}`}
+              // biome-ignore lint/a11y/noNoninteractiveElementToInteractiveRole: see the listbox above
               role="option"
               aria-selected={focusedIndex === index}
               className={`border-b last:border-b-0 border-gray-200 dark:border-gray-600

@@ -81,13 +81,13 @@
     {
       "index": 5,
       "source": {
-        "name": "Rain, Sleet,",
-        "artist": ""
+        "name": "Rain, Sleet, Snow",
+        "artist": "Paul Revere & The Raiders"
       },
       "uri": "spotify:track:5qCL3Y0I54BfOFSV31D657",
       "confidence": "promoted",
-      "query": "Rain, Sleet, ",
-      "score": 0.583,
+      "query": "Rain, Sleet, Snow Paul Revere & The Raiders",
+      "score": 1.25,
       "name": "Rain, Sleet, Snow",
       "artist": "Paul Revere & The Raiders, Mark Lindsay",
       "durationMs": 171440
