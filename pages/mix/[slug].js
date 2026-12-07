@@ -260,13 +260,6 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
         />
         {Array.isArray(post.playlist) && post.playlist.length > 0 && (
           <div className="relative">
-            {/*<ol style={{ listStyle: "decimal" }}>
-              {post.playlist.map(function (track) {
-                return (
-                  <li key={track.name}>{`${track.singer} - ${track.name}`}</li>
-                );
-              })}
-            </ol>*/}
             <Squiggle
               className="absolute -top-4 right-4 text-light-blue opacity-15"
               width={100}
