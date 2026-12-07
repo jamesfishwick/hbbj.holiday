@@ -132,9 +132,19 @@ jobs:
           echo "✅ $count CDN image urls present"
 
           # Emitting the url is not the same as the endpoint resolving it.
-          sample=$(echo "$content" \
-            | grep -oE '/\.netlify/images\?url=[^ "&]*&amp;w=[0-9]+&amp;q=[0-9]+' \
-            | head -1 | sed 's/&amp;/\&/g')
+          #
+          # Extract outside a pipeline, because a pipeline's exit status comes
+          # from its last command: a missed match there is invisible, and the
+          # fetch then falls back to the site root, which answers 200. That
+          # turns this half of the step into a pass it cannot fail.
+          matches=$(echo "$content" | grep -oE '/\.netlify/images\?url=[^ "&]*&amp;w=[0-9]+&amp;q=[0-9]+' || true)
+          sample=${matches%%$'\n'*}
+          sample=${sample//&amp;/&}
+          if [ -z "$sample" ]; then
+            echo "❌ Found $count CDN urls but could not extract one to fetch."
+            echo "   The srcset format changed, so this step is no longer measuring the endpoint."
+            exit 1
+          fi
           sample_status=$(curl -s -o /dev/null -w "%{http_code}" "https://hbbj.holiday${sample}")
           if [ "$sample_status" != "200" ]; then
             echo "❌ A CDN image url returned HTTP $sample_status: $sample"
