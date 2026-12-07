@@ -33,13 +33,28 @@ function getFormattedDate(date) {
   return formattedDate;
 }
 
+// An EXTINF title reads "Song - Artist", and hyphens occur inside both halves
+// (Centro-matic, Re-Recorded Version, Eek-A-Mouse), so splitting on every
+// hyphen drops whatever follows the second one. The greedy group matches the
+// last separator instead, which also keeps a remix suffix with the song where
+// a title carries two.
+const TITLE_AND_ARTIST = /^(.*)\s+-\s+(.*)$/;
+
 function formatPlaylist(playlist, directory) {
   return playlist.segments.map((item) => {
-    const title = item.title ? item.title.split('-') : ['Unknown', 'Unknown'];
+    const title = typeof item.title === 'string' ? item.title : '';
+    const parts = TITLE_AND_ARTIST.exec(title);
 
     return {
-      name: title[0] ? title[0].trim() : 'Unknown',
-      singer: title[1] ? title[1].trim() : 'Unknown',
+      name: parts ? parts[1].trim() : title.trim() || 'Unknown',
+      // Some titles were exported with a dangling hyphen after the artist.
+      // Taking a fixed field index used to discard it; this keeps doing so,
+      // since no artist ends in a separator.
+      singer: parts ? parts[2].trim().replace(/\s*-$/, '').trim() : 'Unknown',
+      // The component renders a duration when one is present. EXTINF carries
+      // it for every segment, and a fractional value would reach the minutes
+      // and seconds arithmetic unrounded.
+      duration: Number.isFinite(item.duration) ? Math.round(item.duration) : undefined,
       musicSrc: `/${directory}/${item.uri.split('/').pop()}`,
       cover: `/${directory}/${directory}.jpg`,
     };
