@@ -30,10 +30,6 @@ module.exports = {
         accent: {
           DEFAULT: '#29AFBB', // teal - interactive elements, CTAs
           hover: '#238995', // darker teal for hover states
-          // The teal that still reads as teal while clearing 4.5:1 on a white
-          // surface. DEFAULT measures 2.64 there and hover measures 4.13, so
-          // neither passes for text. Use this wherever teal carries words.
-          strong: '#19727B',
         },
         surface: {
           DEFAULT: '#F8FFF6', // cream - cards, containers

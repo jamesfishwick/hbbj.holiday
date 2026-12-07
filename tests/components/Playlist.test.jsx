@@ -120,12 +120,17 @@ describe('PlaylistDisplay Component', () => {
   // querySelector returns null on a miss and expect(null).toBeDefined() passes,
   // so these three assert on the node itself and on a class the component
   // actually carries.
-  test('card carries its surface classes', () => {
+  test('card uses the site dark card language, not a light box', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const card = container.querySelector('.dark\\:bg-dark-blue');
-    expect(card).not.toBeNull();
+    const card = container.firstChild;
+    expect(card.className).toContain('bg-teal');
+    expect(card.className).toContain('border-teal');
     expect(card.className).toContain('rounded-lg');
+    // A light surface on the dark page is what this replaced.
+    for (const dead of ['bg-white', 'bg-surface', 'bg-cream']) {
+      expect(card.className).not.toContain(dead);
+    }
   });
 
   test('renders track artist and name in correct order', () => {
@@ -169,8 +174,8 @@ describe('PlaylistDisplay Component', () => {
   test('renders music note icon in header', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const svgIcon = container.querySelector('svg');
-    expect(svgIcon).toBeDefined();
+    const svgIcon = container.querySelector('svg[aria-label="Music note icon"]');
+    expect(svgIcon).not.toBeNull();
   });
 
   test('every row carries the hover background', () => {
@@ -179,7 +184,7 @@ describe('PlaylistDisplay Component', () => {
     const rows = container.querySelectorAll('li');
     expect(rows).toHaveLength(mockPlaylist.length);
     for (const row of rows) {
-      expect(row.className).toContain('hover:bg-gray-50');
+      expect(row.className).toContain('hover:bg-light-blue/10');
     }
   });
 
@@ -240,18 +245,21 @@ describe('PlaylistDisplay Component', () => {
     expect(artist.className).not.toContain('truncate');
   });
 
-  test('numeral and icon use the teal that clears contrast on a white card', () => {
+  test('numeral and icon use the teal that reads on a dark card', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    // Measured on the built page: accent DEFAULT is 2.64:1 against the white
-    // card and accent hover is 4.13, both under the 4.5 that text needs, while
-    // accent strong is 5.62. Reverting either to text-teal reintroduces that.
+    // The contrast decision inverts with the surface. Measured against the
+    // card: accent is 5.09 and accent-strong is 2.39, so the darker teal that
+    // was required on a light card fails here.
     const numeral = container.querySelector('li span');
-    expect(numeral.className).toContain('text-accent-strong');
-    expect(numeral.className).not.toContain('text-teal');
+    expect(numeral.className).toContain('text-accent');
+    expect(numeral.className).not.toContain('text-accent-strong');
 
-    const icon = container.querySelector('svg');
-    expect(icon.getAttribute('class')).toContain('text-accent-strong');
+    // Select the music note by its label. The Memphis shapes are svgs too and
+    // render first, so a bare svg selector picks up the wrong element.
+    const icon = container.querySelector('svg[aria-label="Music note icon"]');
+    expect(icon).not.toBeNull();
+    expect(icon.getAttribute('class')).toContain('text-accent');
   });
 
   test('keeps the duration visible at phone widths', () => {
