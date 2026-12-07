@@ -153,15 +153,27 @@ if [ -n "$unmatched_years" ]; then
   exit 1
 fi
 
-echo "all years matched, unloading $LABEL" >>"$LOG"
-# Read bootout's status before removing the plist. Both used to run
-# unconditionally with stderr discarded, so a failed bootout reported success and
-# left a live agent with no plist to unload it by.
-if launchctl bootout "gui/$(id -u)/$LABEL" >>"$LOG" 2>&1; then
-  rm -f "$PLIST"
-  echo "removed the LaunchAgent; review with: pnpm spotify:report" >>"$LOG"
+echo "all years matched, removing $LABEL" >>"$LOG"
+
+# The plist goes FIRST, then the bootout, because bootout kills this process:
+# it is the job launchd is being told to tear down. Measured 2026-12-06, when
+# the previous order ran bootout, died inside it, and never reached the rm, so
+# the agent unloaded but its plist survived to be re-bootstrapped at next login
+# and run nightly forever. That is the outcome this whole exit condition exists
+# to prevent.
+#
+# Checking bootout's status is therefore impossible from here, which is why the
+# removal is ordered to be safe without it: if bootout fails, the plist is
+# already gone and nothing re-registers the agent at next login.
+if rm -f "$PLIST"; then
+  echo "removed $PLIST" >>"$LOG"
 else
-  echo "bootout failed, leaving $PLIST in place" >>"$LOG"
-  echo "nightly-match: could not unload $LABEL" >&2
+  echo "could not remove $PLIST, leaving the agent loaded" >>"$LOG"
+  echo "nightly-match: could not remove $PLIST" >&2
   exit 1
 fi
+
+echo "review with: node scripts/spotify/match-tracks.mjs --report" >>"$LOG"
+echo "booting out $LABEL now, so this is the last line this run writes" >>"$LOG"
+# Nothing may follow this. It terminates the caller.
+exec launchctl bootout "gui/$(id -u)/$LABEL"
