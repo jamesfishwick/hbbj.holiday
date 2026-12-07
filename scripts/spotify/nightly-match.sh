@@ -25,17 +25,31 @@ set -uo pipefail
 # $LOG exists, so the script could not log its own death.
 export PATH="/opt/homebrew/bin:${HOME:-}/.volta/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 
-SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-REPO="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel 2>/dev/null)"
 LABEL="holiday.spotify.nightly"
 PLIST="${HOME:-}/Library/LaunchAgents/$LABEL.plist"
 
+# Outside the repo, and set before anything that can fail. This used to be
+# $REPO/scripts/spotify/nightly.log, which put the log inside the very checkout
+# whose disappearance is the most likely failure, so the script could not record
+# its own death. ~/Library/Logs is also where macOS expects an agent's log.
+LOG="${HOME:-/tmp}/Library/Logs/holiday-spotify-nightly.log"
+mkdir -p "$(dirname "$LOG")" 2>/dev/null
+
+SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+REPO="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel 2>/dev/null)"
+
 if [ -z "$REPO" ] || [ ! -d "$REPO" ]; then
+  {
+    echo
+    echo "=== $(date '+%Y-%m-%d %H:%M:%S') ==="
+    echo "nightly-match: $SCRIPT_DIR is not inside a git worktree, refusing to run"
+    echo "If this checkout was removed, re-point $PLIST at the merged repo or unload the agent:"
+    echo "  launchctl bootout gui/\$(id -u)/$LABEL && rm -f $PLIST"
+  } >>"$LOG"
   echo "nightly-match: $SCRIPT_DIR is not inside a git worktree, refusing to run" >&2
   exit 1
 fi
 
-LOG="$REPO/scripts/spotify/nightly.log"
 cd "$REPO" || exit 1
 
 # The single source for the scorer version is the matcher. It was retyped here and
