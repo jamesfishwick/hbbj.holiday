@@ -45,7 +45,7 @@ async function getSpotifyToken() {
 
 async function fetchPlaylistTracks(playlistId, token) {
   const tracks = [];
-  let url = `https://api.spotify.com/v1/playlists/${playlistId}/tracks`;
+  let url = `https://api.spotify.com/v1/playlists/${playlistId}/items`;
 
   while (url) {
     const response = await fetch(url, {
