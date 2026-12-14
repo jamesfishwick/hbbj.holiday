@@ -1,0 +1,4609 @@
+{
+  "mapperVersion": 2,
+  "artists": {
+    "Fred Waring and The Pennsylvanians": {
+      "looked": true,
+      "matched": "Fred Waring & His Pennsylvanians",
+      "tags": ["jazz", "easy listening", "big band"]
+    },
+    "Califone": {
+      "looked": true,
+      "matched": "Califone",
+      "tags": ["countrytronica", "post-rock", "experimental rock"]
+    },
+    "Vince Guaraldi": {
+      "looked": true,
+      "matched": "Vince Guaraldi",
+      "tags": [
+        "jazz",
+        "classical",
+        "bossa nova",
+        "christmas",
+        "cool jazz",
+        "west coast jazz",
+        "film score",
+        "contemporary jazz",
+        "mainstream jazz",
+        "jazz pop",
+        "latin jazz",
+        "christmas music",
+        "jazz instrument",
+        "television music",
+        "halloween music"
+      ]
+    },
+    "Julie London": {
+      "looked": true,
+      "matched": "Julie London",
+      "tags": ["traditional pop", "jazz", "easy listening", "vocal jazz", "bossa nova", "standards"]
+    },
+    "Belle & Sebastian": {
+      "looked": true,
+      "matched": "Belle and Sebastian",
+      "tags": [
+        "indie pop",
+        "twee pop",
+        "chamber pop",
+        "scottish",
+        "baroque pop",
+        "dance-pop",
+        "jeepster",
+        "rough trade",
+        "rock",
+        "indie rock",
+        "synth-pop",
+        "psychedelic pop",
+        "indie folk",
+        "sunshine pop",
+        "alternative rock",
+        "british",
+        "uk",
+        "jangle pop",
+        "film soundtrack",
+        "rock and indie"
+      ]
+    },
+    "John Cale": {
+      "looked": true,
+      "matched": "John Cale",
+      "tags": [
+        "art rock",
+        "drone",
+        "rock",
+        "british",
+        "baroque pop",
+        "art pop",
+        "singer-songwriter",
+        "uk",
+        "welsh",
+        "experimental rock",
+        "classic pop and rock",
+        "proto-punk",
+        "minimalism",
+        "modern classical",
+        "avant-garde pop",
+        "protopunk"
+      ]
+    },
+    "Stevie Wonder": {
+      "looked": true,
+      "matched": "Stevie Wonder",
+      "tags": [
+        "soul",
+        "funk",
+        "pop",
+        "contemporary r&b",
+        "rhythm & blues",
+        "film soundtrack",
+        "pop soul",
+        "rock",
+        "singer-songwriter",
+        "vegan",
+        "motown",
+        "grammy winner",
+        "r&b",
+        "rock and indie"
+      ]
+    },
+    "Oscar McLollie & His Honey Jumpers": {
+      "looked": true,
+      "matched": "Oscar McLollie & His Honey Jumpers",
+      "tags": []
+    },
+    "The Davis Sisters": {
+      "looked": true,
+      "matched": "The Davis Sisters",
+      "tags": ["country"]
+    },
+    "Jimmy Smith": {
+      "looked": true,
+      "matched": "Jimmy Smith",
+      "tags": [
+        "hard bop",
+        "jazz",
+        "jazz-funk",
+        "soul jazz",
+        "jazz musicians",
+        "organists",
+        "soul",
+        "jazz fusion",
+        "big band",
+        "mainstream jazz",
+        "soul-jazz",
+        "jazz and blues",
+        "christmas music"
+      ]
+    },
+    "Les Brown And His Band Of Renown": {
+      "looked": true,
+      "matched": "Les Brown and His Band of Renown",
+      "tags": ["big band", "swing", "jazz"]
+    },
+    "Prince": {
+      "looked": true,
+      "matched": "Prince",
+      "tags": [
+        "funk",
+        "pop",
+        "rock",
+        "contemporary r&b",
+        "funk rock",
+        "soul",
+        "neo-psychedelia",
+        "r&b",
+        "synth funk",
+        "dance-pop",
+        "pop rock",
+        "psychedelic soul",
+        "minneapolis sound",
+        "jazz",
+        "dance",
+        "house",
+        "deep house",
+        "disco",
+        "psychedelic pop",
+        "rock music",
+        "club",
+        "pop soul",
+        "singers",
+        "contemporary pop/rock",
+        "dance-rock",
+        "afro house",
+        "trap",
+        "popular music",
+        "future bass",
+        "organic house",
+        "sound recording executives and producers",
+        "instrumentalists",
+        "rhythm and blues music",
+        "70s",
+        "80s",
+        "90s",
+        "american",
+        "usa",
+        "américain",
+        "composers",
+        "00s",
+        "robin",
+        "film soundtrack",
+        "pop and chart",
+        "pop/rock",
+        "prince revolution",
+        "pretzelbodylogic",
+        "james scutt",
+        "anniversary",
+        "server name",
+        "punk",
+        "african",
+        "caribbean",
+        "adult contemporary r&b"
+      ]
+    },
+    "Saint Etienne": {
+      "looked": true,
+      "matched": "Saint Etienne",
+      "tags": [
+        "alternative dance",
+        "synthpop",
+        "indie pop",
+        "dance-pop",
+        "dream pop",
+        "indietronica",
+        "rock",
+        "downtempo",
+        "house",
+        "british",
+        "techno",
+        "indie dance",
+        "electronic",
+        "alternative rock",
+        "uk",
+        "english",
+        "rock and indie",
+        "london",
+        "england"
+      ]
+    },
+    "Captain Sensible": {
+      "looked": true,
+      "matched": "Captain Sensible",
+      "tags": [
+        "rock",
+        "british",
+        "new wave",
+        "english",
+        "classic pop and rock",
+        "2008 universal fire victim",
+        "uk"
+      ]
+    },
+    "Snow Patrol": {
+      "looked": true,
+      "matched": "Snow Patrol",
+      "tags": [
+        "alternative rock",
+        "indie rock",
+        "pop rock",
+        "british",
+        "rock",
+        "power pop",
+        "noise pop",
+        "post-britpop",
+        "scottish",
+        "uk",
+        "britpop",
+        "indie pop",
+        "northern irish",
+        "pop and chart",
+        "lo-fi indie"
+      ]
+    },
+    "Erlend Oye": {
+      "looked": true,
+      "matched": "Erlend Øye",
+      "tags": [
+        "norwegian",
+        "electropop",
+        "indie pop",
+        "indietronica",
+        "european",
+        "norway",
+        "norvège",
+        "rock and indie",
+        "norvégien"
+      ]
+    },
+    "morphine": {
+      "looked": true,
+      "matched": "Morphine",
+      "tags": [
+        "low rock",
+        "rock",
+        "alternative rock",
+        "saxophone",
+        "jazz rock",
+        "blues rock",
+        "bookmark",
+        "indie rock"
+      ]
+    },
+    "Tom Waits": {
+      "looked": true,
+      "matched": "Tom Waits",
+      "tags": [
+        "folk",
+        "experimental",
+        "jazz",
+        "blues rock",
+        "rock",
+        "experimental rock",
+        "singer/songwriter",
+        "blues",
+        "singer-songwriter",
+        "piano blues",
+        "folk rock",
+        "americana",
+        "dark cabaret",
+        "avant-garde jazz",
+        "dark jazz",
+        "beat poetry",
+        "gothic country",
+        "american",
+        "classic pop and rock",
+        "alice"
+      ]
+    },
+    "Elvis Presley": {
+      "looked": true,
+      "matched": "Elvis Presley",
+      "tags": [
+        "rockabilly",
+        "rock and roll",
+        "rock",
+        "country",
+        "pop",
+        "blues",
+        "gospel",
+        "pop rock",
+        "blue-eyed soul",
+        "r&b",
+        "film soundtrack",
+        "rock & roll",
+        "soul",
+        "country rock",
+        "gospel music",
+        "christmas music",
+        "actors",
+        "classic rock",
+        "religious",
+        "traditional country",
+        "singers",
+        "country-pop",
+        "am pop",
+        "guitarists",
+        "contemporary pop/rock",
+        "early pop/rock",
+        "progressive country",
+        "rock-and-roll",
+        "rock musicians",
+        "rock n roll",
+        "aln-sh",
+        "https://musicbrainz.org/artist/01809552-4f87-45b0-afff-2c6f0730a3be",
+        "american",
+        "singer",
+        "oldies",
+        "love",
+        "party",
+        "best",
+        "flaming",
+        "if you talk in your sleep",
+        "in the studio",
+        "eddie rubin",
+        "classic pop and rock",
+        "pop/rock"
+      ]
+    },
+    "Sonny Cole": {
+      "looked": true,
+      "matched": "Sonny Cole",
+      "tags": []
+    },
+    "Troy Hess": {
+      "looked": true,
+      "matched": "Troy Hess",
+      "tags": []
+    },
+    "Hank Snow": {
+      "looked": true,
+      "matched": "Hank Snow",
+      "tags": [
+        "country",
+        "nashville sound",
+        "traditional country",
+        "country gospel",
+        "cowboy",
+        "country yodeling",
+        "canadian"
+      ]
+    },
+    "The Tryfles": {
+      "looked": true,
+      "matched": "Tryfles",
+      "tags": []
+    },
+    "Les Chaussettes Noires": {
+      "looked": true,
+      "matched": "Les Chaussettes Noires",
+      "tags": []
+    },
+    "The Three Wise Men (aka XTC)": {
+      "looked": true,
+      "matched": "XTC",
+      "tags": [
+        "new wave",
+        "post-punk",
+        "psychedelic pop",
+        "art pop",
+        "chamber pop",
+        "power pop",
+        "pop rock",
+        "rock",
+        "art rock",
+        "art punk",
+        "english",
+        "zolo",
+        "alternative rock",
+        "baroque pop",
+        "neo-psychedelia",
+        "british",
+        "classic pop and rock",
+        "xtc",
+        "pop/rock",
+        "punk",
+        "england"
+      ]
+    },
+    "Bob B Soxx And the Blue Jeans": {
+      "looked": true,
+      "matched": "Bob B. Soxx and the Blue Jeans",
+      "tags": []
+    },
+    "Paddy Roberts": {
+      "looked": true,
+      "matched": "Paddy Roberts",
+      "tags": []
+    },
+    "Edison Concert Band": {
+      "looked": true,
+      "matched": "Edison Concert Band",
+      "tags": []
+    },
+    "Vaughn Monroe": {
+      "looked": true,
+      "matched": "Vaughn Monroe",
+      "tags": ["2008 universal fire victim"]
+    },
+    "The Crystals": {
+      "looked": true,
+      "matched": "The Crystals",
+      "tags": ["pop", "girl group", "rock and roll", "brill building", "r&b"]
+    },
+    "The Youngsters": {
+      "looked": true,
+      "matched": "The Youngsters",
+      "tags": ["techno", "tech house", "dance and electronica"]
+    },
+    "Calexico": {
+      "looked": true,
+      "matched": "Calexico",
+      "tags": [
+        "indie rock",
+        "american",
+        "folk rock",
+        "americana",
+        "usa",
+        "country",
+        "américain",
+        "indie folk"
+      ]
+    },
+    "Okkervil River": {
+      "looked": true,
+      "matched": "Okkervil River",
+      "tags": ["indie rock", "rock and indie", "folk rock"]
+    },
+    "Otis Redding": {
+      "looked": true,
+      "matched": "Otis Redding",
+      "tags": [
+        "soul",
+        "southern soul",
+        "deep soul",
+        "r&b",
+        "blues",
+        "blues rock",
+        "motown",
+        "rock",
+        "american",
+        "psychedelic rock",
+        "soul and reggae",
+        "rhythm & blues",
+        "dock of the bay",
+        "death by plane crash",
+        "death by airplane",
+        "death by drowning"
+      ]
+    },
+    "Marvin Gaye": {
+      "looked": true,
+      "matched": "Marvin Gaye",
+      "tags": [
+        "soul",
+        "funk",
+        "motown",
+        "smooth soul",
+        "pop soul",
+        "r&b",
+        "contemporary r&b",
+        "rhythm & blues",
+        "progressive soul",
+        "pop",
+        "american",
+        "rnb",
+        "sexual",
+        "soul and reggae",
+        "multiple ipi",
+        "the very best of",
+        "death by murder",
+        "death by gun"
+      ]
+    },
+    "Slade": {
+      "looked": true,
+      "matched": "Slade",
+      "tags": [
+        "glam rock",
+        "hard rock",
+        "rock",
+        "british",
+        "uk",
+        "pop rock",
+        "english",
+        "aor",
+        "classic pop and rock",
+        "christmas music"
+      ]
+    },
+    "Milton DeLugg & The Little Eskimos": {
+      "looked": true,
+      "matched": "Milton DeLugg",
+      "tags": []
+    },
+    "Low": {
+      "looked": true,
+      "matched": "Low",
+      "tags": [
+        "slowcore",
+        "indie rock",
+        "ambient pop",
+        "experimental",
+        "glitch",
+        "post-rock",
+        "post-industrial",
+        "alternative rock",
+        "90s",
+        "00s",
+        "classic pop and rock",
+        "the lost generation"
+      ]
+    },
+    "the blind boys of alabama w. chrissie hynde & richard thompson": {
+      "looked": true,
+      "matched": "Chrissie Hynde",
+      "tags": ["pop", "rock", "glamour rock"]
+    },
+    "The Cocteau Twins": {
+      "looked": true,
+      "matched": "Cocteau Twins",
+      "tags": [
+        "dream pop",
+        "ethereal wave",
+        "shoegaze",
+        "post-punk",
+        "gothic rock",
+        "4ad",
+        "scottish",
+        "british",
+        "dark wave",
+        "ambient techno",
+        "the lost generation",
+        "rock",
+        "electronic",
+        "ambient",
+        "uk",
+        "classic pop and rock"
+      ]
+    },
+    "Starflyer 59": {
+      "looked": true,
+      "matched": "Starflyer 59",
+      "tags": ["alternative rock", "shoegaze", "indie rock", "second wave shoegaze"]
+    },
+    "The Valerie Masters": {
+      "looked": true,
+      "matched": "Valerie Masters",
+      "tags": []
+    },
+    "Booker T. & The MG's": {
+      "looked": true,
+      "matched": "Booker T. & the MG’s",
+      "tags": [
+        "funk",
+        "soul",
+        "r&b",
+        "rhythm & blues",
+        "soul jazz",
+        "southern soul",
+        "psychedelic soul",
+        "instrumental rock",
+        "soul blues",
+        "jazz",
+        "rock and indie",
+        "blues/r&b"
+      ]
+    },
+    "Feist": {
+      "looked": true,
+      "matched": "Feist",
+      "tags": [
+        "indie pop",
+        "folk",
+        "electronic",
+        "canadian",
+        "female vocals",
+        "chamber pop",
+        "singer/songwriter",
+        "art pop",
+        "canada",
+        "canadien",
+        "rock and indie"
+      ]
+    },
+    "The Waitresses": {
+      "looked": true,
+      "matched": "The Waitresses",
+      "tags": ["new wave", "rock and indie"]
+    },
+    "Bing Crosby & David Bowie": {
+      "looked": true,
+      "matched": "Bing Crosby",
+      "tags": [
+        "jazz",
+        "pop",
+        "vocal jazz",
+        "american",
+        "film soundtrack",
+        "standards",
+        "traditional pop",
+        "2008 universal fire victim",
+        "dixieland",
+        "easy listening soundtracks and musicals",
+        "christmas music",
+        "death by heart attack"
+      ]
+    },
+    "Mark Kozelek": {
+      "looked": true,
+      "matched": "Mark Kozelek",
+      "tags": ["singer-songwriter", "indie folk", "contemporary folk", "classic pop and rock"]
+    },
+    "Ruth Brown": {
+      "looked": true,
+      "matched": "Ruth Brown",
+      "tags": [
+        "blues",
+        "jazz",
+        "soul",
+        "vocal jazz",
+        "r&b",
+        "rock & roll",
+        "rhythm & blues",
+        "jump-blues",
+        "death by stroke",
+        "death by heart attack"
+      ]
+    },
+    "Marianne Dissard & Amaro Sanchez": {
+      "looked": true,
+      "matched": "Marianne Dissard",
+      "tags": [
+        "chanson",
+        "americana",
+        "calexico",
+        "tucson",
+        "budo",
+        "giant sand",
+        "french",
+        "arizona",
+        "bk-one",
+        "joey burns",
+        "naïm amor",
+        "john convertino",
+        "sammy decoster",
+        "mickey raphael",
+        "howe gelb",
+        "christian ravaglioli",
+        "sergio mendoza",
+        "brian lopez",
+        "gabriel sullivan",
+        "chanson française",
+        "raphael mann",
+        "terry edwards",
+        "french chanson"
+      ]
+    },
+    "Martin Denny": {
+      "looked": true,
+      "matched": "Martin Denny",
+      "tags": ["exotica", "lounge", "jazz", "easy listening"]
+    },
+    "The Free Design": {
+      "looked": true,
+      "matched": "The Free Design",
+      "tags": [
+        "sunshine pop",
+        "vocal group",
+        "pop",
+        "american",
+        "baroque pop",
+        "jazz pop",
+        "progressive pop",
+        "bubblegum pop",
+        "christmas music"
+      ]
+    },
+    "Big Star": {
+      "looked": true,
+      "matched": "Big Star",
+      "tags": [
+        "rock",
+        "pop rock",
+        "power pop",
+        "70s",
+        "folk pop",
+        "classic pop and rock",
+        "united states",
+        "christmas music"
+      ]
+    },
+    "The Bird and the Bee": {
+      "looked": true,
+      "matched": "the bird and the bee",
+      "tags": [
+        "indietronica",
+        "indie pop",
+        "dream pop",
+        "synthpop",
+        "christmas music",
+        "synth-pop",
+        "electropop",
+        "rock and indie"
+      ]
+    },
+    "Pretenders": {
+      "looked": true,
+      "matched": "Pretenders",
+      "tags": [
+        "rock",
+        "new wave",
+        "pop",
+        "punk",
+        "punk rock",
+        "british",
+        "hard rock",
+        "jangle pop",
+        "pop rock",
+        "alternative rock",
+        "uk",
+        "english",
+        "classic pop and rock",
+        "england",
+        "hereford"
+      ]
+    },
+    "John Lee Hooker": {
+      "looked": true,
+      "matched": "John Lee Hooker",
+      "tags": [
+        "blues",
+        "electric blues",
+        "delta blues",
+        "country blues",
+        "blues rock",
+        "jazz",
+        "american",
+        "detroit blues",
+        "chigaco blues",
+        "classic blues",
+        "rhythm & blues",
+        "2008 universal fire victim",
+        "fixme",
+        "singer-songwriter",
+        "chicago blues",
+        "rock and indie"
+      ]
+    },
+    "Clyde McPhatter & The Drifters": {
+      "looked": true,
+      "matched": "Clyde McPhatter & The Drifters",
+      "tags": []
+    },
+    "Frankie \"Halfpint\" Jaxon": {
+      "looked": true,
+      "matched": "Frankie “Half Pint” Jaxon",
+      "tags": []
+    },
+    "Bing Crosby & The Andrews Sisters": {
+      "looked": true,
+      "matched": "Bing Crosby",
+      "tags": [
+        "jazz",
+        "pop",
+        "vocal jazz",
+        "american",
+        "film soundtrack",
+        "standards",
+        "traditional pop",
+        "2008 universal fire victim",
+        "dixieland",
+        "easy listening soundtracks and musicals",
+        "christmas music",
+        "death by heart attack"
+      ]
+    },
+    "Hal Mooney and his Orchestra": {
+      "looked": true,
+      "matched": "Hal Mooney & His Orchestra",
+      "tags": []
+    },
+    "Kay Martin": {
+      "looked": true,
+      "matched": "Kay Martin",
+      "tags": []
+    },
+    "Milly & Silly": {
+      "looked": true,
+      "matched": "Milly & Silly",
+      "tags": []
+    },
+    "The Candy Store": {
+      "looked": true,
+      "matched": "The Candy Store",
+      "tags": []
+    },
+    "Mirror Image": {
+      "looked": true,
+      "matched": "Mirror Image",
+      "tags": []
+    },
+    "The Moog Machine": {
+      "looked": true,
+      "matched": "The Moog Machine",
+      "tags": []
+    },
+    "The Ventures": {
+      "looked": true,
+      "matched": "The Ventures",
+      "tags": ["surf rock", "pop rock", "rock & roll", "american", "swamp rock"]
+    },
+    "El Vez": {
+      "looked": true,
+      "matched": "El Vez",
+      "tags": ["rock and roll", "punk rock", "rock en español"]
+    },
+    "The Dandy Warhols": {
+      "looked": true,
+      "matched": "The Dandy Warhols",
+      "tags": [
+        "alternative rock",
+        "indie rock",
+        "indie pop",
+        "pop rock",
+        "neo-psychedelia",
+        "rock",
+        "rock and indie",
+        "christmas music"
+      ]
+    },
+    "Glam Chops": {
+      "looked": true,
+      "matched": "Glam Chops",
+      "tags": []
+    },
+    "Barbary Coasters": {
+      "looked": true,
+      "matched": "The Barbary Coasters",
+      "tags": []
+    },
+    "Johnny Clarke": {
+      "looked": true,
+      "matched": "Johnny Clarke",
+      "tags": []
+    },
+    "The Church": {
+      "looked": true,
+      "matched": "The Church",
+      "tags": [
+        "alternative rock",
+        "jangle pop",
+        "neo-psychedelia",
+        "art rock",
+        "post-punk",
+        "dream pop"
+      ]
+    },
+    "Goldfrapp": {
+      "looked": true,
+      "matched": "Goldfrapp",
+      "tags": [
+        "electropop",
+        "synthpop",
+        "electronica",
+        "art pop",
+        "electronic",
+        "trip hop",
+        "ambient pop",
+        "downtempo",
+        "pop",
+        "alternative rock",
+        "dance",
+        "british",
+        "indie rock",
+        "synth-pop",
+        "dream pop",
+        "alternative pop",
+        "electroclash",
+        "chamber pop",
+        "alternative/indie rock",
+        "left-field pop",
+        "rock",
+        "ambient",
+        "uk",
+        "glam rock",
+        "english",
+        "dance and electronica"
+      ]
+    },
+    "Sixpence None The Richer": {
+      "looked": true,
+      "matched": "Sixpence None the Richer",
+      "tags": [
+        "rock",
+        "pop rock",
+        "indie pop",
+        "jangle pop",
+        "christian rock",
+        "pop",
+        "christmas music",
+        "american",
+        "contemporary christian",
+        "classic pop and rock"
+      ]
+    },
+    "Bodies of Water w/ No Small Kindness": {
+      "looked": true,
+      "matched": "Bodies of Water",
+      "tags": ["indie rock"]
+    },
+    "Casiotone for the Painfully Alone": {
+      "looked": true,
+      "matched": "Casiotone for the Painfully Alone",
+      "tags": ["dance and electronica", "music for x"]
+    },
+    "Esquivel": {
+      "looked": true,
+      "matched": "Esquivel",
+      "tags": []
+    },
+    "Charlie Brown": {
+      "looked": true,
+      "matched": "Charlie Brown Jr.",
+      "tags": ["alternative rock"]
+    },
+    "Loudon Wainwright III": {
+      "looked": true,
+      "matched": "Loudon Wainwright III",
+      "tags": [
+        "folk",
+        "rock",
+        "blues",
+        "singer-songwriter",
+        "comedy",
+        "contemporary folk",
+        "country folk",
+        "easy listening soundtracks and musicals"
+      ]
+    },
+    "Bing Crosby": {
+      "looked": true,
+      "matched": "Bing Crosby",
+      "tags": [
+        "jazz",
+        "pop",
+        "vocal jazz",
+        "american",
+        "film soundtrack",
+        "standards",
+        "traditional pop",
+        "2008 universal fire victim",
+        "dixieland",
+        "easy listening soundtracks and musicals",
+        "christmas music",
+        "death by heart attack"
+      ]
+    },
+    "Roy Orbison": {
+      "looked": true,
+      "matched": "Roy Orbison",
+      "tags": [
+        "rockabilly",
+        "pop",
+        "pop rock",
+        "rock and roll",
+        "rock & roll",
+        "rock",
+        "singer-songwriter",
+        "country",
+        "folk rock",
+        "classic rock",
+        "blue-eyed soul",
+        "country pop",
+        "traditional pop",
+        "the best of",
+        "rock-and-roll",
+        "greyhound",
+        "adult standards",
+        "mellow gold",
+        "baroque pop",
+        "american",
+        "classic pop and rock",
+        "death by heart attack"
+      ]
+    },
+    "Sally Brown": {
+      "looked": true,
+      "matched": "Sally Brown",
+      "tags": []
+    },
+    "Claudine Longet": {
+      "looked": true,
+      "matched": "Claudine Longet",
+      "tags": ["pop"]
+    },
+    "Julian Casablancas": {
+      "looked": true,
+      "matched": "Julian Casablancas",
+      "tags": [
+        "american",
+        "alternative dance",
+        "synth-pop",
+        "experimental rock",
+        "neo-psychedelia",
+        "rock",
+        "américain",
+        "alternative",
+        "usa",
+        "indie rock",
+        "alternative rock"
+      ]
+    },
+    "Johnny Rabb": {
+      "looked": true,
+      "matched": "Johnny Rabb",
+      "tags": []
+    },
+    "The Greedies": {
+      "looked": true,
+      "matched": "The Greedies",
+      "tags": []
+    },
+    "Steve Vai": {
+      "looked": true,
+      "matched": "Steve Vai",
+      "tags": [
+        "rock",
+        "instrumental rock",
+        "progressive metal",
+        "experimental",
+        "hard rock",
+        "avant-garde metal",
+        "guitar",
+        "american",
+        "archives",
+        "prog related",
+        "heavy metal",
+        "instrumental",
+        "metal"
+      ]
+    },
+    "Lucy van Pelt": {
+      "looked": true,
+      "matched": "advantage Lucy",
+      "tags": ["indie pop", "neo-acoustic"]
+    },
+    "Julian Koster": {
+      "looked": true,
+      "matched": "Julian Koster",
+      "tags": []
+    },
+    "Herb Alpert": {
+      "looked": true,
+      "matched": "Herb Alpert",
+      "tags": [
+        "jazz",
+        "smooth jazz",
+        "easy listening",
+        "disco",
+        "jazz fusion",
+        "jazz-funk",
+        "jazz pop",
+        "classic pop and rock"
+      ]
+    },
+    "Rahsaan Roland Kirk Quartet": {
+      "looked": true,
+      "matched": "Rahsaan Roland Kirk",
+      "tags": [
+        "jazz",
+        "hard bop",
+        "soul jazz",
+        "jazz and blues",
+        "2008 universal fire victim",
+        "death by stroke"
+      ]
+    },
+    "Jimmy McGriff": {
+      "looked": true,
+      "matched": "Jimmy McGriff",
+      "tags": ["jazz", "soul jazz", "funk", "jazz-funk"]
+    },
+    "Lightnin' Hopkins": {
+      "looked": true,
+      "matched": "Lightnin’ Hopkins",
+      "tags": [
+        "blues",
+        "texas blues",
+        "acoustic texas blues",
+        "american",
+        "country blues",
+        "delta blues"
+      ]
+    },
+    "Butterbeans & Susie": {
+      "looked": true,
+      "matched": "Butterbeans and Susie",
+      "tags": ["blues"]
+    },
+    "Roosevelt Sykes": {
+      "looked": true,
+      "matched": "Roosevelt Sykes",
+      "tags": ["piano blues", "boogie-woogie", "new orleans blues", "blues"]
+    },
+    "John Fahey": {
+      "looked": true,
+      "matched": "John Fahey",
+      "tags": [
+        "american primitivism",
+        "folk",
+        "psychedelic folk",
+        "avant-folk",
+        "american primitive guitar",
+        "classical",
+        "blues",
+        "classic pop and rock",
+        "christmas music"
+      ]
+    },
+    "Shermy": {
+      "looked": true,
+      "matched": "Shermy",
+      "tags": []
+    },
+    "James Brown": {
+      "looked": true,
+      "matched": "James Brown",
+      "tags": [
+        "soul",
+        "funk",
+        "film soundtrack",
+        "disco",
+        "rhythm & blues",
+        "blues",
+        "christmas music",
+        "american",
+        "rnb",
+        "rhythm and blues",
+        "rock and indie"
+      ]
+    },
+    "Darlene Love": {
+      "looked": true,
+      "matched": "Darlene Love",
+      "tags": ["pop", "likedis auto"]
+    },
+    "Solomon Burke": {
+      "looked": true,
+      "matched": "Solomon Burke",
+      "tags": ["soul", "ballad", "soul and reggae", "r&b", "today is your birthday"]
+    },
+    "Linus van Pelt": {
+      "looked": true,
+      "matched": "Van Pelt",
+      "tags": []
+    },
+    "Smoking Popes": {
+      "looked": true,
+      "matched": "Smoking Popes",
+      "tags": ["pop punk", "punk rock", "indie rock", "power pop", "rock", "american"]
+    },
+    "Reigning Sound": {
+      "looked": true,
+      "matched": "Reigning Sound",
+      "tags": ["rock roll", "rock", "american", "garage punk", "indie rock"]
+    },
+    "Arab Strap": {
+      "looked": true,
+      "matched": "Arab Strap",
+      "tags": [
+        "indietronica",
+        "slowcore",
+        "indie rock",
+        "uk",
+        "scottish",
+        "british",
+        "classic pop and rock",
+        "sadcore"
+      ]
+    },
+    "Buchanan & Goodman": {
+      "looked": true,
+      "matched": "Buchanan & Goodman",
+      "tags": []
+    },
+    "The Going Thing": {
+      "looked": true,
+      "matched": "The Going Thing",
+      "tags": []
+    },
+    "The Staple Singers": {
+      "looked": true,
+      "matched": "The Staple Singers",
+      "tags": ["soul", "jazz", "gospel", "rock and indie", "stax", "r&b"]
+    },
+    "Smokey Robinson & the Miracles": {
+      "looked": true,
+      "matched": "The Miracles",
+      "tags": [
+        "soul",
+        "pop",
+        "motown",
+        "pop soul",
+        "r&b",
+        "disco",
+        "rock and indie",
+        "classic pop and rock",
+        "doo-wop",
+        "smooth soul",
+        "rhythm & blues"
+      ]
+    },
+    "Ramsey Lewis Trio": {
+      "looked": true,
+      "matched": "The Ramsey Lewis Trio",
+      "tags": ["jazz", "soul jazz"]
+    },
+    "Charles Brown & Band": {
+      "looked": true,
+      "matched": "Charles Brown",
+      "tags": ["blues", "piano blues", "r&b"]
+    },
+    "Lloyd Glenn": {
+      "looked": true,
+      "matched": "Lloyd Glenn",
+      "tags": ["jazz", "piano blues", "r&b"]
+    },
+    "Al Caiola & Riz Ortolani": {
+      "looked": true,
+      "matched": "Riz Ortolani",
+      "tags": []
+    },
+    "Detroit Junior": {
+      "looked": true,
+      "matched": "Detroit Junior",
+      "tags": ["blues", "chicago blues", "piano blues"]
+    },
+    "Pearl Bailey & Hot Lips Page": {
+      "looked": true,
+      "matched": "Hot Lips Page",
+      "tags": ["jazz", "blues", "swing", "dixieland"]
+    },
+    "Santo & Johnny": {
+      "looked": true,
+      "matched": "Santo & Johnny",
+      "tags": [
+        "easy listening",
+        "instrumental rock",
+        "lounge",
+        "rock and roll",
+        "surf rock",
+        "exotica",
+        "hapa haole",
+        "american"
+      ]
+    },
+    "Pastor T.L. Barrett": {
+      "looked": true,
+      "matched": "Pastor T.L. Barrett",
+      "tags": []
+    },
+    "Kelly Pace, Aaron Brown, Joe Green, Paul Hayes, Matthew Johnson": {
+      "looked": true,
+      "matched": "Paul Kelly",
+      "tags": ["rock", "singer-songwriter", "acoustic rock", "folk", "acoustic", "australia"]
+    },
+    "Ruth Welcome": {
+      "looked": true,
+      "matched": "Ruth Welcome",
+      "tags": []
+    },
+    "The Blue Hawaiians": {
+      "looked": true,
+      "matched": "The Blue Hawaiians",
+      "tags": ["american"]
+    },
+    "Antena": {
+      "looked": true,
+      "matched": "Antena",
+      "tags": ["synthpop", "synth-pop", "electropop"]
+    },
+    "Isobel Campbell & Mark Lanegan": {
+      "looked": true,
+      "matched": "Mark Lanegan",
+      "tags": [
+        "alternative rock",
+        "folk rock",
+        "indie rock",
+        "americana",
+        "acoustic rock",
+        "contemporary folk",
+        "rock and indie",
+        "singer-songwriter",
+        "rock"
+      ]
+    },
+    "Best Coast, Wavves": {
+      "looked": true,
+      "matched": "Best Coast",
+      "tags": ["indie rock", "indie pop", "dream pop", "lo-fi", "garage rock", "surf"]
+    },
+    "Bob Dylan": {
+      "looked": true,
+      "matched": "Bob Dylan",
+      "tags": [
+        "folk rock",
+        "folk",
+        "rock",
+        "blues rock",
+        "singer-songwriter",
+        "country rock",
+        "contemporary folk",
+        "blues",
+        "pop rock",
+        "country",
+        "jazz",
+        "classic rock",
+        "gospel",
+        "roots rock",
+        "traditional pop",
+        "american",
+        "1980s",
+        "1990s",
+        "1970s",
+        "icon",
+        "1960s",
+        "2000s",
+        "classic pop and rock",
+        "rare",
+        "singer/songwriter",
+        "pop/rock",
+        "favoritos",
+        "album;live",
+        "greenwich village scene",
+        "bob dylan - where are you now my blue eyed son",
+        "siple twist of fate",
+        "teater konsert",
+        "pledging my time",
+        "1 13 165900 150 7672 22647 34612 48720 59280 74602 87545 95495 107182 131087 141522 153710",
+        "dylan bootleg series"
+      ]
+    },
+    "Canned Heat": {
+      "looked": true,
+      "matched": "Canned Heat",
+      "tags": [
+        "blues rock",
+        "blues",
+        "electric blues",
+        "boogie rock",
+        "rock",
+        "folk rock",
+        "american",
+        "rock and roll",
+        "classic pop and rock",
+        "christmas music"
+      ]
+    },
+    "Johnny Preston": {
+      "looked": true,
+      "matched": "Johnny Preston",
+      "tags": ["rock and roll"]
+    },
+    "Marty Robbins": {
+      "looked": true,
+      "matched": "Marty Robbins",
+      "tags": ["country", "70s", "80s", "60s", "50s", "american", "death by heart surgery"]
+    },
+    "Homer & Jethro": {
+      "looked": true,
+      "matched": "Homer & Jethro",
+      "tags": ["country", "comedy"]
+    },
+    "The Moods": {
+      "looked": true,
+      "matched": "The Moods",
+      "tags": [
+        "manchester",
+        "premier",
+        "hip-hop",
+        "electro",
+        "dance",
+        "reggae",
+        "fusion",
+        "brass",
+        "beats"
+      ]
+    },
+    "Sonny Boy Williamson": {
+      "looked": true,
+      "matched": "Sonny Boy Williamson",
+      "tags": [
+        "blues",
+        "chicago blues",
+        "blues rock",
+        "electric blues",
+        "delta blues",
+        "2008 universal fire victim",
+        "death by heart attack"
+      ]
+    },
+    "Bert Jansch": {
+      "looked": true,
+      "matched": "Bert Jansch",
+      "tags": [
+        "folk",
+        "singer-songwriter",
+        "contemporary folk",
+        "british folk rock",
+        "british",
+        "guitar",
+        "folk rock",
+        "classic pop and rock",
+        "chamber folk",
+        "british folk-rock",
+        "british folk",
+        "folk baroque",
+        "english folk music"
+      ]
+    },
+    "Mary Harris": {
+      "looked": true,
+      "matched": "Mary Harris",
+      "tags": []
+    },
+    "David Axelrod": {
+      "looked": true,
+      "matched": "David Axelrod",
+      "tags": [
+        "baroque pop",
+        "psychedelic pop",
+        "jazz-funk",
+        "art pop",
+        "funk",
+        "psychedelic rock",
+        "jazz",
+        "jazz funk",
+        "fusion",
+        "soul",
+        "jazz fusion",
+        "psychedelic",
+        "pop",
+        "hard rock",
+        "instrumental soul",
+        "hip hop rnb and dance hall"
+      ]
+    },
+    "He5": {
+      "looked": true,
+      "matched": "the5kyliner",
+      "tags": ["vocalist", "voice actor", "cosplayer", "photographer"]
+    },
+    "John Zorn": {
+      "looked": true,
+      "matched": "John Zorn",
+      "tags": [
+        "jazz",
+        "avant-garde",
+        "avant-garde jazz",
+        "free jazz",
+        "film score",
+        "contemporary classical",
+        "klezmer",
+        "modern classical",
+        "chamber jazz",
+        "free improvisation",
+        "electronic",
+        "classical",
+        "hardcore",
+        "american",
+        "easy listening",
+        "world",
+        "thrash",
+        "experimental rock",
+        "surf",
+        "jazz and blues",
+        "avant-prog",
+        "conducted improvisation"
+      ]
+    },
+    "Lalo Schifrin": {
+      "looked": true,
+      "matched": "Lalo Schifrin",
+      "tags": [
+        "rock",
+        "soundtrack",
+        "jazz",
+        "film composer",
+        "big band",
+        "contemporary classical",
+        "film",
+        "composers",
+        "piano music",
+        "original score",
+        "composition",
+        "television music",
+        "conducting",
+        "pianists",
+        "motion picture music",
+        "film composers",
+        "television composers",
+        "conductors",
+        "classical",
+        "argentinian",
+        "bebop",
+        "spy",
+        "south american"
+      ]
+    },
+    "Aztec Camera": {
+      "looked": true,
+      "matched": "Aztec Camera",
+      "tags": [
+        "pop",
+        "indie pop",
+        "jangle pop",
+        "sophisti-pop",
+        "neo-acoustic",
+        "rock",
+        "post-punk",
+        "new wave",
+        "pop rock",
+        "scottish",
+        "singer-songwriter",
+        "classic pop and rock",
+        "c81",
+        "awesomename",
+        "postcard records",
+        "scotland"
+      ]
+    },
+    "Huey \"Piano\" Smith & The Clowns": {
+      "looked": true,
+      "matched": "Huey “Piano” Smith & His Clowns",
+      "tags": ["r&b", "new orleans r&b"]
+    },
+    "Lenox Avenue": {
+      "looked": true,
+      "matched": "Lenox Avenue",
+      "tags": []
+    },
+    "Richards, Keith": {
+      "looked": true,
+      "matched": "Keith Richards",
+      "tags": ["rock"]
+    },
+    "The Blues Magoos": {
+      "looked": true,
+      "matched": "Blues Magoos",
+      "tags": ["psychedelic rock", "garage rock", "blues rock", "jazz rock"]
+    },
+    "Bolan, Marc": {
+      "looked": true,
+      "matched": "Marc Bolan",
+      "tags": [
+        "rock",
+        "glam rock",
+        "british",
+        "psychedelic rock",
+        "protopunk",
+        "psychedelic folk",
+        "classic pop and rock",
+        "death by car crash"
+      ]
+    },
+    "Argent": {
+      "looked": true,
+      "matched": "Argent",
+      "tags": ["progressive rock", "rock", "hard rock", "psychedelic rock", "pop rock"]
+    },
+    "Les Paul & Mary Ford": {
+      "looked": true,
+      "matched": "Les Paul & Mary Ford",
+      "tags": ["vocal jazz", "traditional pop"]
+    },
+    "The Jackie Davis Trio": {
+      "looked": true,
+      "matched": "Miles Davis",
+      "tags": [
+        "jazz",
+        "jazz fusion",
+        "modal jazz",
+        "cool jazz",
+        "hard bop",
+        "post-bop",
+        "bebop",
+        "rock",
+        "classical",
+        "blues",
+        "funk",
+        "jazz-funk",
+        "trumpet",
+        "jazz rock",
+        "jazz-rock",
+        "trumpeter",
+        "composers",
+        "acting",
+        "instrumental jazz",
+        "jazz musicians",
+        "third stream",
+        "composition",
+        "modal music",
+        "the best of",
+        "trumpeters",
+        "american",
+        "fusion",
+        "jazz and blues",
+        "miles davis",
+        "midnight",
+        "3356571013121",
+        "had feet",
+        "musical",
+        "george gershwin",
+        "death by stroke",
+        "death by pneumonia"
+      ]
+    },
+    "Charles Bradley": {
+      "looked": true,
+      "matched": "Charles Bradley",
+      "tags": ["soul", "funk"]
+    },
+    "August Darnell": {
+      "looked": true,
+      "matched": "August Darnell",
+      "tags": []
+    },
+    "Cristina": {
+      "looked": true,
+      "matched": "Dalida",
+      "tags": [
+        "chanson française",
+        "pop",
+        "french",
+        "schlager",
+        "disco",
+        "ballad",
+        "variété française",
+        "death by suicide"
+      ]
+    },
+    "Shoes": {
+      "looked": true,
+      "matched": "Shoes",
+      "tags": ["rock", "power pop"]
+    },
+    "The Uniques": {
+      "looked": true,
+      "matched": "The Uniques",
+      "tags": ["reggae", "rocksteady"]
+    },
+    "Everly Brothers": {
+      "looked": true,
+      "matched": "The Everly Brothers",
+      "tags": [
+        "pop",
+        "rockabilly",
+        "rock & roll",
+        "pop rock",
+        "country pop",
+        "rock and roll",
+        "close harmony",
+        "classic pop and rock"
+      ]
+    },
+    "Sharon Van Etten": {
+      "looked": true,
+      "matched": "Sharon Van Etten",
+      "tags": ["folk", "singer-songwriter", "indie rock", "folk rock", "indie folk", "country folk"]
+    },
+    "Charles T. Chapman": {
+      "looked": true,
+      "matched": "Ray Charles",
+      "tags": [
+        "jazz",
+        "soul",
+        "blues",
+        "r&b",
+        "rhythm and blues",
+        "jazz blues",
+        "2008 universal fire victim",
+        "aln-sh",
+        "pop",
+        "american",
+        "country",
+        "rnb",
+        "gospel",
+        "vocal jazz",
+        "country blues",
+        "soul blues",
+        "piano blues",
+        "soul jazz",
+        "classic pop and rock",
+        "the way i feel",
+        "country soul",
+        "rhythm & blues",
+        "live in concert",
+        "death by lung cancer"
+      ]
+    },
+    "Giddie Up": {
+      "looked": true,
+      "matched": "アップアップガールズ（仮）",
+      "tags": ["n", "つんく♂プロデュース", "ufw"]
+    },
+    "Jon Anderson": {
+      "looked": true,
+      "matched": "Jon Anderson",
+      "tags": [
+        "progressive rock",
+        "new age",
+        "art rock",
+        "christmas music",
+        "progressive pop",
+        "rock",
+        "world music",
+        "pop rock",
+        "symphonic prog",
+        "british",
+        "uk",
+        "english"
+      ]
+    },
+    "The Insight (featuring Johnny & Edgar Winter)": {
+      "looked": true,
+      "matched": "Johnny Winter",
+      "tags": [
+        "blues rock",
+        "electric blues",
+        "blues",
+        "rock",
+        "american",
+        "psychedelic rock",
+        "rock and roll",
+        "chicago blues",
+        "slide guitar",
+        "texas blues",
+        "boogie rock",
+        "electric texas blues",
+        "2008 universal fire victim"
+      ]
+    },
+    "Was (Not Was)": {
+      "looked": true,
+      "matched": "Was (Not Was)",
+      "tags": [
+        "electronic",
+        "pop",
+        "funk",
+        "soul",
+        "synth-pop",
+        "classic pop and rock",
+        "contemporary r&b",
+        "2008 universal fire victim"
+      ]
+    },
+    "Harvey Averne Band": {
+      "looked": true,
+      "matched": "The Harvey Averne Band",
+      "tags": []
+    },
+    "Byron Lee & The Dragonaires": {
+      "looked": true,
+      "matched": "Byron Lee and the Dragonaires",
+      "tags": ["ska", "calypso", "soca"]
+    },
+    "Arthur Lyman": {
+      "looked": true,
+      "matched": "Arthur Lyman",
+      "tags": ["jazz", "pop", "hawaiian", "lounge", "exotica"]
+    },
+    "Dr. John": {
+      "looked": true,
+      "matched": "Dr. John",
+      "tags": [
+        "psychedelic rock",
+        "funk",
+        "new orleans r&b",
+        "jazz",
+        "folk",
+        "blues",
+        "soul",
+        "blues rock",
+        "rhythm and blues",
+        "classic pop and rock",
+        "rhythm & blues"
+      ]
+    },
+    "The Moonglows": {
+      "looked": true,
+      "matched": "The Moonglows",
+      "tags": ["doo-wop", "r&b", "rhythm & blues", "2008 universal fire victim"]
+    },
+    "The Boys Next Door": {
+      "looked": true,
+      "matched": "The Boys Next Door",
+      "tags": ["post-punk", "punk", "punk rock", "new wave"]
+    },
+    "Deck The Halls": {
+      "looked": true,
+      "matched": "Deck the Halls",
+      "tags": []
+    },
+    "Material Issue": {
+      "looked": true,
+      "matched": "Material Issue",
+      "tags": ["power pop"]
+    },
+    "Imperial Drag": {
+      "looked": true,
+      "matched": "Imperial Drag",
+      "tags": ["power pop", "glam rock"]
+    },
+    "Manic Street Preachers": {
+      "looked": true,
+      "matched": "Manic Street Preachers",
+      "tags": [
+        "alternative rock",
+        "britpop",
+        "post-punk",
+        "hard rock",
+        "glam punk",
+        "punk rock",
+        "rock",
+        "welsh",
+        "glam rock",
+        "pop rock",
+        "grunge",
+        "post-grunge",
+        "post-britpop",
+        "british",
+        "indie rock",
+        "power pop",
+        "art rock",
+        "acoustic rock",
+        "symphonic rock",
+        "christian rock",
+        "glam metal",
+        "rock and indie",
+        "n2",
+        "south wales",
+        "cool cymru",
+        "souvvern gothic",
+        "uk",
+        "wales"
+      ]
+    },
+    "The Grip Weeds": {
+      "looked": true,
+      "matched": "The Grip Weeds",
+      "tags": []
+    },
+    "The Futureheads": {
+      "looked": true,
+      "matched": "The Futureheads",
+      "tags": [
+        "post-punk revival",
+        "new wave",
+        "indie rock",
+        "rock",
+        "alternative rock",
+        "a capella",
+        "post-punk",
+        "rock and indie",
+        "indie"
+      ]
+    },
+    "The Wedding Present": {
+      "looked": true,
+      "matched": "The Wedding Present",
+      "tags": [
+        "indie rock",
+        "pop",
+        "post-punk",
+        "alternative",
+        "c86",
+        "alternative/indie rock",
+        "c-86",
+        "alternative rock",
+        "british",
+        "uk",
+        "indie",
+        "english",
+        "rock and indie"
+      ]
+    },
+    "The Wailers": {
+      "looked": true,
+      "matched": "The Wailers",
+      "tags": ["ska", "reggae", "rocksteady", "roots reggae", "jamaican ska", "garage rock"]
+    },
+    "John Prine": {
+      "looked": true,
+      "matched": "John Prine",
+      "tags": [
+        "death by covid-19",
+        "country",
+        "folk",
+        "singer-songwriter",
+        "songwriter",
+        "singer",
+        "classic pop and rock",
+        "singer/songwriter",
+        "american singer",
+        "american songwriter"
+      ]
+    },
+    "Centro-matic": {
+      "looked": true,
+      "matched": "Centro-Matic",
+      "tags": ["rock", "indie rock", "alternative country"]
+    },
+    "Arlo Guthrie & Ed Gerhard": {
+      "looked": true,
+      "matched": "Arlo Guthrie",
+      "tags": ["folk"]
+    },
+    "Jethro Tull": {
+      "looked": true,
+      "matched": "Jethro Tull",
+      "tags": [
+        "progressive rock",
+        "folk rock",
+        "blues rock",
+        "rock",
+        "hard rock",
+        "classic rock",
+        "progressive folk",
+        "art rock",
+        "progressive",
+        "steven wilson remix",
+        "rockgruppe",
+        "british",
+        "christmas music",
+        "folk",
+        "uk",
+        "english",
+        "classic pop and rock",
+        "prog folk"
+      ]
+    },
+    "The Band": {
+      "looked": true,
+      "matched": "The Band",
+      "tags": [
+        "folk rock",
+        "rock",
+        "country rock",
+        "roots rock",
+        "pop rock",
+        "americana",
+        "singer/songwriter",
+        "north americana",
+        "american",
+        "canadian",
+        "singer-songwriter",
+        "classic pop and rock",
+        "the band"
+      ]
+    },
+    "Odetta": {
+      "looked": true,
+      "matched": "Odetta",
+      "tags": ["folk", "contemporary folk", "death by heart disease"]
+    },
+    "Cee Lo Green": {
+      "looked": true,
+      "matched": "CeeLo Green",
+      "tags": [
+        "pop",
+        "soul",
+        "hip hop",
+        "r&b",
+        "funk",
+        "neo soul",
+        "southern hip hop",
+        "dirty south",
+        "pop soul",
+        "contemporary r&b",
+        "2010s",
+        "hip-hop",
+        "rnb",
+        "hip hop rnb and dance hall",
+        "criminal"
+      ]
+    },
+    "Bee Gees": {
+      "looked": true,
+      "matched": "Bee Gees",
+      "tags": [
+        "disco",
+        "pop",
+        "soft rock",
+        "baroque pop",
+        "rock",
+        "dance",
+        "british",
+        "classic rock",
+        "psychedelic pop",
+        "pop rock",
+        "blue-eyed soul",
+        "classic pop and rock",
+        "uk",
+        "adult contemporary",
+        "english",
+        "aln-sh"
+      ]
+    },
+    "The Mermen": {
+      "looked": true,
+      "matched": "The Mermen",
+      "tags": ["rock", "instrumental rock", "psychedelic rock", "surf"]
+    },
+    "Nick Lowe": {
+      "looked": true,
+      "matched": "Nick Lowe",
+      "tags": [
+        "power pop",
+        "singer-songwriter",
+        "new wave",
+        "pub rock",
+        "rock",
+        "pop rock",
+        "classic pop and rock",
+        "rock & roll",
+        "pop/rock"
+      ]
+    },
+    "Yo La Tengo": {
+      "looked": true,
+      "matched": "Yo La Tengo",
+      "tags": [
+        "indie rock",
+        "dream pop",
+        "noise pop",
+        "the lost generation",
+        "rock",
+        "american",
+        "classic pop and rock"
+      ]
+    },
+    "Vigilantes Of Love": {
+      "looked": true,
+      "matched": "Vigilantes of Love",
+      "tags": []
+    },
+    "Chet Atkins": {
+      "looked": true,
+      "matched": "Chet Atkins",
+      "tags": [
+        "country",
+        "jazz",
+        "folk",
+        "classical",
+        "american",
+        "easy listening",
+        "country pop",
+        "nashville sound",
+        "traditional country",
+        "christmas music"
+      ]
+    },
+    "The Blue Diamonds & Jack Bulterman Orchestra & Chorus": {
+      "looked": true,
+      "matched": "The Blue Diamonds",
+      "tags": ["indorock", "indo rock"]
+    },
+    "Sy Mann with Jean-Jacques Perrey": {
+      "looked": true,
+      "matched": "Jean‐Jacques Perrey",
+      "tags": [
+        "electronic",
+        "moogsploitation",
+        "classical",
+        "ambient",
+        "electropop",
+        "library music",
+        "komponist",
+        "space age pop",
+        "radio drama",
+        "pop"
+      ]
+    },
+    "Johnny Marr and The Healers": {
+      "looked": true,
+      "matched": "Johnny Marr + The Healers",
+      "tags": ["splitme"]
+    },
+    "Bruce Cockburn with Lou Reed, Rosanne Cash & Rob Wasserman": {
+      "looked": true,
+      "matched": "Rosanne Cash",
+      "tags": ["country", "folk", "2008 universal fire victim"]
+    },
+    "The Fleshtones": {
+      "looked": true,
+      "matched": "The Fleshtones",
+      "tags": ["power pop", "garage rock revival", "garage rock"]
+    },
+    "Hoodoo Gurus": {
+      "looked": true,
+      "matched": "Hoodoo Gurus",
+      "tags": ["indie rock", "rock", "garage rock", "australia"]
+    },
+    "Bad Religion": {
+      "looked": true,
+      "matched": "Bad Religion",
+      "tags": [
+        "punk rock",
+        "punk",
+        "melodic hardcore",
+        "hardcore punk",
+        "skate punk",
+        "rock",
+        "80s",
+        "90s",
+        "american",
+        "usa",
+        "américain",
+        "california",
+        "00s",
+        "rock and indie",
+        "epitaph",
+        "atlantic",
+        "california punk",
+        "classic hardcore punk",
+        "classic punk",
+        "10s",
+        "los angeles punk",
+        "90s punk",
+        "80s punk",
+        "christian hardcore"
+      ]
+    },
+    "Iggy Pop": {
+      "looked": true,
+      "matched": "Iggy Pop",
+      "tags": [
+        "rock",
+        "punk rock",
+        "hard rock",
+        "garage rock",
+        "punk",
+        "classic rock",
+        "proto-punk",
+        "alternative rock",
+        "american",
+        "post-punk",
+        "new wave",
+        "glam rock",
+        "art rock",
+        "shock rock",
+        "proto punk",
+        "singers",
+        "actors",
+        "guitarists",
+        "2008 universal fire victim",
+        "punk rock musicians",
+        "protopunk",
+        "classic pop and rock",
+        "usa"
+      ]
+    },
+    "Sonny Columbus & the Del Fuegos": {
+      "looked": true,
+      "matched": "The Del Fuegos",
+      "tags": []
+    },
+    "Dwight Twilley": {
+      "looked": true,
+      "matched": "Dwight Twilley",
+      "tags": ["pop rock", "singer-songwriter", "power pop", "rock"]
+    },
+    "Jim Reeves": {
+      "looked": true,
+      "matched": "Jim Reeves",
+      "tags": [
+        "country",
+        "country pop",
+        "nashville sound",
+        "country gospel",
+        "classic pop and rock",
+        "christmas music",
+        "death by airplane"
+      ]
+    },
+    "The Cameos": {
+      "looked": true,
+      "matched": "The Cameos",
+      "tags": []
+    },
+    "Rufus Thomas": {
+      "looked": true,
+      "matched": "Rufus Thomas",
+      "tags": [
+        "funk",
+        "soul",
+        "r&b",
+        "2008 universal fire victim",
+        "rock and indie",
+        "death by heart failure"
+      ]
+    },
+    "King Sun feat. D Moët": {
+      "looked": true,
+      "matched": "King Sun-D Moet",
+      "tags": ["hip hop"]
+    },
+    "Royksopp": {
+      "looked": true,
+      "matched": "Röyksopp",
+      "tags": [
+        "electronic",
+        "downtempo",
+        "electronica",
+        "norwegian",
+        "synth-pop",
+        "electropop",
+        "trip hop",
+        "indietronica",
+        "synthpop",
+        "ambient",
+        "dance",
+        "house",
+        "chill-out",
+        "dance-pop",
+        "indie dance",
+        "ambient house",
+        "club",
+        "electro house",
+        "edm",
+        "dance and electronica",
+        "neo-synthpop",
+        "gratuitous swedish ø",
+        "european"
+      ]
+    },
+    "Neil Halstead": {
+      "looked": true,
+      "matched": "Neil Halstead",
+      "tags": ["indie folk", "rock and indie", "uk", "4ad", "british", "english"]
+    },
+    "Dawn McCarthy and Bonnie \"Prince\" Billy": {
+      "looked": true,
+      "matched": "Bonnie “Prince” Billy",
+      "tags": [
+        "folk",
+        "alt-country",
+        "singer-songwriter",
+        "americana",
+        "country",
+        "folk rock",
+        "united states"
+      ]
+    },
+    "Steeleye Span": {
+      "looked": true,
+      "matched": "Steeleye Span",
+      "tags": [
+        "folk",
+        "folk rock",
+        "british folk rock",
+        "english",
+        "uk",
+        "sea shanty",
+        "british",
+        "electric folk",
+        "english folk"
+      ]
+    },
+    "Henrik Cornelius (Arr. Max Seide Leth)": {
+      "looked": true,
+      "matched": "Max Leth",
+      "tags": []
+    },
+    "Honey & The Bees": {
+      "looked": true,
+      "matched": "Honey & the Bees",
+      "tags": []
+    },
+    "I'm Going Christmas Shopping": {
+      "looked": true,
+      "matched": "Shopping",
+      "tags": ["post-punk", "indie"]
+    },
+    "Carpenters": {
+      "looked": true,
+      "matched": "Carpenters",
+      "tags": [
+        "easy listening",
+        "soft rock",
+        "adult contemporary",
+        "pop",
+        "baroque pop",
+        "country pop",
+        "christmas music",
+        "rock",
+        "2008 universal fire victim",
+        "classical",
+        "orchestral",
+        "pop rock",
+        "classic pop and rock"
+      ]
+    },
+    "Jackie Deshannon": {
+      "looked": true,
+      "matched": "Jackie DeShannon",
+      "tags": ["singer-songwriter", "easy listening", "pop", "soul", "classic pop and rock"]
+    },
+    "Davy Jones": {
+      "looked": true,
+      "matched": "Davy Jones",
+      "tags": []
+    },
+    "The Crusaders": {
+      "looked": true,
+      "matched": "The Crusaders",
+      "tags": ["jazz", "jazz fusion", "jazz-funk", "contemporary jazz", "soul jazz"]
+    },
+    "Flat Duo Jets": {
+      "looked": true,
+      "matched": "Flat Duo Jets",
+      "tags": ["rockabilly", "garage rock", "punk blues"]
+    },
+    "The Spongetones": {
+      "looked": true,
+      "matched": "The Spongetones",
+      "tags": []
+    },
+    "Cleaners From Venus": {
+      "looked": true,
+      "matched": "Cleaners From Venus",
+      "tags": [
+        "jangle pop",
+        "singer-songwriter",
+        "post-punk",
+        "new wave",
+        "lo-fi",
+        "diy",
+        "indie pop",
+        "psychedelic pop",
+        "neo-psychedelia"
+      ]
+    },
+    "Les Poppys": {
+      "looked": true,
+      "matched": "Les Poppys",
+      "tags": []
+    },
+    "Jimmy Jules & Nuclear Soul System": {
+      "looked": true,
+      "matched": "Jimmy Jules and the Nuclear Soul System",
+      "tags": []
+    },
+    "Switched on Santa": {
+      "looked": true,
+      "matched": "Switched On SNES",
+      "tags": []
+    },
+    "Eek-A-Mouse": {
+      "looked": true,
+      "matched": "Eek‐A‐Mouse",
+      "tags": ["reggae", "dub", "roots reggae", "rock and indie"]
+    },
+    "Duke Pearson": {
+      "looked": true,
+      "matched": "Duke Pearson",
+      "tags": ["jazz", "hard bop", "soul jazz"]
+    },
+    "Hiss Golden Messenger": {
+      "looked": true,
+      "matched": "Hiss Golden Messenger",
+      "tags": ["folk", "rock", "folk rock", "americana"]
+    },
+    "Joe Tex": {
+      "looked": true,
+      "matched": "Joe Tex",
+      "tags": ["soul", "southern soul", "r&b"]
+    },
+    "Riff Ruffin": {
+      "looked": true,
+      "matched": "Riff Ruffin",
+      "tags": []
+    },
+    "The Flirtations": {
+      "looked": true,
+      "matched": "The Flirtations",
+      "tags": ["soul"]
+    },
+    "Binky Griptite": {
+      "looked": true,
+      "matched": "Binky Griptite",
+      "tags": []
+    },
+    "Little Esther & Mel Walker with John Otis Orchestra": {
+      "looked": true,
+      "matched": "Johnny Otis & His Orchestra",
+      "tags": []
+    },
+    "Roger McGuinn": {
+      "looked": true,
+      "matched": "Roger McGuinn",
+      "tags": ["rock", "folk", "classic pop and rock"]
+    },
+    "Joan Baez": {
+      "looked": true,
+      "matched": "Joan Baez",
+      "tags": [
+        "folk",
+        "singer-songwriter",
+        "acoustic",
+        "americana",
+        "rock",
+        "pop",
+        "american",
+        "country",
+        "gospel",
+        "roots rock",
+        "hasta",
+        "2008 universal fire victim"
+      ]
+    },
+    "Otto Lechner & Klaus Trabitsch": {
+      "looked": true,
+      "matched": "Klaus Trabitsch",
+      "tags": []
+    },
+    "Billy Fury": {
+      "looked": true,
+      "matched": "Billy Fury",
+      "tags": ["rockabilly", "rock and roll", "pop", "classic pop and rock"]
+    },
+    "Nico Muhly": {
+      "looked": true,
+      "matched": "Nico Muhly",
+      "tags": [
+        "classical",
+        "pop",
+        "american",
+        "orchestral",
+        "usa",
+        "opera",
+        "composer",
+        "américain",
+        "avant-garde",
+        "film score",
+        "contemporary classical",
+        "choral",
+        "modern composition",
+        "chamber music",
+        "minimalism",
+        "soundtracks",
+        "concerto",
+        "original score",
+        "orchestrator",
+        "orchestrateur",
+        "alternative/indie rock",
+        "stage & screen",
+        "minimalist music"
+      ]
+    },
+    "Sam Sweetsinger Bell": {
+      "looked": true,
+      "matched": "Sam Bell",
+      "tags": []
+    },
+    "Pee Pee Dynamite": {
+      "looked": true,
+      "matched": "Pee Pee",
+      "tags": []
+    },
+    "Hector Lavoe & Willie Colon": {
+      "looked": true,
+      "matched": "Héctor Lavoe",
+      "tags": ["salsa", "latin", "bolero"]
+    },
+    "Johnny Acey & The Esquires LTD": {
+      "looked": true,
+      "matched": "Johnny Acey with Esquires Ltd",
+      "tags": []
+    },
+    "King Curtis": {
+      "looked": true,
+      "matched": "King Curtis",
+      "tags": ["soul jazz", "r&b", "death by murder", "death by knife"]
+    },
+    "Bobby Vinton": {
+      "looked": true,
+      "matched": "Bobby Vinton",
+      "tags": [
+        "traditional pop",
+        "blue-eyed soul",
+        "pop",
+        "adult contemporary",
+        "christmas music",
+        "2008 universal fire victim",
+        "classic pop and rock"
+      ]
+    },
+    "Untamed Youth": {
+      "looked": true,
+      "matched": "Untamed Youth",
+      "tags": ["new wave", "mod"]
+    },
+    "The Woggles": {
+      "looked": true,
+      "matched": "The Woggles",
+      "tags": []
+    },
+    "Jacobites": {
+      "looked": true,
+      "matched": "Jacobites",
+      "tags": ["rock"]
+    },
+    "Dreams So Real": {
+      "looked": true,
+      "matched": "Dreams So Real",
+      "tags": []
+    },
+    "The Snails": {
+      "looked": true,
+      "matched": "The Snails",
+      "tags": ["garage rock"]
+    },
+    "Chris Isaak": {
+      "looked": true,
+      "matched": "Chris Isaak",
+      "tags": [
+        "rock",
+        "rockabilly",
+        "pop rock",
+        "roots rock",
+        "rock & roll",
+        "pop",
+        "american",
+        "classic pop and rock"
+      ]
+    },
+    "Nick Lowe & Los Straitjackets": {
+      "looked": true,
+      "matched": "Los Straitjackets",
+      "tags": ["surf", "instrumental rock", "garage rock", "rock and roll"]
+    },
+    "Otis Gibbs": {
+      "looked": true,
+      "matched": "Otis Gibbs",
+      "tags": ["singer-songwriter", "americana", "alt-country", "folk music", "folk", "wobbly"]
+    },
+    "Corb Lund": {
+      "looked": true,
+      "matched": "Corb Lund",
+      "tags": ["canadian", "country", "fever", "corb", "lund", "cabin"]
+    },
+    "Dwight Yoakam": {
+      "looked": true,
+      "matched": "Dwight Yoakam",
+      "tags": ["country", "singer-songwriter"]
+    },
+    "Lowell Fulson": {
+      "looked": true,
+      "matched": "Lowell Fulson",
+      "tags": ["blues", "electric blues", "soul blues", "classic pop and rock", "r&b"]
+    },
+    "Etienne Charles": {
+      "looked": true,
+      "matched": "Etienne Charles",
+      "tags": ["jazz"]
+    },
+    "Reuben Anderson": {
+      "looked": true,
+      "matched": "Rueben Anderson",
+      "tags": []
+    },
+    "Lou Rawls": {
+      "looked": true,
+      "matched": "Lou Rawls",
+      "tags": [
+        "blues",
+        "soul",
+        "gospel",
+        "r&b",
+        "jazz",
+        "singers",
+        "philanthropinism",
+        "gospel musicians",
+        "classic pop and rock",
+        "smooth soul"
+      ]
+    },
+    "Rotary Connection": {
+      "looked": true,
+      "matched": "Rotary Connection",
+      "tags": ["pop soul", "psychedelic soul", "christmas music", "2008 universal fire victim"]
+    },
+    "THE BIONIC I": {
+      "looked": true,
+      "matched": "The Bionic I",
+      "tags": []
+    },
+    "Cassie Ramone": {
+      "looked": true,
+      "matched": "Cassie Ramone",
+      "tags": []
+    },
+    "Prefab Sprout": {
+      "looked": true,
+      "matched": "Prefab Sprout",
+      "tags": [
+        "pop",
+        "sophisti-pop",
+        "punk",
+        "new wave",
+        "synth-pop",
+        "college rock",
+        "jangle pop",
+        "pop rock",
+        "alternative pop",
+        "alternative/indie rock",
+        "art pop",
+        "classic pop and rock",
+        "andy partridge"
+      ]
+    },
+    "William Shatner": {
+      "looked": true,
+      "matched": "William Shatner",
+      "tags": []
+    },
+    "The Swan Silvertones": {
+      "looked": true,
+      "matched": "The Swan Silvertones",
+      "tags": []
+    },
+    "Rose Graham": {
+      "looked": true,
+      "matched": "Rose Graham",
+      "tags": []
+    },
+    "B. Bumble and the Stingers": {
+      "looked": true,
+      "matched": "B. Bumble & the Stingers",
+      "tags": []
+    },
+    "The New Adventures": {
+      "looked": true,
+      "matched": "The New Adventures",
+      "tags": []
+    },
+    "Paul Revere & The Raiders": {
+      "looked": true,
+      "matched": "Paul Revere and the Raiders",
+      "tags": ["rock", "psychedelic pop", "garage rock", "rock & roll", "beat music", "eddie rubin"]
+    },
+    "Jessie Mae Hemphill": {
+      "looked": true,
+      "matched": "Jessie Mae Hemphill",
+      "tags": ["hill country blues", "blues", "delta blues", "country blues", "electric blues"]
+    },
+    "Color TV": {
+      "looked": true,
+      "matched": "Color TV",
+      "tags": ["punk"]
+    },
+    "Love And Rockets": {
+      "looked": true,
+      "matched": "Love and Rockets",
+      "tags": ["england"]
+    },
+    "Man or Astroman?": {
+      "looked": true,
+      "matched": "Man or Astro‐Man?",
+      "tags": [
+        "surf rock",
+        "surf punk",
+        "rock",
+        "post-rock",
+        "indie rock",
+        "garage punk",
+        "experimental rock",
+        "garage rock",
+        "post-hardcore",
+        "alternative rock"
+      ]
+    },
+    "The Reverend Horton Heat": {
+      "looked": true,
+      "matched": "Reverend Horton Heat",
+      "tags": ["psychobilly", "rockabilly", "country"]
+    },
+    "The Crocodile Shop": {
+      "looked": true,
+      "matched": "Crocodile Shop",
+      "tags": [
+        "electro-industrial",
+        "alternative rock",
+        "new wave",
+        "ebm",
+        "breakbeat",
+        "synth-pop",
+        "berlin",
+        "german-american"
+      ]
+    },
+    "Ernest Tubb": {
+      "looked": true,
+      "matched": "Ernest Tubb",
+      "tags": ["country", "honky tonk", "singer-songwriter", "texan", "2008 universal fire victim"]
+    },
+    "Screamin' Jay Hawkins": {
+      "looked": true,
+      "matched": "Screamin’ Jay Hawkins",
+      "tags": [
+        "blues",
+        "singer-songwriter",
+        "r&b",
+        "aln-sh",
+        "jazz",
+        "cabaret",
+        "classic pop and rock",
+        "rock & roll",
+        "rhythm & blues"
+      ]
+    },
+    "Evan Johns and his H-Bombs": {
+      "looked": true,
+      "matched": "Evan Johns and the H-Bombs",
+      "tags": []
+    },
+    "Johnny Albino": {
+      "looked": true,
+      "matched": "Johnny Albino",
+      "tags": ["bolero", "latin"]
+    },
+    "You": {
+      "looked": true,
+      "matched": "[unknown]",
+      "tags": [
+        "special purpose artist",
+        "special purpose",
+        "fixme or cleanup",
+        "unknown",
+        "meta artist",
+        "composer",
+        "merge me",
+        "nursery rhymes",
+        "rhymes",
+        "nursery rhymes collection",
+        "kids hut",
+        "kids songs",
+        "nursery rhymes playlist",
+        "ambient",
+        "software company as artist",
+        "cotm",
+        "death metal",
+        "black metal",
+        "british",
+        "uk",
+        "pop and chart",
+        "relaxation",
+        "fixme-probably not a real artist",
+        "bing crosby fank sinatra louis armstorng nat king cole doris day",
+        "mergeme",
+        "wheels on the bus",
+        "johny johny yes papa",
+        "cleanup",
+        "fix tags",
+        "has german audiobooks",
+        "dumping ground",
+        "fixme [spa] mess",
+        "spamess",
+        "test merging tags test",
+        "merge all the unrighteous fellows are all unpardonable!",
+        "soundtrack",
+        "bogus artist",
+        "traditional",
+        "bogus",
+        "merge",
+        "fix",
+        "lazy asses",
+        "merge into [anonymous] or [traditional]",
+        "fixme",
+        "easy listening soundtracks and musicals",
+        "don't rate the [unknown] artist",
+        "1 10 188043 183 17153 34783 54830 72970 97673 116825 128263 157073 171433",
+        "classical",
+        "stop merging crap so my tags get fucked up"
+      ]
+    },
+    "The Golddiggers": {
+      "looked": true,
+      "matched": "The Golddiggers",
+      "tags": []
+    },
+    "Khruangbin": {
+      "looked": true,
+      "matched": "Khruangbin",
+      "tags": [
+        "indie rock",
+        "psychedelic rock",
+        "surf",
+        "rock",
+        "instrumental",
+        "blues",
+        "funk",
+        "dub",
+        "indie",
+        "neo-psychedelia",
+        "psych",
+        "psychedelic soul",
+        "exotic"
+      ]
+    },
+    "The Fall": {
+      "looked": true,
+      "matched": "The Fall",
+      "tags": [
+        "post-punk",
+        "indie rock",
+        "art punk",
+        "alternative dance",
+        "alternative rock",
+        "british",
+        "diy",
+        "cherry red",
+        "john peel",
+        "beggars banquet",
+        "electronic",
+        "krautrock",
+        "art rock",
+        "experimental rock",
+        "rough trade",
+        "rock",
+        "uk",
+        "english",
+        "manchester",
+        "rock and indie",
+        "fontana",
+        "favoritos",
+        "aln-sh",
+        "seen live",
+        "england"
+      ]
+    },
+    "Woody Phillips": {
+      "looked": true,
+      "matched": "Woody Phillips",
+      "tags": []
+    },
+    "Yes": {
+      "looked": true,
+      "matched": "Yes",
+      "tags": [
+        "progressive rock",
+        "symphonic prog",
+        "rock",
+        "british",
+        "art rock",
+        "progressive pop",
+        "progressive",
+        "psychedelic rock",
+        "classic rock",
+        "electronic",
+        "hard rock",
+        "synth-pop",
+        "disco",
+        "pop rock",
+        "garage rock",
+        "aor",
+        "montreaux",
+        "70s",
+        "80s",
+        "90s",
+        "folk",
+        "pop-rock",
+        "uk",
+        "60s",
+        "2000s",
+        "symphonic rock",
+        "english",
+        "classic pop and rock",
+        "yes",
+        "male vocalists",
+        "pop/rock",
+        "mario939393",
+        "2010s",
+        "7567826842"
+      ]
+    },
+    "Wednesday Week": {
+      "looked": true,
+      "matched": "Wednesday Week",
+      "tags": []
+    },
+    "Siouxsie And The Banshees": {
+      "looked": true,
+      "matched": "Siouxsie and the Banshees",
+      "tags": [
+        "post-punk",
+        "new wave",
+        "gothic rock",
+        "art rock",
+        "art pop",
+        "pop rock",
+        "alternative rock",
+        "british",
+        "neo-psychedelia",
+        "alternative pop",
+        "rock",
+        "70s",
+        "80s",
+        "90s",
+        "punk rock",
+        "uk",
+        "goth",
+        "alternative",
+        "gothic",
+        "female vocalists",
+        "art punk",
+        "english",
+        "00s",
+        "classic pop and rock",
+        "old school goth",
+        "punk",
+        "england"
+      ]
+    },
+    "Douglas Leedy": {
+      "looked": true,
+      "matched": "Douglas Leedy",
+      "tags": []
+    },
+    "Chilly Gonzales": {
+      "looked": true,
+      "matched": "Chilly Gonzales",
+      "tags": [
+        "electronic",
+        "canadian",
+        "modern classical",
+        "jazz",
+        "canada",
+        "canadien",
+        "producer",
+        "alternative dance",
+        "arranger",
+        "producteur",
+        "arrangeur",
+        "classic pop and rock",
+        "test"
+      ]
+    },
+    "Björk": {
+      "looked": true,
+      "matched": "Björk",
+      "tags": [
+        "experimental",
+        "electronic",
+        "art pop",
+        "trip hop",
+        "icelandic",
+        "progressive pop",
+        "avant-garde pop",
+        "electronica",
+        "alternative pop",
+        "a cappella",
+        "leftfield",
+        "baroque pop",
+        "avant-garde",
+        "folktronica",
+        "ambient",
+        "alternative dance",
+        "ambient pop",
+        "avant-garde music",
+        "rock",
+        "downtempo",
+        "pop",
+        "alternative rock",
+        "dance",
+        "house",
+        "idm",
+        "alternative",
+        "experimental rock",
+        "indie dance",
+        "latin",
+        "club",
+        "edm",
+        "trap",
+        "future bass",
+        "gabberpop",
+        "soundtrack",
+        "synthpop",
+        "industrial",
+        "jazz",
+        "bass",
+        "breakbeat",
+        "female vocals",
+        "1990s",
+        "2000s",
+        "alternative/indie rock",
+        "proto-hyperpop",
+        "favoritos",
+        "vyrzukhisuc-artiest",
+        "trip-hop",
+        "90s",
+        "islande",
+        "islandais",
+        "iceland",
+        "2000",
+        "00s",
+        "10s",
+        "multiple ipi",
+        "whimsically inclined",
+        "rock and indie"
+      ]
+    },
+    "Camel": {
+      "looked": true,
+      "matched": "Camel",
+      "tags": [
+        "progressive rock",
+        "art rock",
+        "symphonic prog",
+        "canterbury scene",
+        "rock",
+        "british",
+        "psychedelic rock",
+        "symphonic rock",
+        "united kingdom",
+        "progressive pop",
+        "mellow",
+        "pop rock",
+        "lush",
+        "uk",
+        "melodic",
+        "fantasy",
+        "english"
+      ]
+    },
+    "The Royal Philharmonic Orch. & David Arnold": {
+      "looked": true,
+      "matched": "Royal Philharmonic Orchestra",
+      "tags": [
+        "symphony orchestra",
+        "classical",
+        "orchestral",
+        "orchestra",
+        "carmen",
+        "british orchestra",
+        "bizet",
+        "likedis auto"
+      ]
+    },
+    "Rob Schwimmer": {
+      "looked": true,
+      "matched": "Rob Schwimmer",
+      "tags": []
+    },
+    "Amerigo Gazaway": {
+      "looked": true,
+      "matched": "Amerigo Gazaway",
+      "tags": ["hip hop", "hip-hop", "soul"]
+    },
+    "The Temptations": {
+      "looked": true,
+      "matched": "The Temptations",
+      "tags": [
+        "soul",
+        "funk",
+        "motown",
+        "psychedelic soul",
+        "pop soul",
+        "contemporary r&b",
+        "pop",
+        "smooth soul",
+        "r&b",
+        "rhythm & blues",
+        "american",
+        "rnb",
+        "soul and reggae",
+        "cannot delete wikipedia"
+      ]
+    },
+    "Donny Hathaway": {
+      "looked": true,
+      "matched": "Donny Hathaway",
+      "tags": [
+        "soul",
+        "you've got a friend",
+        "rhythm and blues",
+        "rock and indie",
+        "death by a fall",
+        "death by suicide"
+      ]
+    },
+    "Jan Bradley": {
+      "looked": true,
+      "matched": "Jan Bradley",
+      "tags": ["soul", "2008 universal fire victim"]
+    },
+    "Delicate Steve": {
+      "looked": true,
+      "matched": "Delicate Steve",
+      "tags": []
+    },
+    "Robert Long, Unit Gloria": {
+      "looked": true,
+      "matched": "Unit Gloria",
+      "tags": ["glam rock", "baroque pop"]
+    },
+    "I New Dada, Gianni Pettenati, The Motowns": {
+      "looked": true,
+      "matched": "Gianni Pettenati",
+      "tags": ["pop"]
+    },
+    "Jeff Beck": {
+      "looked": true,
+      "matched": "Jeff Beck",
+      "tags": [
+        "rock",
+        "jazz rock",
+        "hard rock",
+        "rockabilly",
+        "blues rock",
+        "psychedelic pop",
+        "classic pop and rock",
+        "guitar virtuoso",
+        "jeff beck",
+        "do not split"
+      ]
+    },
+    "Syd Kemp": {
+      "looked": true,
+      "matched": "Syd Kemp",
+      "tags": []
+    },
+    "Luna": {
+      "looked": true,
+      "matched": "Luna",
+      "tags": ["indie pop", "indie rock", "dream pop"]
+    },
+    "The Flaming Lips": {
+      "looked": true,
+      "matched": "The Flaming Lips",
+      "tags": [
+        "alternative rock",
+        "neo-psychedelia",
+        "psychedelic pop",
+        "experimental rock",
+        "noise pop",
+        "indie rock",
+        "psychedelic rock",
+        "noise rock",
+        "rock music",
+        "psychedelic rock music",
+        "rock",
+        "space rock",
+        "progressive pop",
+        "weird america",
+        "pop",
+        "rock and indie"
+      ]
+    },
+    "Superbravo:": {
+      "looked": true,
+      "matched": "SuperBravo",
+      "tags": ["dream pop"]
+    },
+    "The Roches": {
+      "looked": true,
+      "matched": "The Roches",
+      "tags": [
+        "rock",
+        "folk",
+        "american",
+        "contemporary folk",
+        "folk pop",
+        "christmas music",
+        "2008 universal fire victim"
+      ]
+    },
+    "Sinéad O'Connor": {
+      "looked": true,
+      "matched": "Sinéad O’Connor",
+      "tags": [
+        "alternative rock",
+        "irish",
+        "pop",
+        "rock",
+        "folk",
+        "singer-songwriter",
+        "folk rock",
+        "celtic",
+        "pop rock",
+        "irlande",
+        "ireland",
+        "irlandais",
+        "alternative",
+        "soft rock",
+        "celtic rock",
+        "pop and chart",
+        "queer"
+      ]
+    },
+    "Lonnie Johnson": {
+      "looked": true,
+      "matched": "Lonnie Johnson",
+      "tags": [
+        "acoustic blues",
+        "blues",
+        "jazz",
+        "country blues",
+        "piedmont blues",
+        "death by stroke"
+      ]
+    },
+    "David Frost And Billy Taylor": {
+      "looked": true,
+      "matched": "Billy Taylor & David Frost",
+      "tags": []
+    },
+    "Mack Rice": {
+      "looked": true,
+      "matched": "Sir Mack Rice",
+      "tags": []
+    },
+    "R. Stevie Moore": {
+      "looked": true,
+      "matched": "R. Stevie Moore",
+      "tags": [
+        "lo-fi",
+        "experimental",
+        "singer-songwriter",
+        "outsider",
+        "diy",
+        "hypnagogic pop",
+        "art pop",
+        "jazz"
+      ]
+    },
+    "Vashti Bunyan": {
+      "looked": true,
+      "matched": "Vashti Bunyan",
+      "tags": [
+        "folk",
+        "british",
+        "singer-songwriter",
+        "uk",
+        "contemporary folk",
+        "english",
+        "folk pop",
+        "english folk",
+        "freak folk"
+      ]
+    },
+    "The Retreat Singers": {
+      "looked": true,
+      "matched": "The King’s Singers",
+      "tags": ["a cappella", "vocal"]
+    },
+    "The Underground": {
+      "looked": true,
+      "matched": "Underground Lovers",
+      "tags": ["shoegaze", "australian", "indie rock", "4ad"]
+    },
+    "Floral Pops 70": {
+      "looked": true,
+      "matched": "Floral",
+      "tags": ["math rock"]
+    },
+    "Luna Lee": {
+      "looked": true,
+      "matched": "Luna Lee",
+      "tags": ["gayageum"]
+    },
+    "Jackie Mitoo": {
+      "looked": true,
+      "matched": "Jackie Mittoo",
+      "tags": [
+        "reggae",
+        "rocksteady",
+        "ska",
+        "funk",
+        "easy listening",
+        "dub",
+        "roots reggae",
+        "hammond organ",
+        "jamaican ska",
+        "soul jazz",
+        "soul and reggae"
+      ]
+    },
+    "Eddie Kendricks": {
+      "looked": true,
+      "matched": "Eddie Kendricks",
+      "tags": ["soul", "motown", "rock and indie"]
+    },
+    "Modern Jazz Quartet": {
+      "looked": true,
+      "matched": "The Modern Jazz Quartet",
+      "tags": ["jazz", "cool jazz", "third stream", "bebop", "space", "film soundtrack"]
+    },
+    "The Salsoul Orchestra": {
+      "looked": true,
+      "matched": "The Salsoul Orchestra",
+      "tags": ["pop", "70s", "80s", "soul", "disco"]
+    },
+    "The Young Senators": {
+      "looked": true,
+      "matched": "Young Senators",
+      "tags": []
+    },
+    "Pull My Sled": {
+      "looked": true,
+      "matched": "SLED",
+      "tags": ["punk"]
+    },
+    "Zebra": {
+      "looked": true,
+      "matched": "Zebra",
+      "tags": []
+    },
+    "Marcel": {
+      "looked": true,
+      "matched": "Marcel Proust",
+      "tags": ["has german audiobooks"]
+    },
+    "Sensational Alex Harvey Band": {
+      "looked": true,
+      "matched": "The Sensational Alex Harvey Band",
+      "tags": ["glam rock", "rock", "classic pop and rock"]
+    },
+    "Angel": {
+      "looked": true,
+      "matched": "Angel",
+      "tags": ["glam rock", "progressive rock", "hard rock", "glam", "progressive", "rock"]
+    },
+    "Nik Turner": {
+      "looked": true,
+      "matched": "Nik Turner",
+      "tags": ["space rock", "jam band", "jazz rock"]
+    },
+    "Tatsuro Yamashita": {
+      "looked": true,
+      "matched": "山下達郎",
+      "tags": [
+        "city pop",
+        "soul",
+        "pop",
+        "a cappella",
+        "funk",
+        "disco",
+        "soft rock",
+        "pop rock",
+        "film soundtrack",
+        "doo-wop",
+        "r&b",
+        "kayōkyoku",
+        "classic city pop",
+        "non-streaming artist",
+        "rock",
+        "singer-songwriter",
+        "aor"
+      ]
+    },
+    "O'Jays": {
+      "looked": true,
+      "matched": "The O’Jays",
+      "tags": [
+        "soul",
+        "smooth soul",
+        "r&b",
+        "funk",
+        "disco",
+        "pop soul",
+        "philly soul",
+        "2008 universal fire victim",
+        "classic pop and rock"
+      ]
+    },
+    "Donald Byrd": {
+      "looked": true,
+      "matched": "Donald Byrd",
+      "tags": [
+        "jazz",
+        "hard bop",
+        "jazz-funk",
+        "jazz fusion",
+        "soul jazz",
+        "soul",
+        "disco",
+        "modal jazz"
+      ]
+    },
+    "Charley Pride": {
+      "looked": true,
+      "matched": "Charley Pride",
+      "tags": [
+        "country",
+        "country pop",
+        "country rock",
+        "traditional country",
+        "classic country",
+        "death by covid-19",
+        "american"
+      ]
+    },
+    "Lois Lynn": {
+      "looked": true,
+      "matched": "Lois Lynn",
+      "tags": ["pop", "50s"]
+    },
+    "Pilot": {
+      "looked": true,
+      "matched": "Pilot",
+      "tags": ["rock", "scottish", "british", "uk", "classic rock", "pop rock"]
+    },
+    "Spoon": {
+      "looked": true,
+      "matched": "Spoon",
+      "tags": [
+        "indie rock",
+        "alternative rock",
+        "rock",
+        "post-punk",
+        "indie pop",
+        "dance-punk",
+        "rock and indie"
+      ]
+    },
+    "Black Pumas": {
+      "looked": true,
+      "matched": "Black Pumas",
+      "tags": [
+        "psychedelic soul",
+        "southern soul",
+        "passionate",
+        "mellow",
+        "united states",
+        "american",
+        "texas",
+        "english",
+        "usa",
+        "psychedelic",
+        "soul",
+        "neo soul",
+        "r&b"
+      ]
+    },
+    "The Emotions": {
+      "looked": true,
+      "matched": "The Emotions",
+      "tags": [
+        "soul",
+        "disco",
+        "girl group",
+        "southern soul",
+        "smooth soul",
+        "r&b",
+        "chicago soul",
+        "dance and electronica"
+      ]
+    },
+    "U.S. Girls/Rich Morel": {
+      "looked": true,
+      "matched": "U.S. Girls",
+      "tags": [
+        "psychedelic pop",
+        "pop",
+        "indie rock",
+        "lo-fi",
+        "indie pop",
+        "hypnagogic pop",
+        "bookmark",
+        "experimental",
+        "psychedelic",
+        "experimental pop",
+        "alternative pop"
+      ]
+    },
+    "Blondie/Fab 5 Freddy/Cut Chemist": {
+      "looked": true,
+      "matched": "Cut Chemist",
+      "tags": ["hip hop", "turntablism", "trip hop", "underground hip hop", "left-field rap"]
+    },
+    "Love Tractor": {
+      "looked": true,
+      "matched": "Love Tractor",
+      "tags": []
+    },
+    "Kalua Beach Boys": {
+      "looked": true,
+      "matched": "Kalua Beach Boys",
+      "tags": []
+    },
+    "Santa Claws and the Naughty But Nice Orchestra": {
+      "looked": true,
+      "matched": "Santa Claws and the Naughty but Nice Orchestra",
+      "tags": []
+    },
+    "Sparks": {
+      "looked": true,
+      "matched": "Sparks",
+      "tags": [
+        "glam rock",
+        "art pop",
+        "art rock",
+        "new wave",
+        "synth-pop",
+        "chamber pop",
+        "synthpop",
+        "electronic",
+        "pop",
+        "disco",
+        "rock music",
+        "electronic dance music",
+        "rock",
+        "70s",
+        "80s",
+        "90s",
+        "dance",
+        "american",
+        "british",
+        "usa",
+        "baroque pop",
+        "pop rock",
+        "symphonic rock",
+        "club",
+        "los angeles",
+        "synth pop",
+        "00s",
+        "classic pop and rock",
+        "modern classical",
+        "male vocalists",
+        "10s",
+        "progressive pop",
+        "zolo",
+        "electro-disco"
+      ]
+    },
+    "Chris de Burgh": {
+      "looked": true,
+      "matched": "Chris de Burgh",
+      "tags": [
+        "rock",
+        "soft rock",
+        "pop",
+        "classic pop and rock",
+        "chris de burgh",
+        "2008 universal fire victim"
+      ]
+    },
+    "Mike Oldfield": {
+      "looked": true,
+      "matched": "Mike Oldfield",
+      "tags": [
+        "progressive rock",
+        "new age",
+        "electronic",
+        "ambient",
+        "experimental",
+        "british",
+        "celtic fusion",
+        "rock",
+        "classical",
+        "uk",
+        "folk rock",
+        "avant-garde",
+        "english",
+        "folk pop",
+        "crossover prog",
+        "experimental electronic",
+        "progressive pop",
+        "trance",
+        "chillout",
+        "world",
+        "multi-instrumentalist",
+        "europop",
+        "rock and roll",
+        "minimalist",
+        "progressive electronic",
+        "classic pop and rock"
+      ]
+    },
+    "Bratty": {
+      "looked": true,
+      "matched": "Bratty",
+      "tags": []
+    },
+    "The Louvin Brothers": {
+      "looked": true,
+      "matched": "The Louvin Brothers",
+      "tags": ["bluegrass", "country", "gospel", "2008 universal fire victim"]
+    },
+    "Holly Golightly": {
+      "looked": true,
+      "matched": "Holly Golightly",
+      "tags": [
+        "british",
+        "uk",
+        "indie pop",
+        "garage rock revival",
+        "garage rock",
+        "rock",
+        "folk",
+        "english",
+        "garage pop"
+      ]
+    },
+    "Cordell Jackson": {
+      "looked": true,
+      "matched": "Cordell Jackson",
+      "tags": ["rock", "rockabilly"]
+    },
+    "Bob Morrison": {
+      "looked": true,
+      "matched": "Bob Morrison",
+      "tags": []
+    },
+    "Jr. and His Soulettes": {
+      "looked": true,
+      "matched": "Jr. and His Soulettes",
+      "tags": []
+    },
+    "Diana Ross": {
+      "looked": true,
+      "matched": "Diana Ross",
+      "tags": [
+        "pop",
+        "soul",
+        "disco",
+        "jazz",
+        "mezzo-soprano",
+        "pop soul",
+        "motown",
+        "contemporary r&b",
+        "american",
+        "rnb",
+        "adult contemporary",
+        "classic pop and rock"
+      ]
+    },
+    "Bertha \"Chippie\" Hill": {
+      "looked": true,
+      "matched": "Bertha “Chippie” Hill",
+      "tags": ["blues", "vaudeville blues", "death by automobile"]
+    },
+    "Mojave 3": {
+      "looked": true,
+      "matched": "Mojave 3",
+      "tags": [
+        "indie rock",
+        "shoegaze",
+        "dream pop",
+        "alternative country",
+        "slowcore",
+        "british",
+        "uk",
+        "english",
+        "4ad",
+        "classic pop and rock",
+        "the lost generation"
+      ]
+    },
+    "Jarvis Fishwick": {
+      "looked": true,
+      "matched": "Martin Jarvis",
+      "tags": ["united kingdom", "voice actor", "actor"]
+    },
+    "Bruce Haak": {
+      "looked": true,
+      "matched": "Bruce Springsteen",
+      "tags": [
+        "rock",
+        "heartland rock",
+        "americana",
+        "singer-songwriter",
+        "pop rock",
+        "folk",
+        "american",
+        "usa",
+        "contemporary folk",
+        "rock and roll",
+        "aor",
+        "english",
+        "grammy winner",
+        "singer/songwriter",
+        "big music",
+        "estados unidos",
+        "vyrzukhisuc-artiest",
+        "cotm",
+        "folk rock",
+        "américain",
+        "classic rock",
+        "soft rock",
+        "classic pop and rock",
+        "alternative folk",
+        "pop/rock",
+        "swinger-songwriter",
+        "messiah of rock and roll",
+        "jersey shore sound",
+        "user_who_added_tags:libra",
+        "useful information in an annotation",
+        "englisch"
+      ]
+    },
+    "The Three Suns": {
+      "looked": true,
+      "matched": "The Three Suns",
+      "tags": []
+    },
+    "The Soul Saints Orchestra": {
+      "looked": true,
+      "matched": "Soul-Saints Orchestra",
+      "tags": []
+    },
+    "Too Many Zooz": {
+      "looked": true,
+      "matched": "Too Many Zooz",
+      "tags": [
+        "brass band",
+        "brass house",
+        "instrumental",
+        "jazz",
+        "jazz fusion",
+        "nu jazz",
+        "brass"
+      ]
+    },
+    "Book Of Love": {
+      "looked": true,
+      "matched": "Book of Love",
+      "tags": ["synthpop", "electronic", "synth-pop"]
+    },
+    "The Go Go's": {
+      "looked": true,
+      "matched": "Go!Go!Go!",
+      "tags": []
+    },
+    "Jørgen Ingmann": {
+      "looked": true,
+      "matched": "Jørgen Ingmann",
+      "tags": [
+        "jazz",
+        "pop",
+        "easy listening",
+        "instrumental pop",
+        "space age pop",
+        "early pop/rock",
+        "dansktop",
+        "dansk pop"
+      ]
+    },
+    "Frankie Valli & The Four Seasons": {
+      "looked": true,
+      "matched": "The Four Seasons",
+      "tags": [
+        "rock",
+        "pop rock",
+        "classic pop and rock",
+        "pop",
+        "pop music",
+        "doo-wop",
+        "four seasons"
+      ]
+    },
+    "Grandaddy": {
+      "looked": true,
+      "matched": "Grandaddy",
+      "tags": [
+        "indie rock",
+        "lo-fi",
+        "alternative rock",
+        "indietronica",
+        "progressive pop",
+        "space rock revival",
+        "space rock",
+        "classic pop and rock"
+      ]
+    },
+    "Bob Seger and The Last Heard": {
+      "looked": true,
+      "matched": "Bob Seger & The Last Heard",
+      "tags": []
+    },
+    "The Chambers Brothers": {
+      "looked": true,
+      "matched": "The Chambers Brothers",
+      "tags": [
+        "psychedelic rock",
+        "psychedelic soul",
+        "soul",
+        "gospel",
+        "rhythm & blues",
+        "spirituals"
+      ]
+    },
+    "Arthur Prysock": {
+      "looked": true,
+      "matched": "Arthur Prysock",
+      "tags": ["aln-sh", "jazz"]
+    },
+    "Esquivel And His Orchestra": {
+      "looked": true,
+      "matched": "Esquivel and His Orchestra",
+      "tags": ["space age pop", "big band", "lounge", "orchestral jazz"]
+    },
+    "Captain Elmo Mckenzie & The Roosters": {
+      "looked": true,
+      "matched": "Captain Elmo McKenzie & The Roosters",
+      "tags": []
+    },
+    "Bellamy Bros": {
+      "looked": true,
+      "matched": "The Bellamy Brothers",
+      "tags": ["country", "country rock", "country pop", "soft rock"]
+    },
+    "Blur": {
+      "looked": true,
+      "matched": "Blur",
+      "tags": [
+        "alternative rock",
+        "britpop",
+        "indie rock",
+        "british",
+        "art rock",
+        "rock",
+        "shoegaze",
+        "madchester",
+        "post-grunge",
+        "experimental rock",
+        "neo-psychedelia",
+        "noise rock",
+        "grunge",
+        "britannique",
+        "pop rock",
+        "baggy",
+        "art pop",
+        "slacker rock",
+        "lo-fi music",
+        "post-rock",
+        "uk",
+        "brit pop",
+        "english",
+        "chamber pop",
+        "rock and indie",
+        "backstreet boys",
+        "albarn",
+        "baggy / madchester",
+        "indie pop",
+        "england",
+        "hyde_park",
+        "damon",
+        "gorillaz graham coxon coxon song 2 woo hoo"
+      ]
+    },
+    "J Roddy Walston": {
+      "looked": true,
+      "matched": "J Roddy Walston",
+      "tags": []
+    },
+    "Hep Stars": {
+      "looked": true,
+      "matched": "The Hep Stars",
+      "tags": []
+    },
+    "J. Reed": {
+      "looked": true,
+      "matched": "J. Reed",
+      "tags": []
+    },
+    "Orchids": {
+      "looked": true,
+      "matched": "The Orchids",
+      "tags": ["indie pop"]
+    },
+    "Three Aces and a Joker": {
+      "looked": true,
+      "matched": "Three Aces and a Joker",
+      "tags": []
+    },
+    "Ira Ironstrings": {
+      "looked": true,
+      "matched": "Ira Ironstrings",
+      "tags": []
+    },
+    "The Royal Guardsmen": {
+      "looked": true,
+      "matched": "The Royal Guardsmen",
+      "tags": ["rock"]
+    },
+    "Young Senators": {
+      "looked": true,
+      "matched": "Young Senators",
+      "tags": []
+    },
+    "Squeeze": {
+      "looked": true,
+      "matched": "Squeeze",
+      "tags": [
+        "rock",
+        "new wave",
+        "uk",
+        "pop",
+        "70s",
+        "80s",
+        "90s",
+        "british",
+        "english",
+        "00s",
+        "classic pop and rock",
+        "male vocalists",
+        "10s",
+        "2008 universal fire victim",
+        "iswcs pending"
+      ]
+    },
+    "Jona Lewie": {
+      "looked": true,
+      "matched": "Jona Lewie",
+      "tags": ["classic pop and rock"]
+    },
+    "Sister Rosetta Tharpe": {
+      "looked": true,
+      "matched": "Sister Rosetta Tharpe",
+      "tags": [
+        "gospel",
+        "guitarist",
+        "blues",
+        "blues rock",
+        "rock and roll",
+        "electric blues",
+        "2008 universal fire victim",
+        "godmother of rock and roll"
+      ]
+    },
+    "The Drifters": {
+      "looked": true,
+      "matched": "The Drifters",
+      "tags": [
+        "doo-wop",
+        "pop",
+        "soul",
+        "r&b",
+        "pop soul",
+        "rhythm & blues",
+        "american",
+        "classic pop and rock"
+      ]
+    },
+    "Vernon Garrett": {
+      "looked": true,
+      "matched": "Vernon Garrett",
+      "tags": ["blues"]
+    },
+    "Outkast": {
+      "looked": true,
+      "matched": "OutKast",
+      "tags": [
+        "hip hop",
+        "southern hip hop",
+        "pop rap",
+        "pop",
+        "funk",
+        "neo-soul",
+        "dirty south",
+        "contemporary r&b",
+        "conscious hip hop",
+        "atlanta hip hop",
+        "american",
+        "hip-hop",
+        "alternative hip-hop",
+        "southern hip-hop",
+        "experimental",
+        "hip hop rnb and dance hall"
+      ]
+    },
+    "Los Lobos": {
+      "looked": true,
+      "matched": "Los Lobos",
+      "tags": [
+        "rock",
+        "folk",
+        "blues",
+        "usa",
+        "country",
+        "latin",
+        "mexico",
+        "classic pop and rock",
+        "zydeco",
+        "tex-mex",
+        "cumbia",
+        "bolero",
+        "norteño",
+        "80s",
+        "90s",
+        "00s",
+        "10s",
+        "brown-eyed soul"
+      ]
+    },
+    "Jimi Hendrix": {
+      "looked": true,
+      "matched": "Jimi Hendrix",
+      "tags": [
+        "blues rock",
+        "psychedelic rock",
+        "rock",
+        "hard rock",
+        "acid rock",
+        "classic rock",
+        "american",
+        "jam band",
+        "server name",
+        "blues",
+        "psychedelic",
+        "vinyl",
+        "psychedelic soul",
+        "60's",
+        "traffic",
+        "guitarist",
+        "guitar god",
+        "psychadelic",
+        "classic pop and rock",
+        "united states",
+        "jimi hendrix",
+        "gypsy sun",
+        "27 club",
+        "60s",
+        "death by overdose",
+        "death by choking",
+        "death by sleeping pills"
+      ]
+    },
+    "The Brute Force Steel Band": {
+      "looked": true,
+      "matched": "The Brute Force Steel Band",
+      "tags": []
+    },
+    "Danièle & Michèle": {
+      "looked": true,
+      "matched": "Danièle et Michèle",
+      "tags": []
+    },
+    "Porridge Radio": {
+      "looked": true,
+      "matched": "Porridge Radio",
+      "tags": [
+        "indie rock",
+        "post-punk",
+        "lo-fi",
+        "alternative rock",
+        "uk",
+        "indie",
+        "indie pop",
+        "bedroom",
+        "post-punk 2k"
+      ]
+    },
+    "Harry Nilsson": {
+      "looked": true,
+      "matched": "Harry Nilsson",
+      "tags": [
+        "pop",
+        "baroque pop",
+        "psychedelic pop",
+        "rock",
+        "pop rock",
+        "singer-songwriter",
+        "pity pop",
+        "film soundtrack",
+        "united states",
+        "american",
+        "rock and roll",
+        "classic pop and rock",
+        "singer/songwriter",
+        "pop/rock",
+        "death by heart attack",
+        "death by heart failure"
+      ]
+    },
+    "The Shades": {
+      "looked": true,
+      "matched": "The Jades",
+      "tags": []
+    },
+    "Black Ace": {
+      "looked": true,
+      "matched": "Black Ace",
+      "tags": [
+        "makina",
+        "j-core",
+        "hardcore",
+        "freeform",
+        "doujin",
+        "chiptune",
+        "happy hardcore",
+        "electronic"
+      ]
+    },
+    "Joseph Washington Jr.": {
+      "looked": true,
+      "matched": "Joseph Washington Jr.",
+      "tags": []
+    },
+    "Lisa Miller": {
+      "looked": true,
+      "matched": "Lisa Miller",
+      "tags": []
+    },
+    "Charlie Stewart": {
+      "looked": true,
+      "matched": "Charlie Stewart",
+      "tags": []
+    },
+    "Jo Stafford": {
+      "looked": true,
+      "matched": "Jo Stafford",
+      "tags": [
+        "big band",
+        "vocal jazz",
+        "jazz",
+        "american folk music",
+        "standards",
+        "traditional pop",
+        "christmas music",
+        "2008 universal fire victim"
+      ]
+    },
+    "The Soul Duo": {
+      "looked": true,
+      "matched": "The Soul Duo",
+      "tags": []
+    },
+    "The Orioles": {
+      "looked": true,
+      "matched": "The Orioles",
+      "tags": ["doo-wop"]
+    },
+    "The Gladiators": {
+      "looked": true,
+      "matched": "The Gladiators",
+      "tags": ["reggae", "soul", "soul and reggae"]
+    },
+    "They Might Be Giants": {
+      "looked": true,
+      "matched": "They Might Be Giants",
+      "tags": [
+        "alternative rock",
+        "geek rock",
+        "children's music",
+        "rock",
+        "power pop",
+        "indie pop",
+        "college rock",
+        "indie rock",
+        "pop rock",
+        "pop punk",
+        "art pop",
+        "television music",
+        "pop",
+        "american",
+        "post-punk",
+        "usa",
+        "alternative",
+        "experimental rock",
+        "alternative pop",
+        "classic pop and rock",
+        "alternative/indie rock",
+        "avant-garde pop",
+        "children's rock",
+        "children s"
+      ]
+    },
+    "The Grapes & Friends": {
+      "looked": true,
+      "matched": "Dave Matthews & Friends",
+      "tags": []
+    },
+    "The Revillos": {
+      "looked": true,
+      "matched": "The Revillos",
+      "tags": ["punk"]
+    },
+    "Wild Billy Childish & The Musicians Of The British Empire": {
+      "looked": true,
+      "matched": "Wild Billy Childish and the Musicians of the British Empire",
+      "tags": ["punk", "garage rock", "rock"]
+    },
+    "The Cleaners From Venus": {
+      "looked": true,
+      "matched": "Cleaners From Venus",
+      "tags": [
+        "jangle pop",
+        "singer-songwriter",
+        "post-punk",
+        "new wave",
+        "lo-fi",
+        "diy",
+        "indie pop",
+        "psychedelic pop",
+        "neo-psychedelia"
+      ]
+    },
+    "張露": {
+      "looked": true,
+      "matched": "張露",
+      "tags": ["shidaiqu"]
+    },
+    "Reece Shipley": {
+      "looked": true,
+      "matched": "Reese Shipley",
+      "tags": []
+    },
+    "Kim Gray": {
+      "looked": true,
+      "matched": "Kim Gray",
+      "tags": ["shoegaze"]
+    },
+    "Alan Bernhoft": {
+      "looked": true,
+      "matched": "Alan Bernhoft",
+      "tags": []
+    },
+    "Nikki Sudden, Johnny Fean, Simon Carmody": {
+      "looked": true,
+      "matched": "Nikki Sudden",
+      "tags": [
+        "alternative rock",
+        "singer-songwriter",
+        "jangle pop",
+        "rock & roll",
+        "alt-country",
+        "punk blues"
+      ]
+    },
+    "The Dollyrots": {
+      "looked": true,
+      "matched": "The Dollyrots",
+      "tags": ["punk rock", "pop punk", "punk", "christmas music"]
+    },
+    "The Ramonas": {
+      "looked": true,
+      "matched": "The Ramonas",
+      "tags": []
+    },
+    "Jenny Don't And The Spurs": {
+      "looked": true,
+      "matched": "Jenny Don’t and the Spurs",
+      "tags": []
+    },
+    "Roger Sprung": {
+      "looked": true,
+      "matched": "Roger Sprung",
+      "tags": ["bluegrass"]
+    },
+    "Luther \\\"Guitar Junior\\\" Johnson & The Magic Rockers": {
+      "looked": true,
+      "matched": "Luther “Guitar Junior” Johnson and The Magic Rockers",
+      "tags": []
+    },
+    "Julia Jacklin": {
+      "looked": true,
+      "matched": "Julia Jacklin",
+      "tags": [
+        "indie folk",
+        "folk",
+        "singer-songwriter",
+        "indie pop",
+        "alternative country",
+        "alternative rock",
+        "australian",
+        "indie rock",
+        "indie"
+      ]
+    },
+    "The Primitives": {
+      "looked": true,
+      "matched": "The Primitives",
+      "tags": [
+        "power pop",
+        "indie pop",
+        "noise pop",
+        "jangle pop",
+        "c86",
+        "british",
+        "uk",
+        "english",
+        "rock and indie"
+      ]
+    },
+    "Belle and Sebastian": {
+      "looked": true,
+      "matched": "Belle and Sebastian",
+      "tags": [
+        "indie pop",
+        "twee pop",
+        "chamber pop",
+        "scottish",
+        "baroque pop",
+        "dance-pop",
+        "jeepster",
+        "rough trade",
+        "rock",
+        "indie rock",
+        "synth-pop",
+        "psychedelic pop",
+        "indie folk",
+        "sunshine pop",
+        "alternative rock",
+        "british",
+        "uk",
+        "jangle pop",
+        "film soundtrack",
+        "rock and indie"
+      ]
+    },
+    "The Low Anthem": {
+      "looked": true,
+      "matched": "The Low Anthem",
+      "tags": []
+    },
+    "Camera Obscura": {
+      "looked": true,
+      "matched": "Camera Obscura",
+      "tags": ["rock", "indie pop", "pop", "twee pop", "rock and indie"]
+    },
+    "Steven Wilson": {
+      "looked": true,
+      "matched": "Steven Wilson",
+      "tags": [
+        "progressive rock",
+        "pop",
+        "folk",
+        "singer-songwriter",
+        "progressive",
+        "art rock",
+        "alternative rock",
+        "experimental",
+        "crossover prog"
+      ]
+    },
+    "Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips": {
+      "looked": true,
+      "matched": "Dean & Britta",
+      "tags": ["seen live"]
+    },
+    "Max Richter": {
+      "looked": true,
+      "matched": "Max Richter",
+      "tags": [
+        "classical",
+        "modern classical",
+        "ambient",
+        "composer",
+        "german",
+        "british",
+        "film score",
+        "british composer",
+        "soundtrack",
+        "score",
+        "producer",
+        "pianist",
+        "neoclassical",
+        "minimalism"
+      ]
+    },
+    "Buster Poindexter And His Banshees Of Blue": {
+      "looked": true,
+      "matched": "Buster Poindexter and His Banshees of Blue",
+      "tags": []
+    },
+    "Los Chunguitos": {
+      "looked": true,
+      "matched": "Los Chunguitos",
+      "tags": []
+    },
+    "The Malibooz": {
+      "looked": true,
+      "matched": "The Malibooz",
+      "tags": []
+    },
+    "Ronnie Martin": {
+      "looked": true,
+      "matched": "Ronnie Martin",
+      "tags": ["synth-pop", "analog synth"]
+    },
+    "Hal Blaine": {
+      "looked": true,
+      "matched": "Hal Blaine",
+      "tags": [
+        "rock",
+        "drummers",
+        "trommel",
+        "schlagzeug",
+        "congatrommel",
+        "session",
+        "2008 universal fire victim"
+      ]
+    },
+    "Kadhja Bonet": {
+      "looked": true,
+      "matched": "Kadhja Bonet",
+      "tags": [
+        "funk",
+        "soul",
+        "psychedelic",
+        "classical",
+        "jazz",
+        "folk",
+        "psychadelic",
+        "alternative folk",
+        "psychedelic soul",
+        "alternative r&b",
+        "non-streaming artist"
+      ]
+    },
+    "Marika Hackman": {
+      "looked": true,
+      "matched": "Marika Hackman",
+      "tags": ["folk", "singer-songwriter", "indie folk"]
+    },
+    "Galaxies": {
+      "looked": true,
+      "matched": "Galaxies",
+      "tags": []
+    },
+    "CMAT, Junior Brother": {
+      "looked": true,
+      "matched": "CMAT",
+      "tags": [
+        "indie pop",
+        "pop",
+        "irish",
+        "country",
+        "alternative rock",
+        "singer-songwriter",
+        "indie rock",
+        "female vocalists",
+        "leftfield",
+        "pop rock",
+        "country pop",
+        "folk pop"
+      ]
+    },
+    "Descendents": {
+      "looked": true,
+      "matched": "Descendents",
+      "tags": [
+        "punk",
+        "punk rock",
+        "hardcore punk",
+        "pop punk",
+        "skate punk",
+        "melodic hardcore",
+        "rock",
+        "pop-punk",
+        "usa",
+        "california",
+        "lomita"
+      ]
+    },
+    "Gail Angelos": {
+      "looked": true,
+      "matched": "Gail Angelos",
+      "tags": []
+    },
+    "Loretta Lynn": {
+      "looked": true,
+      "matched": "Loretta Lynn",
+      "tags": [
+        "country",
+        "honky tonk",
+        "folk",
+        "american",
+        "singer-songwriter",
+        "2008 universal fire victim"
+      ]
+    },
+    "Joel Paterson": {
+      "looked": true,
+      "matched": "Joel Paterson",
+      "tags": []
+    },
+    "FACHOSO": {
+      "looked": true,
+      "matched": null,
+      "tags": []
+    },
+    "Paolo NoËl": {
+      "looked": true,
+      "matched": "Paolo Noël",
+      "tags": []
+    },
+    "Half Pint": {
+      "looked": true,
+      "matched": "Half Pint",
+      "tags": ["reggae", "dub", "dancehall"]
+    },
+    "The Jive Turkeys": {
+      "looked": true,
+      "matched": "The Jive Turkeys",
+      "tags": []
+    },
+    "Ella Fitzgerald": {
+      "looked": true,
+      "matched": "Ella Fitzgerald",
+      "tags": [
+        "jazz",
+        "swing",
+        "vocal jazz",
+        "blues",
+        "big band",
+        "pop",
+        "smooth jazz",
+        "live",
+        "traditional pop",
+        "sunshine",
+        "2008 universal fire victim",
+        "aln-sh",
+        "american",
+        "ballads",
+        "classic pop and rock",
+        "death by diabetes"
+      ]
+    },
+    "Joe Shinall": {
+      "looked": true,
+      "matched": "Joe Shinall",
+      "tags": []
+    },
+    "Sugar Minott": {
+      "looked": true,
+      "matched": "Sugar Minott",
+      "tags": ["reggae", "dancehall", "roots reggae"]
+    },
+    "Lord Nelson": {
+      "looked": true,
+      "matched": "Lord Nelson",
+      "tags": []
+    },
+    "Lindisfarne": {
+      "looked": true,
+      "matched": "Lindisfarne",
+      "tags": [
+        "folk",
+        "british folk rock",
+        "progressive rock",
+        "folk rock",
+        "art rock",
+        "lindisfarne"
+      ]
+    },
+    "Jim White": {
+      "looked": true,
+      "matched": "Jim White",
+      "tags": ["americana", "alternative country"]
+    },
+    "Love Spirals Downwards": {
+      "looked": true,
+      "matched": "Love Spirals Downwards",
+      "tags": ["dream pop", "ethereal wave", "ethereal"]
+    }
+  }
+}
