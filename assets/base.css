@@ -32,19 +32,19 @@ p {
 
 /* Typography System: Heading Utility Classes */
 .heading-display {
-  @apply font-display text-5xl sm:text-6xl font-bold text-light-blue mb-6;
+  @apply font-festive text-5xl sm:text-6xl text-light-blue mb-6;
 }
 
 .heading-section {
-  @apply font-display text-4xl font-bold text-light-blue mb-4;
+  @apply font-festive text-4xl text-light-blue mb-4;
 }
 
 .heading-subsection {
-  @apply font-display text-2xl font-semibold text-cream mb-3;
+  @apply font-festive text-2xl text-cream mb-3;
 }
 
 .heading-card {
-  @apply font-display text-xl font-medium text-light-blue mb-2;
+  @apply font-festive text-xl text-light-blue mb-2;
 }
 
 /* Memphis Design System Utilities */
@@ -54,10 +54,6 @@ p {
 
 .border-4 {
   border-width: 4px;
-}
-
-.clip-pentagon {
-  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
 }
 
 .memphis-rotate-sm {

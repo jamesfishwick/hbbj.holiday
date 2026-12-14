@@ -38,6 +38,9 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
   // The player owns playback and the tracklist drives it, so both read one
   // instance rather than keeping separate copies of the current track.
   const player = useMixPlayer(post.playlist);
+  // Above lg the notes and cover sit beside the tracklist. A year with no
+  // tracklist has nothing to put in the second column, so it stays single.
+  const twoUp = Array.isArray(post.playlist) && post.playlist.length > 0;
 
   return (
     <Layout>
@@ -52,7 +55,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
         playlist={post.playlist}
       />
 
-      <article className="relative mb-8 rounded-lg border-3 border-teal border-opacity-25 hover:border-opacity-40 hover:bg-dark-blue hover:bg-opacity-20 shadow-md hover:shadow-xl transition-all duration-normal overflow-hidden p-6">
+      <article className="relative mb-8">
         {/* Memphis decorative shapes */}
         <Circle
           className="absolute -top-4 -right-4 w-20 h-20 text-light-blue opacity-15"
@@ -80,24 +83,15 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
         />
 
         <header className="relative mb-8 z-10">
-          <h1 className="mb-4 text-4xl font-bold leading-tight font-festive text-light-blue wavy-underline">
+          <h1 className="mb-4 text-4xl leading-tight font-festive text-light-blue wavy-underline">
             {frontmatter.title}
           </h1>
 
-          {/* Metadata badges */}
           <div className="flex flex-wrap gap-2 mb-4">
             {extractMetadata(frontmatter.description, post.content, frontmatter.genres).map(
-              (badge, badgeIndex) => {
-                // Deterministic rotation based on badge index
-                const rotations = [-1.5, 2, -2.5, 1.5];
-                const badgeRotation = rotations[badgeIndex % rotations.length];
-
-                return (
-                  <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
-                    {badge}
-                  </MetadataBadge>
-                );
-              }
+              (badge) => (
+                <MetadataBadge key={badge}>{badge}</MetadataBadge>
+              )
             )}
           </div>
         </header>
@@ -113,36 +107,55 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
           <Search />
         </div>
 
-        <ReactMarkdown
-          className="mb-4 prose lg:prose-lg dark:prose-dark"
-          escapeHtml={false}
-          source={post.content}
-          renderers={{ image: MarkdownImage }}
-        />
-        {Array.isArray(post.playlist) && post.playlist.length > 0 && (
-          <div className="relative">
-            {/*<ol style={{ listStyle: "decimal" }}>
+        <div className={twoUp ? 'lg:grid lg:grid-cols-2 lg:gap-10 lg:items-start' : ''}>
+          {/* Sticky needs every ancestor to leave overflow visible: a clipping
+              ancestor becomes the scroll container and the column stops pinning.
+              The max-height matters for the long-notes years, since a sticky box
+              taller than the viewport cannot pin at all and scrolls one to one.
+              The budget is 2rem above and below, plus the 10rem the fixed player
+              bar covers at the bottom of the viewport when a year has one, or the
+              last lines of the notes sit behind the bar. The box is a scroll
+              region of several screens, so it is a named section and focusable
+              for keyboard and screen-reader users. */}
+          <section
+            className={
+              twoUp
+                ? `lg:sticky lg:top-8 lg:overflow-y-auto ${
+                    post.players.native
+                      ? 'lg:max-h-[calc(100vh-14rem)]'
+                      : 'lg:max-h-[calc(100vh-4rem)]'
+                  }`
+                : ''
+            }
+            tabIndex={twoUp ? 0 : undefined}
+            aria-label={`${titleString} mix notes`}
+          >
+            <ReactMarkdown
+              className="mb-4 prose lg:prose-lg"
+              escapeHtml={false}
+              source={post.content}
+              renderers={{ image: MarkdownImage }}
+            />
+          </section>
+          {twoUp && (
+            <div className="relative">
+              {/*<ol style={{ listStyle: "decimal" }}>
               {post.playlist.map(function (track) {
                 return (
                   <li key={track.name}>{`${track.singer} - ${track.name}`}</li>
                 );
               })}
             </ol>*/}
-            <Squiggle
-              className="absolute -top-4 right-4 text-light-blue opacity-15"
-              width={100}
-              strokeWidth={3}
-            />
-            <Dots
-              className="absolute -bottom-2 left-4 w-10 h-10 text-accent opacity-25"
-              dotSize={5}
-            />
-            {/* The native player is fixed to the viewport, so its position here
-                has no bearing on where it renders. It is first because the embed
-                below is part of the document flow and reads as a sibling of the
-                tracklist. */}
-            {post.players.native && <MixPlayer tracks={post.playlist} player={player} />}
-            {/* Both players are offered where a year has both, which is the
+              <Squiggle
+                className="absolute -top-4 right-4 text-light-blue opacity-15"
+                width={100}
+                strokeWidth={3}
+              />
+              <Dots
+                className="absolute -bottom-2 left-4 w-10 h-10 text-accent opacity-25"
+                dotSize={5}
+              />
+              {/* Both players are offered where a year has both, which is the
                 point of this page. They are cross-origin with no postMessage
                 channel, so neither can pause the other, and mounting both open
                 would have played two mixes over each other the moment a playlist
@@ -151,38 +164,44 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
                 autoplay: hearing both at once takes opening this and pressing
                 play while the mix is already running. A Spotify-only year has
                 nothing to collide with and renders the embed directly. */}
-            {post.players.spotify &&
-              (post.players.native ? (
-                <details className="mt-6 rounded border-3 border-teal border-opacity-25 p-4">
-                  <summary className="cursor-pointer font-bold text-dark-blue dark:text-cream">
-                    {`Listen on Spotify instead${
-                      post.spotifyCoverage
-                        ? ` (${post.spotifyCoverage.matched} of ${post.spotifyCoverage.total} tracks)`
-                        : ''
-                    }`}
-                  </summary>
-                  <div className="mt-4">
-                    <SpotifyEmbed
-                      playlistId={frontmatter.spotifyPlaylistId}
-                      title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
-                    />
-                  </div>
-                </details>
-              ) : (
-                <SpotifyEmbed
-                  playlistId={frontmatter.spotifyPlaylistId}
-                  title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
-                />
-              ))}
-            <PlaylistDisplay
-              tracks={post.playlist}
-              currentIndex={player.hasPlayable ? player.currentIndex : null}
-              isPlaying={player.isPlaying}
-              onSelectTrack={player.hasPlayable ? player.play : undefined}
-              coverage={post.players.spotify ? post.spotifyCoverage : null}
-            />
-          </div>
-        )}
+              {post.players.spotify &&
+                (post.players.native ? (
+                  <details className="mt-6 rounded border-3 border-teal border-opacity-25 p-4">
+                    <summary className="cursor-pointer py-2 min-h-[44px] font-bold text-cream">
+                      {`Listen on Spotify instead${
+                        post.spotifyCoverage
+                          ? ` (${post.spotifyCoverage.matched} of ${post.spotifyCoverage.total} tracks)`
+                          : ''
+                      }`}
+                    </summary>
+                    <div className="mt-4">
+                      <SpotifyEmbed
+                        playlistId={frontmatter.spotifyPlaylistId}
+                        title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
+                      />
+                    </div>
+                  </details>
+                ) : (
+                  <SpotifyEmbed
+                    playlistId={frontmatter.spotifyPlaylistId}
+                    title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
+                  />
+                ))}
+              <PlaylistDisplay
+                tracks={post.playlist}
+                currentIndex={player.hasPlayable ? player.currentIndex : null}
+                isPlaying={player.isPlaying}
+                onSelectTrack={player.hasPlayable ? player.play : undefined}
+                coverage={post.players.spotify ? post.spotifyCoverage : null}
+              />
+            </div>
+          )}
+        </div>
+        {/* The bar is fixed to the viewport, so this position does not affect
+            where it draws. It sits after the columns because the height it
+            reserves for itself belongs at the end of the content, and inside a
+            column that reserved height pushes the tracklist down instead. */}
+        {post.players.native && <MixPlayer tracks={post.playlist} player={player} />}
         <hr className="mt-4" />
         <footer>
           <Bio className="mt-8 mb-16" />
@@ -200,7 +219,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               href={`/mix/${previousPost.slug}`}
               className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10"
             >
-              ← {previousPost.frontmatter.title}
+              {previousPost.frontmatter.title}
             </Link>
           </div>
         ) : (
@@ -217,7 +236,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               href={`/mix/${nextPost.slug}`}
               className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10"
             >
-              {nextPost.frontmatter.title} →
+              {nextPost.frontmatter.title}
             </Link>
           </div>
         ) : (

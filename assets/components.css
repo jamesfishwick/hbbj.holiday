@@ -90,6 +90,21 @@
   padding: 0 1rem;
 }
 
+/* A flat 48rem cap left a 1440px screen a little over half used and ran the mix
+   index many screens deep. Prose constrains its own measure, so the container
+   can step wider for the grids that want the width. */
+@media (min-width: 1024px) {
+  .page-container {
+    max-width: 64rem; /* 1024px, two mix columns */
+  }
+}
+
+@media (min-width: 1280px) {
+  .page-container {
+    max-width: 80rem; /* 1280px, three mix columns */
+  }
+}
+
 /* Mix covers grid */
 .mix-grid {
   display: grid;
