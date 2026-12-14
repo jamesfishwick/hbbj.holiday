@@ -60,11 +60,14 @@ async function fetchPlaylistTracks(playlistId, token) {
 
     const data = await response.json();
 
-    for (const item of data.items) {
-      if (item.track) {
+    // The /items endpoint carries each entry under `item`, where the retired
+    // /tracks endpoint called it `track`. Reading the old key here returns an
+    // empty tracklist and no error, which reads as a playlist with no songs.
+    for (const entry of data.items) {
+      if (entry.item) {
         tracks.push({
-          name: item.track.name,
-          artist: item.track.artists.map((a) => a.name).join(', '),
+          name: entry.item.name,
+          artist: entry.item.artists.map((a) => a.name).join(', '),
         });
       }
     }

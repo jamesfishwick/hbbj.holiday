@@ -21,6 +21,7 @@
       "!**/cache",
       "!**/coverage",
       "!**/.playwright-mcp",
+      "!**/.claude",
       "!content/mixes/**/peaks.json"
     ]
   },
