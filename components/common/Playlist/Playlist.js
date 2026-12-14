@@ -126,11 +126,14 @@ export function PlaylistDisplay({
         // biome-ignore lint/a11y/noRedundantRoles: preflight sets list-style none, which makes Safari drop list semantics
         role="list"
         // The divider is the only separation left between rows, so it carries the
-        // 3:1 non-text floor even though no criterion binds a decorative rule: /50
-        // measures 3.21:1 on this card and /15 measured 1.44:1.
+        // 3:1 non-text floor even though no criterion binds a decorative rule. /60
+        // measures about 3.9:1 at rest and about 3.3:1 over a hovered row, where
+        // /50 held the floor only at rest and /15 measured about 1.4:1. Hover
+        // composites light-blue over the card, so the resting figure alone does not
+        // cover the state a pointer is actually in.
         // pb-12 clears the Dots pinned to the card's bottom-left, so the decoration
         // no longer sits behind the last row's numeral.
-        className="relative divide-y divide-light-blue/50 pb-12"
+        className="relative divide-y divide-light-blue/60 pb-12"
       >
         {tracks.map((track, index) => {
           const isCurrent = currentIndex === index;
