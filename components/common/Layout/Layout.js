@@ -156,7 +156,7 @@ export function Layout({ children }) {
           © {new Date().getFullYear()}, Built with{' '}
           <a
             href="https://nextjs.org/"
-            className="inline-flex items-center min-h-[44px] py-2 text-dark-red hover:text-accent transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex items-center min-h-[44px] py-2 text-light-blue hover:text-accent transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-accent"
           >
             Next.js
           </a>
@@ -195,7 +195,7 @@ const LargeTitle = ({ title }) => (
   <h1>
     <Link
       href="/"
-      className="inline-block text-4xl sm:text-5xl font-black leading-tight no-underline font-festive text-primary-light hover:text-accent transition-all duration-normal focus-visible:ring-2 focus-visible:ring-accent py-2 bounce-on-hover wavy-underline"
+      className="inline-block text-4xl sm:text-5xl leading-tight no-underline font-festive text-primary-light hover:text-accent transition-all duration-normal focus-visible:ring-2 focus-visible:ring-accent py-2 bounce-on-hover wavy-underline"
     >
       {title}
     </Link>
@@ -206,7 +206,7 @@ const SmallTitle = ({ title }) => (
   <h1>
     <Link
       href="/"
-      className="inline-flex items-center min-h-[44px] text-2xl font-black no-underline font-display text-primary-light hover:text-accent transition-colors duration-fast focus-visible:ring-2 focus-visible:ring-accent py-2"
+      className="inline-flex items-center min-h-[44px] text-2xl no-underline font-festive text-primary-light hover:text-accent transition-colors duration-fast focus-visible:ring-2 focus-visible:ring-accent py-2"
     >
       {title}
     </Link>

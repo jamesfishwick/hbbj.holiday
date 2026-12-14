@@ -13,13 +13,15 @@ import PropTypes from 'prop-types';
 export function Heading({ level = 'h2', variant = 'section', className, children, ...props }) {
   const Tag = level;
 
-  const baseStyles = 'font-display';
+  // No weight utilities: Boogaloo ships a single 400 face, so any heavier
+  // weight is browser-synthesised and smears the strokes.
+  const baseStyles = 'font-festive';
 
   const variantStyles = {
-    display: 'text-5xl sm:text-6xl font-bold text-light-blue mb-6',
-    section: 'text-4xl font-bold text-light-blue mb-4',
-    subsection: 'text-2xl font-semibold text-cream mb-3',
-    card: 'text-xl font-medium text-light-blue mb-2',
+    display: 'text-5xl sm:text-6xl text-light-blue mb-6',
+    section: 'text-4xl text-light-blue mb-4',
+    subsection: 'text-2xl text-cream mb-3',
+    card: 'text-xl text-light-blue mb-2',
   };
 
   return (
