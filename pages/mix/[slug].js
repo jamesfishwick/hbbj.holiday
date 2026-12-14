@@ -86,17 +86,19 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
 
           {/* Metadata badges */}
           <div className="flex flex-wrap gap-2 mb-4">
-            {extractMetadata(frontmatter.description, post.content).map((badge, badgeIndex) => {
-              // Deterministic rotation based on badge index
-              const rotations = [-1.5, 2, -2.5, 1.5];
-              const badgeRotation = rotations[badgeIndex % rotations.length];
+            {extractMetadata(frontmatter.description, post.content, frontmatter.genres).map(
+              (badge, badgeIndex) => {
+                // Deterministic rotation based on badge index
+                const rotations = [-1.5, 2, -2.5, 1.5];
+                const badgeRotation = rotations[badgeIndex % rotations.length];
 
-              return (
-                <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
-                  {badge}
-                </MetadataBadge>
-              );
-            })}
+                return (
+                  <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
+                    {badge}
+                  </MetadataBadge>
+                );
+              }
+            )}
           </div>
         </header>
 

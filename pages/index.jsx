@@ -168,7 +168,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
         description={`Stream the ultimate collection of Christmas music playlists from ${yearSpan}. Discover handpicked holiday hits, classic carols, indie Christmas songs, and hidden festive gems. Curated annually by Sir Lord Selector for the perfect seasonal soundtrack.`}
       />
       <Bio className="my-14" />
-      {mixes.map(({ frontmatter: { title, description }, slug, content }, index) => {
+      {mixes.map(({ frontmatter: { title, description, genres }, slug, content }, index) => {
         const cardVariant = getCardVariant(index);
 
         return (
@@ -205,7 +205,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
 
                 {/* Metadata badges */}
                 <div className="flex flex-wrap gap-2 mb-4">
-                  {extractMetadata(description, content).map((badge, badgeIndex) => {
+                  {extractMetadata(description, content, genres).map((badge, badgeIndex) => {
                     // Deterministic rotation based on badge index
                     const rotations = [-1.5, 2, -2.5, 1.5];
                     const badgeRotation = rotations[badgeIndex % rotations.length];
