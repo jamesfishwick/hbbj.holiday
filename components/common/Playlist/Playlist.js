@@ -135,7 +135,7 @@ export function PlaylistDisplay({
                 {/* Spans, not h4/p: a button permits phrasing content only, and
                     a heading per row also meant a 30-track page offered 30
                     headings to anyone skimming by heading. */}
-                <span className="block font-display font-bold leading-snug text-cream">
+                <span className="block font-body font-bold leading-snug text-cream">
                   {track.name}
                 </span>
                 <span className="flex flex-wrap items-baseline justify-between gap-x-3">

@@ -206,7 +206,7 @@ const SmallTitle = ({ title }) => (
   <h1>
     <Link
       href="/"
-      className="inline-flex items-center min-h-[44px] text-2xl font-black no-underline font-display text-primary-light hover:text-accent transition-colors duration-fast focus-visible:ring-2 focus-visible:ring-accent py-2"
+      className="inline-flex items-center min-h-[44px] text-2xl font-black no-underline font-festive text-primary-light hover:text-accent transition-colors duration-fast focus-visible:ring-2 focus-visible:ring-accent py-2"
     >
       {title}
     </Link>

@@ -13,7 +13,7 @@ import PropTypes from 'prop-types';
 export function Heading({ level = 'h2', variant = 'section', className, children, ...props }) {
   const Tag = level;
 
-  const baseStyles = 'font-display';
+  const baseStyles = 'font-festive';
 
   const variantStyles = {
     display: 'text-5xl sm:text-6xl font-bold text-light-blue mb-6',
