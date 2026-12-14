@@ -163,7 +163,7 @@ export default function Search() {
   const isPopupOpen = active && (results.length > 0 || Boolean(error) || Boolean(query));
 
   return (
-    <div className="relative w-full max-w-lg mx-auto" ref={searchRef}>
+    <div className="relative w-full max-w-lg" ref={searchRef}>
       <div className="relative">
         <label htmlFor="search-input" className="sr-only">
           Search mixes and tracks
@@ -189,7 +189,7 @@ export default function Search() {
 
         <input
           id="search-input"
-          className="w-full pl-10 pr-4 py-2 text-gray-900 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-teal focus:ring-2 focus:ring-teal focus:scale-102 focus:shadow-lg dark:bg-dark-blue dark:text-white dark:border-gray-600 dark:focus:border-light-blue dark:focus:ring-light-blue placeholder-gray-500 dark:placeholder-gray-400 transition-all duration-normal"
+          className="w-full min-h-[44px] pl-10 pr-4 py-2 text-gray-900 bg-white border border-gray-300 rounded-lg focus:outline-none focus:border-teal focus:ring-2 focus:ring-teal focus:scale-102 focus:shadow-lg dark:bg-dark-blue dark:text-white dark:border-gray-600 dark:focus:border-light-blue dark:focus:ring-light-blue placeholder-gray-500 dark:placeholder-gray-400 transition-all duration-normal"
           onChange={onChange}
           onFocus={onFocus}
           onKeyDown={handleKeyDown}

@@ -44,9 +44,6 @@ importers:
       typeface-merriweather:
         specifier: ^1.1.13
         version: 1.1.13
-      typeface-open-sans:
-        specifier: ^1.1.13
-        version: 1.1.13
       wavesurfer.js:
         specifier: ^8.1.1
         version: 8.1.1
@@ -2428,9 +2425,6 @@ packages:
 
   typeface-merriweather@1.1.13:
     resolution: {integrity: sha512-ho6xe/y/uHIKVXsFtK+dJfRCD5KZqJCMYTCcXfuCwQHQbeQ83a7hVkxfRMTEIjZOSXw5SevOjnwJuZ5QgWEHiw==}
-
-  typeface-open-sans@1.1.13:
-    resolution: {integrity: sha512-lVGVHvYl7UJDFB9vN8r7NHw3sVm7Rjeow6b9AeABc/J+2mDaCkmcdVtw3QZnsJW39P+xm5zeggIj9gLHYGn9Iw==}
 
   undici-types@7.16.0:
     resolution: {integrity: sha512-Zz+aZWSj8LE6zoxD+xrjh4VfkIG8Ya6LvYkZqtUQGJPZjYl53ypCaUwWqo7eI0x66KBGeRo+mlBEkMSeSZ38Nw==}
@@ -5102,8 +5096,6 @@ snapshots:
   type-fest@1.4.0: {}
 
   typeface-merriweather@1.1.13: {}
-
-  typeface-open-sans@1.1.13: {}
 
   undici-types@7.16.0: {}
 

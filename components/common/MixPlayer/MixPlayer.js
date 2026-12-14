@@ -78,9 +78,11 @@ export function MixPlayer({ tracks, player }) {
           the 52px waveform, 8px, and a 16px message line. */}
       <div aria-hidden="true" className="h-40" />
 
-      {/* Fixed rather than sticky: the article clips its Memphis decorations with
-          overflow-hidden, which makes it the scroll container for a sticky child
-          and stops the bar ever pinning to the viewport. */}
+      {/* Fixed rather than sticky: a sticky bar pins only within its parent's
+          box and only while no ancestor clips overflow, so it would stop
+          following the viewport as soon as the article scrolled past or grew a
+          clipping wrapper. Fixed positions against the viewport regardless of
+          the DOM around it. */}
       <section
         className="mix-player fixed inset-x-0 bottom-0 z-30 border-t-4 border-teal bg-dark-blue text-cream shadow-lg"
         aria-label="Mix player"
