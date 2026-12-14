@@ -14,24 +14,26 @@ export default function Home({ mixes, yearRange, yearSpan }) {
         description={`Stream the ultimate collection of Christmas music playlists from ${yearSpan}. Discover handpicked holiday hits, classic carols, indie Christmas songs, and hidden festive gems. Curated annually by Sir Lord Selector for the perfect seasonal soundtrack.`}
       />
       <Bio className="my-14" />
+      {/* The hand-made covers are the content of this page, and a frame around
+          each one flattens them into identical widgets. Each cover butts against
+          the field unframed, at its own ratio, and the year beneath carries the
+          edition, which is all a reader needs before the art. */}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
         {mixes.map(({ frontmatter: { title, description }, slug, content }, index) => {
           return (
-            // Twenty hand-made covers are the content of this page, and a frame
-            // around each one flattens them into twenty identical widgets. The
-            // covers butt against the field unframed; the year beneath carries
-            // the edition, which is the only thing a reader needs before the art.
             <article key={slug} className="relative" aria-labelledby={`mix-title-${slug}`}>
               <Link
                 href={`/mix/${slug}`}
                 className="group block focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                <div className="relative aspect-square overflow-hidden">
+                {/* The slot stops growing with the viewport once .page-container
+                    caps, so the hint ends in a fixed width rather than a vw. */}
+                <div className="relative overflow-hidden">
                   <Image
                     alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
                     src={require(`../content/assets/${title}.jpg`)}
-                    className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
-                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    className="w-full h-auto transition-transform duration-300 group-hover:scale-105"
+                    sizes="(max-width: 767px) 100vw, (max-width: 1023px) 352px, (max-width: 1279px) 480px, 400px"
                     priority={index < 3}
                   />
                 </div>

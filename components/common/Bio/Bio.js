@@ -33,7 +33,7 @@ export function Bio({ className }) {
         <p className="mt-2">
           <a
             href="https://www.instagram.com/sirlordselector/"
-            className="text-light-blue hover:text-accent transition-colors duration-fast inline-flex items-center gap-1 min-h-[44px] py-2 font-semibold"
+            className="text-light-blue hover:text-cream transition-colors duration-fast inline-flex items-center gap-1 min-h-[44px] py-2 font-semibold"
           >
             Follow him on Instagram
           </a>

@@ -87,14 +87,15 @@ module.exports = {
         smooth: 'cubic-bezier(0.4, 0, 0.2, 1)', // ease-out equivalent
       },
       typography: (theme) => ({
-        // The page is dark on every route and `darkMode` is 'class' with no
-        // element ever carrying `dark`, so the dark variant below cannot fire
-        // and these defaults are what renders. Setting body copy to the page
-        // background, as this did, leaves prose at a contrast ratio of 1.
+        // One palette, because the page background is `bg-dark-blue` on every
+        // route regardless of the resolved theme, so prose has to read against
+        // that one colour whichever class next-themes puts on the root. The
+        // plugin's own default body colour is `dark-blue`, which on this
+        // background is a contrast ratio of 1.
         DEFAULT: {
           css: {
             color: theme('colors.cream'),
-            a: { color: theme('colors.accent') },
+            a: { color: theme('colors.accent.DEFAULT') },
             strong: { color: theme('colors.cream') },
             code: { color: theme('colors.cream') },
             figcaption: { color: theme('colors.light-blue') },
@@ -116,49 +117,6 @@ module.exports = {
             },
           },
         },
-
-        dark: {
-          css: {
-            color: theme('colors.gray.100'),
-            'ol > li::before': {
-              color: theme('colors.gray.300'),
-            },
-            'ul > li::before': {
-              backgroundColor: theme('colors.gray.300'),
-            },
-            h1: {
-              color: theme('colors.gray.100'),
-            },
-            h2: {
-              color: theme('colors.gray.100'),
-            },
-            h3: {
-              color: theme('colors.gray.100'),
-            },
-            h4: {
-              color: theme('colors.gray.100'),
-            },
-            h5: {
-              color: theme('colors.gray.100'),
-            },
-            h6: {
-              color: theme('colors.gray.100'),
-            },
-            strong: {
-              color: theme('colors.gray.100'),
-            },
-            code: {
-              color: theme('colors.gray.100'),
-            },
-            figcaption: {
-              color: theme('colors.gray.100'),
-            },
-            blockquote: {
-              color: theme('colors.gray.100'),
-              borderLeftColor: theme('colors.gray.200'),
-            },
-          },
-        },
       }),
     },
     fontFamily: {
@@ -167,9 +125,4 @@ module.exports = {
     },
   },
   plugins: [require('@tailwindcss/typography')],
-  variants: {
-    extend: {
-      typography: ['dark'],
-    },
-  },
 };

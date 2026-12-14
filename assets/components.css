@@ -90,9 +90,9 @@
   padding: 0 1rem;
 }
 
-/* The column stops growing at 48rem, which leaves a 1440px screen a little over
-   half used and the mix index eighteen screens tall. Prose that needs a reading
-   measure constrains itself; everything else is a grid that wants the width. */
+/* A flat 48rem cap left a 1440px screen a little over half used and ran the mix
+   index many screens deep. Prose constrains its own measure, so the container
+   can step wider for the grids that want the width. */
 @media (min-width: 1024px) {
   .page-container {
     max-width: 64rem; /* 1024px, two mix columns */

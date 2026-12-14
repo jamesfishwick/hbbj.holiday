@@ -144,7 +144,7 @@ import { Heading } from '@components/common';
 - Proper heading hierarchy maintained
 
 **Design System**:
-- All variants use font-display (Open Sans)
+- All variants use font-festive (Boogaloo)
 - Light-blue (#B2DCF4) for display/section/card variants
 - Cream (#F8FFF6) for subsection variant
 - Fluid typography with clamp() for responsive scaling

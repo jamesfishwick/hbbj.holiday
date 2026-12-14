@@ -106,15 +106,23 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
         </div>
 
         <div className={twoUp ? 'lg:grid lg:grid-cols-2 lg:gap-10 lg:items-start' : ''}>
-          <div className={twoUp ? 'lg:sticky lg:top-8' : ''}>
+          {/* Sticky needs every ancestor to leave overflow visible: a clipping
+              ancestor becomes the scroll container and the column stops pinning.
+              The max-height matters for the long-notes years, since a sticky box
+              taller than the viewport cannot pin at all and scrolls one to one. */}
+          <div
+            className={
+              twoUp ? 'lg:sticky lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:overflow-y-auto' : ''
+            }
+          >
             <ReactMarkdown
-              className="mb-4 prose lg:prose-lg dark:prose-dark"
+              className="mb-4 prose lg:prose-lg"
               escapeHtml={false}
               source={post.content}
               renderers={{ image: MarkdownImage }}
             />
           </div>
-          {Array.isArray(post.playlist) && post.playlist.length > 0 && (
+          {twoUp && (
             <div className="relative">
               {/*<ol style={{ listStyle: "decimal" }}>
               {post.playlist.map(function (track) {
@@ -144,7 +152,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               {post.players.spotify &&
                 (post.players.native ? (
                   <details className="mt-6 rounded border-3 border-teal border-opacity-25 p-4">
-                    <summary className="cursor-pointer font-bold text-cream">
+                    <summary className="cursor-pointer py-2 min-h-[44px] font-bold text-cream">
                       {`Listen on Spotify instead${
                         post.spotifyCoverage
                           ? ` (${post.spotifyCoverage.matched} of ${post.spotifyCoverage.total} tracks)`
@@ -196,7 +204,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               href={`/mix/${previousPost.slug}`}
               className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10"
             >
-              ← {previousPost.frontmatter.title}
+              {previousPost.frontmatter.title}
             </Link>
           </div>
         ) : (
