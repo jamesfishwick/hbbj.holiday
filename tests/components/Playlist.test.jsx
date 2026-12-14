@@ -3,6 +3,14 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { PlaylistDisplay } from '../../components/common/Playlist/Playlist';
 import { mockPlaylist } from '../fixtures/mock-data';
 
+// Without a handler the styled row IS the li. With one, the li is bare and every
+// row class lives on the nested button. Mix pages always pass a handler, so a
+// class assertion that only reads the li reports on markup no visitor receives.
+const styledRows = (container) =>
+  Array.from(container.querySelectorAll('li')).map((li) => li.querySelector('button') ?? li);
+
+const ROW_BRANCHES = [{}, { onSelectTrack: () => {} }];
+
 describe('PlaylistDisplay Component', () => {
   test('happy path renders playlist with tracks', () => {
     render(<PlaylistDisplay tracks={mockPlaylist} />);
@@ -117,11 +125,18 @@ describe('PlaylistDisplay Component', () => {
     expect(screen.getByText('Unknown Artist')).toBeDefined();
   });
 
-  test('applies correct CSS classes for styling', () => {
+  // querySelector returns null on a miss and expect(null).toBeDefined() passes, so
+  // assertions here name the node and the class. That phrasing stays correct as
+  // tests get added.
+  test('card uses the site dark card language, not a light box', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const playlistContainer = container.querySelector('.bg-dark-blue');
-    expect(playlistContainer).toBeDefined();
+    const card = container.firstChild;
+    expect(card.className).toContain('bg-teal');
+    expect(card.className).toContain('border-teal');
+    for (const dead of ['bg-white', 'bg-surface', 'bg-cream']) {
+      expect(card.className).not.toContain(dead);
+    }
   });
 
   test('renders track artist and name in correct order', () => {
@@ -169,18 +184,93 @@ describe('PlaylistDisplay Component', () => {
     expect(svgIcon).toBeDefined();
   });
 
-  test('applies hover styles on track rows', () => {
+  test('track count avoids the swatch that fails contrast on this card', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const trackRow = container.querySelector('.hover\\:bg-light-blue');
-    expect(trackRow).toBeDefined();
+    // text-accent measured 4.367:1 against the composited card and the size only
+    // clears the 24px large-text exemption at an 800px viewport, so on a phone it
+    // was normal text under 4.5:1. light-blue measures 7.937:1.
+    const count = screen.getByText('3 tracks', { exact: false }).closest('div');
+    expect(count.className).toContain('text-light-blue');
+    expect(count.className).not.toContain('text-accent');
+    expect(container.querySelector('ol')).not.toBeNull();
   });
 
-  test('alternates row background colors', () => {
+  test('every row carries the hover background, on both branches', () => {
+    for (const props of ROW_BRANCHES) {
+      const { container, unmount } = render(<PlaylistDisplay tracks={mockPlaylist} {...props} />);
+
+      const rows = styledRows(container);
+      expect(rows).toHaveLength(mockPlaylist.length);
+      for (const row of rows) {
+        expect(row.className).toContain('hover:bg-light-blue/10');
+      }
+      unmount();
+    }
+  });
+
+  test('rows are separated by one divider rhythm, on both branches', () => {
+    for (const props of ROW_BRANCHES) {
+      const { container, unmount } = render(<PlaylistDisplay tracks={mockPlaylist} {...props} />);
+
+      const list = container.querySelector('ol');
+      expect(list.className).toContain('divide-y');
+      // The colour too, since divide-y alone passes with Tailwind's default border
+      // and the divider is the only separation the rows have left.
+      expect(list.className).toContain('divide-light-blue/50');
+      // No row sets an unconditional background or bottom border. A variant like
+      // hover:bg-light-blue/10 carries a prefix, so only bare utilities count.
+      const rows = styledRows(container);
+      expect(rows).toHaveLength(mockPlaylist.length);
+      for (const row of rows) {
+        const bare = row.className.split(/\s+/).filter((c) => /^(bg-|border-b)/.test(c));
+        expect(bare).toEqual([]);
+      }
+      unmount();
+    }
+  });
+
+  test('renders an ordered list with one item per track', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const evenRows = container.querySelectorAll('.bg-white');
-    expect(evenRows.length).toBeGreaterThan(0);
+    const list = container.querySelector('ol');
+    expect(list).not.toBeNull();
+    // Safari drops list semantics when list-style is none, so the role is explicit.
+    expect(list.getAttribute('role')).toBe('list');
+    expect(list.querySelectorAll('li')).toHaveLength(mockPlaylist.length);
+  });
+
+  test('hides the numeral from assistive tech, since the list conveys position', () => {
+    const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
+
+    const numeral = container.querySelector('li span');
+    expect(numeral.textContent).toBe('01');
+    expect(numeral.getAttribute('aria-hidden')).toBe('true');
+  });
+
+  test('renders a duration as a machine-readable time element', () => {
+    const { container } = render(
+      <PlaylistDisplay tracks={[{ name: 'Song', singer: 'Artist', duration: 214 }]} />
+    );
+
+    const time = container.querySelector('time');
+    expect(time).not.toBeNull();
+    expect(time.textContent).toBe('3:34');
+    expect(time.getAttribute('datetime')).toBe('PT3M34S');
+    // The duration renders at every width, with no responsive hiding.
+    expect(time.className).not.toContain('hidden');
+  });
+
+  test('does not truncate an artist name', () => {
+    const artistName = 'Sy Mann with Jean-Jacques Perrey';
+    render(<PlaylistDisplay tracks={[{ name: 'Song', singer: artistName, duration: 104 }]} />);
+
+    // Anchored on the text, because a positional selector carrying only a negative
+    // assertion passes when it resolves to the wrong node. Clipping has several
+    // spellings and each one loses the name, so the whole family is banned.
+    const artist = screen.getByText(artistName);
+    expect(artist.textContent).toBe(artistName);
+    expect(artist.className).not.toMatch(/truncate|line-clamp|text-ellipsis/);
   });
 
   test('pads track numbers with leading zero', () => {
