@@ -87,17 +87,32 @@ module.exports = {
         smooth: 'cubic-bezier(0.4, 0, 0.2, 1)', // ease-out equivalent
       },
       typography: (theme) => ({
+        // The page is dark on every route and `darkMode` is 'class' with no
+        // element ever carrying `dark`, so the dark variant below cannot fire
+        // and these defaults are what renders. Setting body copy to the page
+        // background, as this did, leaves prose at a contrast ratio of 1.
         DEFAULT: {
           css: {
-            color: theme('colors.dark-blue'),
+            color: theme('colors.cream'),
+            a: { color: theme('colors.accent') },
+            strong: { color: theme('colors.cream') },
+            code: { color: theme('colors.cream') },
+            figcaption: { color: theme('colors.light-blue') },
+            h1: { color: theme('colors.light-blue') },
+            h2: { color: theme('colors.light-blue') },
+            h3: { color: theme('colors.light-blue') },
+            h4: { color: theme('colors.light-blue') },
+            h5: { color: theme('colors.light-blue') },
+            h6: { color: theme('colors.light-blue') },
             blockquote: {
-              borderLeftColor: theme('colors.gray.700'),
+              color: theme('colors.cream'),
+              borderLeftColor: theme('colors.teal'),
             },
             'ol > li::before': {
-              color: theme('colors.gray.700'),
+              color: theme('colors.light-blue'),
             },
             'ul > li::before': {
-              backgroundColor: theme('colors.gray.700'),
+              backgroundColor: theme('colors.light-blue'),
             },
           },
         },
