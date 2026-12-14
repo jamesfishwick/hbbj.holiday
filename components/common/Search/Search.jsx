@@ -163,7 +163,7 @@ export default function Search() {
   const isPopupOpen = active && (results.length > 0 || Boolean(error) || Boolean(query));
 
   return (
-    <div className="relative w-full max-w-lg mx-auto" ref={searchRef}>
+    <div className="relative w-full max-w-lg" ref={searchRef}>
       <div className="relative">
         <label htmlFor="search-input" className="sr-only">
           Search mixes and tracks

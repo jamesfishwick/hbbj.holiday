@@ -168,65 +168,67 @@ export default function Home({ mixes, yearRange, yearSpan }) {
         description={`Stream the ultimate collection of Christmas music playlists from ${yearSpan}. Discover handpicked holiday hits, classic carols, indie Christmas songs, and hidden festive gems. Curated annually by Sir Lord Selector for the perfect seasonal soundtrack.`}
       />
       <Bio className="my-14" />
-      {mixes.map(({ frontmatter: { title, description }, slug, content }, index) => {
-        const cardVariant = getCardVariant(index);
+      <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+        {mixes.map(({ frontmatter: { title, description }, slug, content }, index) => {
+          const cardVariant = getCardVariant(index);
 
-        return (
-          <article
-            key={slug}
-            className={`relative mb-8 rounded-lg border ${cardVariant.borderStyle} hover:border-opacity-40 hover:bg-dark-blue hover:bg-opacity-30 shadow-md hover:shadow-xl transform hover:scale-102 transition-all duration-normal focus-within:ring-2 focus-within:ring-accent overflow-hidden`}
-            aria-labelledby={`mix-title-${slug}`}
-          >
-            <Link href={`/mix/${slug}`} className="block focus:outline-none group">
-              <div className="relative overflow-hidden">
-                <Image
-                  alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
-                  src={require(`../content/assets/${title}.jpg`)}
-                  className="w-full h-auto max-h-[736px] object-contain transition-transform duration-300 group-hover:scale-110"
-                  sizes="(max-width: 768px) 100vw, 736px"
-                  priority={index === 0}
-                />
-                <div className="absolute top-4 right-4">
-                  <MetadataBadge shape="rounded" rotation={cardVariant.badgeRotation}>
+          return (
+            <article
+              key={slug}
+              className={`relative flex flex-col rounded-lg border ${cardVariant.borderStyle} hover:border-opacity-40 hover:bg-dark-blue hover:bg-opacity-30 shadow-md hover:shadow-xl transform hover:scale-102 transition-all duration-normal focus-within:ring-2 focus-within:ring-accent overflow-hidden`}
+              aria-labelledby={`mix-title-${slug}`}
+            >
+              <Link href={`/mix/${slug}`} className="block focus:outline-none group">
+                <div className="relative aspect-square overflow-hidden">
+                  <Image
+                    alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
+                    src={require(`../content/assets/${title}.jpg`)}
+                    className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-110"
+                    sizes="(max-width: 1024px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    priority={index < 3}
+                  />
+                  <div className="absolute top-4 right-4">
+                    <MetadataBadge shape="rounded" rotation={cardVariant.badgeRotation}>
+                      {title}
+                    </MetadataBadge>
+                  </div>
+                </div>
+                <div className="relative p-6 overflow-hidden">
+                  {/* Memphis decorations distributed across text area */}
+                  {cardVariant.decorations}
+
+                  <h3
+                    id={`mix-title-${slug}`}
+                    className="text-4xl font-bold font-display text-light-blue mb-3 relative z-10"
+                  >
                     {title}
-                  </MetadataBadge>
+                  </h3>
+
+                  {/* Metadata badges */}
+                  <div className="flex flex-wrap gap-2 mb-4">
+                    {extractMetadata(description, content).map((badge, badgeIndex) => {
+                      // Deterministic rotation based on badge index
+                      const rotations = [-1.5, 2, -2.5, 1.5];
+                      const badgeRotation = rotations[badgeIndex % rotations.length];
+
+                      return (
+                        <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
+                          {badge}
+                        </MetadataBadge>
+                      );
+                    })}
+                  </div>
+
+                  {/* Description */}
+                  <p className="text-lg text-cream text-opacity-90 leading-relaxed inline-block">
+                    {description}
+                  </p>
                 </div>
-              </div>
-              <div className="relative p-6 overflow-hidden">
-                {/* Memphis decorations distributed across text area */}
-                {cardVariant.decorations}
-
-                <h3
-                  id={`mix-title-${slug}`}
-                  className="text-4xl font-bold font-display text-light-blue mb-3 relative z-10"
-                >
-                  {title}
-                </h3>
-
-                {/* Metadata badges */}
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {extractMetadata(description, content).map((badge, badgeIndex) => {
-                    // Deterministic rotation based on badge index
-                    const rotations = [-1.5, 2, -2.5, 1.5];
-                    const badgeRotation = rotations[badgeIndex % rotations.length];
-
-                    return (
-                      <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
-                        {badge}
-                      </MetadataBadge>
-                    );
-                  })}
-                </div>
-
-                {/* Description */}
-                <p className="text-lg text-cream text-opacity-90 leading-relaxed inline-block">
-                  {description}
-                </p>
-              </div>
-            </Link>
-          </article>
-        );
-      })}
+              </Link>
+            </article>
+          );
+        })}
+      </div>
     </Layout>
   );
 }
