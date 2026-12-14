@@ -161,11 +161,13 @@ export function PlaylistDisplay({
                   {track.name}
                 </span>
                 <span className="flex flex-wrap items-baseline justify-between gap-x-3">
-                  {/* No truncation: an artist name is the point of the row. The
-                      minimum width is what makes the pair on the right wrap
-                      below instead of crushing a long name into one word a
-                      line, which is what it did at 390px. */}
-                  <span className="block min-w-[9rem] flex-1 text-xs font-semibold uppercase tracking-wider text-light-blue">
+                  {/* No truncation: an artist name is the point of the row. basis-36
+                      is what makes the pair on the right wrap below instead of
+                      crushing a long name into one word a line. It is a basis and
+                      not a min-width, because a 9rem floor cannot shrink: at 320px
+                      the grid track is 120px, so the box overran it and the card's
+                      own overflow-hidden cut the name with no ellipsis. */}
+                  <span className="block min-w-0 basis-36 flex-1 text-xs font-semibold uppercase tracking-wider text-light-blue">
                     {track.singer}
                   </span>
 
