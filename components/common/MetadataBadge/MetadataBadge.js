@@ -23,10 +23,10 @@ export default function MetadataBadge({
     <span
       className={`
         inline-block
-        px-3 py-1.5
-        bg-teal text-dark-blue
-        border-3 border-dark-blue
-        font-bold text-xs uppercase tracking-wide
+        px-2 py-0.5
+        text-light-blue
+        border border-teal border-opacity-50
+        font-bold text-xs
         cursor-default
         pointer-events-none
         ${shapeClasses[shape] || shapeClasses.rounded}

@@ -87,19 +87,10 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
             {frontmatter.title}
           </h1>
 
-          {/* Metadata badges */}
           <div className="flex flex-wrap gap-2 mb-4">
-            {extractMetadata(frontmatter.description, post.content).map((badge, badgeIndex) => {
-              // Deterministic rotation based on badge index
-              const rotations = [-1.5, 2, -2.5, 1.5];
-              const badgeRotation = rotations[badgeIndex % rotations.length];
-
-              return (
-                <MetadataBadge key={badge} shape="rounded" rotation={badgeRotation}>
-                  {badge}
-                </MetadataBadge>
-              );
-            })}
+            {extractMetadata(frontmatter.description, post.content).map((badge) => (
+              <MetadataBadge key={badge}>{badge}</MetadataBadge>
+            ))}
           </div>
         </header>
 
@@ -222,7 +213,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               href={`/mix/${nextPost.slug}`}
               className="relative inline-flex items-center min-h-[44px] px-4 py-3 text-lg font-bold text-teal hover:text-light-blue border-3 border-teal border-opacity-30 hover:border-opacity-50 rounded-lg bg-teal bg-opacity-5 hover:bg-opacity-10 transition-all duration-200 hover:scale-105 z-10"
             >
-              {nextPost.frontmatter.title} →
+              {nextPost.frontmatter.title}
             </Link>
           </div>
         ) : (

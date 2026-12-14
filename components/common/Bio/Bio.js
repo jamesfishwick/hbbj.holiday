@@ -35,7 +35,7 @@ export function Bio({ className }) {
             href="https://www.instagram.com/sirlordselector/"
             className="text-accent hover:text-light-blue transition-colors duration-fast inline-flex items-center gap-1 min-h-[44px] py-2 font-semibold"
           >
-            Follow him on Instagram →
+            Follow him on Instagram
           </a>
         </p>
       </div>

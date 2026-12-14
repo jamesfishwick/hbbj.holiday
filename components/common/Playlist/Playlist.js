@@ -143,7 +143,7 @@ export function PlaylistDisplay({
                       minimum width is what makes the pair on the right wrap
                       below instead of crushing a long name into one word a
                       line, which is what it did at 390px. */}
-                  <span className="block min-w-[9rem] flex-1 text-xs font-semibold uppercase tracking-wider text-light-blue">
+                  <span className="block min-w-[9rem] flex-1 text-sm text-light-blue">
                     {track.singer}
                   </span>
 
