@@ -37,6 +37,25 @@ function PlayingIndicator({ isPlaying }) {
 
 PlayingIndicator.propTypes = { isPlaying: PropTypes.bool };
 
+// A time element is valid only with a parseable datetime or parseable content. A
+// truthy but unusable duration, -5 or Infinity, yields neither, so the placeholder
+// renders as a plain span instead of an invalid time.
+function DurationCell({ seconds }) {
+  const iso = toIsoDuration(seconds);
+  const className = 'font-festive text-lg leading-none tabular-nums text-light-blue';
+  const text = formatDuration(seconds);
+
+  return iso ? (
+    <time dateTime={iso} className={className}>
+      {text}
+    </time>
+  ) : (
+    <span className={className}>{text}</span>
+  );
+}
+
+DurationCell.propTypes = { seconds: PropTypes.number };
+
 export function PlaylistDisplay({
   tracks = [],
   currentIndex = null,
@@ -82,9 +101,12 @@ export function PlaylistDisplay({
           </h3>
         </div>
 
-        {/* light-blue, not accent: the brand teal measures 4.354:1 on this card,
-            and the size only clears the 24px large-text exemption at an 800px
-            viewport, so on a phone it would be normal text under 4.5:1. */}
+        {/* light-blue here, because the brand teal measures about 4.4:1 on this
+            card and the size only clears the 24px large-text exemption at an 800px
+            viewport, so on a phone it is normal text under the 4.5:1 floor. The
+            figure is two digits because the composite rounds: the exact backdrop is
+            rgb(32, 56.2, 102.4) and three decimals would claim precision the
+            rounding does not support. */}
         <div className="font-festive text-base sm:text-xl leading-none tabular-nums text-light-blue">
           {tracks.length} tracks
           {/* Only worth saying when some are missing; "27 of 27" is noise. */}
@@ -104,11 +126,14 @@ export function PlaylistDisplay({
         // biome-ignore lint/a11y/noRedundantRoles: preflight sets list-style none, which makes Safari drop list semantics
         role="list"
         // The divider is the only separation left between rows, so it carries the
-        // 3:1 non-text floor even though no criterion binds a decorative rule: /50
-        // measures 3.21:1 on this card and /15 measured 1.44:1.
+        // 3:1 non-text floor even though no criterion binds a decorative rule. /60
+        // measures about 3.9:1 at rest and about 3.3:1 over a hovered row, where
+        // /50 held the floor only at rest and /15 measured about 1.4:1. Hover
+        // composites light-blue over the card, so the resting figure alone does not
+        // cover the state a pointer is actually in.
         // pb-12 clears the Dots pinned to the card's bottom-left, so the decoration
         // no longer sits behind the last row's numeral.
-        className="relative divide-y divide-light-blue/50 pb-12"
+        className="relative divide-y divide-light-blue/60 pb-12"
       >
         {tracks.map((track, index) => {
           const isCurrent = currentIndex === index;
@@ -139,11 +164,13 @@ export function PlaylistDisplay({
                   {track.name}
                 </span>
                 <span className="flex flex-wrap items-baseline justify-between gap-x-3">
-                  {/* No truncation: an artist name is the point of the row. The
-                      minimum width is what makes the pair on the right wrap
-                      below instead of crushing a long name into one word a
-                      line, which is what it did at 390px. */}
-                  <span className="block min-w-[9rem] flex-1 text-sm text-light-blue">
+                  {/* No truncation: an artist name is the point of the row. basis-36
+                        is what makes the pair on the right wrap below instead of
+                        crushing a long name into one word a line. It is a basis and
+                        not a min-width, because a 9rem floor cannot shrink: at 320px
+                        the grid track is 120px, so the box overran it and the card's
+                        own overflow-hidden cut the name with no ellipsis. */}
+                  <span className="block min-w-0 basis-36 flex-1 text-sm text-light-blue">
                     {track.singer}
                   </span>
 
@@ -151,26 +178,17 @@ export function PlaylistDisplay({
                       line separately: once this pair wraps to its own line it is the
                       sole item there and justify-between puts it at flex-start. */}
                   <span className="flex shrink-0 items-baseline gap-3 ml-auto">
-                    {/* Present at every width and in the accessibility tree. This
-                        was hidden sm:block, so it was display:none on a phone,
-                        and the row label below used to delete it from the tree at
-                        every width. Telling a visitor which tracks the streaming
-                        version is missing is what the coverage feature is for. */}
-                    {/* No opacity on the marker: 0.7 composites the text against the
-                        row, and over a hovered row that measured under 4.5:1. SC
-                        1.4.3 grants no hover exemption. */}
+                    {/* Present at every width and in the accessibility tree, because
+                        telling a visitor which tracks the streaming version is
+                        missing is the whole point of the coverage feature.
+                        No element opacity: 0.7 composites the text itself, and over
+                        a hovered row that fell under the 4.5:1 floor, which SC 1.4.3
+                        grants no hover exemption from. */}
                     {coverage && !track.spotifyUri ? (
                       <span className="text-xs text-light-blue">not on Spotify</span>
                     ) : null}
 
-                    {track.duration ? (
-                      <time
-                        dateTime={toIsoDuration(track.duration)}
-                        className="font-festive text-lg leading-none tabular-nums text-light-blue"
-                      >
-                        {formatDuration(track.duration)}
-                      </time>
-                    ) : null}
+                    {track.duration ? <DurationCell seconds={track.duration} /> : null}
                   </span>
                 </span>
               </span>

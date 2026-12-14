@@ -126,8 +126,7 @@ describe('PlaylistDisplay Component', () => {
   });
 
   // querySelector returns null on a miss and expect(null).toBeDefined() passes, so
-  // assertions here name the node and the class. That phrasing stays correct as
-  // tests get added.
+  // the assertion below names the node and the class.
   test('card uses the site dark card language, not a light box', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
@@ -187,9 +186,9 @@ describe('PlaylistDisplay Component', () => {
   test('track count avoids the swatch that fails contrast on this card', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    // text-accent measured 4.367:1 against the composited card and the size only
-    // clears the 24px large-text exemption at an 800px viewport, so on a phone it
-    // was normal text under 4.5:1. light-blue measures 7.937:1.
+    // text-accent measured about 4.4:1 against the composited card and the size
+    // only clears the 24px large-text exemption at an 800px viewport, so on a phone
+    // it was normal text under the 4.5:1 floor. light-blue measures about 7.9:1.
     const count = screen.getByText('3 tracks', { exact: false }).closest('div');
     expect(count.className).toContain('text-light-blue');
     expect(count.className).not.toContain('text-accent');
@@ -217,7 +216,7 @@ describe('PlaylistDisplay Component', () => {
       expect(list.className).toContain('divide-y');
       // The colour too, since divide-y alone passes with Tailwind's default border
       // and the divider is the only separation the rows have left.
-      expect(list.className).toContain('divide-light-blue/50');
+      expect(list.className).toContain('divide-light-blue/60');
       // No row sets an unconditional background or bottom border. A variant like
       // hover:bg-light-blue/10 carries a prefix, so only bare utilities count.
       const rows = styledRows(container);
@@ -261,6 +260,27 @@ describe('PlaylistDisplay Component', () => {
     expect(time.className).not.toContain('hidden');
   });
 
+  test('never renders a time element it cannot give a valid datetime', () => {
+    // -5 and Infinity are truthy, so they pass the render gate, and neither yields
+    // a parseable duration. A time element with no datetime and unparseable content
+    // is invalid HTML, so these fall back to a span.
+    for (const duration of [-5, Number.POSITIVE_INFINITY]) {
+      const { container, unmount } = render(
+        <PlaylistDisplay tracks={[{ name: 'Song', singer: 'Artist', duration }]} />
+      );
+
+      expect(container.querySelector('time')).toBeNull();
+      expect(screen.getByText('--:--')).toBeDefined();
+      unmount();
+    }
+
+    // A real duration still gets the time element and the ISO value.
+    const { container } = render(
+      <PlaylistDisplay tracks={[{ name: 'Song', singer: 'Artist', duration: 214 }]} />
+    );
+    expect(container.querySelector('time').getAttribute('datetime')).toBe('PT3M34S');
+  });
+
   test('does not truncate an artist name', () => {
     const artistName = 'Sy Mann with Jean-Jacques Perrey';
     render(<PlaylistDisplay tracks={[{ name: 'Song', singer: artistName, duration: 104 }]} />);
@@ -270,7 +290,11 @@ describe('PlaylistDisplay Component', () => {
     // spellings and each one loses the name, so the whole family is banned.
     const artist = screen.getByText(artistName);
     expect(artist.textContent).toBe(artistName);
-    expect(artist.className).not.toMatch(/truncate|line-clamp|text-ellipsis/);
+    // overflow-hidden is in the list because it clips to a hard edge on its own,
+    // with no ellipsis needed and no other class to give it away.
+    expect(artist.className).not.toMatch(
+      /truncate|line-clamp|text-ellipsis|overflow-(x-|y-)?hidden/
+    );
   });
 
   test('pads track numbers with leading zero', () => {
@@ -375,11 +399,16 @@ describe('PlaylistDisplay interactive rows', () => {
     );
     // Row 2 is missing from Spotify, so its accessible name has to say so. An
     // aria-label on the button used to override all of this.
-    const name = screen.getAllByRole('button')[1].textContent;
-    expect(name).toContain('Two');
-    expect(name).toContain('B');
-    expect(name).toContain('not on Spotify');
-    expect(name).toContain('2:05');
+    //
+    // The computed name, not textContent. textContent includes aria-hidden
+    // subtrees and cannot see an aria-label at all, so it reported this contract
+    // as held while an aria-label, or aria-hidden on the marker or the duration,
+    // put the regression straight back.
+    const row = screen.getAllByRole('button')[1];
+    for (const fragment of ['Two', 'B', 'not on Spotify', '2:05']) {
+      expect(row).toHaveAccessibleName(expect.stringContaining(fragment));
+    }
+    expect(row).not.toHaveAttribute('aria-label');
   });
 
   test('shows the coverage marker at every width', () => {
@@ -388,6 +417,11 @@ describe('PlaylistDisplay interactive rows', () => {
     // visually as well as in the tree.
     const markers = screen.getAllByText('not on Spotify');
     expect(markers).toHaveLength(2);
+    // No element opacity either. opacity-70 composites the text itself, and over a
+    // hovered row that put this under the 4.5:1 floor.
+    for (const marker of markers) {
+      expect(marker.className).not.toMatch(/opacity-/);
+    }
     for (const marker of markers) {
       expect(marker.className).not.toMatch(/\bhidden\b/);
     }
