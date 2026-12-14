@@ -14,7 +14,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
         description={`Stream the ultimate collection of Christmas music playlists from ${yearSpan}. Discover handpicked holiday hits, classic carols, indie Christmas songs, and hidden festive gems. Curated annually by Sir Lord Selector for the perfect seasonal soundtrack.`}
       />
       <Bio className="my-14" />
-      <div className="grid grid-cols-1 lg:grid-cols-2 xl:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
         {mixes.map(({ frontmatter: { title, description }, slug, content }, index) => {
           return (
             // Twenty hand-made covers are the content of this page, and a frame
@@ -31,7 +31,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
                     alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
                     src={require(`../content/assets/${title}.jpg`)}
                     className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
-                    sizes="(max-width: 1024px) 100vw, (max-width: 1280px) 50vw, 33vw"
+                    sizes="(max-width: 768px) 100vw, (max-width: 1280px) 50vw, 33vw"
                     priority={index < 3}
                   />
                 </div>

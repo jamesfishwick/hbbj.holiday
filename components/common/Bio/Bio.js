@@ -28,12 +28,12 @@ export function Bio({ className }) {
       <div className="text-base leading-7 relative z-10">
         <h2 className="text-light-blue font-bold text-xl">{author.summary}</h2>
         <p className="text-cream">
-          Compiled by <b className="font-bold text-accent">{author.name}</b>
+          Compiled by <b className="font-bold text-light-blue">{author.name}</b>
         </p>
         <p className="mt-2">
           <a
             href="https://www.instagram.com/sirlordselector/"
-            className="text-accent hover:text-light-blue transition-colors duration-fast inline-flex items-center gap-1 min-h-[44px] py-2 font-semibold"
+            className="text-light-blue hover:text-accent transition-colors duration-fast inline-flex items-center gap-1 min-h-[44px] py-2 font-semibold"
           >
             Follow him on Instagram
           </a>

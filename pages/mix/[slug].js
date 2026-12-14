@@ -144,7 +144,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               {post.players.spotify &&
                 (post.players.native ? (
                   <details className="mt-6 rounded border-3 border-teal border-opacity-25 p-4">
-                    <summary className="cursor-pointer font-bold text-dark-blue dark:text-cream">
+                    <summary className="cursor-pointer font-bold text-cream">
                       {`Listen on Spotify instead${
                         post.spotifyCoverage
                           ? ` (${post.spotifyCoverage.matched} of ${post.spotifyCoverage.total} tracks)`

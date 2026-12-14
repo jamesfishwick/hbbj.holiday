@@ -156,7 +156,7 @@ export function Layout({ children }) {
           © {new Date().getFullYear()}, Built with{' '}
           <a
             href="https://nextjs.org/"
-            className="inline-flex items-center min-h-[44px] py-2 text-dark-red hover:text-accent transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-accent"
+            className="inline-flex items-center min-h-[44px] py-2 text-light-blue hover:text-accent transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-accent"
           >
             Next.js
           </a>
