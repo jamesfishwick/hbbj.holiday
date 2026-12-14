@@ -83,7 +83,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
         />
 
         <header className="relative mb-8 z-10">
-          <h1 className="mb-4 text-4xl font-bold leading-tight font-festive text-light-blue wavy-underline">
+          <h1 className="mb-4 text-4xl leading-tight font-festive text-light-blue wavy-underline">
             {frontmatter.title}
           </h1>
 
@@ -109,11 +109,24 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
           {/* Sticky needs every ancestor to leave overflow visible: a clipping
               ancestor becomes the scroll container and the column stops pinning.
               The max-height matters for the long-notes years, since a sticky box
-              taller than the viewport cannot pin at all and scrolls one to one. */}
-          <div
+              taller than the viewport cannot pin at all and scrolls one to one.
+              The budget is 2rem above and below, plus the 10rem the fixed player
+              bar covers at the bottom of the viewport when a year has one, or the
+              last lines of the notes sit behind the bar. The box is a scroll
+              region of several screens, so it is a named section and focusable
+              for keyboard and screen-reader users. */}
+          <section
             className={
-              twoUp ? 'lg:sticky lg:top-8 lg:max-h-[calc(100vh-4rem)] lg:overflow-y-auto' : ''
+              twoUp
+                ? `lg:sticky lg:top-8 lg:overflow-y-auto ${
+                    post.players.native
+                      ? 'lg:max-h-[calc(100vh-14rem)]'
+                      : 'lg:max-h-[calc(100vh-4rem)]'
+                  }`
+                : ''
             }
+            tabIndex={twoUp ? 0 : undefined}
+            aria-label={`${titleString} mix notes`}
           >
             <ReactMarkdown
               className="mb-4 prose lg:prose-lg"
@@ -121,7 +134,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
               source={post.content}
               renderers={{ image: MarkdownImage }}
             />
-          </div>
+          </section>
           {twoUp && (
             <div className="relative">
               {/*<ol style={{ listStyle: "decimal" }}>

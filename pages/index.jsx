@@ -34,7 +34,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
                     src={require(`../content/assets/${title}.jpg`)}
                     className="w-full h-auto transition-transform duration-300 group-hover:scale-105"
                     sizes="(max-width: 767px) 100vw, (max-width: 1023px) 352px, (max-width: 1279px) 480px, 400px"
-                    priority={index < 3}
+                    priority={index === 0}
                   />
                 </div>
 

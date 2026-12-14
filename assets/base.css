@@ -56,10 +56,6 @@ p {
   border-width: 4px;
 }
 
-.clip-pentagon {
-  clip-path: polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%);
-}
-
 .memphis-rotate-sm {
   transform: rotate(-2deg);
 }
