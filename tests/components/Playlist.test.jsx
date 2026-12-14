@@ -3,6 +3,14 @@ import { fireEvent, render, screen } from '@testing-library/react';
 import { PlaylistDisplay } from '../../components/common/Playlist/Playlist';
 import { mockPlaylist } from '../fixtures/mock-data';
 
+// Without a handler the styled row IS the li. With one, the li is bare and every
+// row class lives on the nested button. Mix pages always pass a handler, so a
+// class assertion that only reads the li reports on markup no visitor receives.
+const styledRows = (container) =>
+  Array.from(container.querySelectorAll('li')).map((li) => li.querySelector('button') ?? li);
+
+const ROW_BRANCHES = [{}, { onSelectTrack: () => {} }];
+
 describe('PlaylistDisplay Component', () => {
   test('happy path renders playlist with tracks', () => {
     render(<PlaylistDisplay tracks={mockPlaylist} />);
@@ -117,8 +125,9 @@ describe('PlaylistDisplay Component', () => {
     expect(screen.getByText('Unknown Artist')).toBeDefined();
   });
 
-  // querySelector returns null on a miss and expect(null).toBeDefined() passes,
-  // so these three assert on the node itself and on classes the card carries.
+  // querySelector returns null on a miss and expect(null).toBeDefined() passes, so
+  // assertions here name the node and the class. That phrasing stays correct as
+  // tests get added.
   test('card uses the site dark card language, not a light box', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
@@ -175,28 +184,49 @@ describe('PlaylistDisplay Component', () => {
     expect(svgIcon).toBeDefined();
   });
 
-  test('every row carries the hover background', () => {
+  test('track count avoids the swatch that fails contrast on this card', () => {
     const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
 
-    const rows = container.querySelectorAll('li');
-    expect(rows).toHaveLength(mockPlaylist.length);
-    for (const row of rows) {
-      expect(row.className).toContain('hover:bg-light-blue/10');
+    // text-accent measured 4.367:1 against the composited card and the size only
+    // clears the 24px large-text exemption at an 800px viewport, so on a phone it
+    // was normal text under 4.5:1. light-blue measures 7.937:1.
+    const count = screen.getByText('3 tracks', { exact: false }).closest('div');
+    expect(count.className).toContain('text-light-blue');
+    expect(count.className).not.toContain('text-accent');
+    expect(container.querySelector('ol')).not.toBeNull();
+  });
+
+  test('every row carries the hover background, on both branches', () => {
+    for (const props of ROW_BRANCHES) {
+      const { container, unmount } = render(<PlaylistDisplay tracks={mockPlaylist} {...props} />);
+
+      const rows = styledRows(container);
+      expect(rows).toHaveLength(mockPlaylist.length);
+      for (const row of rows) {
+        expect(row.className).toContain('hover:bg-light-blue/10');
+      }
+      unmount();
     }
   });
 
-  test('rows are separated by one divider rhythm, not per-row backgrounds', () => {
-    const { container } = render(<PlaylistDisplay tracks={mockPlaylist} />);
+  test('rows are separated by one divider rhythm, on both branches', () => {
+    for (const props of ROW_BRANCHES) {
+      const { container, unmount } = render(<PlaylistDisplay tracks={mockPlaylist} {...props} />);
 
-    const list = container.querySelector('ol');
-    expect(list.className).toContain('divide-y');
-    // The old design shaded every second row and ruled every fifth. Both are
-    // gone, so no row sets an unconditional background or bottom border. A
-    // variant like hover:bg-light-blue/10 carries a prefix, so only bare
-    // utilities count here.
-    for (const row of container.querySelectorAll('li')) {
-      const bare = row.className.split(/\s+/).filter((c) => /^(bg-|border-b)/.test(c));
-      expect(bare).toEqual([]);
+      const list = container.querySelector('ol');
+      expect(list.className).toContain('divide-y');
+      // The colour too, since divide-y alone passes with Tailwind's default border
+      // and the divider is the only separation the rows have left.
+      expect(list.className).toContain('divide-light-blue/50');
+      // No row sets an unconditional background or bottom border. A variant like
+      // hover:bg-light-blue/10 carries a prefix, so only bare utilities count.
+      const rows = styledRows(container);
+      expect(rows).toHaveLength(mockPlaylist.length);
+      for (const row of rows) {
+        const bare = row.className.split(/\s+/).filter((c) => /^(bg-|border-b)/.test(c));
+        expect(bare).toEqual([]);
+      }
+      unmount();
     }
   });
 
@@ -227,20 +257,20 @@ describe('PlaylistDisplay Component', () => {
     expect(time).not.toBeNull();
     expect(time.textContent).toBe('3:34');
     expect(time.getAttribute('datetime')).toBe('PT3M34S');
-    // It used to carry `hidden sm:block`, so it vanished on phones.
+    // The duration renders at every width, with no responsive hiding.
     expect(time.className).not.toContain('hidden');
   });
 
   test('does not truncate an artist name', () => {
-    const { container } = render(
-      <PlaylistDisplay
-        tracks={[{ name: 'Song', singer: 'Sy Mann with Jean-Jacques Perrey', duration: 104 }]}
-      />
-    );
+    const artistName = 'Sy Mann with Jean-Jacques Perrey';
+    render(<PlaylistDisplay tracks={[{ name: 'Song', singer: artistName, duration: 104 }]} />);
 
-    // Measured at 375px: truncating clipped 6 of 23 artists on the 2013 mix.
-    const artist = container.querySelector('li span span span');
-    expect(artist.className).not.toContain('truncate');
+    // Anchored on the text, because a positional selector carrying only a negative
+    // assertion passes when it resolves to the wrong node. Clipping has several
+    // spellings and each one loses the name, so the whole family is banned.
+    const artist = screen.getByText(artistName);
+    expect(artist.textContent).toBe(artistName);
+    expect(artist.className).not.toMatch(/truncate|line-clamp|text-ellipsis/);
   });
 
   test('pads track numbers with leading zero', () => {

@@ -1,17 +1,27 @@
 import PropTypes from 'prop-types';
 import { Circle, Dots } from '../MemphisShape/MemphisShape';
 
-const formatDuration = (seconds) => {
-  if (!seconds) return '--:--';
+// One split feeding both renderings, so the text and the machine-readable value
+// cannot drift apart, which is the whole point of the time element. The guard
+// lives here so neither caller can be written without it.
+const splitDuration = (seconds) => {
+  if (!seconds || !Number.isFinite(seconds) || seconds < 0) return null;
   const whole = Math.floor(seconds);
-  return `${Math.floor(whole / 60)}:${String(whole % 60).padStart(2, '0')}`;
+  return { minutes: Math.floor(whole / 60), seconds: whole % 60 };
+};
+
+const formatDuration = (seconds) => {
+  const parts = splitDuration(seconds);
+  if (!parts) return '--:--';
+  return `${parts.minutes}:${String(parts.seconds).padStart(2, '0')}`;
 };
 
 // The machine-readable half of the rendered duration, per the HTML time element's
 // duration syntax.
 const toIsoDuration = (seconds) => {
-  const whole = Math.floor(seconds);
-  return `PT${Math.floor(whole / 60)}M${whole % 60}S`;
+  const parts = splitDuration(seconds);
+  if (!parts) return undefined;
+  return `PT${parts.minutes}M${parts.seconds}S`;
 };
 
 const ROW_BASE =
@@ -67,13 +77,15 @@ export function PlaylistDisplay({
             <circle cx="6" cy="18" r="3" />
             <circle cx="18" cy="16" r="3" />
           </svg>
-          {/* Boogaloo ships with the site and nothing used it until now. */}
           <h3 className="font-festive text-3xl sm:text-4xl leading-none text-light-blue">
             Tracklist
           </h3>
         </div>
 
-        <div className="font-festive text-base sm:text-xl leading-none tabular-nums text-accent">
+        {/* light-blue, not accent: the brand teal measures 4.354:1 on this card,
+            and the size only clears the 24px large-text exemption at an 800px
+            viewport, so on a phone it would be normal text under 4.5:1. */}
+        <div className="font-festive text-base sm:text-xl leading-none tabular-nums text-light-blue">
           {tracks.length} tracks
           {/* Only worth saying when some are missing; "27 of 27" is noise. */}
           {coverage && coverage.matched < coverage.total ? (
@@ -87,10 +99,16 @@ export function PlaylistDisplay({
         numerals can be hidden from it. Safari drops list semantics once
         list-style is none, which is why the role is written out.
       */}
+      {/* biome-ignore lint/a11y/useSemanticElements: this element already is the ol the rule asks for */}
       <ol
         // biome-ignore lint/a11y/noRedundantRoles: preflight sets list-style none, which makes Safari drop list semantics
         role="list"
-        className="relative divide-y divide-light-blue/15"
+        // The divider is the only separation left between rows, so it carries the
+        // 3:1 non-text floor even though no criterion binds a decorative rule: /50
+        // measures 3.21:1 on this card and /15 measured 1.44:1.
+        // pb-12 clears the Dots pinned to the card's bottom-left, so the decoration
+        // no longer sits behind the last row's numeral.
+        className="relative divide-y divide-light-blue/50 pb-12"
       >
         {tracks.map((track, index) => {
           const isCurrent = currentIndex === index;
@@ -129,14 +147,20 @@ export function PlaylistDisplay({
                     {track.singer}
                   </span>
 
-                  <span className="flex shrink-0 items-baseline gap-3">
+                  {/* ml-auto, because justify-between distributes within each flex
+                      line separately: once this pair wraps to its own line it is the
+                      sole item there and justify-between puts it at flex-start. */}
+                  <span className="flex shrink-0 items-baseline gap-3 ml-auto">
                     {/* Present at every width and in the accessibility tree. This
                         was hidden sm:block, so it was display:none on a phone,
                         and the row label below used to delete it from the tree at
                         every width. Telling a visitor which tracks the streaming
                         version is missing is what the coverage feature is for. */}
+                    {/* No opacity on the marker: 0.7 composites the text against the
+                        row, and over a hovered row that measured under 4.5:1. SC
+                        1.4.3 grants no hover exemption. */}
                     {coverage && !track.spotifyUri ? (
-                      <span className="text-xs text-light-blue opacity-70">not on Spotify</span>
+                      <span className="text-xs text-light-blue">not on Spotify</span>
                     ) : null}
 
                     {track.duration ? (
@@ -172,8 +196,9 @@ export function PlaylistDisplay({
                 aria-current={isCurrent ? 'true' : undefined}
                 // No aria-label: one on a button overrides its descendant content
                 // outright, which deleted the coverage marker and the duration from
-                // the accessibility tree. The name now computes from the row, so a
-                // screen reader reads the same words that are on screen.
+                // the accessibility tree. The name now computes from the row's text
+                // content, with the decorative numeral excluded by aria-hidden, so a
+                // screen reader reads the title, artist, coverage marker and duration.
                 // aria-pressed carries the state instead, because the label used to
                 // say "Play" even when activating the row would pause it.
                 aria-pressed={isCurrent ? isPlaying : undefined}
