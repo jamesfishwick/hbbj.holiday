@@ -22,12 +22,7 @@ import { blockersFor, isReady } from './lib/readiness.mjs';
 const MIXES_DIR = 'content/mixes';
 const TOKEN_CACHE = '.spotify-token.json';
 // Create Playlist requires BOTH of these, per its reference page, even to make
-// a public playlist. Requesting only playlist-modify-public gets a consent
-// screen, a usable token, working reads, and then a bare 403 with an empty
-// message on the create itself. Measured 2026-12-07 against two7s_clash, a
-// premium account on an allowlisted development-mode app: GET /me and
-// GET /me/playlists both answered 200 while POST /users/{id}/playlists answered
-// 403, which reads as an account or app problem and is a missing scope.
+// a public playlist.
 const SCOPES = 'playlist-modify-public playlist-modify-private';
 
 // Matches the scorer that wrote the sidecars. A year scored by an older rule is
@@ -289,12 +284,11 @@ function blockers(year) {
 // How many tracks a playlist holds, or null when that cannot be determined.
 // Never 0 for an unreadable playlist: a count and the absence of a count have
 // to print differently, or an empty playlist and an unverifiable one look the
-// same. Three shapes are tried, because this API does not serve the documented
-// one: the tracks sub-resource 403s here, and the playlist object returns its
-// items at the top level instead of a tracks paging object.
+// same. A second shape is tried because the playlist object has been seen to
+// return its items at the top level rather than as a tracks paging object.
 async function trackCount(token, playlistId) {
   try {
-    const page = await api(token, 'GET', `/playlists/${playlistId}/tracks?limit=1`);
+    const page = await api(token, 'GET', `/playlists/${playlistId}/items?limit=1`);
     if (Number.isInteger(page?.total)) return page.total;
   } catch {
     // Not permitted on this app. Fall through.
@@ -342,11 +336,10 @@ async function publish(token, year, sidecar, replace) {
   if (replace && existing) {
     // PUT replaces the contents in place, which keeps the id that is already
     // embedded on the page and shared.
-    await api(token, 'PUT', `/playlists/${existing}/tracks`, { uris: uris.slice(0, ADD_BATCH) });
+    await api(token, 'PUT', `/playlists/${existing}/items`, { uris: uris.slice(0, ADD_BATCH) });
     console.log(`  replaced the contents of ${existing}`);
   } else {
-    const me = await api(token, 'GET', '/me');
-    const created = await api(token, 'POST', `/users/${me.id}/playlists`, {
+    const created = await api(token, 'POST', '/me/playlists', {
       name: `Happy Birthday Baby Jesus ${year}`,
       public: true,
       description: `The ${year} mix, as far as Spotify has it. hbbj.holiday/mix/${year}`,
@@ -354,13 +347,13 @@ async function publish(token, year, sidecar, replace) {
     playlistId = created.id;
     createdThisRun.push(playlistId);
     console.log(`  created ${playlistId}`);
-    await api(token, 'POST', `/playlists/${playlistId}/tracks`, {
+    await api(token, 'POST', `/playlists/${playlistId}/items`, {
       uris: uris.slice(0, ADD_BATCH),
     });
   }
 
   for (let i = ADD_BATCH; i < uris.length; i += ADD_BATCH) {
-    await api(token, 'POST', `/playlists/${playlistId}/tracks`, {
+    await api(token, 'POST', `/playlists/${playlistId}/items`, {
       uris: uris.slice(i, i + ADD_BATCH),
     });
   }
@@ -381,7 +374,7 @@ async function publish(token, year, sidecar, replace) {
     // outcome. Measured 2026-12-07: `?fields=id,name,tracks(total)` comes back
     // as {id, name} with the projection silently dropped, so reading
     // back.tracks.total threw a TypeError on a playlist that had just been
-    // created, and GET /playlists/{id}/tracks answers 403 on this app.
+    // created.
     refuse(
       `  UNVERIFIED: created ${playlistId} and sent ${uris.length} uris, but the track count could not be read, so the id was NOT recorded`
     );
