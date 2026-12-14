@@ -216,7 +216,7 @@ describe('PlaylistDisplay Component', () => {
       expect(list.className).toContain('divide-y');
       // The colour too, since divide-y alone passes with Tailwind's default border
       // and the divider is the only separation the rows have left.
-      expect(list.className).toContain('divide-light-blue/50');
+      expect(list.className).toContain('divide-light-blue/60');
       // No row sets an unconditional background or bottom border. A variant like
       // hover:bg-light-blue/10 carries a prefix, so only bare utilities count.
       const rows = styledRows(container);
@@ -292,7 +292,9 @@ describe('PlaylistDisplay Component', () => {
     expect(artist.textContent).toBe(artistName);
     // overflow-hidden is in the list because it clips to a hard edge on its own,
     // with no ellipsis needed and no other class to give it away.
-    expect(artist.className).not.toMatch(/truncate|line-clamp|text-ellipsis|overflow-hidden/);
+    expect(artist.className).not.toMatch(
+      /truncate|line-clamp|text-ellipsis|overflow-(x-|y-)?hidden/
+    );
   });
 
   test('pads track numbers with leading zero', () => {
