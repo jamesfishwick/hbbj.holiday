@@ -9,7 +9,7 @@ export function Bio({ className }) {
   return (
     <div
       className={clsx(
-        `relative flex items-center p-6 rounded-lg bg-teal bg-opacity-10 border-3 border-teal overflow-hidden hover:bg-opacity-15 transition-all duration-normal`,
+        `relative flex flex-col items-start sm:flex-row sm:items-center p-6 rounded-lg bg-teal bg-opacity-10 border-3 border-teal overflow-hidden hover:bg-opacity-15 transition-all duration-normal`,
         className
       )}
     >
@@ -19,7 +19,7 @@ export function Bio({ className }) {
       <Squiggle className="absolute top-1/2 right-8 w-20 h-20 text-dark-red opacity-20 transform -rotate-12" />
 
       <Image
-        className="flex-shrink-0 mb-0 mr-4 rounded-full w-16 h-16 hover:scale-110 transition-transform duration-normal relative z-10 border-3 border-light-blue"
+        className="flex-shrink-0 mb-4 sm:mb-0 sm:mr-4 rounded-full w-16 h-16 hover:scale-110 transition-transform duration-normal relative z-10 border-3 border-light-blue"
         src={require('../../../content/assets/profile.png')}
         alt="Profile"
         sizes="64px"
