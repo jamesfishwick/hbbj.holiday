@@ -159,7 +159,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
                 point of this page. They are cross-origin with no postMessage
                 channel, so neither can pause the other, and mounting both open
                 would have played two mixes over each other the moment a playlist
-                id landed on one of the 16 years that have audio. So a year with
+                id landed on one of the years that have audio. So a year with
                 audio gets the embed collapsed, and the iframe asks for no
                 autoplay: hearing both at once takes opening this and pressing
                 play while the mix is already running. A Spotify-only year has
