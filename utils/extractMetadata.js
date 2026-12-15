@@ -21,7 +21,10 @@ function containsExclude(text, excludeKeywords) {
  * Extract interesting metadata from mix descriptions and full content
  * Returns array of badge-worthy details (capped at MAX_BADGES, seeded shuffle if more)
  */
-export function extractMetadata(description, content = '', derived = []) {
+export function extractMetadata(description, content = '', derivedGenres = []) {
+  // Frontmatter such as a bare `genres:` parses to null, which a default
+  // parameter does not catch, and a stray string would spread into characters.
+  const derived = Array.isArray(derivedGenres) ? derivedGenres : [];
   // Derived genres come from the tracklist rather than the copy, so a year with
   // no description still has badges. Years whose liner notes are not written yet
   // have nothing for the keyword passes below to find.

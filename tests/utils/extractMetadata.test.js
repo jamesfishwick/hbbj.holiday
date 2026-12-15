@@ -92,6 +92,17 @@ describe('extractMetadata', () => {
     expect(out).toContain('INDIE');
   });
 
+  test('a null or non-array derived list is ignored', () => {
+    // A bare `genres:` in frontmatter parses to null.
+    expect(extractMetadata('HBBJ 2006', '', null)).toEqual([]);
+    expect(extractMetadata('A punk Christmas', '', null)).toEqual(
+      extractMetadata('A punk Christmas')
+    );
+    expect(extractMetadata('A punk Christmas', '', 'GOSPEL')).toEqual(
+      extractMetadata('A punk Christmas')
+    );
+  });
+
   test('passing no derived list behaves as before', () => {
     expect(extractMetadata('A punk Christmas')).toEqual(
       extractMetadata('A punk Christmas', '', [])
