@@ -110,6 +110,13 @@ body.has-player-bar {
   padding-bottom: 10rem;
 }
 
+/* The print stylesheet hides the bar, so its clearance would print as blank. */
+@media print {
+  body.has-player-bar {
+    padding-bottom: 0;
+  }
+}
+
 /* Individual mix article styling */
 .mix-article {
   display: flex;
