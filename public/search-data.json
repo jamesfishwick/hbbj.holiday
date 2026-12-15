@@ -1,5 +1,117 @@
 [
   {
+    "id": "2026",
+    "title": 2026,
+    "description": "A French TV singalong Christmas album, Kishi Bashi's holiday party set, Superchunk covering a Welsh kids' carol, and The Durutti Column's one Christmas song. Japanese city pop, Portuguese bossa, and Momus on Christmas on Earth. No mainstream carols, just weird and wonderful.",
+    "contentPreview": "\nThis compilation features tracks from 2026.\n\n## Listen Now\n\n![Happy Birthday Baby Jesus 2026 - Curated Christmas Music Playlist](2026.jpg)\n\n## Track-by-Track\n\n**White Christmas - Dreamliners, Cobra**\nWhite Christmas, 2022. Spotify URI: `track:4DVTpmOpXsVPVgKCnhvKWB`\n\n**Cloches d'argent - Michèle Richard**\nChante Noël, 1993. Spotify URI: `track:6FhO24v4sQypFoUj5vAOeR`\n\n**All I Want For Christmas Is You - Holiday Party Version - Kishi Bashi**\nJNR Holiday Party, Vol. 2, 2019. Spotify URI: `track:0",
+    "tracks": [
+      {
+        "name": "White Christmas",
+        "artist": "Dreamliners, Cobra"
+      },
+      {
+        "name": "Cloches d'argent",
+        "artist": "Michèle Richard"
+      },
+      {
+        "name": "All I Want For Christmas Is You - Holiday Party Version",
+        "artist": "Kishi Bashi"
+      },
+      {
+        "name": "Holiday Hymn",
+        "artist": "Vic Godard & The Subway Sect"
+      },
+      {
+        "name": "Child's Christmas in Wales",
+        "artist": "Superchunk"
+      },
+      {
+        "name": "I Still Believe in Christmas Trees",
+        "artist": "Telstar Ponies"
+      },
+      {
+        "name": "The Loneliest Time Of Year - Single Version",
+        "artist": "The Wedding Present"
+      },
+      {
+        "name": "All For Gloria",
+        "artist": "Elastica"
+      },
+      {
+        "name": "Little Drummer Boy",
+        "artist": "Joan Jett & the Blackhearts"
+      },
+      {
+        "name": "Holiday Road",
+        "artist": "Limp"
+      },
+      {
+        "name": "X-Mas Song",
+        "artist": "Glenn Phillips"
+      },
+      {
+        "name": "Soul Santa",
+        "artist": "Brook Benton"
+      },
+      {
+        "name": "Sleigh Ride",
+        "artist": "Omni Gardens"
+      },
+      {
+        "name": "サンタクロースがやってくる",
+        "artist": "和田 弘, マヒナスターズ"
+      },
+      {
+        "name": "Christmas on Earth - Timelord",
+        "artist": "Momus"
+      },
+      {
+        "name": "Song To A Shepherd",
+        "artist": "Karen Beth"
+      },
+      {
+        "name": "One Christmas for Your Thoughts",
+        "artist": "The Durutti Column"
+      },
+      {
+        "name": "Remember Bethlehem - The Intake School Carol; 2006 Remaster",
+        "artist": "Jake Thackray"
+      },
+      {
+        "name": "E Nasceu Jesus",
+        "artist": "The Pop's"
+      },
+      {
+        "name": "Christmas With The Hannons",
+        "artist": "The Divine Comedy"
+      },
+      {
+        "name": "Tinsel And Ivy",
+        "artist": "Montage"
+      },
+      {
+        "name": "Riu Chiu",
+        "artist": "The Monkees"
+      },
+      {
+        "name": "Virgin Mary",
+        "artist": "Folkal Point"
+      },
+      {
+        "name": "O Come All Ye Faithful",
+        "artist": "Cochise"
+      },
+      {
+        "name": "Happy New Year",
+        "artist": "Madder Rose"
+      },
+      {
+        "name": "White Christmas",
+        "artist": "Harold Steinbach"
+      }
+    ]
+  },
+  {
     "id": "2025",
     "title": 2025,
     "description": "Buster Poindexter's tuxedo lounge act covering Louis Armstrong. Hal Blaine's 1967 Moog pioneer album. Tacoma garage rock withdrawn from stores, now a rare collectible. Irish duets about hometown awkwardness. Ella Fitzgerald blocking her own song's reissue until death. Jim White's 7-minute Southern Gothic Greyhound station lament. Ethereal wave \"like the Cocteaus if the medication had ever worked.\" Rumba flamenco, psychedelic percussion, and Trinidad calypso. No hygge without the bleak midwinter.",
@@ -970,8 +1082,8 @@
         "artist": "Honey & The Bees"
       },
       {
-        "name": "Horace Williams",
-        "artist": "I'm Going Christmas Shopping"
+        "name": "I'm Going Christmas Shopping",
+        "artist": "Horace Williams"
       },
       {
         "name": "Sleigh Ride",
