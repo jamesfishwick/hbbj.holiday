@@ -96,9 +96,9 @@ export function PlaylistDisplay({
             <circle cx="6" cy="18" r="3" />
             <circle cx="18" cy="16" r="3" />
           </svg>
-          <h3 className="font-festive text-3xl sm:text-4xl leading-none text-light-blue">
+          <h2 className="font-festive text-3xl sm:text-4xl leading-none text-light-blue">
             Tracklist
-          </h3>
+          </h2>
         </div>
 
         {/* light-blue here, because the brand teal measures about 4.4:1 on this

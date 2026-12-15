@@ -30,23 +30,6 @@ p {
   }
 }
 
-/* Typography System: Heading Utility Classes */
-.heading-display {
-  @apply font-festive text-5xl sm:text-6xl text-light-blue mb-6;
-}
-
-.heading-section {
-  @apply font-festive text-4xl text-light-blue mb-4;
-}
-
-.heading-subsection {
-  @apply font-festive text-2xl text-cream mb-3;
-}
-
-.heading-card {
-  @apply font-festive text-xl text-light-blue mb-2;
-}
-
 /* Memphis Design System Utilities */
 .border-3 {
   border-width: 3px;

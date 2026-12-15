@@ -1,4 +1,5 @@
 import PropTypes from 'prop-types';
+import { useEffect } from 'react';
 
 function formatTime(seconds) {
   if (!Number.isFinite(seconds) || seconds < 0) return '--:--';
@@ -69,15 +70,20 @@ export function MixPlayer({ tracks, player }) {
     }
   }
 
+  // The bar is fixed, so it would cover whatever sits at the end of the page. A
+  // spacer inside the article cannot help, because the Bio, the prev/next nav
+  // and the footer all come after it. Reserving the height on body instead puts
+  // it at the true end of the document. The bar has one height now that the
+  // error region is always rendered, so this is a single measured value: 4px
+  // top border, 24px of py-3, a 44px button row, 8px, the 52px waveform, 8px,
+  // and a 16px message line (see .has-player-bar).
+  useEffect(() => {
+    document.body.classList.add('has-player-bar');
+    return () => document.body.classList.remove('has-player-bar');
+  }, []);
+
   return (
     <>
-      {/* Reserves the bar's height in flow, because the bar itself is fixed and
-          would otherwise cover the last rows of the tracklist. The bar has one
-          height now that the error region is always rendered, so this is a single
-          measured value: 4px top border, 24px of py-3, a 44px button row, 8px,
-          the 52px waveform, 8px, and a 16px message line. */}
-      <div aria-hidden="true" className="h-40" />
-
       {/* Fixed rather than sticky: a sticky bar pins only within its parent's
           box and only while no ancestor clips overflow, so it would stop
           following the viewport as soon as the article scrolled past or grew a

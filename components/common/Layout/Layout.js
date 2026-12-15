@@ -202,15 +202,17 @@ const LargeTitle = ({ title }) => (
   </h1>
 );
 
+// A p, not an h1: on a mix page the year is the document heading, so a second
+// h1 would make the site title the page's name.
 const SmallTitle = ({ title }) => (
-  <h1>
+  <p>
     <Link
       href="/"
       className="inline-flex items-center min-h-[44px] text-2xl no-underline font-festive text-primary-light hover:text-accent transition-colors duration-fast focus-visible:ring-2 focus-visible:ring-accent py-2"
     >
       {title}
     </Link>
-  </h1>
+  </p>
 );
 
 Layout.propTypes = {
