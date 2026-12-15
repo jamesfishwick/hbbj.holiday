@@ -22,6 +22,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { splitTitle } from '../../utils/mixes.mjs';
+import { badgesForYear } from './lib/genres.mjs';
+
 const MIXES_DIR = 'content/mixes';
 const CACHE_PATH = 'content/artist-genres.json';
 const USER_AGENT = 'hbbj.holiday/1.0 ( https://hbbj.holiday )';
@@ -40,48 +43,6 @@ const RETRY_BACKOFF_MS = 5000;
 // records which lexicon last wrote the frontmatter, so a diff that moves badges
 // can be told apart from one that only moved tags.
 const MAPPER_VERSION = 2;
-
-// MusicBrainz tags are free text, so the lexicon maps what artists are actually
-// tagged with onto the badge vocabulary the site already uses. Order matters:
-// the first entry whose pattern matches a tag wins, which puts the compounds
-// ahead of the words they contain.
-const LEXICON = [
-  [/\bdoo[- ]?wop\b/, 'DOO-WOP'],
-  [/\bgirl group\b/, 'GIRL GROUP'],
-  [/\bnew wave\b/, 'NEW WAVE'],
-  [/\bhip[- ]?hop\b|\brap\b/, 'HIP HOP'],
-  [/\brockabilly\b/, 'ROCKABILLY'],
-  [/\bpsychedelic\b|\bpsych\b/, 'PSYCH'],
-  [/\bgarage\b/, 'GARAGE'],
-  [/\bpunk\b/, 'PUNK'],
-  // Not the 'rock and indie' bucket, which is a catalogue heading rather than
-  // a genre and sits on plenty of artists nobody would file under indie.
-  [/(?<!rock and )\bindie\b/, 'INDIE'],
-  [/\bexotica\b/, 'EXOTICA'],
-  [/\bbluegrass\b/, 'BLUEGRASS'],
-  [/\bamericana\b|\bfolk\b/, 'FOLK'],
-  [/\bgospel\b|\bspiritual\b/, 'GOSPEL'],
-  [/\brhythm (and|&) blues\b|\br&b\b|\brnb\b/, 'R&B'],
-  // Not the blues inside 'rhythm and blues' or 'rhythm & blues', both of which
-  // appear in the tag data and belong to the entry above.
-  [/(?<!rhythm and )(?<!rhythm & )\bblues\b/, 'BLUES'],
-  [/\bsoul\b/, 'SOUL'],
-  [/\bfunk\b/, 'FUNK'],
-  [/\bdisco\b/, 'DISCO'],
-  [/\bsurf\b/, 'SURF'],
-  [/\bjazz\b|\bswing\b|\bbig band\b/, 'JAZZ'],
-  [/\bcountry\b|\bhonky[- ]?tonk\b/, 'COUNTRY'],
-  [/\breggae\b|\bska\b|\brocksteady\b/, 'REGGAE'],
-  [/\bcumbia\b/, 'CUMBIA'],
-  [/\brumba\b|\bmambo\b/, 'RUMBA'],
-  [/\bafrobeat\b|\bhighlife\b/, 'AFROBEAT'],
-  [/\bhouse\b/, 'HOUSE'],
-  [/\btechno\b/, 'TECHNO'],
-  [/\bambient\b/, 'AMBIENT'],
-  [/\belectronic\b|\belectro\b|\bsynth\b/, 'ELECTRO'],
-  [/\blounge\b|\beasy listening\b/, 'LOUNGE'],
-  [/\bnovelty\b|\bcomedy\b/, 'NOVELTY'],
-];
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -124,33 +85,6 @@ async function lookupArtist(name) {
   return { looked: false, error: 'retries exhausted', matched: null, tags: [] };
 }
 
-export function badgesForTags(tags) {
-  const out = [];
-  for (const [pattern, badge] of LEXICON) {
-    if (out.includes(badge)) continue;
-    if (tags.some((t) => pattern.test(t.toLowerCase()))) out.push(badge);
-  }
-  return out;
-}
-
-// A badge earns its place by describing more than one record, which keeps a
-// single oddly tagged artist from labelling a whole year.
-function badgesForYear(artistNames, cache, minArtists = 2) {
-  const counts = new Map();
-  let covered = 0;
-  for (const name of artistNames) {
-    const entry = cache.artists[name];
-    if (!entry?.looked) continue;
-    const badges = badgesForTags(entry.tags);
-    if (badges.length) covered += 1;
-    for (const b of badges) counts.set(b, (counts.get(b) ?? 0) + 1);
-  }
-  const ranked = [...counts.entries()]
-    .filter(([, n]) => n >= minArtists)
-    .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  return { badges: ranked.slice(0, 6).map(([b]) => b), ranked, covered };
-}
-
 function yearsWithArtists() {
   const years = fs
     .readdirSync(MIXES_DIR)
@@ -165,9 +99,8 @@ function yearsWithArtists() {
     if (fs.existsSync(m3u8)) {
       for (const line of fs.readFileSync(m3u8, 'utf8').split(/\r\n|\r|\n/)) {
         if (!line.startsWith('#EXTINF:')) continue;
-        const title = line.slice(line.indexOf(',') + 1);
-        const cut = title.lastIndexOf(' - ');
-        if (cut > 0) names.push(title.slice(cut + 3).trim());
+        const [, artist] = splitTitle(line.slice(line.indexOf(',') + 1));
+        if (artist && artist !== 'Unknown') names.push(artist);
       }
     }
     // A Spotify-only year keeps its artists in the frontmatter tracklist, where
@@ -247,5 +180,5 @@ async function main() {
   console.log(`\nwrote genres into ${written} year(s)`);
 }
 
-const isMain = process.argv[1] !== undefined && process.argv[1].endsWith('fetch-artist-genres.mjs');
+const isMain = process.argv[1]?.endsWith('fetch-artist-genres.mjs');
 if (isMain) await main();
