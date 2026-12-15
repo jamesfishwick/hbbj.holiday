@@ -14,10 +14,10 @@ export default function Home({ mixes, yearRange, yearSpan }) {
         description={`Stream the ultimate collection of Christmas music playlists from ${yearSpan}. Discover handpicked holiday hits, classic carols, indie Christmas songs, and hidden festive gems. Curated annually by Sir Lord Selector for the perfect seasonal soundtrack.`}
       />
       <Bio className="my-14" />
-      {/* The hand-made covers are the content of this page, and a frame around
-          each one flattens them into identical widgets. Each cover butts against
-          the field unframed, at its own ratio, and the year beneath carries the
-          edition, which is all a reader needs before the art. */}
+      {/* The hand-made covers are the content of this page. Each sits in a
+          square slot that fills its grid column, and the whole cover is
+          letterboxed inside it so no year's art is cropped. The year beneath carries the
+          edition. */}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
         {mixes.map(({ frontmatter: { title, description, genres }, slug, content }, index) => {
           return (
@@ -26,13 +26,14 @@ export default function Home({ mixes, yearRange, yearSpan }) {
                 href={`/mix/${slug}`}
                 className="group block focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                {/* The slot stops growing with the viewport once .page-container
-                    caps, so the hint ends in a fixed width rather than a vw. */}
-                <div className="relative overflow-hidden">
+                {/* The grid sets the tile width (at most the viewport below md,
+                    a fixed column width above), so the slot has no max width of
+                    its own; sizes mirrors those column widths. */}
+                <div className="relative overflow-hidden aspect-square w-full bg-neutral-900">
                   <Image
                     alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
                     src={require(`../content/assets/${title}.jpg`)}
-                    className="w-full h-auto transition-transform duration-300 group-hover:scale-105"
+                    className="w-full h-full object-contain transition-transform duration-300 group-hover:scale-105"
                     sizes="(max-width: 767px) 100vw, (max-width: 1023px) 352px, (max-width: 1279px) 480px, 400px"
                     priority={index === 0}
                   />
