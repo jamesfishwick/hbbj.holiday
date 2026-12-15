@@ -105,11 +105,9 @@
   }
 }
 
-/* Mix covers grid */
-.mix-grid {
-  display: grid;
-  gap: 2.5rem;
-  margin: 2.5rem 0;
+/* Keeps the end of the page clear of the fixed player bar; set by MixPlayer. */
+body.has-player-bar {
+  padding-bottom: 10rem;
 }
 
 /* Individual mix article styling */

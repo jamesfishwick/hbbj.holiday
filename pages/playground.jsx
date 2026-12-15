@@ -284,30 +284,37 @@ function TypographyPlayground() {
   return (
     <div className="space-y-6">
       <p className="text-cream text-opacity-80 text-sm">
-        Typography utility classes for use in markdown or static content.
+        The Heading component's four variants, the one definition of the display scale.
       </p>
 
       <div className="space-y-4">
         <div className="p-4 bg-surface dark:bg-gray-900 rounded-lg">
-          <h1 className="heading-display">Display Heading (.heading-display)</h1>
+          <Heading level="h1" variant="display">
+            Display Heading (display)
+          </Heading>
         </div>
 
         <div className="p-4 bg-surface dark:bg-gray-900 rounded-lg">
-          <h2 className="heading-section">Section Heading (.heading-section)</h2>
+          <Heading level="h2" variant="section">
+            Section Heading (section)
+          </Heading>
         </div>
 
         <div className="p-4 bg-surface dark:bg-gray-900 rounded-lg">
-          <h3 className="heading-subsection">Subsection Heading (.heading-subsection)</h3>
+          <Heading level="h3" variant="subsection">
+            Subsection Heading (subsection)
+          </Heading>
         </div>
 
         <div className="p-4 bg-surface dark:bg-gray-900 rounded-lg">
-          <h4 className="heading-card">Card Heading (.heading-card)</h4>
+          <Heading level="h4" variant="card">
+            Card Heading (card)
+          </Heading>
         </div>
       </div>
 
       <div className="text-xs text-gray-500 dark:text-gray-400 mt-4">
-        <p>✅ Mirrors Heading component variants</p>
-        <p>✅ Fluid typography with clamp()</p>
+        <p>✅ Level and variant set independently</p>
         <p>✅ Semantic color system</p>
       </div>
     </div>
