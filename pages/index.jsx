@@ -15,8 +15,8 @@ export default function Home({ mixes, yearRange, yearSpan }) {
       />
       <Bio className="my-14" />
       {/* The hand-made covers are the content of this page. Each sits in a
-          square slot, capped at 1024px, and the whole cover is letterboxed
-          inside it so no year's art is cropped. The year beneath carries the
+          square slot that fills its grid column, and the whole cover is
+          letterboxed inside it so no year's art is cropped. The year beneath carries the
           edition. */}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
         {mixes.map(({ frontmatter: { title, description }, slug, content }, index) => {
@@ -26,9 +26,10 @@ export default function Home({ mixes, yearRange, yearSpan }) {
                 href={`/mix/${slug}`}
                 className="group block focus:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               >
-                {/* The slot stops growing with the viewport once .page-container
-                    caps, so the hint ends in a fixed width rather than a vw. */}
-                <div className="relative overflow-hidden aspect-square w-full max-w-[1024px] mx-auto bg-neutral-900">
+                {/* The grid sets the tile width (at most the viewport below md,
+                    a fixed column width above), so the slot has no max width of
+                    its own; sizes mirrors those column widths. */}
+                <div className="relative overflow-hidden aspect-square w-full bg-neutral-900">
                   <Image
                     alt={`Happy Birthday Baby Jesus ${title} Christmas Music Playlist - Curated Holiday Songs`}
                     src={require(`../content/assets/${title}.jpg`)}
