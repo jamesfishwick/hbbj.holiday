@@ -19,7 +19,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
           the field unframed, at its own ratio, and the year beneath carries the
           edition, which is all a reader needs before the art. */}
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
-        {mixes.map(({ frontmatter: { title, description }, slug, content }, index) => {
+        {mixes.map(({ frontmatter: { title, description, genres }, slug, content }, index) => {
           return (
             <article key={slug} className="relative" aria-labelledby={`mix-title-${slug}`}>
               <Link
@@ -46,7 +46,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
                 </h3>
 
                 <div className="mt-2 flex flex-wrap gap-2">
-                  {extractMetadata(description, content).map((badge) => (
+                  {extractMetadata(description, content, genres).map((badge) => (
                     <MetadataBadge key={badge}>{badge}</MetadataBadge>
                   ))}
                 </div>

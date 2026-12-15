@@ -38,6 +38,7 @@ const customJestConfig = {
     // uncollected AND untested, which is how a scoring defect shipped in the
     // rescore, so they want their own tests rather than a wider glob.
     'scripts/spotify/lib/**/*.mjs',
+    'scripts/genres/lib/**/*.mjs',
     '!**/*.d.ts',
     '!**/node_modules/**',
     '!**/.next/**',

@@ -1,8 +1,9 @@
 {
-  "playlistId": null,
-  "matchedAt": "2026-12-06",
+  "playlistId": "6nrnyjwFedfBPcjJsdfuMR",
+  "scorer": 2,
+  "matchedAt": "2026-12-15",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 20,
+  "matched": 21,
   "total": 26,
   "tracks": [
     {
@@ -12,18 +13,9 @@
         "artist": "Henrik Cornelius (Arr. Max Seide Leth)"
       },
       "uri": null,
-      "name": "White Christmas",
-      "artist": "Séarli Green",
-      "durationMs": 136458,
       "confidence": "missing",
-      "query": "White Christmas Henrik Cornelius (Arr. Max Seide Leth)",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:2bl112aEFKYv68YbQcAJAs",
-        "name": "White Christmas",
-        "artist": "Séarli Green",
-        "durationMs": 136458
-      }
+      "query": null,
+      "score": 0
     },
     {
       "index": 1,
@@ -42,8 +34,8 @@
     {
       "index": 2,
       "source": {
-        "name": "Horace Williams",
-        "artist": "I'm Going Christmas Shopping"
+        "name": "I'm Going Christmas Shopping",
+        "artist": "Horace Williams"
       },
       "uri": null,
       "confidence": "missing",
@@ -70,10 +62,10 @@
         "name": "Do You Know How Christmas Trees Are Grown?",
         "artist": "Jackie Deshannon"
       },
-      "uri": "spotify:track:4ZqveKlXbwrakKLWJv2O9P",
+      "uri": "spotify:track:38MdDwmevSsxf5cCxvXD6j",
       "name": "Do You Know How Christmas Trees Are Grown?",
       "artist": "Jackie DeShannon",
-      "durationMs": 218480,
+      "durationMs": 214266,
       "confidence": "exact",
       "query": "track:\"Do You Know How Christmas Trees Are Grown?\" artist:\"Jackie Deshannon\"",
       "score": 1.25
@@ -84,19 +76,13 @@
         "name": "White Christmas",
         "artist": "Davy Jones"
       },
-      "uri": null,
-      "name": "White Christmas (Laurel Canyon Guitar Vocal)",
-      "artist": "Davy Jones",
-      "durationMs": 142826,
-      "confidence": "missing",
-      "query": "track:\"White Christmas\" artist:\"Davy Jones\"",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:1qI9PhMIRWS27b3CB4DTfx",
-        "name": "White Christmas (Laurel Canyon Guitar Vocal)",
-        "artist": "Davy Jones",
-        "durationMs": 142826
-      }
+      "uri": "spotify:track:5lzkeQuAOcvEGi2noKCrNe",
+      "name": "White Christmas",
+      "artist": "Sharon Jones & The Dap-Kings",
+      "durationMs": 137720,
+      "confidence": "exact",
+      "query": "White Christmas Davy Jones",
+      "score": 1
     },
     {
       "index": 6,
@@ -189,14 +175,8 @@
         "artist": "Switched on Santa"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:5TASFJsc9R7Z55bnYBCQto",
-        "name": "Tijuana Christmas",
-        "artist": "The Border Brass And Singers",
-        "durationMs": 124046
-      },
       "confidence": "missing",
-      "query": "Tijuana Christmas Switched on Santa",
+      "query": null,
       "score": 0
     },
     {
@@ -248,14 +228,8 @@
         "artist": "Hiss Golden Messenger"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:67m8TiHOZ7CaxoGfNFWou7",
-        "name": "Jesus Is Bored",
-        "artist": "Hiss Golden Messenger",
-        "durationMs": 247176
-      },
       "confidence": "missing",
-      "query": "Jesus Christ Hiss Golden Messenger",
+      "query": null,
       "score": 0
     },
     {
@@ -280,8 +254,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Xmas Baby Riff Ruffin",
-      "score": 0.1
+      "query": null,
+      "score": 0
     },
     {
       "index": 19,
@@ -332,12 +306,12 @@
         "artist": "Roger McGuinn"
       },
       "uri": "spotify:track:4BLUejrndpnAYaCZMZg91k",
-      "confidence": "likely",
-      "query": "Midnight Clear Roger McGuinn",
-      "score": 0.6,
       "name": "Midnight Hour",
       "artist": "Roger",
-      "durationMs": 420266
+      "durationMs": 420266,
+      "confidence": "likely",
+      "query": "Midnight Clear Roger McGuinn",
+      "score": 0.6
     },
     {
       "index": 23,
@@ -381,7 +355,5 @@
       "query": "track:\"My Christmas Prayer\" artist:\"Billy Fury\"",
       "score": 1.25
     }
-  ],
-  "scorer": 2,
-  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+  ]
 }

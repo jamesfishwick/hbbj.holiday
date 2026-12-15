@@ -57,6 +57,58 @@ describe('extractMetadata', () => {
     expect(extractMetadata(undefined)).toEqual([]);
   });
 
+  test('derived genres show on a year whose description is bare', () => {
+    // Eleven years have a description of "HBBJ 2006" and nothing to scrape, so
+    // without the derived list they carry no badges at all.
+    expect(extractMetadata('HBBJ 2006', '', ['GOSPEL', 'DOO-WOP'])).toEqual(['GOSPEL', 'DOO-WOP']);
+  });
+
+  test('derived genres show even when there is no description', () => {
+    expect(extractMetadata('', '', ['SURF'])).toEqual(['SURF']);
+    expect(extractMetadata(undefined, '', ['SURF'])).toEqual(['SURF']);
+  });
+
+  test('a word somebody wrote outranks one derived from the tracklist', () => {
+    const out = extractMetadata('A punk Christmas', '', ['GOSPEL']);
+
+    expect(out[0]).toBe('PUNK');
+    expect(out).toContain('GOSPEL');
+  });
+
+  test('a genre found in both places appears once', () => {
+    const out = extractMetadata('A punk Christmas', '', ['PUNK', 'SURF']);
+
+    expect(out.filter((b) => b === 'PUNK')).toHaveLength(1);
+    expect(out).toContain('SURF');
+  });
+
+  test('derived genres cannot push the card past the cap', () => {
+    const derived = ['GOSPEL', 'SOUL', 'FUNK', 'BLUES', 'JAZZ', 'SURF', 'FOLK', 'COUNTRY'];
+    const out = extractMetadata('A punk and indie Christmas', '', derived);
+
+    expect(out).toHaveLength(MAX_BADGES);
+    // The authored pair survives the truncation that drops the derived tail.
+    expect(out).toContain('PUNK');
+    expect(out).toContain('INDIE');
+  });
+
+  test('a null or non-array derived list is ignored', () => {
+    // A bare `genres:` in frontmatter parses to null.
+    expect(extractMetadata('HBBJ 2006', '', null)).toEqual([]);
+    expect(extractMetadata('A punk Christmas', '', null)).toEqual(
+      extractMetadata('A punk Christmas')
+    );
+    expect(extractMetadata('A punk Christmas', '', 'GOSPEL')).toEqual(
+      extractMetadata('A punk Christmas')
+    );
+  });
+
+  test('passing no derived list behaves as before', () => {
+    expect(extractMetadata('A punk Christmas')).toEqual(
+      extractMetadata('A punk Christmas', '', [])
+    );
+  });
+
   test('truncateDescription cuts on a word boundary and marks the cut', () => {
     const source = 'one two three four five six seven';
     const out = truncateDescription(source, 12);

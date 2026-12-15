@@ -21,8 +21,14 @@ function containsExclude(text, excludeKeywords) {
  * Extract interesting metadata from mix descriptions and full content
  * Returns array of badge-worthy details (capped at MAX_BADGES, seeded shuffle if more)
  */
-export function extractMetadata(description, content = '') {
-  if (!description) return [];
+export function extractMetadata(description, content = '', derivedGenres = []) {
+  // Frontmatter such as a bare `genres:` parses to null, which a default
+  // parameter does not catch, and a stray string would spread into characters.
+  const derived = Array.isArray(derivedGenres) ? derivedGenres : [];
+  // Derived genres come from the tracklist rather than the copy, so a year with
+  // no description still has badges. Years whose liner notes are not written yet
+  // have nothing for the keyword passes below to find.
+  if (!description) return dedupe(derived).slice(0, MAX_BADGES);
 
   const badges = [];
   const combinedText = `${description} ${content}`.toLowerCase();
@@ -60,12 +66,22 @@ export function extractMetadata(description, content = '') {
     }
   });
 
+  // Derived genres fill whatever the copy did not claim. Prose comes first
+  // because somebody wrote it about this mix, where a derived badge only knows
+  // what the artists are tagged with, so a year that gains liner notes shifts
+  // its own words forward and drops the weakest derived ones off the end.
+  badges.push(...derived);
+
   // Past roughly half a dozen, badges stop labelling the mix and start competing
   // with the description for attention. Keep the first few in metadataConfig
   // order, which is the authored priority. A seeded shuffle used to pick them,
   // but its seed was the description length, so editing one character of copy
   // replaced every badge on the card.
-  return badges.slice(0, MAX_BADGES);
+  return dedupe(badges).slice(0, MAX_BADGES);
+}
+
+function dedupe(list) {
+  return [...new Set(list.filter(Boolean))];
 }
 
 /**

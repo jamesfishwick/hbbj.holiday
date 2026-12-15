@@ -88,9 +88,11 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
           </h1>
 
           <div className="flex flex-wrap gap-2 mb-4">
-            {extractMetadata(frontmatter.description, post.content).map((badge) => (
-              <MetadataBadge key={badge}>{badge}</MetadataBadge>
-            ))}
+            {extractMetadata(frontmatter.description, post.content, frontmatter.genres).map(
+              (badge) => (
+                <MetadataBadge key={badge}>{badge}</MetadataBadge>
+              )
+            )}
           </div>
         </header>
 
