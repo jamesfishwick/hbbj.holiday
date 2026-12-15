@@ -208,12 +208,11 @@ function PlaylistPlayground() {
   return (
     <div className="space-y-4">
       <p className="text-cream text-opacity-80 text-sm">
-        Tracklist display with zebra striping, visual grouping, and formatted metadata.
+        Tracklist display with zebra striping and formatted metadata.
       </p>
       <PlaylistDisplay tracks={sampleTracks} />
       <div className="text-xs text-gray-500 dark:text-gray-400 mt-4">
         <p>✅ Zebra striping for readability</p>
-        <p>✅ Visual grouping every 5 tracks</p>
         <p>✅ Teal track numbers</p>
         <p>✅ Duration formatting</p>
       </div>

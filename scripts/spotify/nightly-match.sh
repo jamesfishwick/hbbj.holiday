@@ -3,7 +3,7 @@
 # year is done.
 #
 # Exists because a development-mode Spotify app caps searches per rolling 24-hour
-# window well below a full pass, so matching 18 years takes more than one night.
+# window well below a full pass, so matching every year takes more than one night.
 # The matcher resumes on its own; this just gives it a nightly turn.
 #
 # Installed as a LaunchAgent. Logs to scripts/spotify/nightly.log.
