@@ -1,6 +1,8 @@
 // Pure genre mapping and disambiguation for the fetch CLI. Separated from the
 // script so the part most likely to regress can be tested without a network call.
 
+import { splitTitle } from '../../../utils/mixes.mjs';
+
 // MusicBrainz tags are free text, so the lexicon maps what artists are actually
 // tagged with onto the badge vocabulary the site already uses. Order matters:
 // the first entry whose pattern matches a tag wins, which puts the compounds
@@ -88,4 +90,26 @@ export function badgesForYear(artistNames, cache, minArtists = 2) {
     .filter(([, n]) => n >= minArtists)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   return { badges: ranked.slice(0, 6).map(([b]) => b), ranked, covered };
+}
+
+// The artist on every #EXTINF line, split by the same splitTitle the site renders
+// with, so the genre lookup asks about exactly the name a visitor sees.
+export function artistsFromM3u8(text) {
+  const names = [];
+  for (const line of String(text ?? '').split(/\r\n|\r|\n/)) {
+    if (!line.startsWith('#EXTINF:')) continue;
+    const [, artist] = splitTitle(line.slice(line.indexOf(',') + 1));
+    if (artist && artist !== 'Unknown') names.push(artist);
+  }
+  return names;
+}
+
+// A Spotify-only year keeps its artists in the frontmatter tracklist, where the
+// list marker sits on the name line and artist is the line under it.
+export function artistsFromFrontmatter(src) {
+  const names = [];
+  for (const m of String(src ?? '').matchAll(/^\s+artist:\s*["']?(.+?)["']?\s*$/gm)) {
+    names.push(m[1].trim());
+  }
+  return names;
 }

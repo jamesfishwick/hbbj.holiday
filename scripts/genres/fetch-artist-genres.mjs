@@ -22,8 +22,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-import { splitTitle } from '../../utils/mixes.mjs';
-import { badgesForYear } from './lib/genres.mjs';
+import { artistsFromFrontmatter, artistsFromM3u8, badgesForYear } from './lib/genres.mjs';
 
 const MIXES_DIR = 'content/mixes';
 const CACHE_PATH = 'content/artist-genres.json';
@@ -95,20 +94,8 @@ function yearsWithArtists() {
     const m3u8 = path.join(MIXES_DIR, year, `${year}.m3u8`);
     const md = path.join(MIXES_DIR, year, `${year}.md`);
     if (!fs.existsSync(md)) continue;
-    const names = [];
-    if (fs.existsSync(m3u8)) {
-      for (const line of fs.readFileSync(m3u8, 'utf8').split(/\r\n|\r|\n/)) {
-        if (!line.startsWith('#EXTINF:')) continue;
-        const [, artist] = splitTitle(line.slice(line.indexOf(',') + 1));
-        if (artist && artist !== 'Unknown') names.push(artist);
-      }
-    }
-    // A Spotify-only year keeps its artists in the frontmatter tracklist, where
-    // the list marker sits on the name line and artist is the line under it.
-    if (!names.length) {
-      const fm = fs.readFileSync(md, 'utf8');
-      for (const m of fm.matchAll(/^\s+artist:\s*["']?(.+?)["']?\s*$/gm)) names.push(m[1].trim());
-    }
+    let names = fs.existsSync(m3u8) ? artistsFromM3u8(fs.readFileSync(m3u8, 'utf8')) : [];
+    if (!names.length) names = artistsFromFrontmatter(fs.readFileSync(md, 'utf8'));
     out.set(year, names.filter(Boolean));
   }
   return out;

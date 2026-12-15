@@ -1,5 +1,7 @@
 import { describe, expect, test } from '@jest/globals';
 import {
+  artistsFromFrontmatter,
+  artistsFromM3u8,
   badgesForTags,
   badgesForYear,
   isVerified,
@@ -105,5 +107,54 @@ describe('badgesForYear', () => {
       },
     };
     expect(badgesForYear(['A', 'B', 'C', 'D'], cache, 1).covered).toBe(1);
+  });
+});
+
+describe('artistsFromM3u8', () => {
+  test('takes the artist after the last separator, as the site renders it', () => {
+    const m3u8 = [
+      '#EXTM3U',
+      '#EXTINF:141,Jing Jing A Ling - Honey & The Bees',
+      '/music/02.mp3',
+      '#EXTINF:159,Sleigh Ride - Carpenters',
+      '/music/04.mp3',
+    ].join('\n');
+    expect(artistsFromM3u8(m3u8)).toEqual(['Honey & The Bees', 'Carpenters']);
+  });
+
+  test('keeps hyphens inside a title or an artist', () => {
+    const m3u8 =
+      '#EXTINF:100,Run-Run Rudolph - Chuck Berry\n/a.mp3\n#EXTINF:90,Song - Jay-Z\n/b.mp3';
+    expect(artistsFromM3u8(m3u8)).toEqual(['Chuck Berry', 'Jay-Z']);
+  });
+
+  test('a reversed line files its song title as the artist, so the data must be fixed', () => {
+    // The 2014 line once read "Horace Williams - I'm Going Christmas Shopping".
+    // splitTitle cannot tell, which is why the m3u8 itself was corrected.
+    expect(artistsFromM3u8("#EXTINF:133,Horace Williams - I'm Going Christmas Shopping")).toEqual([
+      "I'm Going Christmas Shopping",
+    ]);
+    expect(artistsFromM3u8("#EXTINF:133,I'm Going Christmas Shopping - Horace Williams")).toEqual([
+      'Horace Williams',
+    ]);
+  });
+
+  test('handles CRLF and CR line endings and skips lines with no artist', () => {
+    expect(artistsFromM3u8('#EXTINF:1,A - X\r\n/a.mp3\r#EXTINF:1,Lonely\r\n/b.mp3')).toEqual(['X']);
+  });
+});
+
+describe('artistsFromFrontmatter', () => {
+  test('reads the artist line of each tracklist entry', () => {
+    const src = [
+      '---',
+      'tracks:',
+      '  - name: Song',
+      '    artist: "Prince"',
+      '  - name: Two',
+      '    artist: Bob Dylan',
+      '---',
+    ].join('\n');
+    expect(artistsFromFrontmatter(src)).toEqual(['Prince', 'Bob Dylan']);
   });
 });
