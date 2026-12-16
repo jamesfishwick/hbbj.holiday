@@ -76,8 +76,8 @@ export function PlaylistDisplay({
     // over the dark page with a teal edge. A light card sat on the dark page as
     // a foreign rectangle.
     <div className="relative overflow-hidden rounded-lg border-3 border-teal bg-teal bg-opacity-10 p-4 sm:p-6 my-8">
-      <Circle className="absolute -top-5 -right-5 w-20 h-20 text-light-blue opacity-20" />
-      <Dots className="absolute bottom-2 left-2 w-12 h-12 text-accent opacity-25" dotSize={6} />
+      <Circle className="absolute -top-5 -right-5 w-20 h-20 text-pink-400 opacity-90" />
+      <Dots className="absolute bottom-2 left-2 w-12 h-12 text-yellow-300 opacity-90" dotSize={6} />
 
       <div className="relative flex flex-wrap items-end justify-between gap-x-3 gap-y-1 mb-5 border-b-3 border-teal pb-3">
         <div className="flex items-center gap-3">
