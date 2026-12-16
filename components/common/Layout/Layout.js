@@ -2,11 +2,13 @@ import { getSiteMetaData } from '@utils/helpers';
 import Link from 'next/link';
 import { useRouter } from 'next/router';
 import PropTypes from 'prop-types';
+import MemphisMargins from '../MemphisShape/MemphisMargins';
 import Search from '../Search/Search';
 
 export function Layout({ children }) {
   return (
-    <div className="min-h-screen bg-dark-blue text-cream">
+    <div className="relative min-h-screen bg-dark-blue text-cream">
+      <MemphisMargins />
       {/* Skip to main content link for accessibility */}
       <a
         href="#main-content"
@@ -147,7 +149,7 @@ export function Layout({ children }) {
       {/* ... end lights */}
 
       {/* Main content */}
-      <div className="page-container mx-auto px-4 py-12 font-body antialiased">
+      <div className="page-container relative z-10 mx-auto px-4 py-12 font-body antialiased">
         <Header />
         <main id="main-content" className="mt-12">
           {children}

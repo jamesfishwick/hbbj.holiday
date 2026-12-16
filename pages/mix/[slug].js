@@ -1,6 +1,5 @@
 import {
   Bio,
-  Blob,
   Circle,
   Dots,
   Image,
@@ -14,7 +13,9 @@ import {
   Triangle,
   useMixPlayer,
 } from '@components/common';
+import LinerNotes from '@components/common/LinerNotes/LinerNotes';
 import { extractMetadata } from '@utils/extractMetadata';
+import { extractLinerNotes } from '@utils/linerNotes';
 import { getPostBySlug, getPostsSlugs } from '@utils/mixes';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
@@ -24,12 +25,6 @@ import ReactMarkdown from 'react-markdown/with-html';
 const Search = dynamic(() => import('@components/common/Search/Search'), {
   ssr: false,
 });
-
-// Seeded random number generator for deterministic randomness
-function seededRandom(seed) {
-  const x = Math.sin(seed) * 10000;
-  return x - Math.floor(x);
-}
 
 export default function Post({ post, frontmatter, nextPost, previousPost }) {
   // Ensure title is always a string for calculations
@@ -41,6 +36,8 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
   // Above lg the notes and cover sit beside the tracklist. A year with no
   // tracklist has nothing to put in the second column, so it stays single.
   const twoUp = Array.isArray(post.playlist) && post.playlist.length > 0;
+
+  const linerNotes = extractLinerNotes(post.content, post.playlist);
 
   return (
     <Layout>
@@ -55,33 +52,7 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
         playlist={post.playlist}
       />
 
-      <article className="relative mb-8">
-        {/* Memphis decorative shapes */}
-        <Circle
-          className="absolute -top-4 -right-4 w-20 h-20 text-light-blue opacity-15"
-          filled={false}
-          strokeWidth={3}
-        />
-        <Triangle
-          className="absolute top-20 right-8 w-16 h-16 text-accent opacity-20"
-          rotation={seededRandom(titleString.length * 11) * 360}
-          filled={true}
-        />
-        <Blob
-          className="absolute bottom-20 left-4 text-teal opacity-10"
-          size={100}
-          variant={Math.floor(seededRandom(titleString.length * 13) * 3) + 1}
-        />
-        <Dots
-          className="absolute bottom-8 right-12 w-12 h-12 text-light-blue opacity-25"
-          dotSize={6}
-        />
-        <Squiggle
-          className="absolute top-1/3 left-2 text-accent opacity-20"
-          width={80}
-          strokeWidth={2}
-        />
-
+      <article className={linerNotes ? 'relative mb-8 mx-auto max-w-4xl' : 'relative mb-8'}>
         <header className="relative mb-8 z-10">
           <h1 className="mb-4 text-4xl leading-tight font-festive text-light-blue wavy-underline">
             {frontmatter.title}
@@ -107,45 +78,44 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
           <Search />
         </div>
 
-        <div className={twoUp ? 'lg:grid lg:grid-cols-2 lg:gap-10 lg:items-start' : ''}>
-          {/* Sticky needs every ancestor to leave overflow visible: a clipping
-              ancestor becomes the scroll container and the column stops pinning.
-              The max-height matters for the long-notes years, since a sticky box
-              taller than the viewport cannot pin at all and scrolls one to one.
-              The budget is 2rem above and below, plus the 10rem the fixed player
-              bar covers at the bottom of the viewport when a year has one, or the
-              last lines of the notes sit behind the bar. The box is a scroll
-              region of several screens, so it is a named section and focusable
-              for keyboard and screen-reader users. */}
-          <section
-            className={
-              twoUp
-                ? `lg:sticky lg:top-8 lg:overflow-y-auto ${
-                    post.players.native
-                      ? 'lg:max-h-[calc(100vh-14rem)]'
-                      : 'lg:max-h-[calc(100vh-4rem)]'
-                  }`
+        {linerNotes && (
+          <ReactMarkdown
+            className="mb-8 prose lg:prose-lg max-w-4xl"
+            escapeHtml={false}
+            source={linerNotes.introduction}
+          />
+        )}
+        <div
+          className={
+            linerNotes
+              ? 'max-w-4xl mx-auto'
+              : twoUp
+                ? 'lg:grid lg:grid-cols-2 lg:gap-10 lg:items-start'
                 : ''
-            }
-            tabIndex={twoUp ? 0 : undefined}
-            aria-label={`${titleString} mix notes`}
-          >
-            <ReactMarkdown
-              className="mb-4 prose lg:prose-lg"
-              escapeHtml={false}
-              source={post.content}
-              renderers={{ image: MarkdownImage }}
-            />
-          </section>
+          }
+        >
+          {!linerNotes && (
+            <section aria-label={`${titleString} mix introduction`}>
+              <ReactMarkdown
+                className="mb-4 prose lg:prose-lg"
+                escapeHtml={false}
+                source={post.content}
+                renderers={{ image: () => null }}
+              />
+            </section>
+          )}
           {twoUp && (
             <div className="relative">
-              {/*<ol style={{ listStyle: "decimal" }}>
-              {post.playlist.map(function (track) {
-                return (
-                  <li key={track.name}>{`${track.singer} - ${track.name}`}</li>
-                );
-              })}
-            </ol>*/}
+              {linerNotes && <h2 className="font-festive text-4xl text-light-blue">Listen Now</h2>}
+              {linerNotes && player.hasPlayable && (
+                <button
+                  type="button"
+                  onClick={player.toggle}
+                  className="my-4 min-h-[44px] rounded border border-light-blue px-4 py-2 text-light-blue"
+                >
+                  {player.isPlaying ? 'Pause mix' : 'Play mix'}
+                </button>
+              )}
               <Squiggle
                 className="absolute -top-4 right-4 text-light-blue opacity-15"
                 width={100}
@@ -176,6 +146,8 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
                     </summary>
                     <div className="mt-4">
                       <SpotifyEmbed
+                        compact={Boolean(linerNotes)}
+                        height={420}
                         playlistId={frontmatter.spotifyPlaylistId}
                         title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
                       />
@@ -183,20 +155,54 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
                   </details>
                 ) : (
                   <SpotifyEmbed
+                    compact={Boolean(linerNotes)}
+                    height={420}
                     playlistId={frontmatter.spotifyPlaylistId}
                     title={`Happy Birthday Baby Jesus ${titleString} on Spotify`}
                   />
                 ))}
-              <PlaylistDisplay
-                tracks={post.playlist}
-                currentIndex={player.hasPlayable ? player.currentIndex : null}
-                isPlaying={player.isPlaying}
-                onSelectTrack={player.hasPlayable ? player.play : undefined}
-                coverage={post.players.spotify ? post.spotifyCoverage : null}
-              />
+              {!linerNotes && (
+                <PlaylistDisplay
+                  tracks={post.playlist}
+                  currentIndex={player.currentIndex}
+                  isPlaying={player.isPlaying}
+                  onSelectTrack={player.hasPlayable ? player.play : undefined}
+                  coverage={post.players.spotify ? post.spotifyCoverage : null}
+                />
+              )}
             </div>
           )}
         </div>
+        {linerNotes && (
+          <>
+            <LinerNotes
+              notes={linerNotes.entries}
+              tracks={post.playlist}
+              player={player}
+              coverage={post.players.spotify ? post.spotifyCoverage : null}
+            />
+            {linerNotes.unresolved.length > 0 && (
+              <section className="mx-auto max-w-4xl">
+                <h2 className="text-2xl text-light-blue">Additional notes</h2>
+                {linerNotes.unresolved.map((note) => (
+                  <ReactMarkdown
+                    key={note.title}
+                    className="prose lg:prose-lg"
+                    source={`### ${note.title}\n\n${note.content}`}
+                  />
+                ))}
+              </section>
+            )}
+            {linerNotes.outro && (
+              <ReactMarkdown
+                className="mx-auto prose lg:prose-lg"
+                escapeHtml={false}
+                source={linerNotes.outro}
+                renderers={{ image: MarkdownImage }}
+              />
+            )}
+          </>
+        )}
         {/* The bar is fixed to the viewport, so this position does not affect
             where it draws. It sits after the columns because the height it
             reserves for itself belongs at the end of the content, and inside a

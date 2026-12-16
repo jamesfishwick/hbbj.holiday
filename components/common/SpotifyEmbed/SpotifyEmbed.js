@@ -3,12 +3,16 @@ import PropTypes from 'prop-types';
 // Spotify serves its player from this path; the id is the only part that varies.
 const EMBED_BASE = 'https://open.spotify.com/embed/playlist';
 
-export function SpotifyEmbed({ playlistId, title, height = 420 }) {
+export function SpotifyEmbed({ playlistId, title, height = 420, compact = false }) {
   if (!playlistId) return null;
 
   return (
     <section
-      className="my-8 rounded-lg border-3 border-teal border-opacity-25 bg-white dark:bg-dark-blue p-4 shadow-lg"
+      className={
+        compact
+          ? 'mt-4 mb-0'
+          : 'my-8 rounded-lg border-3 border-teal border-opacity-25 bg-white dark:bg-dark-blue p-4 shadow-lg'
+      }
       aria-label="Spotify player"
     >
       <iframe
@@ -35,6 +39,7 @@ SpotifyEmbed.propTypes = {
   playlistId: PropTypes.string,
   title: PropTypes.string.isRequired,
   height: PropTypes.number,
+  compact: PropTypes.bool,
 };
 
 export default SpotifyEmbed;

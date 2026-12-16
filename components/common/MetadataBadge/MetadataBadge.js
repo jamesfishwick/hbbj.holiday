@@ -7,8 +7,18 @@ import PropTypes from 'prop-types';
  * receive a hover.
  */
 export default function MetadataBadge({ children, className = '' }) {
+  // Stable per label so server rendering and hydration agree.
+  const label =
+    typeof children === 'string' || typeof children === 'number' ? String(children) : '';
+  const seed = Array.from(label).reduce(
+    (hash, character) => (hash * 31 + character.charCodeAt(0)) >>> 0,
+    7
+  );
+  const tilt = [-4, -2, 3, -3, 2, 4, -1][seed % 7];
+
   return (
     <span
+      style={{ transform: `rotate(${tilt}deg)` }}
       className={`
         inline-block
         px-2 py-0.5
