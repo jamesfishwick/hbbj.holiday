@@ -12,35 +12,53 @@ export function extractLinerNotes(content, tracks = []) {
   const headings = [...body.matchAll(/^\*\*(.+)\*\*[ \t]*\r?$/gm)];
   if (!headings.length || body.slice(0, headings[0].index).trim()) return null;
 
-  // Some years write artist first. Infer display order from exact matches;
-  // unmatched labels can still be typeset without granting playback controls.
-  const artistFirst =
-    headings.filter((heading) =>
-      tracks.some(
-        (track) =>
-          normalize(heading[1]) ===
-          normalize(`${track.singer || track.artist || ''} - ${track.name}`)
-      )
-    ).length >
-    headings.length / 2;
+  // Explicit aliases are keyed by the entire source heading so abbreviated
+  // titles/artists are resolved before any heuristic title/artist split.
+  const headingAliases = {
+    "The Bells of St. Mary's - The Drifters": "The Bells of St. Mary's - 45 Version - The Drifters",
+    'I Want To Come Home For Christmas - Marvin Gaye':
+      'I Want To Come Home For Christmas - Long Version - Marvin Gaye',
+    'Auld Lang Syne - Jimi Hendrix':
+      'Auld Lang Syne - Live at the Fillmore East, NY - 12/31/69 - 2nd Set - Jimi Hendrix',
+    'Jingle Bells - The Gladiators': 'Jingle Bells - Remastered - The Gladiators',
+    'Santa Claus Is Coming To Town - The Revillos':
+      'Santa Claus Is Coming To Town - 2002 Version - The Revillos',
+    'Christmas Morning - Nikki Sudden, Johnny Fean, Simon Carmody':
+      'Christmas Morning - 2018 master - Nikki Sudden, Johnny Fean, Simon Carmody',
+    "Comanche (Link Wray's Christmas) - Wild Billy Childish":
+      "Comanche (Link Wray's Christmas) - Wild Billy Childish & The Musicians Of The British Empire",
+    'Merry Christmas Baby - Luther "Guitar Junior" Johnson':
+      'Merry Christmas Baby - Luther "Guitar Junior" Johnson & The Magic Rockers',
+    'Old Toy Trains - Dean & Britta, Sonic Boom':
+      'Old Toy Trains - Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips',
+    'Bruce Haack - I Like Christmas': 'Bruce Haak - I Like Christmas',
+  };
 
   const notes = headings.map((heading, index) => {
-    const label = heading[1];
+    const rawLabel = heading[1];
+    const label = headingAliases[rawLabel] || rawLabel;
     const matches = tracks.flatMap((track, trackIndex) => {
       const artist = track.singer || track.artist || '';
       return [`${track.name} - ${artist}`, `${artist} - ${track.name}`].some(
-        (candidate) => normalize(candidate) === normalize(label)
+        (candidate) =>
+          normalize(candidate) === normalize(label) || normalize(candidate) === normalize(rawLabel)
       )
         ? [trackIndex]
         : [];
     });
-    // Ambiguous or edited titles remain readable, but never play a guessed song.
     const trackIndex = matches.length === 1 ? matches[0] : null;
     const track = trackIndex === null ? null : tracks[trackIndex];
-    const separator = artistFirst ? label.indexOf(' - ') : label.lastIndexOf(' - ');
-    const parts =
-      separator < 0 ? [label, null] : [label.slice(0, separator), label.slice(separator + 3)];
-    const [fallbackTitle, fallbackArtist] = artistFirst && separator >= 0 ? parts.reverse() : parts;
+    const split = label.split(' - ');
+    const fallbackTitle = track
+      ? track.name
+      : split.length > 2
+        ? split.slice(0, -1).join(' - ')
+        : split[0];
+    const fallbackArtist = track
+      ? track.singer || track.artist
+      : split.length > 1
+        ? split.at(-1)
+        : null;
     return {
       title: track?.name || fallbackTitle,
       artist: track ? track.singer || track.artist : fallbackArtist,
@@ -50,31 +68,6 @@ export function extractLinerNotes(content, tracks = []) {
         .trim(),
     };
   });
-  const aliases = {
-    "The Bells of St. Mary's": "The Bells of St. Mary's - 45 Version",
-    'I Want To Come Home For Christmas': 'I Want To Come Home For Christmas - Long Version',
-    'Auld Lang Syne': 'Auld Lang Syne - Live at the Fillmore East, NY - 12/31/69 - 2nd Set',
-    'Jingle Bells': 'Jingle Bells - Remastered',
-    'Santa Claus Is Coming To Town': 'Santa Claus Is Coming To Town - 2002 Version',
-    'Christmas Morning': 'Christmas Morning - 2018 master',
-  };
-  const artistAliases = {
-    'Wild Billy Childish': 'Wild Billy Childish & The Musicians Of The British Empire',
-    'Luther "Guitar Junior" Johnson': 'Luther "Guitar Junior" Johnson & The Magic Rockers',
-    'Dean & Britta, Sonic Boom': 'Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips',
-    'Bruce Haack': 'Bruce Haak',
-  };
-  for (const note of notes) {
-    if (note.trackIndex !== null) continue;
-    const candidates = tracks.flatMap((track, index) =>
-      normalize(track.name) === normalize(aliases[note.title] || note.title) &&
-      normalize(track.singer || track.artist || '') ===
-        normalize(artistAliases[note.artist] || note.artist || '')
-        ? [index]
-        : []
-    );
-    if (candidates.length === 1) note.trackIndex = candidates[0];
-  }
   const intro = content.slice(0, section.index);
   const cover = /!\[([^\]]*)\]\(([^)]+)\)/.exec(intro);
   return {

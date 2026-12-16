@@ -18,7 +18,7 @@ export default function MemphisMargins() {
   }, []);
 
   return (
-    <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-visible">
+    <div aria-hidden="true" className="pointer-events-none fixed inset-0 overflow-hidden">
       {Array.from({ length: 80 }, (_, index) => {
         const seed = (index * 37 + generation * 17) % 101;
         const Shape = shapes[(index + generation) % shapes.length];
