@@ -72,10 +72,7 @@ export function extractLinerNotes(content, tracks = []) {
   const cover = /!\[([^\]]*)\]\(([^)]+)\)/.exec(intro);
   return {
     cover: cover ? { alt: cover[1], src: cover[2] } : null,
-    introduction: intro
-      .replace(/^## Listen Now[ \t]*$/m, '')
-      .replace(cover?.[0] || /$^/, '')
-      .trim(),
+    introduction: intro.replace(cover?.[0] || /$^/, '').trim(),
     entries: tracks.map((track, trackIndex) => ({
       title: track.name,
       artist: track.singer || track.artist,

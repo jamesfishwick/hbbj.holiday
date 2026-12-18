@@ -54,7 +54,7 @@ export default function Home({ mixes, yearRange, yearSpan }) {
                       ))}
                     </div>
 
-                    <p className="mt-3 line-clamp-2 text-sm leading-relaxed text-cream text-opacity-80">
+                    <p className="mt-3 line-clamp-2 group-hover:line-clamp-none group-focus-visible:line-clamp-none [@media(hover:none)]:line-clamp-none text-sm leading-relaxed text-cream text-opacity-80">
                       {description}
                     </p>
                   </Link>

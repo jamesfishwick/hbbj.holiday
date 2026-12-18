@@ -106,7 +106,6 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
           )}
           {twoUp && (
             <div className="relative">
-              {linerNotes && <h2 className="font-festive text-4xl text-light-blue">Listen Now</h2>}
               {linerNotes && player.hasPlayable && (
                 <button
                   type="button"
