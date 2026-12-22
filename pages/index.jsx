@@ -1,5 +1,6 @@
-import { Bio, Image, Layout, MetadataBadge, SEO } from '@components/common';
+import { Bio, Image, Layout, MetadataBadge, SEO, SuperSelection } from '@components/common';
 import { extractMetadata } from '@utils/extractMetadata';
+import { getSiteMetaData } from '@utils/helpers';
 import { getSortedMixes } from '@utils/mixes';
 import Link from 'next/link';
 
@@ -7,6 +8,7 @@ import Link from 'next/link';
 const FIRST_MIX_YEAR = 2006;
 
 export default function Home({ mixes, firstYear }) {
+  const { superSelection } = getSiteMetaData();
   return (
     <Layout>
       <SEO
@@ -15,7 +17,12 @@ export default function Home({ mixes, firstYear }) {
       />
       <div>
         <div>
-          <Bio className="my-14" />
+          <Bio className="mt-14" />
+          <SuperSelection
+            className="my-14"
+            title={superSelection.title}
+            playlistId={superSelection.spotifyPlaylistId}
+          />
           {/* The hand-made covers are the content of this page. Each sits in a
           square slot that fills its grid column, and the whole cover is
           letterboxed inside it so no year's art is cropped. The year beneath carries the
