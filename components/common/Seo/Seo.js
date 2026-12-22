@@ -11,6 +11,8 @@ export function SEO({
   modifiedDate = '',
   slug = '',
   playlist = null,
+  imageAlt = '',
+  noindex = false,
 }) {
   const siteMetadata = getSiteMetaData();
 
@@ -36,11 +38,6 @@ export function SEO({
           publisher: {
             '@id': `${siteMetadata.siteUrl}/#organization`,
           },
-          potentialAction: {
-            '@type': 'SearchAction',
-            target: `${siteMetadata.siteUrl}/?s={search_term_string}`,
-            'query-input': 'required name=search_term_string',
-          },
         },
         // Organization schema
         {
@@ -48,9 +45,11 @@ export function SEO({
           '@id': `${siteMetadata.siteUrl}/#organization`,
           name: siteMetadata.title,
           url: siteMetadata.siteUrl,
+          // The site's own image, not the page's: a logo that changed with
+          // every mix page would describe a different organization on each.
           logo: {
             '@type': 'ImageObject',
-            url: metaImage,
+            url: `${siteMetadata.siteUrl}${siteMetadata.image}`,
           },
           sameAs: [
             `https://instagram.com/${siteMetadata.social.instagram}`,
@@ -123,54 +122,6 @@ export function SEO({
           },
         ],
       });
-    } else {
-      // Add FAQ schema for homepage
-      baseSchema['@graph'].push({
-        '@type': 'FAQPage',
-        '@id': `${siteMetadata.siteUrl}/#faq`,
-        mainEntity: [
-          {
-            '@type': 'Question',
-            name: 'What is Happy Birthday Baby Jesus?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Happy Birthday Baby Jesus is a curated collection of Christmas music playlists created annually since 2006 by Sir Lord Selector. Each year features a carefully selected mix of classic carols, modern hits, and hidden gems for the holiday season.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'How often are new Christmas playlists released?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'A new Christmas music playlist is released annually in December, just in time for the holiday season. Each mix represents a fresh selection of festive music curated for that year.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Can I listen to the playlists on Spotify?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Some of them. Where a year has a Spotify playlist, that mix page embeds it, and the years built from local audio play in the player on this site instead.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'What genres of Christmas music are featured?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Our Christmas playlists feature a diverse range of genres including traditional carols, indie Christmas songs, jazz interpretations, modern pop covers, classic holiday hits, and carefully selected hidden gems from various decades.',
-            },
-          },
-          {
-            '@type': 'Question',
-            name: 'Are the Christmas playlists free to listen to?',
-            acceptedAnswer: {
-              '@type': 'Answer',
-              text: 'Yes, all Christmas music playlists on Happy Birthday Baby Jesus are completely free to access and stream through Spotify or download where audio files are available.',
-            },
-          },
-        ],
-      });
     }
 
     return baseSchema;
@@ -181,7 +132,6 @@ export function SEO({
       {/* Basic Meta Tags */}
       <title>{pageTitle}</title>
       <meta name="description" content={metaDescription} />
-      <meta name="keywords" content={siteMetadata.keywords} />
       <link rel="canonical" href={pageUrl} />
 
       {/* Open Graph Tags */}
@@ -191,7 +141,7 @@ export function SEO({
       <meta property="og:description" content={metaDescription} />
       <meta property="og:url" content={pageUrl} />
       <meta property="og:image" content={metaImage} />
-      <meta property="og:image:alt" content={title || siteMetadata.title} />
+      <meta property="og:image:alt" content={imageAlt || title || siteMetadata.title} />
       <meta property="og:locale" content="en_US" />
 
       {/* Article-specific Open Graph */}
@@ -213,15 +163,17 @@ export function SEO({
       <meta name="twitter:title" content={pageTitle} />
       <meta name="twitter:description" content={metaDescription} />
       <meta name="twitter:image" content={metaImage} />
-      <meta name="twitter:image:alt" content={title || siteMetadata.title} />
+      <meta name="twitter:image:alt" content={imageAlt || title || siteMetadata.title} />
 
       {/* Additional SEO Meta Tags */}
       <meta
         name="robots"
-        content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+        content={
+          noindex
+            ? 'noindex, follow'
+            : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+        }
       />
-      <meta name="googlebot" content="index, follow" />
-      <meta name="language" content="English" />
       <meta name="author" content={siteMetadata.author.name} />
 
       {/* JSON-LD Structured Data */}
@@ -236,11 +188,7 @@ export function SEO({
 
       {/* Analytics - Plausible (privacy-friendly) */}
       {process.env.NODE_ENV === 'production' && (
-        <>
-          <script defer data-domain="hbbj.holiday" src="https://plausible.io/js/script.js" />
-          {/* Google Search Console Verification */}
-          <meta name="google-site-verification" content="your-verification-code-here" />
-        </>
+        <script defer data-domain="hbbj.holiday" src="https://plausible.io/js/script.js" />
       )}
     </Head>
   );
@@ -254,6 +202,8 @@ SEO.propTypes = {
   publishedDate: PropTypes.string,
   modifiedDate: PropTypes.string,
   slug: PropTypes.string,
+  imageAlt: PropTypes.string,
+  noindex: PropTypes.bool,
   playlist: PropTypes.arrayOf(
     PropTypes.shape({
       name: PropTypes.string,
@@ -262,14 +212,4 @@ SEO.propTypes = {
       artist: PropTypes.string,
     })
   ),
-};
-
-SEO.defaultProps = {
-  description: '',
-  image: '',
-  article: false,
-  publishedDate: '',
-  modifiedDate: '',
-  slug: '',
-  playlist: null,
 };

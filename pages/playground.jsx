@@ -15,7 +15,7 @@ export default function Playground() {
   if (process.env.NODE_ENV !== 'development') {
     return (
       <Layout>
-        <SEO title="Page Not Found" />
+        <SEO title="Page Not Found" noindex />
         <div className="text-center py-20">
           <h1 className="text-4xl font-bold text-light-blue mb-4">404</h1>
           <p className="text-cream text-opacity-90">

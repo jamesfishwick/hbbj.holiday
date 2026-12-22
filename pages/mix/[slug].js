@@ -17,6 +17,7 @@ import LinerNotes from '@components/common/LinerNotes/LinerNotes';
 import { extractMetadata } from '@utils/extractMetadata';
 import { extractLinerNotes } from '@utils/linerNotes';
 import { getPostBySlug, getPostsSlugs } from '@utils/mixes';
+import { mixDescription, mixTitle } from '@utils/seo';
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
 import ReactMarkdown from 'react-markdown/with-html';
@@ -42,8 +43,13 @@ export default function Post({ post, frontmatter, nextPost, previousPost }) {
   return (
     <Layout>
       <SEO
-        title={titleString}
-        description={frontmatter.description || post.excerpt}
+        title={mixTitle(titleString)}
+        description={mixDescription({
+          year: titleString,
+          description: frontmatter.description || post.excerpt,
+          playlist: post.playlist,
+        })}
+        imageAlt={`Happy Birthday Baby Jesus ${titleString} cover art`}
         article={true}
         publishedDate={frontmatter.date}
         modifiedDate={frontmatter.date}
