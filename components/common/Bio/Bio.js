@@ -44,9 +44,9 @@ export function Bio({ className }) {
       />
 
       <Image
-        className="flex-shrink-0 mb-4 sm:mb-0 sm:mr-4 rounded-full w-16 h-16 hover:scale-110 transition-transform duration-normal relative z-10 border-3 border-light-blue"
+        className="flex-shrink-0 mb-4 sm:mb-0 sm:mr-4 rounded-full w-16 h-16 object-cover hover:scale-110 transition-transform duration-normal relative z-10 border-3 border-light-blue"
         src={require('../../../content/assets/profile.png')}
-        alt="Profile"
+        alt={author.name}
         sizes="64px"
       />
 

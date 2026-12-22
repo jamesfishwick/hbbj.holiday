@@ -4,16 +4,16 @@ import { getSiteMetaData } from '@utils/helpers';
 import { getSortedMixes } from '@utils/mixes';
 import Link from 'next/link';
 
-// Fallback for the SEO year range when no mix carries a numeric title.
+// Fallback for the SEO first year when no mix carries a numeric title.
 const FIRST_MIX_YEAR = 2006;
 
-export default function Home({ mixes, yearRange, yearSpan }) {
+export default function Home({ mixes, firstYear }) {
   const { superSelection } = getSiteMetaData();
   return (
     <Layout>
       <SEO
-        title={`Best Christmas Music Playlists ${yearRange} | Curated Holiday Songs`}
-        description={`Stream the ultimate collection of Christmas music playlists from ${yearSpan}. Discover handpicked holiday hits, classic carols, indie Christmas songs, and hidden festive gems. Curated annually by Sir Lord Selector for the perfect seasonal soundtrack.`}
+        title={`Weird Christmas Mixes Since ${firstYear}`}
+        description={`A new Christmas mix every year since ${firstYear}. Punk, exotica, gospel, garage rock and private press funk. The weird and wonderful songs the radio won't play.`}
       />
       <div>
         <div>
@@ -78,21 +78,17 @@ export default function Home({ mixes, yearRange, yearSpan }) {
 export async function getStaticProps() {
   const mixes = await getSortedMixes();
 
-  // Derived from the mix titles so the SEO copy tracks new years without an edit.
-  // Depends on every mix being titled with its year, and a non-numeric title is
-  // skipped. Math.min of an empty list is Infinity, which would otherwise
-  // stringify straight into the page title.
+  // Derived from the mix titles, so the SEO copy follows the archive. Depends on
+  // every mix being titled with its year, and a non-numeric title is skipped.
+  // Math.min of an empty list is Infinity, which would otherwise stringify
+  // straight into the page title.
   const years = mixes.map((mix) => Number(mix.frontmatter.title)).filter(Number.isFinite);
-  const oldest = years.length ? Math.min(...years) : FIRST_MIX_YEAR;
-  const newest = years.length ? Math.max(...years) : FIRST_MIX_YEAR;
-  const yearRange = oldest === newest ? `${oldest}` : `${oldest}-${newest}`;
-  const yearSpan = oldest === newest ? `${oldest}` : `${oldest} to ${newest}`;
+  const firstYear = years.length ? Math.min(...years) : FIRST_MIX_YEAR;
 
   return {
     props: {
       mixes,
-      yearRange,
-      yearSpan,
+      firstYear,
     },
   };
 }
