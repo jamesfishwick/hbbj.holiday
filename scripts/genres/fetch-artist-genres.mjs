@@ -22,10 +22,14 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
+import { badgesForTracks, tracksFromFrontmatter, tracksFromM3u8 } from './lib/discogs.mjs';
 import { artistsFromFrontmatter, artistsFromM3u8, badgesForYear } from './lib/genres.mjs';
 
 const MIXES_DIR = 'content/mixes';
 const CACHE_PATH = 'content/artist-genres.json';
+// Filled by fetch-discogs-genres.mjs. Without it the badges come from
+// MusicBrainz alone, as they did before Discogs was added.
+const DISCOGS_CACHE_PATH = 'content/discogs-genres.json';
 const USER_AGENT = 'hbbj.holiday/1.0 ( https://hbbj.holiday )';
 
 // MusicBrainz asks for one request a second and throttles bursts harder than
@@ -101,6 +105,18 @@ function yearsWithArtists() {
   return out;
 }
 
+function tracksForYear(year) {
+  const m3u8 = path.join(MIXES_DIR, year, `${year}.m3u8`);
+  const md = path.join(MIXES_DIR, year, `${year}.md`);
+  const tracks = fs.existsSync(m3u8) ? tracksFromM3u8(fs.readFileSync(m3u8, 'utf8')) : [];
+  return tracks.length ? tracks : tracksFromFrontmatter(fs.readFileSync(md, 'utf8'));
+}
+
+function readDiscogsCache() {
+  if (!fs.existsSync(DISCOGS_CACHE_PATH)) return null;
+  return JSON.parse(fs.readFileSync(DISCOGS_CACHE_PATH, 'utf8'));
+}
+
 function writeFrontmatter(year, badges) {
   const p = path.join(MIXES_DIR, year, `${year}.md`);
   const src = fs.readFileSync(p, 'utf8');
@@ -144,9 +160,21 @@ async function main() {
   }
   if (failures) console.log(`  ${failures} lookup(s) did not complete and stay uncached`);
 
-  console.log('\nyear  artists  tagged  badges');
+  const discogs = readDiscogsCache();
+  console.log(
+    discogs ? '\nyear  tracks  tagged  mb  discogs  badges' : '\nyear  artists  tagged  badges'
+  );
   const plan = [];
   for (const [year, names] of years) {
+    if (discogs) {
+      const tracks = tracksForYear(year);
+      const { badges, covered, sources } = badgesForTracks(tracks, cache, discogs);
+      plan.push({ year, badges });
+      console.log(
+        `${year}  ${String(tracks.length).padStart(6)}  ${String(covered).padStart(6)}  ${String(sources.musicbrainz).padStart(2)}  ${String(sources.discogs).padStart(7)}  ${badges.join(' ') || '(none)'}`
+      );
+      continue;
+    }
     const { badges, covered } = badgesForYear(names, cache);
     plan.push({ year, badges });
     console.log(
