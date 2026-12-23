@@ -1,7 +1,7 @@
 {
   "playlistId": "6nrnyjwFedfBPcjJsdfuMR",
   "scorer": 2,
-  "matchedAt": "2026-12-15",
+  "matchedAt": "2026-12-23",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
   "matched": 19,
   "total": 26,
@@ -241,7 +241,7 @@
     {
       "index": 17,
       "source": {
-        "name": "I'll Make Everyday Christmas (For My Woman)",
+        "name": "I'll Make Every Day Christmas (For My Woman)",
         "artist": "Joe Tex"
       },
       "uri": "spotify:track:2UCj25jwl9h7ufeatR8qFC",
@@ -249,8 +249,8 @@
       "artist": "Joe Tex",
       "durationMs": 211533,
       "confidence": "exact",
-      "query": "track:\"I'll Make Everyday Christmas (For My Woman)\" artist:\"Joe Tex\"",
-      "score": 1.139
+      "query": "I'll Make Every Day Christmas (For My Woman) Joe Tex",
+      "score": 1.083
     },
     {
       "index": 18,
@@ -295,15 +295,15 @@
       "index": 21,
       "source": {
         "name": "Far Away Christmas Blues",
-        "artist": "Little Esther & Mel Walker with John Otis Orchestra"
+        "artist": "Little Esther & Mel Walker with Johnny Otis Orchestra"
       },
       "uri": "spotify:track:4XwZmWQbgA8GuwxdxLYf3Z",
       "name": "Far Away Christmas Blues",
       "artist": "Johnny Otis, Esther Phillips",
       "durationMs": 201760,
       "confidence": "exact",
-      "query": "Far Away Christmas Blues Little Esther & Mel Walker with John Otis Orchestra",
-      "score": 1
+      "query": "Far Away Christmas Blues Little Esther & Mel Walker with Johnny Otis Orchestra",
+      "score": 1.125
     },
     {
       "index": 22,
