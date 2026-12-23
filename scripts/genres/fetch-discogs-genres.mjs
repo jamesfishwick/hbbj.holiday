@@ -12,15 +12,18 @@
 // written by fetch-artist-genres.mjs, which reads this cache to fill the
 // tracks MusicBrainz cannot label.
 //
-// Discogs search needs a personal access token (Settings > Developers on
-// discogs.com), read from DISCOGS_TOKEN.
+// Discogs search needs credentials from Settings > Developers on discogs.com:
+// an application's consumer key and secret (DISCOGS_CONSUMER_KEY and
+// DISCOGS_CONSUMER_SECRET), or a personal access token (DISCOGS_TOKEN).
 
 import fs from 'node:fs';
 import path from 'node:path';
 
 import {
+  creditActs,
   pickRelease,
   primaryArtist,
+  searchTitle,
   trackKey,
   tracksFromFrontmatter,
   tracksFromM3u8,
@@ -80,23 +83,36 @@ function tracksByYear(only) {
 
 let nextAllowedAt = 0;
 
-async function search(token, params) {
+// A consumer key and secret go in the Authorization header. A personal token
+// goes in the query string, the form the maintained Python client sends.
+function credentials() {
+  const {
+    DISCOGS_CONSUMER_KEY: key,
+    DISCOGS_CONSUMER_SECRET: secret,
+    DISCOGS_TOKEN: token,
+  } = process.env;
+  if (key && secret) return { headers: { Authorization: `Discogs key=${key}, secret=${secret}` } };
+  if (token) return { query: { token } };
+  return null;
+}
+
+async function search(auth, params) {
   const url = new URL(SEARCH_URL);
-  for (const [k, v] of Object.entries({ ...params, type: 'release', per_page: '10' })) {
-    url.searchParams.set(k, v);
-  }
-  url.searchParams.set('token', token);
+  const query = { ...params, type: 'release', per_page: '10', ...auth.query };
+  for (const [k, v] of Object.entries(query)) url.searchParams.set(k, v);
   for (let attempt = 1; attempt <= MAX_RETRIES; attempt += 1) {
     const wait = nextAllowedAt - Date.now();
     if (wait > 0) await sleep(wait);
-    const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+    const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT, ...auth.headers } });
     const remaining = Number(res.headers.get('x-discogs-ratelimit-remaining'));
     // With the allowance spent, the next request waits out the window rather
     // than drawing a 429.
     nextAllowedAt = Date.now() + (remaining === 0 ? WINDOW_MS : MIN_SPACING_MS);
     if (res.ok) return { ok: true, results: (await res.json()).results ?? [] };
     if (res.status === 401) {
-      throw new Error('Discogs refused the token (HTTP 401); check DISCOGS_TOKEN');
+      throw new Error(
+        'Discogs refused the credentials (HTTP 401); check the DISCOGS_ values in .env'
+      );
     }
     if ((res.status === 429 || res.status >= 500) && attempt < MAX_RETRIES) {
       nextAllowedAt = Date.now() + WINDOW_MS;
@@ -107,16 +123,19 @@ async function search(token, params) {
   return { ok: false, error: 'retries exhausted' };
 }
 
-// The full credit is asked first. A compound credit can miss there, so the
-// lead act is tried next, and a track whose artist field never matches gets a
-// free-text query, which pickRelease still holds to the artist check.
-async function lookupTrack(token, track) {
-  const lead = primaryArtist(track.artist);
-  const attempts = [{ artist: track.artist, track: track.name }];
-  if (lead && lead !== track.artist) attempts.push({ artist: lead, track: track.name });
-  attempts.push({ q: `${lead} ${track.name}` });
+// The full credit is asked first. A compound credit can miss there, and
+// Discogs may file the record under any act in it, so each act is tried in
+// turn. A free-text query comes last, and pickRelease still holds whatever it
+// returns to the artist check.
+async function lookupTrack(auth, track) {
+  const title = searchTitle(track.name) || track.name;
+  const attempts = [{ artist: track.artist, track: title }];
+  for (const act of creditActs(track.artist)) {
+    if (act !== track.artist) attempts.push({ artist: act, track: title });
+  }
+  attempts.push({ q: `${primaryArtist(track.artist)} ${title}` });
   for (const params of attempts) {
-    const res = await search(token, params);
+    const res = await search(auth, params);
     if (!res.ok) return { looked: false, error: res.error };
     const release = pickRelease(track.artist, res.results);
     if (release) return { looked: true, query: params, release };
@@ -125,10 +144,11 @@ async function lookupTrack(token, track) {
 }
 
 async function main() {
-  const token = process.env.DISCOGS_TOKEN;
-  if (!token) {
-    console.error('DISCOGS_TOKEN is not set. Create a personal access token under');
-    console.error('Settings > Developers on discogs.com and add it to .env.');
+  const auth = credentials();
+  if (!auth) {
+    console.error('No Discogs credentials. Under Settings > Developers on discogs.com, either');
+    console.error('register an application and set DISCOGS_CONSUMER_KEY and');
+    console.error('DISCOGS_CONSUMER_SECRET, or generate a token and set DISCOGS_TOKEN, in .env.');
     process.exit(1);
   }
   const refetch = process.argv.includes('--refetch');
@@ -145,7 +165,7 @@ async function main() {
   let failures = 0;
   let found = 0;
   for (const [i, [key, track]] of missing.entries()) {
-    const entry = await lookupTrack(token, track);
+    const entry = await lookupTrack(auth, track);
     cache.tracks[key] = entry;
     if (!entry.looked) failures += 1;
     if (entry.release) found += 1;
