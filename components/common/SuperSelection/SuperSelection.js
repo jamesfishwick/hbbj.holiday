@@ -1,16 +1,8 @@
 import PropTypes from 'prop-types';
 import { SpotifyEmbed } from '../SpotifyEmbed';
 
-// Splits a trailing parenthetical off the title so it can be kept on one line.
-// A narrow screen otherwise breaks "(2006-2026)" at its hyphen.
-function splitTrailingParen(title) {
-  const m = /^(.*?)\s*(\([^()]*\))$/.exec(title);
-  return m ? [m[1], m[2]] : [title, null];
-}
-
 export function SuperSelection({ title, playlistId, className }) {
   if (!playlistId) return null;
-  const [name, range] = splitTrailingParen(title);
 
   return (
     <section
@@ -19,15 +11,9 @@ export function SuperSelection({ title, playlistId, className }) {
     >
       <h2
         id="super-selection-title"
-        className="font-festive text-4xl sm:text-5xl leading-none text-yellow-300"
+        className="font-festive text-2xl sm:text-4xl leading-none text-yellow-300"
       >
-        {name}
-        {range && (
-          <>
-            {' '}
-            <span className="whitespace-nowrap">{range}</span>
-          </>
-        )}
+        {title}
       </h2>
       <p className="mt-3 text-cream text-opacity-80">
         Every song from every mix that Spotify carries, oldest first, in one long playlist.{' '}

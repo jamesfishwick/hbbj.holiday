@@ -19,19 +19,6 @@ describe('SuperSelection', () => {
     );
   });
 
-  test('keeps a trailing year range together so it cannot break at the hyphen', () => {
-    render(
-      <SuperSelection
-        title="The Happy Birthday Baby Jesus Super-Selection (2006-2026)"
-        playlistId="abc123"
-      />
-    );
-    const heading = screen.getByRole('heading', {
-      name: 'The Happy Birthday Baby Jesus Super-Selection (2006-2026)',
-    });
-    expect(heading.querySelector('.whitespace-nowrap')).toHaveTextContent('(2006-2026)');
-  });
-
   test('renders nothing without a playlist id', () => {
     const { container } = render(<SuperSelection title="x" />);
     expect(container).toBeEmptyDOMElement();
