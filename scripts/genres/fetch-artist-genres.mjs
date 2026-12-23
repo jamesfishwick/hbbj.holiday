@@ -3,6 +3,7 @@
 //   node scripts/genres/fetch-artist-genres.mjs            # plan only
 //   node scripts/genres/fetch-artist-genres.mjs --write    # write frontmatter
 //   node scripts/genres/fetch-artist-genres.mjs --refetch  # ignore the cache
+//   node scripts/genres/fetch-artist-genres.mjs --cached-only  # no lookups
 //
 // Eleven of the eighteen years carry no badges, because extractMetadata reads
 // the description and the body, and only the recent years have liner notes long
@@ -132,6 +133,9 @@ function writeFrontmatter(year, badges) {
 async function main() {
   const write = process.argv.includes('--write');
   const refetch = process.argv.includes('--refetch');
+  // Plans and writes from the caches alone, so badges can be rebuilt while
+  // MusicBrainz is unreachable. Uncached artists simply contribute nothing.
+  const cachedOnly = process.argv.includes('--cached-only');
   const cache = readCache();
   if (cache.mapperVersion !== MAPPER_VERSION) {
     console.log(
@@ -141,7 +145,9 @@ async function main() {
 
   const years = yearsWithArtists();
   const wanted = [...new Set([...years.values()].flat())];
-  const missing = refetch ? wanted : wanted.filter((n) => !cache.artists[n]?.looked);
+  const uncached = wanted.filter((n) => !cache.artists[n]?.looked);
+  const missing = cachedOnly ? [] : refetch ? wanted : uncached;
+  if (cachedOnly && uncached.length) console.log(`${uncached.length} artist(s) uncached, skipped`);
   console.log(`${years.size} years, ${wanted.length} unique artists, ${missing.length} to look up`);
 
   let failures = 0;

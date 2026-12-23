@@ -2,10 +2,12 @@ import { describe, expect, test } from '@jest/globals';
 import {
   badgesForRelease,
   badgesForTracks,
+  creditActs,
   isVerifiedResult,
   pickRelease,
   primaryArtist,
   resultArtist,
+  searchTitle,
   trackKey,
   tracksFromFrontmatter,
   tracksFromM3u8,
@@ -40,6 +42,33 @@ describe('tracksFromFrontmatter', () => {
   });
 });
 
+describe('creditActs', () => {
+  test('lists each act, and each without a trailing orchestra', () => {
+    expect(creditActs('Little Esther & Mel Walker with Johnny Otis Orchestra')).toEqual([
+      'Little Esther',
+      'Mel Walker',
+      'Johnny Otis Orchestra',
+      'Johnny Otis',
+    ]);
+  });
+
+  test('strips "and his orchestra"', () => {
+    expect(creditActs('Lionel Hampton and His Orchestra')).toEqual([
+      'Lionel Hampton and His Orchestra',
+      'Lionel Hampton',
+    ]);
+  });
+});
+
+describe('searchTitle', () => {
+  test('drops bracketed parts of a title', () => {
+    expect(searchTitle("I'll Make Every Day Christmas (For My Woman)")).toBe(
+      "I'll Make Every Day Christmas"
+    );
+    expect(searchTitle('Song [Remastered]')).toBe('Song');
+  });
+});
+
 describe('primaryArtist', () => {
   test('takes the lead act of a compound credit', () => {
     expect(primaryArtist('Little Esther & Mel Walker with Johnny Otis Orchestra')).toBe(
@@ -65,18 +94,33 @@ describe('isVerifiedResult', () => {
     expect(isVerifiedResult('Little Esther & Mel Walker with Johnny Otis Orchestra', r)).toBe(true);
   });
 
+  test('a one-word lead act needs a second word of the credit to match', () => {
+    const asked = 'Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips';
+    expect(isVerifiedResult(asked, result('Dean Miller & Roger Miller - Old Toy Trains'))).toBe(
+      false
+    );
+    expect(isVerifiedResult(asked, result('Dean & Britta - Back Numbers'))).toBe(true);
+    expect(isVerifiedResult('Honey & The Bees', result('Honey And The Bees - Jing Jing'))).toBe(
+      true
+    );
+  });
+
+  test('a one-word artist with nothing else in the credit still matches', () => {
+    expect(isVerifiedResult('Carpenters', result('Carpenters - Christmas Portrait'))).toBe(true);
+  });
+
   test('ignores the "(2)" disambiguation suffix', () => {
     expect(resultArtist('Marcel (2) - Christmas')).toBe('Marcel');
     expect(isVerifiedResult('Marcel', result('Marcel (2) - Christmas'))).toBe(true);
   });
 
-  test('accepts a various-artists compilation', () => {
-    expect(isVerifiedResult('Joe Tex', result('Various - Soul Christmas'))).toBe(true);
+  test('never accepts a various-artists compilation', () => {
+    expect(isVerifiedResult('Joe Tex', result('Various - Soul Christmas'))).toBe(false);
   });
 });
 
 describe('pickRelease', () => {
-  test("prefers the artist's own release over a compilation", () => {
+  test('skips a various-artists sampler for the release itself', () => {
     const picked = pickRelease('Joe Tex', [
       result('Various - Soul Christmas', { id: 1, style: ['Soul'] }),
       result('Joe Tex - Christmas Single', { id: 2, style: ['Rhythm & Blues'] }),
@@ -84,9 +128,13 @@ describe('pickRelease', () => {
     expect(picked).toMatchObject({ id: 2, compilation: false, styles: ['Rhythm & Blues'] });
   });
 
-  test('falls back to a compilation and says so', () => {
+  test('a sampler alone is no match', () => {
+    expect(pickRelease('Joe Tex', [result('Various - Soul Christmas')])).toBeNull();
+  });
+
+  test("falls back to the artist's own best-of and says so", () => {
     const picked = pickRelease('Joe Tex', [
-      result('Various - Soul Christmas', { style: ['Soul'] }),
+      result('Joe Tex - Greatest Hits', { format: ['CD', 'Compilation'], style: ['Soul'] }),
     ]);
     expect(picked).toMatchObject({ compilation: true, styles: ['Soul'] });
   });
@@ -111,6 +159,18 @@ describe('badgesForRelease', () => {
 
   test('falls back to genres when no style maps', () => {
     expect(badgesForRelease({ styles: ['Vocal'], genres: ['Jazz'] })).toEqual(['JAZZ']);
+  });
+
+  test('a broad genre maps to one badge', () => {
+    expect(badgesForRelease({ styles: ['Holiday'], genres: ['Folk, World, & Country'] })).toEqual([
+      'FOLK',
+    ]);
+    expect(badgesForRelease({ styles: [], genres: ['Funk / Soul'] })).toEqual(['SOUL']);
+  });
+
+  test('a release filed under many genres gets no fallback badges', () => {
+    const genres = ['Jazz', 'Reggae', 'Funk / Soul', 'Blues', 'Folk, World, & Country'];
+    expect(badgesForRelease({ styles: ['Holiday'], genres })).toEqual([]);
   });
 
   test('a missing release has no badges', () => {
