@@ -17,7 +17,6 @@ export default function Home({ mixes, firstYear }) {
       />
       <div>
         <div>
-          <Bio className="mt-14" />
           <SuperSelection
             className="my-14"
             title={superSelection.title}
@@ -69,6 +68,7 @@ export default function Home({ mixes, firstYear }) {
               );
             })}
           </div>
+          <Bio className="mt-14" />
         </div>
       </div>
     </Layout>
