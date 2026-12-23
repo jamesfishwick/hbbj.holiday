@@ -4785,6 +4785,246 @@
       "looked": true,
       "matched": "Johnny Otis & His Orchestra",
       "tags": []
+    },
+    "Dreamliners, Cobra": {
+      "looked": true,
+      "matched": "The Dreamliners",
+      "tags": []
+    },
+    "Michèle Richard": {
+      "looked": true,
+      "matched": "Michèle Richard",
+      "tags": []
+    },
+    "Kishi Bashi": {
+      "looked": true,
+      "matched": "Kishi Bashi",
+      "tags": ["indie pop"]
+    },
+    "Vic Godard & The Subway Sect": {
+      "looked": true,
+      "matched": "Subway Sect",
+      "tags": ["punk", "british", "uk", "english", "classic pop and rock", "subway sect"]
+    },
+    "Superchunk": {
+      "looked": false,
+      "error": "HTTP 503",
+      "matched": null,
+      "tags": []
+    },
+    "Telstar Ponies": {
+      "looked": true,
+      "matched": "Telstar Ponies",
+      "tags": []
+    },
+    "Elastica": {
+      "looked": true,
+      "matched": "Elastica",
+      "tags": [
+        "britpop",
+        "indie rock",
+        "alternative rock",
+        "pop punk",
+        "rock",
+        "pop",
+        "punk",
+        "new wave",
+        "rock and indie",
+        "england"
+      ]
+    },
+    "Joan Jett & the Blackhearts": {
+      "looked": true,
+      "matched": "Joan Jett & The Blackhearts",
+      "tags": [
+        "rock",
+        "hard rock",
+        "punk",
+        "power pop",
+        "glam rock",
+        "female vocals",
+        "classic rock",
+        "album rock",
+        "arena rock",
+        "glam punk",
+        "rock & roll",
+        "contemporary pop/rock",
+        "classic pop and rock"
+      ]
+    },
+    "Limp": {
+      "looked": true,
+      "matched": "Limp Bizkit",
+      "tags": [
+        "nu metal",
+        "rapcore",
+        "rap metal",
+        "rap rock",
+        "alternative metal",
+        "rock",
+        "alternative rock",
+        "metal",
+        "nu-metal",
+        "american",
+        "seen live",
+        "crossover",
+        "hip hop",
+        "pop rock",
+        "pop and chart",
+        "2008 universal fire victim",
+        "hard alternative",
+        "rap",
+        "new metal",
+        "rock rap"
+      ]
+    },
+    "Glenn Phillips": {
+      "looked": true,
+      "matched": "Glen Phillips",
+      "tags": ["american", "usa", "américain", "ingénieur du son", "sound engineer"]
+    },
+    "Brook Benton": {
+      "looked": true,
+      "matched": "Brook Benton",
+      "tags": [
+        "soul",
+        "pop",
+        "southern soul",
+        "rhythm and blues",
+        "standards",
+        "traditional pop",
+        "r&b",
+        "country soul",
+        "rhythm & blues",
+        "funk",
+        "classic pop and rock"
+      ]
+    },
+    "Omni Gardens": {
+      "looked": true,
+      "matched": "Omni Gardens",
+      "tags": []
+    },
+    "和田 弘, マヒナスターズ": {
+      "looked": false,
+      "error": "HTTP 503",
+      "matched": null,
+      "tags": []
+    },
+    "Momus": {
+      "looked": false,
+      "error": "HTTP 503",
+      "matched": null,
+      "tags": []
+    },
+    "Karen Beth": {
+      "looked": true,
+      "matched": "Karen Beth",
+      "tags": []
+    },
+    "The Durutti Column": {
+      "looked": true,
+      "matched": "The Durutti Column",
+      "tags": [
+        "post-punk",
+        "art rock",
+        "post-rock",
+        "british",
+        "dream pop",
+        "ambient",
+        "neoclassicism",
+        "new age",
+        "english",
+        "factory records",
+        "the lost generation",
+        "uk",
+        "experimental rock",
+        "rock and indie"
+      ]
+    },
+    "Jake Thackray": {
+      "looked": true,
+      "matched": "Jake Thackray",
+      "tags": ["folk"]
+    },
+    "The Pop's": {
+      "looked": true,
+      "matched": "The Peace of People",
+      "tags": []
+    },
+    "The Divine Comedy": {
+      "looked": true,
+      "matched": "The Divine Comedy",
+      "tags": [
+        "chamber pop",
+        "baroque pop",
+        "indie rock",
+        "indie pop",
+        "art pop",
+        "rock",
+        "pop",
+        "irish",
+        "singer-songwriter",
+        "uk",
+        "cocktail nation",
+        "alternative rock",
+        "british",
+        "britannique",
+        "alternative",
+        "northern irish",
+        "rock and indie",
+        "singer/songwriter",
+        "northern ireland"
+      ]
+    },
+    "Montage": {
+      "looked": true,
+      "matched": "Montage Montage",
+      "tags": []
+    },
+    "The Monkees": {
+      "looked": true,
+      "matched": "The Monkees",
+      "tags": [
+        "pop",
+        "sunshine pop",
+        "rock",
+        "psychedelic pop",
+        "pop rock",
+        "country pop",
+        "bubblegum",
+        "film soundtrack",
+        "psychedelia",
+        "popular music",
+        "silly love songs",
+        "american",
+        "psychedelic rock",
+        "blues rock",
+        "baroque pop",
+        "rock and indie",
+        "pop/rock",
+        "bubblegum pop"
+      ]
+    },
+    "Folkal Point": {
+      "looked": true,
+      "matched": "Folkal Point",
+      "tags": ["contemporary folk"]
+    },
+    "Cochise": {
+      "looked": true,
+      "matched": "Cochise",
+      "tags": ["rap", "trap"]
+    },
+    "Madder Rose": {
+      "looked": true,
+      "matched": "Madder Rose",
+      "tags": ["rock and indie", "the lost generation"]
+    },
+    "Harold Steinbach": {
+      "looked": true,
+      "matched": "Harold Steinbach",
+      "tags": []
     }
   }
 }
