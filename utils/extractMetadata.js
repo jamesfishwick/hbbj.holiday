@@ -2,26 +2,28 @@ import { metadataConfig } from './metadataConfig.js';
 
 export const MAX_BADGES = 10;
 
-/**
- * Check if text contains any of the keywords
- */
-function containsKeyword(text, keywords) {
-  return keywords.some((keyword) => text.includes(keyword));
+// A keyword must stand as its own word, with an optional plural. A plain
+// substring test found HOUSE in "jailhouse", LIVE in "alive" and SURF in
+// "surfaced".
+function wordPattern(keyword) {
+  const escaped = keyword.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?<![a-z0-9])${escaped}s?(?![a-z0-9])`, 'i');
 }
 
-/**
- * Check if text contains any of the exclude keywords
- */
+function containsKeyword(text, keywords) {
+  return keywords.some((keyword) => wordPattern(keyword).test(text));
+}
+
 function containsExclude(text, excludeKeywords) {
   if (!excludeKeywords) return false;
-  return excludeKeywords.some((keyword) => text.includes(keyword));
+  return containsKeyword(text, excludeKeywords);
 }
 
 /**
- * Extract interesting metadata from mix descriptions and full content
- * Returns array of badge-worthy details, capped at MAX_BADGES
+ * Extract badge-worthy details from a mix's description, followed by the
+ * genres derived from its tracklist. Capped at MAX_BADGES.
  */
-export function extractMetadata(description, content = '', derivedGenres = []) {
+export function extractMetadata(description, derivedGenres = []) {
   // Frontmatter such as a bare `genres:` parses to null, which a default
   // parameter does not catch, and a stray string would spread into characters.
   const derived = Array.isArray(derivedGenres) ? derivedGenres : [];
@@ -30,11 +32,12 @@ export function extractMetadata(description, content = '', derivedGenres = []) {
   // have nothing for the keyword passes below to find.
   if (!description) return dedupe(derived).slice(0, MAX_BADGES);
 
+  // Only the description is scanned. The liner notes name labels, influences
+  // and other artists in passing, so any genre word anywhere in them became a
+  // badge for the whole mix. The tracklist's genres cover what the notes held.
   const badges = [];
-  const combinedText = `${description} ${content}`.toLowerCase();
   const lowerDesc = description.toLowerCase();
 
-  // Extract rarity markers from description only
   metadataConfig.rarity.forEach(({ keywords, badge }) => {
     if (containsKeyword(lowerDesc, keywords)) {
       badges.push(badge);
@@ -50,18 +53,16 @@ export function extractMetadata(description, content = '', derivedGenres = []) {
     }
   });
 
-  // Extract genres from combined text
   const genres = [];
-  metadataConfig.genres.forEach(({ keywords, badge }) => {
-    if (containsKeyword(combinedText, keywords)) {
+  metadataConfig.genres.forEach(({ keywords, exclude, badge }) => {
+    if (containsKeyword(lowerDesc, keywords) && !containsExclude(lowerDesc, exclude)) {
       genres.push(badge);
     }
   });
   badges.push(...genres);
 
-  // Extract recording metadata from combined text
   metadataConfig.recording.forEach(({ keywords, exclude, badge }) => {
-    if (containsKeyword(combinedText, keywords) && !containsExclude(combinedText, exclude)) {
+    if (containsKeyword(lowerDesc, keywords) && !containsExclude(lowerDesc, exclude)) {
       badges.push(badge);
     }
   });

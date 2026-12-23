@@ -15,7 +15,7 @@ const DENSE = [
 
 describe('extractMetadata', () => {
   test('returns at most MAX_BADGES badges', () => {
-    const badges = extractMetadata(DENSE, DENSE);
+    const badges = extractMetadata(DENSE);
 
     expect(badges.length).toBeLessThanOrEqual(MAX_BADGES);
     expect(MAX_BADGES).toBe(10);
@@ -24,19 +24,19 @@ describe('extractMetadata', () => {
   test('the dense fixture really does exceed the cap', () => {
     // Without this the cap assertion above could pass on a fixture that never
     // reaches the limit, which is how the old three-track test went vacuous.
-    const uncapped = extractMetadata(DENSE, DENSE);
+    const uncapped = extractMetadata(DENSE);
     expect(uncapped).toHaveLength(MAX_BADGES);
   });
 
   test('is deterministic, because a differing server and client render is a hydration mismatch', () => {
-    expect(extractMetadata(DENSE, DENSE)).toEqual(extractMetadata(DENSE, DENSE));
+    expect(extractMetadata(DENSE)).toEqual(extractMetadata(DENSE));
   });
 
   test('editing the description does not reshuffle unrelated badges', () => {
     // The cap used to be applied by a shuffle seeded on description.length, so
     // appending one character replaced the whole visible set.
-    const before = extractMetadata(DENSE, DENSE);
-    const after = extractMetadata(`${DENSE}.`, `${DENSE}.`);
+    const before = extractMetadata(DENSE);
+    const after = extractMetadata(`${DENSE}.`);
 
     expect(after).toEqual(before);
   });
@@ -53,30 +53,30 @@ describe('extractMetadata', () => {
   });
 
   test('returns an empty list for a missing description', () => {
-    expect(extractMetadata('', '')).toEqual([]);
+    expect(extractMetadata('')).toEqual([]);
     expect(extractMetadata(undefined)).toEqual([]);
   });
 
   test('derived genres show on a year whose description is bare', () => {
     // Eleven years have a description of "HBBJ 2006" and nothing to scrape, so
     // without the derived list they carry no badges at all.
-    expect(extractMetadata('HBBJ 2006', '', ['GOSPEL', 'DOO-WOP'])).toEqual(['GOSPEL', 'DOO-WOP']);
+    expect(extractMetadata('HBBJ 2006', ['GOSPEL', 'DOO-WOP'])).toEqual(['GOSPEL', 'DOO-WOP']);
   });
 
   test('derived genres show even when there is no description', () => {
-    expect(extractMetadata('', '', ['SURF'])).toEqual(['SURF']);
-    expect(extractMetadata(undefined, '', ['SURF'])).toEqual(['SURF']);
+    expect(extractMetadata('', ['SURF'])).toEqual(['SURF']);
+    expect(extractMetadata(undefined, ['SURF'])).toEqual(['SURF']);
   });
 
   test('a word somebody wrote outranks one derived from the tracklist', () => {
-    const out = extractMetadata('A punk Christmas', '', ['GOSPEL']);
+    const out = extractMetadata('A punk Christmas', ['GOSPEL']);
 
     expect(out[0]).toBe('PUNK');
     expect(out).toContain('GOSPEL');
   });
 
   test('a genre found in both places appears once', () => {
-    const out = extractMetadata('A punk Christmas', '', ['PUNK', 'SURF']);
+    const out = extractMetadata('A punk Christmas', ['PUNK', 'SURF']);
 
     expect(out.filter((b) => b === 'PUNK')).toHaveLength(1);
     expect(out).toContain('SURF');
@@ -95,7 +95,7 @@ describe('extractMetadata', () => {
       'REGGAE',
       'DISCO',
     ];
-    const out = extractMetadata('A punk and indie Christmas', '', derived);
+    const out = extractMetadata('A punk and indie Christmas', derived);
 
     expect(out).toHaveLength(MAX_BADGES);
     // The authored pair survives the truncation that drops the derived tail.
@@ -105,19 +105,39 @@ describe('extractMetadata', () => {
 
   test('a null or non-array derived list is ignored', () => {
     // A bare `genres:` in frontmatter parses to null.
-    expect(extractMetadata('HBBJ 2006', '', null)).toEqual([]);
-    expect(extractMetadata('A punk Christmas', '', null)).toEqual(
-      extractMetadata('A punk Christmas')
-    );
-    expect(extractMetadata('A punk Christmas', '', 'GOSPEL')).toEqual(
+    expect(extractMetadata('HBBJ 2006', null)).toEqual([]);
+    expect(extractMetadata('A punk Christmas', null)).toEqual(extractMetadata('A punk Christmas'));
+    expect(extractMetadata('A punk Christmas', 'GOSPEL')).toEqual(
       extractMetadata('A punk Christmas')
     );
   });
 
   test('passing no derived list behaves as before', () => {
-    expect(extractMetadata('A punk Christmas')).toEqual(
-      extractMetadata('A punk Christmas', '', [])
+    expect(extractMetadata('A punk Christmas')).toEqual(extractMetadata('A punk Christmas', []));
+  });
+
+  test('a keyword must be a whole word', () => {
+    // Each of these came from real liner notes as a substring match.
+    expect(extractMetadata('Recorded just after "Jailhouse Rock".')).not.toContain('HOUSE');
+    expect(extractMetadata('Released while he was alive.')).not.toContain('LIVE');
+    expect(extractMetadata('This take surfaced in 1998.')).not.toContain('SURF');
+    expect(extractMetadata('He rarely played it.')).not.toContain('RARE');
+  });
+
+  test('a whole-word keyword still matches its plural and hyphenated forms', () => {
+    expect(extractMetadata('Two synths and a drum machine.')).toContain('SYNTHS');
+    expect(extractMetadata('A post-punk single.')).toContain('PUNK');
+    expect(extractMetadata('R&B from Detroit.')).toContain('R&B');
+    expect(extractMetadata('A lounge act covering Louis Armstrong.')).toContain('COVER');
+    expect(extractMetadata('A 1977 private pressing.')).toContain('PRIVATE PRESS');
+    expect(extractMetadata('Surf instrumentalists from Tacoma.')).toContain('INSTRUMENTAL');
+  });
+
+  test('a house band or house pianist is not the genre', () => {
+    expect(extractMetadata("Birdland's house pianist on a Christmas record.")).not.toContain(
+      'HOUSE'
     );
+    expect(extractMetadata('A Chicago house 12-inch.')).toContain('HOUSE');
   });
 
   test('truncateDescription cuts on a word boundary and marks the cut', () => {
