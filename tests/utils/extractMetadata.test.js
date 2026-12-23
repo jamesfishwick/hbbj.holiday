@@ -18,7 +18,7 @@ describe('extractMetadata', () => {
     const badges = extractMetadata(DENSE, DENSE);
 
     expect(badges.length).toBeLessThanOrEqual(MAX_BADGES);
-    expect(MAX_BADGES).toBe(6);
+    expect(MAX_BADGES).toBe(10);
   });
 
   test('the dense fixture really does exceed the cap', () => {
@@ -83,7 +83,18 @@ describe('extractMetadata', () => {
   });
 
   test('derived genres cannot push the card past the cap', () => {
-    const derived = ['GOSPEL', 'SOUL', 'FUNK', 'BLUES', 'JAZZ', 'SURF', 'FOLK', 'COUNTRY'];
+    const derived = [
+      'GOSPEL',
+      'SOUL',
+      'FUNK',
+      'BLUES',
+      'JAZZ',
+      'SURF',
+      'FOLK',
+      'COUNTRY',
+      'REGGAE',
+      'DISCO',
+    ];
     const out = extractMetadata('A punk and indie Christmas', '', derived);
 
     expect(out).toHaveLength(MAX_BADGES);

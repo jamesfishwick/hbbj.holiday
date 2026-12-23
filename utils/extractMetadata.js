@@ -1,6 +1,6 @@
 import { metadataConfig } from './metadataConfig.js';
 
-export const MAX_BADGES = 6;
+export const MAX_BADGES = 10;
 
 /**
  * Check if text contains any of the keywords
@@ -19,7 +19,7 @@ function containsExclude(text, excludeKeywords) {
 
 /**
  * Extract interesting metadata from mix descriptions and full content
- * Returns array of badge-worthy details (capped at MAX_BADGES, seeded shuffle if more)
+ * Returns array of badge-worthy details, capped at MAX_BADGES
  */
 export function extractMetadata(description, content = '', derivedGenres = []) {
   // Frontmatter such as a bare `genres:` parses to null, which a default
@@ -72,11 +72,12 @@ export function extractMetadata(description, content = '', derivedGenres = []) {
   // its own words forward and drops the weakest derived ones off the end.
   badges.push(...derived);
 
-  // Past roughly half a dozen, badges stop labelling the mix and start competing
-  // with the description for attention. Keep the first few in metadataConfig
-  // order, which is the authored priority. A seeded shuffle used to pick them,
-  // but its seed was the description length, so editing one character of copy
-  // replaced every badge on the card.
+  // The cap leaves room for the tracklist's genres after the copy's keywords.
+  // At six, the liner notes alone filled every slot on every year, so the
+  // genres derived from the artists never showed. Keep the first ones in
+  // metadataConfig order, which is the authored priority. A seeded shuffle used
+  // to pick them, but its seed was the description length, so editing one
+  // character of copy replaced every badge on the card.
   return dedupe(badges).slice(0, MAX_BADGES);
 }
 
