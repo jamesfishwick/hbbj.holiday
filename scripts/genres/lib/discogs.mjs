@@ -2,7 +2,7 @@
 // rules, which decide whose genres label a track, are testable offline.
 
 import { splitTitle } from '../../../utils/mixes.mjs';
-import { badgesForTags, isVerified, normalizeName } from './genres.mjs';
+import { badgesForTags, isVerified, MAX_GENRES, normalizeName } from './genres.mjs';
 
 // Discogs files genres on releases, not artists, so the lookup is per track.
 // Every #EXTINF line goes through the splitTitle the site renders with, so the
@@ -180,7 +180,7 @@ export function badgesForTracks(tracks, mbCache, discogsCache, minTracks = 2) {
     .filter(([, n]) => n >= minTracks)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   return {
-    badges: ranked.slice(0, 6).map(([b]) => b),
+    badges: ranked.slice(0, MAX_GENRES).map(([b]) => b),
     ranked,
     covered: sources.musicbrainz + sources.discogs,
     sources,

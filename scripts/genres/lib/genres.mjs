@@ -73,6 +73,10 @@ export function badgesForTags(tags) {
   return out;
 }
 
+// Matches the site's MAX_BADGES. A shorter line cut genres that two or more
+// tracks earned, on years whose description left slots empty.
+export const MAX_GENRES = 10;
+
 // A badge earns its place by describing more than one record, which keeps a
 // single oddly tagged artist from labelling a whole year.
 export function badgesForYear(artistNames, cache, minArtists = 2) {
@@ -89,7 +93,7 @@ export function badgesForYear(artistNames, cache, minArtists = 2) {
   const ranked = [...counts.entries()]
     .filter(([, n]) => n >= minArtists)
     .sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  return { badges: ranked.slice(0, 6).map(([b]) => b), ranked, covered };
+  return { badges: ranked.slice(0, MAX_GENRES).map(([b]) => b), ranked, covered };
 }
 
 // The artist on every #EXTINF line, split by the same splitTitle the site renders
