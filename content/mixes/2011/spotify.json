@@ -1,6 +1,7 @@
 {
-  "playlistId": null,
-  "matchedAt": "2026-12-06",
+  "playlistId": "1BvlGkwRtI5vWy5RgSvg7e",
+  "scorer": 2,
+  "matchedAt": "2026-12-23",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
   "matched": 19,
   "total": 22,
@@ -26,14 +27,8 @@
         "artist": "He5"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:6lykpwGaoVgz4vbHfrlDwn",
-        "name": "White Christmas",
-        "artist": "Irving Berlin, Libera",
-        "durationMs": 228786
-      },
       "confidence": "missing",
-      "query": "White Christmas He5",
+      "query": null,
       "score": 0
     },
     {
@@ -57,14 +52,8 @@
         "artist": "Lalo Schifrin"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:5CQF7rXAK0cpqSoAvZ4n5I",
-        "name": "Joy To The World",
-        "artist": "for KING & COUNTRY",
-        "durationMs": 235879
-      },
       "confidence": "missing",
-      "query": "Joy To The World Lalo Schifrin",
+      "query": null,
       "score": 0
     },
     {
@@ -113,14 +102,14 @@
       "index": 7,
       "source": {
         "name": "Run Rudolph Run",
-        "artist": "Richards, Keith"
+        "artist": "Keith Richards"
       },
       "uri": "spotify:track:0wB9KBcgpWsDaHYgrY6gYQ",
       "name": "Run Rudolph Run",
       "artist": "Keith Richards",
       "durationMs": 194720,
       "confidence": "exact",
-      "query": "track:\"Run Rudolph Run\" artist:\"Richards, Keith\"",
+      "query": "track:\"Run Rudolph Run\" artist:\"Keith Richards\"",
       "score": 1.25
     },
     {
@@ -141,12 +130,12 @@
       "index": 9,
       "source": {
         "name": "Christmas Bop (version 2)",
-        "artist": "Bolan, Marc"
+        "artist": "Marc Bolan"
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Christmas Bop (version 2) Bolan, Marc",
-      "score": 0.25
+      "query": null,
+      "score": 0
     },
     {
       "index": 10,
@@ -266,13 +255,13 @@
         "name": "Please Come Home for Christmas",
         "artist": "The Uniques"
       },
-      "uri": "spotify:track:5xomq3dwtEWNJubfnAfeKv",
+      "uri": "spotify:track:4IMqHQ2s4cXy8Q1FA5I8gW",
       "name": "Please Come Home for Christmas",
-      "artist": "The Uniques",
-      "durationMs": 176439,
+      "artist": "Joe Stampley, The Uniques",
+      "durationMs": 172000,
       "confidence": "exact",
       "query": "track:\"Please Come Home for Christmas\" artist:\"The Uniques\"",
-      "score": 1
+      "score": 1.25
     },
     {
       "index": 19,
@@ -309,14 +298,12 @@
         "artist": "Charles T. Chapman"
       },
       "uri": "spotify:track:4VIiTeQmZ5WZMQVhQMsITT",
-      "confidence": "likely",
-      "query": "Silent Night Charles T. Chapman",
-      "score": 0.6,
       "name": "Silent Night",
       "artist": "Charles Brown",
-      "durationMs": 295160
+      "durationMs": 295160,
+      "confidence": "likely",
+      "query": "Silent Night Charles T. Chapman",
+      "score": 0.6
     }
-  ],
-  "scorer": 2,
-  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+  ]
 }

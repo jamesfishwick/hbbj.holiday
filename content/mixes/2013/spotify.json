@@ -1,6 +1,7 @@
 {
-  "playlistId": null,
-  "matchedAt": "2026-12-06",
+  "playlistId": "7BhZN6PB2kRO0OC7IFfl2Z",
+  "scorer": 2,
+  "matchedAt": "2026-12-23",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
   "matched": 15,
   "total": 23,
@@ -41,8 +42,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "It's Christmas Time Yo La Tengo",
-      "score": 0.25
+      "query": null,
+      "score": 0
     },
     {
       "index": 3,
@@ -52,8 +53,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Bethlehem Vigilantes Of Love",
-      "score": 0.333
+      "query": null,
+      "score": 0
     },
     {
       "index": 4,
@@ -76,14 +77,8 @@
         "artist": "The Blue Diamonds & Jack Bulterman Orchestra & Chorus"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:149nYuNSxKF3rPGpReOjtv",
-        "name": "Christmas Is Coming",
-        "artist": "Isac Solo Trio",
-        "durationMs": 184167
-      },
       "confidence": "missing",
-      "query": "Christmas Day Is Coming The Blue Diamonds & Jack Bulterman Orchestra & Chorus",
+      "query": null,
       "score": 0
     },
     {
@@ -93,14 +88,8 @@
         "artist": "Sy Mann with Jean-Jacques Perrey"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:6gCFYJafRU0DlDzXmB7rKF",
-        "name": "Jingle Bells",
-        "artist": "Dean Martin",
-        "durationMs": 141421
-      },
       "confidence": "missing",
-      "query": "Jingle Bells Sy Mann with Jean-Jacques Perrey",
+      "query": null,
       "score": 0
     },
     {
@@ -111,8 +100,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Free Christmas Johnny Marr and The Healers",
-      "score": 0.133
+      "query": null,
+      "score": 0
     },
     {
       "index": 8,
@@ -187,7 +176,7 @@
     {
       "index": 13,
       "source": {
-        "name": "14-Punch-Bowl-Full-of-Joy",
+        "name": "That Punchbowl Full of Joy",
         "artist": "Sonny Columbus & the Del Fuegos"
       },
       "uri": null,
@@ -203,8 +192,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Christmas Night Dwight Twilley",
-      "score": 0.267
+      "query": null,
+      "score": 0
     },
     {
       "index": 15,
@@ -226,10 +215,10 @@
         "name": "Merry Christmas",
         "artist": "The Cameos"
       },
-      "uri": "spotify:track:4Z4XZ5yu9ebE2ET6Ty49nu",
+      "uri": "spotify:track:6h8V4tkQQz1ZADin3GPZv2",
       "name": "Merry Christmas",
       "artist": "The Cameos",
-      "durationMs": 115093,
+      "durationMs": 115040,
       "confidence": "exact",
       "query": "track:\"Merry Christmas\" artist:\"The Cameos\"",
       "score": 1.25
@@ -266,17 +255,11 @@
       "index": 19,
       "source": {
         "name": "Le Cantique de Noël",
-        "artist": "Royksopp"
+        "artist": "Röyksopp"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:2WnkEW8F20IfnZjHToKh9V",
-        "name": "Cantique De Noël",
-        "artist": "Anthony Jacobus",
-        "durationMs": 228413
-      },
       "confidence": "missing",
-      "query": "Le Cantique de Noël Royksopp",
+      "query": null,
       "score": 0
     },
     {
@@ -321,7 +304,5 @@
       "query": "track:\"Gaudete\" artist:\"Steeleye Span\"",
       "score": 1.25
     }
-  ],
-  "scorer": 2,
-  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+  ]
 }

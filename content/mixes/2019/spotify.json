@@ -1,6 +1,7 @@
 {
-  "playlistId": null,
-  "matchedAt": "2026-12-06",
+  "playlistId": "52G8wxFzgvBeT0YIRIJZzK",
+  "scorer": 2,
+  "matchedAt": "2026-12-23",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
   "matched": 9,
   "total": 20,
@@ -12,34 +13,19 @@
         "artist": "Chilly Gonzales"
       },
       "uri": null,
-      "name": "White Christmas",
-      "artist": "Chilly Gonzales",
-      "durationMs": 143133,
       "confidence": "missing",
-      "query": "A Minor Key Christmas Medley Chilly Gonzales",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:7dGh1X8BZ5BGeF2d5QCwcy",
-        "name": "White Christmas",
-        "artist": "Chilly Gonzales",
-        "durationMs": 143133
-      }
+      "query": null,
+      "score": 0
     },
     {
       "index": 1,
       "source": {
-        "name": "Jólakotturinn (Christmas Cat)",
+        "name": "Jólakötturinn (Christmas Cat)",
         "artist": "Björk"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:3vEmpJQC2p8h0U3OiBufQm",
-        "name": "Army of Me",
-        "artist": "Björk",
-        "durationMs": 234333
-      },
       "confidence": "missing",
-      "query": "Jólakotturinn (Christmas Cat) Björk",
+      "query": null,
       "score": 0
     },
     {
@@ -64,8 +50,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Hooked On Christmas The Royal Philharmonic Orch. & David Arnold",
-      "score": 0.167
+      "query": null,
+      "score": 0
     },
     {
       "index": 4,
@@ -74,18 +60,9 @@
         "artist": "Rob Schwimmer"
       },
       "uri": null,
-      "name": "Chestnuts Roasting On An Open Fire / Rob Schwimmer",
-      "artist": "Various Artists",
-      "durationMs": 190573,
       "confidence": "missing",
-      "query": "Chestnuts Roasting On An Open Fire Rob Schwimmer",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:41OR6H6Hoa7YEau6LNbhdw",
-        "name": "Chestnuts Roasting On An Open Fire / Rob Schwimmer",
-        "artist": "Various Artists",
-        "durationMs": 190573
-      }
+      "query": null,
+      "score": 0
     },
     {
       "index": 5,
@@ -94,14 +71,8 @@
         "artist": "Amerigo Gazaway"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:1FqtnQf5n5KMWy3KCasMUn",
-        "name": "Blow Me",
-        "artist": "Funky Fella",
-        "durationMs": 130898
-      },
       "confidence": "missing",
-      "query": "Lil' Funky Drummer Boy Amerigo Gazaway",
+      "query": null,
       "score": 0
     },
     {
@@ -140,8 +111,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Christmas Time Jan Bradley",
-      "score": 0.167
+      "query": null,
+      "score": 0
     },
     {
       "index": 9,
@@ -165,8 +136,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Children Of Peace Robert Long, Unit Gloria",
-      "score": 0.2
+      "query": null,
+      "score": 0
     },
     {
       "index": 11,
@@ -175,18 +146,9 @@
         "artist": "I New Dada, Gianni Pettenati, The Motowns"
       },
       "uri": null,
-      "name": "White Christmas",
-      "artist": "Irving Berlin, Boston Pops Orchestra, Arthur Fiedler",
-      "durationMs": 203000,
       "confidence": "missing",
-      "query": "White Christmas I New Dada, Gianni Pettenati, The Motowns",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:16CUCqzVir1o0TPnDZRScr",
-        "name": "White Christmas",
-        "artist": "Irving Berlin, Boston Pops Orchestra, Arthur Fiedler",
-        "durationMs": 203000
-      }
+      "query": null,
+      "score": 0
     },
     {
       "index": 12,
@@ -210,8 +172,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Christmas Is Coming (for Shelter) Syd Kemp",
-      "score": 0.15
+      "query": null,
+      "score": 0
     },
     {
       "index": 14,
@@ -220,14 +182,8 @@
         "artist": "Luna"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:1C9H0W7PNwpvZGsWf5z99r",
-        "name": "Luna Inn",
-        "artist": "Nathan Hollis",
-        "durationMs": 124112
-      },
       "confidence": "missing",
-      "query": "Egg Nog (Remastered) Luna",
+      "query": null,
       "score": 0
     },
     {
@@ -248,17 +204,11 @@
       "index": 16,
       "source": {
         "name": "La Nuit",
-        "artist": "Superbravo:"
+        "artist": "Superbravo"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:2LmDUZ8rNNEkKiMJJosuEW",
-        "name": "La Nuit",
-        "artist": "Supernova",
-        "durationMs": 215535
-      },
       "confidence": "missing",
-      "query": "La Nuit Superbravo:",
+      "query": null,
       "score": 0
     },
     {
@@ -303,7 +253,5 @@
       "query": "track:\"Happy New Year Darling\" artist:\"Lonnie Johnson\"",
       "score": 1.25
     }
-  ],
-  "scorer": 2,
-  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+  ]
 }
