@@ -27,7 +27,7 @@ export default function Home({ mixes, firstYear }) {
           letterboxed inside it so no year's art is cropped. The year beneath carries the
           edition. */}
           <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-8">
-            {mixes.map(({ frontmatter: { title, description, genres }, slug, content }, index) => {
+            {mixes.map(({ frontmatter: { title, description, genres }, slug }, index) => {
               return (
                 <article key={slug} className="relative" aria-labelledby={`mix-title-${slug}`}>
                   <Link
@@ -55,7 +55,7 @@ export default function Home({ mixes, firstYear }) {
                     </h3>
 
                     <div className="mt-2 flex flex-wrap gap-2">
-                      {extractMetadata(description, content, genres).map((badge) => (
+                      {extractMetadata(description, genres).map((badge) => (
                         <MetadataBadge key={badge}>{badge}</MetadataBadge>
                       ))}
                     </div>
@@ -87,7 +87,9 @@ export async function getStaticProps() {
 
   return {
     props: {
-      mixes,
+      // The cards show only frontmatter, and each mix's liner notes would
+      // otherwise ship in this page's data for nothing.
+      mixes: mixes.map(({ content, ...mix }) => mix),
       firstYear,
     },
   };
