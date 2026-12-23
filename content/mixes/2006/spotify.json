@@ -1,8 +1,9 @@
 {
-  "playlistId": null,
-  "matchedAt": "2026-12-06",
+  "playlistId": "72b1Hl82F8xIFu5V4L1dKB",
+  "scorer": 2,
+  "matchedAt": "2026-12-23",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 18,
+  "matched": 19,
   "total": 27,
   "tracks": [
     {
@@ -23,18 +24,15 @@
       "index": 1,
       "source": {
         "name": "Welcome Christmas",
-        "artist": "Califone"
+        "artist": "Red Red Meat"
       },
-      "uri": null,
-      "candidate": {
-        "uri": "spotify:track:57JghfzHziZPcEBlpjTssG",
-        "name": "Welcome Christmas",
-        "artist": "Walk off the Earth",
-        "durationMs": 107964
-      },
-      "confidence": "missing",
-      "query": "Welcome Christmas Califone",
-      "score": 0
+      "uri": "spotify:track:3Yu5iEHWKvNjFM2iDsfFj5",
+      "name": "Welcome Christmas",
+      "artist": "Red Red Meat",
+      "durationMs": 141732,
+      "confidence": "exact",
+      "query": "track:\"Welcome Christmas\" artist:\"Red Red Meat\"",
+      "score": 1
     },
     {
       "index": 2,
@@ -71,18 +69,9 @@
         "artist": "Belle & Sebastian"
       },
       "uri": null,
-      "name": "Santa Claus Never Comes to the Ghetto",
-      "artist": "Yellowman",
-      "durationMs": 208426,
       "confidence": "missing",
-      "query": "Santa Claus, Go Straight to the Ghetto Belle & Sebastian",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:6jYst32bBytm0oBy5ceT7m",
-        "name": "Santa Claus Never Comes to the Ghetto",
-        "artist": "Yellowman",
-        "durationMs": 208426
-      }
+      "query": null,
+      "score": 0
     },
     {
       "index": 5,
@@ -203,18 +192,9 @@
         "artist": "Captain Sensible"
       },
       "uri": null,
-      "name": "One Christmas Catalogue",
-      "artist": "VH X RR",
-      "durationMs": 242000,
       "confidence": "missing",
-      "query": "One Christmas Catalogue Captain Sensible",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:6LlIjHDc2MUyMkiyjv79ig",
-        "name": "One Christmas Catalogue",
-        "artist": "VH X RR",
-        "durationMs": 242000
-      }
+      "query": null,
+      "score": 0
     },
     {
       "index": 14,
@@ -237,14 +217,8 @@
         "artist": "Erlend Oye"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:7FKUHiRzTxQu0IJHgI3Gxk",
-        "name": "Last Christmas",
-        "artist": "Ernest Noah",
-        "durationMs": 187317
-      },
       "confidence": "missing",
-      "query": "Last Christmas Erlend Oye",
+      "query": null,
       "score": 0
     },
     {
@@ -255,8 +229,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Sexy Christmas Baby Mine morphine",
-      "score": 0.2
+      "query": null,
+      "score": 0
     },
     {
       "index": 17,
@@ -294,8 +268,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Santa to the Moon Sonny Cole",
-      "score": 0.25
+      "query": null,
+      "score": 0
     },
     {
       "index": 20,
@@ -304,14 +278,8 @@
         "artist": "Troy Hess"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:1JqoMqbhfpPGIgBqLEDeE3",
-        "name": "Christmas Morning",
-        "artist": "TROY",
-        "durationMs": 172297
-      },
       "confidence": "missing",
-      "query": "Christmas on the Moon Troy Hess",
+      "query": null,
       "score": 0
     },
     {
@@ -335,14 +303,8 @@
         "artist": "The Tryfles"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:0aKUktm0u2VMJSKboCnUQA",
-        "name": "Gloria In Exelcis Deo",
-        "artist": "Jeroen Granneman",
-        "durationMs": 143881
-      },
       "confidence": "missing",
-      "query": "Gloria (In Excelsis Deo) The Tryfles",
+      "query": null,
       "score": 0
     },
     {
@@ -367,8 +329,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Thanks For Christmas The Three Wise Men (aka XTC)",
-      "score": 0.167
+      "query": null,
+      "score": 0
     },
     {
       "index": 25,
@@ -398,7 +360,5 @@
       "query": "track:\"Merry Christmas You Suckers\" artist:\"Paddy Roberts\"",
       "score": 0.9
     }
-  ],
-  "scorer": 2,
-  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+  ]
 }

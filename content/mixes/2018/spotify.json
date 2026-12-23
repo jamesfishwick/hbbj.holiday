@@ -1,8 +1,9 @@
 {
-  "playlistId": null,
-  "matchedAt": "2026-12-06",
+  "playlistId": "5Ocn31oMK9dPIO8iDVoG3n",
+  "scorer": 2,
+  "matchedAt": "2026-12-23",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 17,
+  "matched": 18,
   "total": 25,
   "tracks": [
     {
@@ -68,14 +69,8 @@
         "artist": "The New Adventures"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:0VrRA1aOLbAjUTvexOC5Zg",
-        "name": "Ave Maria",
-        "artist": "Public Domain, Cantores in Ecclesia, Dean Applegate",
-        "durationMs": 78760
-      },
       "confidence": "missing",
-      "query": "Ave Maria The New Adventures",
+      "query": null,
       "score": 0
     },
     {
@@ -170,8 +165,8 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "December Mourning The Crocodile Shop",
-      "score": 0.1
+      "query": null,
+      "score": 0
     },
     {
       "index": 12,
@@ -179,10 +174,10 @@
         "name": "Christmas Is Just Another Day",
         "artist": "Ernest Tubb"
       },
-      "uri": "spotify:track:3qdwssurJQqCDc1Ujzm5d9",
-      "name": "Christmas Is Just Another Day for Me",
-      "artist": "Ernest Tubb",
-      "durationMs": 163960,
+      "uri": "spotify:track:1kAre3Lkna2H4PRn9vkorW",
+      "name": "Christmas Is Just Another Day (For Me)",
+      "artist": "Ernest Tubb, Texas Troubadours",
+      "durationMs": 164866,
       "confidence": "exact",
       "query": "track:\"Christmas Is Just Another Day\" artist:\"Ernest Tubb\"",
       "score": 1.107
@@ -194,14 +189,8 @@
         "artist": "Screamin' Jay Hawkins"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:1YwoYPfhuZlLDbJUH1cKSi",
-        "name": "I Put a Spell on You",
-        "artist": "Screamin' Jay Hawkins",
-        "durationMs": 144360
-      },
       "confidence": "missing",
-      "query": "It's Christmas (A Time for Giving) Screamin' Jay Hawkins",
+      "query": null,
       "score": 0
     },
     {
@@ -225,14 +214,8 @@
         "artist": "Johnny Albino"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:0YfqNEJAThiWwfsMbGlRPQ",
-        "name": "Merry Christmas Baby",
-        "artist": "Hanson",
-        "durationMs": 193160
-      },
       "confidence": "missing",
-      "query": "Merry Christmas Boogaloo Johnny Albino",
+      "query": null,
       "score": 0
     },
     {
@@ -242,18 +225,9 @@
         "artist": "You"
       },
       "uri": null,
-      "name": "Here Comes Santa Claus",
-      "artist": "Jimmy Young",
-      "durationMs": 177493,
       "confidence": "missing",
-      "query": "track:\"Here Comes Santa Claus\" artist:\"You\"",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:0yTDUP561XKXrqgm53h0kG",
-        "name": "Here Comes Santa Claus",
-        "artist": "Jimmy Young",
-        "durationMs": 177493
-      }
+      "query": null,
+      "score": 0
     },
     {
       "index": 17,
@@ -315,21 +289,15 @@
       "index": 21,
       "source": {
         "name": "Run with the Fox",
-        "artist": "Yes"
+        "artist": "Chris Squire & Alan White"
       },
-      "uri": null,
+      "uri": "spotify:track:0wO0n8NnkCql2j4nFkFZJ2",
       "name": "Run With The Fox",
-      "artist": "Ulrik Arturén",
-      "durationMs": 253607,
-      "confidence": "missing",
-      "query": "Run with the Fox Yes",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:4N9SEqHO4V6EUjIR4kGP2q",
-        "name": "Run With The Fox",
-        "artist": "Ulrik Arturén",
-        "durationMs": 253607
-      }
+      "artist": "Chris Squire",
+      "durationMs": 250333,
+      "confidence": "exact",
+      "query": "Run with the Fox Chris Squire & Alan White",
+      "score": 1.25
     },
     {
       "index": 22,
@@ -363,17 +331,9 @@
         "artist": "Douglas Leedy"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:2v82qKOaelopct7BPxZePp",
-        "name": "Silent Night",
-        "artist": "Jo Stafford, The Lyn Murray Singers",
-        "durationMs": 182626
-      },
       "confidence": "missing",
-      "query": "Silent Night Douglas Leedy",
+      "query": null,
       "score": 0
     }
-  ],
-  "scorer": 2,
-  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+  ]
 }

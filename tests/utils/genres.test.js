@@ -5,6 +5,7 @@ import {
   badgesForTags,
   badgesForYear,
   isVerified,
+  MAX_GENRES,
   normalizeName,
 } from '../../scripts/genres/lib/genres.mjs';
 
@@ -80,10 +81,12 @@ describe('badgesForYear', () => {
     expect(badges).toEqual([]);
   });
 
-  test('caps at six badges and prefers the more frequent', () => {
+  test('caps at MAX_GENRES badges', () => {
     const artists = {};
     const names = [];
-    for (const genre of ['jazz', 'soul', 'funk', 'disco', 'punk', 'indie', 'folk']) {
+    const genres = ['jazz', 'soul', 'funk', 'disco', 'punk', 'indie', 'folk'];
+    genres.push('surf', 'reggae', 'garage', 'gospel');
+    for (const genre of genres) {
       for (const suffix of ['a', 'b']) {
         const name = `${genre}-${suffix}`;
         artists[name] = artist(name, [genre]);
@@ -91,8 +94,9 @@ describe('badgesForYear', () => {
       }
     }
     const { badges } = badgesForYear(names, { artists });
-    expect(badges).toHaveLength(6);
-    // Every badge maps back to a real genre tag; none of the seven is skipped
+    expect(MAX_GENRES).toBe(10);
+    expect(badges).toHaveLength(MAX_GENRES);
+    // Every badge maps back to a real genre tag; none of the eleven is skipped
     // spuriously, it is only truncated.
     expect(badges.every((b) => /^[A-Z&-]+$/.test(b))).toBe(true);
   });

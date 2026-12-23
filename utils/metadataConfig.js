@@ -4,7 +4,7 @@
  */
 
 export const metadataConfig = {
-  // Genre detection - searches combined description + content
+  // Genre detection - searches the description
   genres: [
     { keywords: ['punk'], badge: 'PUNK' },
     { keywords: ['indie'], badge: 'INDIE' },
@@ -25,7 +25,8 @@ export const metadataConfig = {
     { keywords: ['afrobeat'], badge: 'AFROBEAT' },
     { keywords: ['disco'], badge: 'DISCO' },
     { keywords: ['surf'], badge: 'SURF' },
-    { keywords: ['house'], badge: 'HOUSE' },
+    // A house band or house pianist is a club's resident act, not the genre.
+    { keywords: ['house'], exclude: ['house band', 'house pianist'], badge: 'HOUSE' },
     { keywords: ['techno'], badge: 'TECHNO' },
     { keywords: ['ambient'], badge: 'AMBIENT' },
     { keywords: ['drum and bass', 'drum & bass'], badge: 'DRUM & BASS' },
@@ -39,21 +40,21 @@ export const metadataConfig = {
     { keywords: ['new wave'], badge: 'NEW WAVE' },
     { keywords: ['bluegrass'], badge: 'BLUEGRASS' },
     { keywords: ['novelty'], badge: 'NOVELTY' },
-    { keywords: ['instrumental'], badge: 'INSTRUMENTAL' },
+    { keywords: ['instrumental', 'instrumentalist'], badge: 'INSTRUMENTAL' },
   ],
 
   // Rarity markers - searches description only
   rarity: [
     { keywords: ['rare', 'obscure'], badge: 'RARE' },
-    { keywords: ['private press', 'self-released'], badge: 'PRIVATE PRESS' },
+    { keywords: ['private press', 'private pressing', 'self-released'], badge: 'PRIVATE PRESS' },
     { keywords: ['vinyl only', 'vinyl-only'], badge: 'VINYL ONLY' },
     { keywords: ['unreleased'], badge: 'UNRELEASED' },
   ],
 
-  // Recording metadata - searches combined text
+  // Recording metadata - searches the description
   recording: [
     {
-      keywords: ['cover'],
+      keywords: ['cover', 'covering', 'covered'],
       exclude: ['album cover'],
       badge: 'COVER',
     },

@@ -1,6 +1,7 @@
 {
-  "playlistId": null,
-  "matchedAt": "2026-12-06",
+  "playlistId": "7xerwNmoweiQjYbmZpj1vM",
+  "scorer": 2,
+  "matchedAt": "2026-12-23",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
   "matched": 21,
   "total": 25,
@@ -12,14 +13,8 @@
         "artist": "Nico Muhly"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:0cVbF7gJjVjb8acJqjElsU",
-        "name": "Jesus Christ the Apple Tree",
-        "artist": "Elizabeth Poston, The Cambridge Singers, John Rutter",
-        "durationMs": 157480
-      },
       "confidence": "missing",
-      "query": "Jesus Christ the Apple Tree Nico Muhly",
+      "query": null,
       "score": 0
     },
     {
@@ -72,28 +67,22 @@
       },
       "uri": null,
       "confidence": "missing",
-      "query": "Christmas Keeps on Coming (Part 1) Johnny Acey & The Esquires LTD",
-      "score": 0.133
+      "query": null,
+      "score": 0
     },
     {
       "index": 5,
       "source": {
-        "name": "Soul Christmas",
+        "name": "The Christmas Song",
         "artist": "King Curtis"
       },
-      "uri": null,
+      "uri": "spotify:track:3P5kzNmmOn8198DnyHQYBN",
       "name": "The Christmas Song",
       "artist": "King Curtis",
       "durationMs": 190733,
-      "confidence": "missing",
-      "query": "Soul Christmas King Curtis",
-      "score": 0,
-      "candidate": {
-        "uri": "spotify:track:6Ujum7JsCPLVysGSAd2gGD",
-        "name": "The Christmas Song",
-        "artist": "King Curtis",
-        "durationMs": 190733
-      }
+      "confidence": "exact",
+      "query": "track:\"The Christmas Song\" artist:\"King Curtis\"",
+      "score": 1
     },
     {
       "index": 6,
@@ -130,14 +119,8 @@
         "artist": "The Woggles"
       },
       "uri": null,
-      "candidate": {
-        "uri": "spotify:track:0EwuAHdON2ma8UBa7Flpee",
-        "name": "I Saw Mommy Kissing Santa Claus",
-        "artist": "The Ronettes",
-        "durationMs": 161450
-      },
       "confidence": "missing",
-      "query": "Santa Claus The Woggles",
+      "query": null,
       "score": 0
     },
     {
@@ -272,13 +255,19 @@
         "name": "Dance of the Sugar Plum Fairy",
         "artist": "Etienne Charles"
       },
-      "uri": "spotify:track:4QTFU7BukoyDtyyemGPNCX",
-      "confidence": "promoted",
+      "uri": null,
+      "confidence": "rejected",
       "query": "Dance of the Sugar Plum Fairy Etienne Charles",
       "score": 0.35,
       "name": "Dance of the Sugar Plum Fairy",
       "artist": "Pyotr Ilyich Tchaikovsky, Lior Rosner, Scott Dunn, Royal Philharmonic Orchestra",
-      "durationMs": 124104
+      "durationMs": 124104,
+      "candidate": {
+        "uri": "spotify:track:4QTFU7BukoyDtyyemGPNCX",
+        "name": "Dance of the Sugar Plum Fairy",
+        "artist": "Pyotr Ilyich Tchaikovsky, Lior Rosner, Scott Dunn, Royal Philharmonic Orchestra",
+        "durationMs": 124104
+      }
     },
     {
       "index": 19,
@@ -364,7 +353,5 @@
       "query": "track:\"Earth: The Story So Far\" artist:\"Prefab Sprout\"",
       "score": 1.25
     }
-  ],
-  "scorer": 2,
-  "candidatesFrom": "offline rescore of the pre-MIN_HALF_OVERLAP search pass"
+  ]
 }

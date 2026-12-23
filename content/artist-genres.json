@@ -4609,6 +4609,182 @@
       "looked": true,
       "matched": "Benny Williams",
       "tags": []
+    },
+    "Red Red Meat": {
+      "looked": true,
+      "matched": "Red Red Meat",
+      "tags": ["pop", "indie rock", "alternative pop", "alternative/indie rock"]
+    },
+    "Cocteau Twins": {
+      "looked": true,
+      "matched": "Cocteau Twins",
+      "tags": [
+        "dream pop",
+        "ethereal wave",
+        "shoegaze",
+        "post-punk",
+        "gothic rock",
+        "4ad",
+        "scottish",
+        "british",
+        "dark wave",
+        "ambient techno",
+        "the lost generation",
+        "rock",
+        "electronic",
+        "ambient",
+        "uk",
+        "classic pop and rock"
+      ]
+    },
+    "Valerie Masters": {
+      "looked": true,
+      "matched": "Valerie Masters",
+      "tags": []
+    },
+    "Marianne Dissard & Amparo Sánchez": {
+      "looked": true,
+      "matched": "Marianne Dissard",
+      "tags": [
+        "chanson",
+        "americana",
+        "calexico",
+        "tucson",
+        "budo",
+        "giant sand",
+        "french",
+        "arizona",
+        "bk-one",
+        "joey burns",
+        "naïm amor",
+        "john convertino",
+        "sammy decoster",
+        "mickey raphael",
+        "howe gelb",
+        "christian ravaglioli",
+        "sergio mendoza",
+        "brian lopez",
+        "gabriel sullivan",
+        "chanson française",
+        "raphael mann",
+        "terry edwards",
+        "french chanson"
+      ]
+    },
+    "Keith Richards": {
+      "looked": true,
+      "matched": "Keith Richards",
+      "tags": ["rock"]
+    },
+    "Marc Bolan": {
+      "looked": true,
+      "matched": "Marc Bolan",
+      "tags": [
+        "rock",
+        "glam rock",
+        "british",
+        "psychedelic rock",
+        "protopunk",
+        "psychedelic folk",
+        "classic pop and rock",
+        "death by car crash"
+      ]
+    },
+    "The Dumbells (aka Roxy Music)": {
+      "looked": true,
+      "matched": "Roxy Music",
+      "tags": [
+        "glam rock",
+        "art rock",
+        "art pop",
+        "new romantic",
+        "sophisti-pop",
+        "rock",
+        "progressive rock",
+        "new wave",
+        "synth-pop",
+        "soft rock",
+        "pop rock",
+        "melancholia",
+        "new wave pop",
+        "new pop",
+        "british",
+        "uk",
+        "english",
+        "rock and indie"
+      ]
+    },
+    "Metal Mike, Alison & Julia": {
+      "looked": true,
+      "matched": "Metal Mike, Alison & Julia",
+      "tags": []
+    },
+    "Röyksopp": {
+      "looked": true,
+      "matched": "Röyksopp",
+      "tags": [
+        "electronic",
+        "downtempo",
+        "electronica",
+        "norwegian",
+        "synth-pop",
+        "electropop",
+        "trip hop",
+        "indietronica",
+        "synthpop",
+        "ambient",
+        "dance",
+        "house",
+        "chill-out",
+        "dance-pop",
+        "indie dance",
+        "ambient house",
+        "club",
+        "electro house",
+        "edm",
+        "dance and electronica",
+        "neo-synthpop",
+        "gratuitous swedish ø",
+        "european"
+      ]
+    },
+    "Chris Squire & Alan White": {
+      "looked": true,
+      "matched": "Chris Squire",
+      "tags": ["progressive rock", "classic pop and rock"]
+    },
+    "Superbravo": {
+      "looked": false,
+      "error": "HTTP 503",
+      "matched": null,
+      "tags": []
+    },
+    "Jackie Mittoo": {
+      "looked": true,
+      "matched": "Jackie Mittoo",
+      "tags": [
+        "reggae",
+        "rocksteady",
+        "ska",
+        "funk",
+        "easy listening",
+        "dub",
+        "roots reggae",
+        "hammond organ",
+        "jamaican ska",
+        "soul jazz",
+        "soul and reggae"
+      ]
+    },
+    "Raindeer Runners": {
+      "looked": true,
+      "matched": "Raindeer Runners",
+      "tags": []
+    },
+    "Little Esther & Mel Walker with Johnny Otis Orchestra": {
+      "looked": true,
+      "matched": "Johnny Otis & His Orchestra",
+      "tags": []
     }
   }
 }
