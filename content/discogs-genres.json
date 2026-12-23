@@ -1,0 +1,6124 @@
+{
+  "tracks": {
+    "\"All About\" - Linus van Pelt": {
+      "looked": true,
+      "release": null
+    },
+    "\"Eastern Syndicate\" - Lucy van Pelt": {
+      "looked": true,
+      "release": null
+    },
+    "\"Fair Share\" - Sally Brown": {
+      "looked": true,
+      "release": null
+    },
+    "\"Isn't There Anyone\" - Charlie Brown": {
+      "looked": true,
+      "release": null
+    },
+    "\"Playing Shepherd\" - Shermy": {
+      "looked": true,
+      "release": null
+    },
+    "\"Real Estate\" - Lucy van Pelt": {
+      "looked": true,
+      "release": null
+    },
+    "\"Wooden Trees\" - Linus van Pelt": {
+      "looked": true,
+      "release": null
+    },
+    "(I Want a) Rock and Roll Guitar - Johnny Preston": {
+      "looked": true,
+      "query": {
+        "artist": "Johnny Preston",
+        "track": "Rock and Roll Guitar"
+      },
+      "release": {
+        "id": 31274045,
+        "title": "Johnny Preston - New Baby For Christmas / (I Want A) Rock And Roll Guitar",
+        "year": "1960",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "(It's Gonna Be A) Lonely Christmas - The Orioles": {
+      "looked": true,
+      "query": {
+        "artist": "The Orioles",
+        "track": "Lonely Christmas"
+      },
+      "release": {
+        "id": 9480493,
+        "title": "The Orioles - What Are You Doing New Year's Eve",
+        "year": "1980",
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul"],
+        "styles": ["Doo Wop"]
+      }
+    },
+    "(We Wish You) A Protein Christmas - The Fall": {
+      "looked": true,
+      "query": {
+        "artist": "The Fall",
+        "track": "A Protein Christmas"
+      },
+      "release": {
+        "id": 31876699,
+        "title": "The Fall - (We Wish You) A Protein Christmas",
+        "year": "2003",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "2000 Miles - Pretenders": {
+      "looked": true,
+      "query": {
+        "artist": "Pretenders",
+        "track": "2000 Miles"
+      },
+      "release": {
+        "id": 17865073,
+        "title": "Pretenders* - 2000 Miles",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Rock"]
+      }
+    },
+    "A Merry Christmas Everybody - Slade": {
+      "looked": true,
+      "query": {
+        "artist": "Slade",
+        "track": "A Merry Christmas Everybody"
+      },
+      "release": {
+        "id": 14997970,
+        "title": "Slade - Raining In My Champagne",
+        "year": "2000",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Glam", "Classic Rock"]
+      }
+    },
+    "A Merry Jingle - The Greedies": {
+      "looked": true,
+      "query": {
+        "artist": "The Greedies",
+        "track": "A Merry Jingle"
+      },
+      "release": {
+        "id": 1910909,
+        "title": "The Greedies - A Merry Jingle",
+        "year": "1979",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Hard Rock", "Punk", "Holiday"]
+      }
+    },
+    "A Minor Key Christmas Medley - Chilly Gonzales": {
+      "looked": true,
+      "query": {
+        "artist": "Chilly Gonzales",
+        "track": "A Minor Key Christmas Medley"
+      },
+      "release": {
+        "id": 25127455,
+        "title": "Chilly Gonzales - Other People's Pieces",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Pop", "Classical"],
+        "styles": ["Modern"]
+      }
+    },
+    "A Spaceman Came Travelling - Chris de Burgh": {
+      "looked": true,
+      "query": {
+        "artist": "Chris de Burgh",
+        "track": "A Spaceman Came Travelling"
+      },
+      "release": {
+        "id": 10548360,
+        "title": "Chris de Burgh - A Spaceman Came Travelling",
+        "year": "1976",
+        "compilation": false,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": []
+      }
+    },
+    "A Working Man's Prayer - Arthur Prysock": {
+      "looked": true,
+      "query": {
+        "q": "Arthur Prysock A Working Man's Prayer"
+      },
+      "release": {
+        "id": 3401875,
+        "title": "Arthur Prysock - No More In Life / A Working Man's Prayer",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Jazz", "Funk / Soul"],
+        "styles": []
+      }
+    },
+    "Adios - Esquivel": {
+      "looked": true,
+      "query": {
+        "artist": "Esquivel",
+        "track": "Adios"
+      },
+      "release": {
+        "id": 9393626,
+        "title": "Esquivel And His Orchestra - Granada / Adios",
+        "year": "1958",
+        "compilation": false,
+        "genres": ["Jazz", "Latin"],
+        "styles": ["Big Band", "Easy Listening", "Space-Age"]
+      }
+    },
+    "All For Gloria - Elastica": {
+      "looked": true,
+      "query": {
+        "artist": "Elastica",
+        "track": "All For Gloria"
+      },
+      "release": {
+        "id": 33245556,
+        "title": "Elastica (2) - Weekend Swingers",
+        "year": "1996",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Britpop"]
+      }
+    },
+    "All I Want For Christmas (Is A Little Bit Of Music) - Huey \"Piano\" Smith & The Clowns": {
+      "looked": true,
+      "query": {
+        "artist": "Huey \"Piano\" Smith",
+        "track": "All I Want For Christmas"
+      },
+      "release": {
+        "id": 6081923,
+        "title": "Huey \"Piano\" Smith And The Clowns* - 'Twas The Night Before Christmas",
+        "year": "1998",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Rhythm & Blues", "Holiday"]
+      }
+    },
+    "All I Want For Christmas Is You - Holiday Party Version - Kishi Bashi": {
+      "looked": true,
+      "release": null
+    },
+    "All I Want for Christmas Is You - The Dollyrots": {
+      "looked": true,
+      "query": {
+        "artist": "The Dollyrots",
+        "track": "All I Want for Christmas Is You"
+      },
+      "release": {
+        "id": 35901802,
+        "title": "The Dollyrots - A Very Dollyrots Christmas",
+        "year": "2025",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Punk", "Holiday"]
+      }
+    },
+    "All I Want For Christmas Is You (Gayageum ver.) - Luna Lee": {
+      "looked": true,
+      "release": null
+    },
+    "Amazing Grace - Jeff Beck": {
+      "looked": true,
+      "query": {
+        "artist": "Jeff Beck",
+        "track": "Amazing Grace"
+      },
+      "release": {
+        "id": 22986047,
+        "title": "Jeff Beck - Great Rare Compilation Works Vol.4",
+        "year": "1999",
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "And the Angel Said Unto Them - David Axelrod": {
+      "looked": true,
+      "query": {
+        "artist": "David Axelrod",
+        "track": "And the Angel Said Unto Them"
+      },
+      "release": {
+        "id": 38543289,
+        "title": "David Axelrod - David Axelrod's Rock Interpretation Of Handel's Messiah",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Jazz", "Rock", "Funk / Soul"],
+        "styles": ["Psychedelic Rock", "Easy Listening"]
+      }
+    },
+    "Another Lonely Christmas - Prince": {
+      "looked": true,
+      "query": {
+        "artist": "Prince",
+        "track": "Another Lonely Christmas"
+      },
+      "release": {
+        "id": 3194579,
+        "title": "Prince - Christmas In Uptown",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul", "Pop"],
+        "styles": ["Funk"]
+      }
+    },
+    "Auld Lang Syne - Live at the Fillmore East, NY - 12/31/69 - 2nd Set - Jimi Hendrix": {
+      "looked": true,
+      "release": null
+    },
+    "Ave Maria - The New Adventures": {
+      "looked": true,
+      "query": {
+        "artist": "The New Adventures",
+        "track": "Ave Maria"
+      },
+      "release": {
+        "id": 27552450,
+        "title": "The New Adventures, You (66) - Big Beat X'Mas",
+        "year": "1973",
+        "compilation": false,
+        "genres": ["Jazz", "Rock", "Funk / Soul", "Pop"],
+        "styles": ["Jazz-Funk", "Jazz-Rock", "Psychedelic Rock", "Holiday"]
+      }
+    },
+    "baby jesus is nobody's baby now - Julia Jacklin": {
+      "looked": true,
+      "query": {
+        "artist": "Julia Jacklin",
+        "track": "baby jesus is nobody's baby now"
+      },
+      "release": {
+        "id": 29831530,
+        "title": "Julia Jacklin - Baby Jesus Is Nobody​’​s Baby Now",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Baby, It's Cold Outside - Pearl Bailey & Hot Lips Page": {
+      "looked": true,
+      "query": {
+        "artist": "Pearl Bailey",
+        "track": "Baby, It's Cold Outside"
+      },
+      "release": {
+        "id": 8042345,
+        "title": "Pearl Bailey - Personality",
+        "year": "2001",
+        "compilation": true,
+        "genres": ["Jazz"],
+        "styles": []
+      }
+    },
+    "Bethlehem - Vigilantes Of Love": {
+      "looked": true,
+      "query": {
+        "artist": "Vigilantes Of Love",
+        "track": "Bethlehem"
+      },
+      "release": {
+        "id": 15639011,
+        "title": "Vigilantes Of Love - But Not For Long ",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Black Christmas - Rose Graham": {
+      "looked": true,
+      "query": {
+        "artist": "Rose Graham",
+        "track": "Black Christmas"
+      },
+      "release": {
+        "id": 20708584,
+        "title": "Rose Graham - Black Christmas",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Blues"],
+        "styles": ["Funk"]
+      }
+    },
+    "Blue Christmas - Esquivel And His Orchestra": {
+      "looked": true,
+      "query": {
+        "artist": "Esquivel And His Orchestra",
+        "track": "Blue Christmas"
+      },
+      "release": {
+        "id": 12347626,
+        "title": "Esquivel & His Orchestra* - Complete 1954-1962 Recordings",
+        "year": "2017",
+        "compilation": true,
+        "genres": ["Jazz", "Latin"],
+        "styles": ["Easy Listening", "Latin Jazz", "Big Band", "Space-Age"]
+      }
+    },
+    "Blue Christmas - Joel Paterson": {
+      "looked": true,
+      "query": {
+        "artist": "Joel Paterson",
+        "track": "Blue Christmas"
+      },
+      "release": {
+        "id": 11298067,
+        "title": "Joel Paterson - Hi-Fi Christmas Guitar",
+        "year": "2017",
+        "compilation": false,
+        "genres": ["Rock", "Blues", "Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Blue Christmas - Sharon Van Etten": {
+      "looked": true,
+      "query": {
+        "artist": "Sharon Van Etten",
+        "track": "Blue Christmas"
+      },
+      "release": {
+        "id": 16202330,
+        "title": "Sharon Van Etten - Silent Night / Blue Christmas",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Rock", "Pop", "Folk, World, & Country"],
+        "styles": []
+      }
+    },
+    "Blues for Christmas - John Lee Hooker": {
+      "looked": true,
+      "query": {
+        "artist": "John Lee Hooker",
+        "track": "Blues for Christmas"
+      },
+      "release": {
+        "id": 3784590,
+        "title": "John Lee Hooker - Blues For Christmas",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Chicago Blues"]
+      }
+    },
+    "Bright, Bright the Holly Berries - Fred Waring and The Pennsylvanians": {
+      "looked": true,
+      "query": {
+        "artist": "Fred Waring and The Pennsylvanians",
+        "track": "Bright, Bright the Holly Berries"
+      },
+      "release": {
+        "id": 21190672,
+        "title": "Fred Waring & The Pennsylvanians - A Caroling We Go",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Classical", "Folk, World, & Country"],
+        "styles": ["Folk", "Holiday"]
+      }
+    },
+    "Candle Song 3 - Mojave 3": {
+      "looked": true,
+      "query": {
+        "artist": "Mojave 3",
+        "track": "Candle Song 3"
+      },
+      "release": {
+        "id": 447558,
+        "title": "Mojave 3 - Ask Me Tomorrow",
+        "year": "1996",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Folk Rock", "Indie Rock"]
+      }
+    },
+    "Carol of the Bells - The Bird and the Bee": {
+      "looked": true,
+      "query": {
+        "artist": "The Bird and the Bee",
+        "track": "Carol of the Bells"
+      },
+      "release": {
+        "id": 1421592,
+        "title": "The Bird And The Bee - Carol Of The Bells",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Rock", "Holiday"]
+      }
+    },
+    "Ce monde en bonbon - Paolo NoËl": {
+      "looked": true,
+      "query": {
+        "artist": "Paolo NoËl",
+        "track": "Ce monde en bonbon"
+      },
+      "release": {
+        "id": 34525825,
+        "title": "Paolo Noël - Bouchon Et Ses Écureuils Avec Paolo Noël",
+        "year": null,
+        "compilation": false,
+        "genres": ["Pop", "Children's"],
+        "styles": ["Vocal", "Holiday"]
+      }
+    },
+    "Chestnuts Roasting On An Open Fire - Rob Schwimmer": {
+      "looked": true,
+      "release": null
+    },
+    "Child's Christmas In Wales - John Cale": {
+      "looked": true,
+      "query": {
+        "artist": "John Cale",
+        "track": "Child's Christmas In Wales"
+      },
+      "release": {
+        "id": 15353310,
+        "title": "John Cale - Paris 1919",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Child's Christmas in Wales - Superchunk": {
+      "looked": true,
+      "query": {
+        "q": "Superchunk Child's Christmas in Wales"
+      },
+      "release": {
+        "id": 12809523,
+        "title": "Superchunk - Child's Christmas In Wales ",
+        "year": "2017",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock"]
+      }
+    },
+    "Children Go Where I Send Thee - Odetta": {
+      "looked": true,
+      "query": {
+        "artist": "Odetta",
+        "track": "Children Go Where I Send Thee"
+      },
+      "release": {
+        "id": 30579709,
+        "title": "Odetta - Christmas Spirituals",
+        "year": null,
+        "compilation": false,
+        "genres": ["Funk / Soul", "Folk, World, & Country"],
+        "styles": ["Gospel", "Rhythm & Blues", "Religious", "Soul", "Spirituals", "Holiday"]
+      }
+    },
+    "Children Go Where I Send Thee (Live) - Nick Lowe & Los Straitjackets": {
+      "looked": true,
+      "query": {
+        "artist": "Nick Lowe & Los Straitjackets",
+        "track": "Children Go Where I Send Thee"
+      },
+      "release": {
+        "id": 9463360,
+        "title": "Nick Lowe & Los Straitjackets - The Quality Holiday Revue Live",
+        "year": "2015",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Rock & Roll", "Holiday"]
+      }
+    },
+    "Children Of Peace - Robert Long, Unit Gloria": {
+      "looked": true,
+      "query": {
+        "artist": "Robert Long, Unit Gloria",
+        "track": "Children Of Peace"
+      },
+      "release": {
+        "id": 6606117,
+        "title": "Robert Long & Unit Gloria - The Best Of Robert Long & Unit Gloria",
+        "year": "1980",
+        "compilation": true,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "Christ Was Born On Christmas Morn - Frankie \"Halfpint\" Jaxon": {
+      "looked": true,
+      "release": null
+    },
+    "Christmas '83 - Centro-matic": {
+      "looked": true,
+      "query": {
+        "artist": "Centro-matic",
+        "track": "Christmas '83"
+      },
+      "release": {
+        "id": 4348792,
+        "title": "Centro-Matic, South San Gabriel - Eyas",
+        "year": "2010",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock"]
+      }
+    },
+    "Christmas (Baby Please Come Home) - Darlene Love": {
+      "looked": true,
+      "query": {
+        "artist": "Darlene Love",
+        "track": "Christmas"
+      },
+      "release": {
+        "id": 12577314,
+        "title": "Darlene Love - All Alone On Christmas ",
+        "year": "1992",
+        "compilation": false,
+        "genres": ["Rock", "Pop", "Stage & Screen"],
+        "styles": ["Soundtrack", "Pop Rock", "Holiday"]
+      }
+    },
+    "Christmas Ain't Christmas, New Years Ain't New Years Without The One You Love - O'Jays": {
+      "looked": true,
+      "query": {
+        "q": "O'Jays Christmas Ain't Christmas, New Years Ain't New Years Without The One You Love"
+      },
+      "release": {
+        "id": 2431217,
+        "title": "The O'Jays - Christmas Ain't Christmas New Years Ain't New Years Without The One You Love",
+        "year": "1975",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Christmas Blues - Ramsey Lewis Trio": {
+      "looked": true,
+      "query": {
+        "artist": "Ramsey Lewis Trio",
+        "track": "Christmas Blues"
+      },
+      "release": {
+        "id": 7935672,
+        "title": "Ramsey Lewis Trio* - Sound Of Christmas",
+        "year": "1962",
+        "compilation": false,
+        "genres": ["Jazz", "Folk, World, & Country"],
+        "styles": ["Soul-Jazz", "Holiday"]
+      }
+    },
+    "Christmas Bop (version 2) - Marc Bolan": {
+      "looked": true,
+      "query": {
+        "artist": "Marc Bolan",
+        "track": "Christmas Bop"
+      },
+      "release": {
+        "id": 2183409,
+        "title": "Marc Bolan & T. Rex - Christmas Bop",
+        "year": "1982",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Glam", "Holiday"]
+      }
+    },
+    "Christmas Calling - Valerie Masters": {
+      "looked": true,
+      "query": {
+        "artist": "Valerie Masters",
+        "track": "Christmas Calling"
+      },
+      "release": {
+        "id": 1992026,
+        "title": "Valerie Masters - Christmas Calling",
+        "year": "1964",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Christmas Card From A Hooker In Minneapolis - Tom Waits": {
+      "looked": true,
+      "query": {
+        "artist": "Tom Waits",
+        "track": "Christmas Card From A Hooker In Minneapolis"
+      },
+      "release": {
+        "id": 2582854,
+        "title": "Tom Waits - I'll Take New York",
+        "year": "1987",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Blues Rock", "Lounge"]
+      }
+    },
+    "Christmas Day - Detroit Junior": {
+      "looked": true,
+      "query": {
+        "artist": "Detroit Junior",
+        "track": "Christmas Day"
+      },
+      "release": {
+        "id": 5462514,
+        "title": "Detroit Junior - This Time Last Christmas",
+        "year": "1961",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Blues"],
+        "styles": ["Chicago Blues", "Holiday"]
+      }
+    },
+    "Christmas Day - Jim White": {
+      "looked": true,
+      "query": {
+        "artist": "Jim White",
+        "track": "Christmas Day"
+      },
+      "release": {
+        "id": 12959721,
+        "title": "Jim White - No Such Place",
+        "year": "2005",
+        "compilation": false,
+        "genres": ["Electronic", "Rock"],
+        "styles": ["Country Rock", "Trip Hop"]
+      }
+    },
+    "Christmas Day - Squeeze": {
+      "looked": true,
+      "query": {
+        "artist": "Squeeze",
+        "track": "Christmas Day"
+      },
+      "release": {
+        "id": 29834530,
+        "title": "Squeeze (2) - Christmas Day",
+        "year": "1979",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Rock", "Holiday"]
+      }
+    },
+    "Christmas Day Is Coming - The Blue Diamonds & Jack Bulterman Orchestra & Chorus": {
+      "looked": true,
+      "query": {
+        "artist": "The Blue Diamonds",
+        "track": "Christmas Day Is Coming"
+      },
+      "release": {
+        "id": 11645188,
+        "title": "The Blue Diamonds - Christmasday Is Coming",
+        "year": "1962",
+        "compilation": false,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": ["Holiday", "Indo-Pop"]
+      }
+    },
+    "Christmas Eve Can Kill You - Dawn McCarthy and Bonnie \"Prince\" Billy": {
+      "looked": true,
+      "query": {
+        "artist": "Dawn McCarthy",
+        "track": "Christmas Eve Can Kill You"
+      },
+      "release": {
+        "id": 4061908,
+        "title": "Dawn McCarthy & Bonnie 'Prince' Billy* - Christmas Eve Can Kill You",
+        "year": "2012",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Folk", "Honky Tonk", "Holiday"]
+      }
+    },
+    "Christmas Eve Can Kill You - Everly Brothers": {
+      "looked": true,
+      "query": {
+        "artist": "Everly Brothers",
+        "track": "Christmas Eve Can Kill You"
+      },
+      "release": {
+        "id": 8618496,
+        "title": "Everly Brothers - Stories We Can Tell",
+        "year": "1972",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Pop Rock", "Classic Rock"]
+      }
+    },
+    "Christmas for the Free - Argent": {
+      "looked": true,
+      "query": {
+        "artist": "Argent",
+        "track": "Christmas for the Free"
+      },
+      "release": {
+        "id": 8187220,
+        "title": "Argent - Christmas For The Free",
+        "year": "1973",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Classic Rock"]
+      }
+    },
+    "Christmas Here (Could Never Be Like That) - Wednesday Week": {
+      "looked": true,
+      "query": {
+        "artist": "Wednesday Week",
+        "track": "Christmas Here"
+      },
+      "release": {
+        "id": 20593906,
+        "title": "Wednesday Week - 3 Song Demo",
+        "year": "1984",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Rock"]
+      }
+    },
+    "Christmas in Jail - The Youngsters": {
+      "looked": true,
+      "query": {
+        "artist": "The Youngsters",
+        "track": "Christmas in Jail"
+      },
+      "release": {
+        "id": 34352146,
+        "title": "The Youngsters (4) - Dreamy Eyes / Christmas In Jail",
+        "year": "1956",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Doo Wop"]
+      }
+    },
+    "Christmas in Prison (Live) - John Prine": {
+      "looked": true,
+      "query": {
+        "artist": "John Prine",
+        "track": "Christmas in Prison"
+      },
+      "release": {
+        "id": 39396769,
+        "title": "John Prine - Hi-Five",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country", "Folk"]
+      }
+    },
+    "Christmas In Suburbia - Cleaners From Venus": {
+      "looked": true,
+      "query": {
+        "artist": "Cleaners From Venus",
+        "track": "Christmas In Suburbia"
+      },
+      "release": {
+        "id": 3607834,
+        "title": "The Cleaners From Venus* - Number Thirteen",
+        "year": "2012",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Lo-Fi", "Power Pop"]
+      }
+    },
+    "Christmas in the City - King Sun feat. D Moët": {
+      "looked": true,
+      "query": {
+        "artist": "King Sun",
+        "track": "Christmas in the City"
+      },
+      "release": {
+        "id": 3586502,
+        "title": "King Sun - XL",
+        "year": "2011",
+        "compilation": false,
+        "genres": ["Hip Hop"],
+        "styles": ["Conscious"]
+      }
+    },
+    "Christmas In the City - Marvin Gaye": {
+      "looked": true,
+      "query": {
+        "artist": "Marvin Gaye",
+        "track": "Christmas In the City"
+      },
+      "release": {
+        "id": 13382010,
+        "title": "Marvin Gaye - You're The Man",
+        "year": "2019",
+        "compilation": true,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul"]
+      }
+    },
+    "Christmas Is - Lou Rawls": {
+      "looked": true,
+      "query": {
+        "artist": "Lou Rawls",
+        "track": "Christmas Is"
+      },
+      "release": {
+        "id": 18829063,
+        "title": "Lou Rawls - Merry Christmas. Ho! Ho! Ho!",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Christmas Is Coming - Love Tractor": {
+      "looked": true,
+      "query": {
+        "artist": "Love Tractor",
+        "track": "Christmas Is Coming"
+      },
+      "release": {
+        "id": 27864228,
+        "title": "Love Tractor - Before And After Christmas",
+        "year": "2006",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Christmas Is Coming (for Shelter) - Syd Kemp": {
+      "looked": true,
+      "release": null
+    },
+    "Christmas Is for the Birds - Ira Ironstrings": {
+      "looked": true,
+      "query": {
+        "artist": "Ira Ironstrings",
+        "track": "Christmas Is for the Birds"
+      },
+      "release": {
+        "id": 24590228,
+        "title": "Ira Ironstrings - Deck Them Halls",
+        "year": "1959",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": ["Dixieland", "Holiday"]
+      }
+    },
+    "Christmas Is Just Another Day - Ernest Tubb": {
+      "looked": true,
+      "query": {
+        "artist": "Ernest Tubb",
+        "track": "Christmas Is Just Another Day"
+      },
+      "release": {
+        "id": 39097476,
+        "title": "Ernest Tubb - Christmas Is Just Another Day For Me / Rudolph The Red-Nosed Reindeer",
+        "year": "1961",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country", "Holiday"]
+      }
+    },
+    "Christmas is the Time to Be with Your Baby - Orchids": {
+      "looked": true,
+      "query": {
+        "artist": "Orchids",
+        "track": "Christmas is the Time to Be with Your Baby"
+      },
+      "release": {
+        "id": 10796635,
+        "title": "The Orchids (4) - It Doesn't Matter",
+        "year": "1964",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Pop"],
+        "styles": []
+      }
+    },
+    "Christmas Keeps on Coming (Part 1) - Johnny Acey & The Esquires LTD": {
+      "looked": true,
+      "query": {
+        "artist": "Johnny Acey",
+        "track": "Christmas Keeps on Coming"
+      },
+      "release": {
+        "id": 13967569,
+        "title": "Johnny Acey With Esquires Ltd. - Christmas Keeps On Coming",
+        "year": "1974",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Christmas Love - Rotary Connection": {
+      "looked": true,
+      "query": {
+        "artist": "Rotary Connection",
+        "track": "Christmas Love"
+      },
+      "release": {
+        "id": 32632260,
+        "title": "The Rotary Connection* - Peace",
+        "year": null,
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Psychedelic", "Holiday"]
+      }
+    },
+    "Christmas Man Blues - Bertha \"Chippie\" Hill": {
+      "looked": true,
+      "query": {
+        "artist": "Bertha \"Chippie\" Hill",
+        "track": "Christmas Man Blues"
+      },
+      "release": {
+        "id": 5419448,
+        "title": "Bertha \"Chippie\" Hill - Complete Recorded Works 1925-1929 In Chronological Order",
+        "year": "1994",
+        "compilation": true,
+        "genres": ["Jazz", "Blues"],
+        "styles": []
+      }
+    },
+    "Christmas Morning - 2018 master - Nikki Sudden, Johnny Fean, Simon Carmody": {
+      "looked": true,
+      "query": {
+        "q": "Nikki Sudden Christmas Morning - 2018 master"
+      },
+      "release": {
+        "id": 12100859,
+        "title": "Nikki Sudden • Johnny Fean • Simon Carmody - The Last Bandits In The World",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Christmas Morning Part I - Zebra": {
+      "looked": true,
+      "query": {
+        "artist": "Zebra",
+        "track": "Christmas Morning Part I"
+      },
+      "release": {
+        "id": 3271418,
+        "title": "Zebra (16) - Christmas Morning",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Funk", "Psychedelic"]
+      }
+    },
+    "Christmas Must Be Tonight - The Band": {
+      "looked": true,
+      "release": null
+    },
+    "Christmas Night - Dwight Twilley": {
+      "looked": true,
+      "query": {
+        "artist": "Dwight Twilley",
+        "track": "Christmas Night"
+      },
+      "release": {
+        "id": 8646941,
+        "title": "Dwight Twilley - Christmas Night",
+        "year": "2004",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Power Pop", "Holiday"]
+      }
+    },
+    "Christmas on Earth - Timelord - Momus": {
+      "looked": true,
+      "query": {
+        "q": "Momus Christmas on Earth - Timelord"
+      },
+      "release": {
+        "id": 1222214,
+        "title": "Momus - Timelord",
+        "year": "1993",
+        "compilation": false,
+        "genres": ["Electronic"],
+        "styles": ["House", "Synth-pop", "Ambient"]
+      }
+    },
+    "Christmas On My Mind - Hep Stars": {
+      "looked": true,
+      "query": {
+        "artist": "Hep Stars",
+        "track": "Christmas On My Mind"
+      },
+      "release": {
+        "id": 13402765,
+        "title": "Hep Stars* - Christmas On My Mind",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Novelty", "Holiday"]
+      }
+    },
+    "Christmas On Riverside Drive - August Darnell": {
+      "looked": true,
+      "query": {
+        "artist": "August Darnell",
+        "track": "Christmas On Riverside Drive"
+      },
+      "release": {
+        "id": 7024781,
+        "title": "August Darnell / The Waitresses - Christmas On Riverside Drive / Christmas Wrapping",
+        "year": "1981",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Christmas on the Moon - Troy Hess": {
+      "looked": true,
+      "query": {
+        "artist": "Troy Hess",
+        "track": "Christmas on the Moon"
+      },
+      "release": {
+        "id": 8711982,
+        "title": "Troy Hess - Christmas On The Moon / I Dreamed About Christmas Last Night",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country"]
+      }
+    },
+    "Christmas on TV - Chris Isaak": {
+      "looked": true,
+      "query": {
+        "artist": "Chris Isaak",
+        "track": "Christmas on TV"
+      },
+      "release": {
+        "id": 3944673,
+        "title": "Chris Isaak - Selections From Chris Isaak Christmas",
+        "year": "2004",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Vocal"]
+      }
+    },
+    "Christmas Present Blues - J. Reed": {
+      "looked": true,
+      "release": null
+    },
+    "Christmas Song - Arthur Lyman": {
+      "looked": true,
+      "query": {
+        "artist": "Arthur Lyman",
+        "track": "Christmas Song"
+      },
+      "release": {
+        "id": 11217749,
+        "title": "Arthur Lyman - Christmas In Hawaii",
+        "year": "1986",
+        "compilation": false,
+        "genres": ["Jazz", "Pop", "Folk, World, & Country"],
+        "styles": ["Easy Listening", "Pacific", "Hawaiian", "Holiday"]
+      }
+    },
+    "Christmas Spirit - The Wailers": {
+      "looked": true,
+      "query": {
+        "artist": "The Wailers",
+        "track": "Christmas Spirit"
+      },
+      "release": {
+        "id": 17503183,
+        "title": "Sonics* / Wailers* - Don't Believe In Christmas / Christmas Spirit?",
+        "year": "1965",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Garage Rock", "Holiday"]
+      }
+    },
+    "Christmas Time - Jan Bradley": {
+      "looked": true,
+      "query": {
+        "artist": "Jan Bradley",
+        "track": "Christmas Time"
+      },
+      "release": {
+        "id": 9862246,
+        "title": "Jan Bradley - Christmas Time",
+        "year": "1962",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Christmas Time - Sugar Minott": {
+      "looked": true,
+      "query": {
+        "artist": "Sugar Minott",
+        "track": "Christmas Time"
+      },
+      "release": {
+        "id": 881048,
+        "title": "Sugar Minott - Christmas Time",
+        "year": null,
+        "compilation": false,
+        "genres": ["Reggae"],
+        "styles": ["Roots Reggae", "Dub"]
+      }
+    },
+    "Christmas Time Again - Reuben Anderson": {
+      "looked": true,
+      "query": {
+        "q": "Reuben Anderson Christmas Time Again"
+      },
+      "release": {
+        "id": 11096534,
+        "title": "Reuben Anderson* / Desmond Tucker - Christmas Time Again / Oh Holy Night",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Reggae"],
+        "styles": ["Ska", "Reggae Gospel", "Holiday"]
+      }
+    },
+    "Christmas Time In Motor City - Was (Not Was)": {
+      "looked": true,
+      "query": {
+        "artist": "Was (Not Was)",
+        "track": "Christmas Time In Motor City"
+      },
+      "release": {
+        "id": 240534,
+        "title": "Was (Not Was) - Out Come The Freaks",
+        "year": "2004",
+        "compilation": false,
+        "genres": ["Electronic", "Rock"],
+        "styles": ["Disco"]
+      }
+    },
+    "Christmas Time Is Here - John Zorn": {
+      "looked": true,
+      "query": {
+        "artist": "John Zorn",
+        "track": "Christmas Time Is Here"
+      },
+      "release": {
+        "id": 32883204,
+        "title": "John Zorn, The Dreamers (7) - A Dreamers Christmas",
+        "year": "2024",
+        "compilation": false,
+        "genres": ["Jazz", "Rock"],
+        "styles": ["Easy Listening", "Holiday"]
+      }
+    },
+    "Christmas Time Is Here - Khruangbin": {
+      "looked": true,
+      "query": {
+        "artist": "Khruangbin",
+        "track": "Christmas Time Is Here"
+      },
+      "release": {
+        "id": 16157123,
+        "title": "Khruangbin - Christmas Time Is Here",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Jazz", "Funk / Soul", "Stage & Screen"],
+        "styles": ["Psychedelic", "Contemporary Jazz", "Funk", "Holiday"]
+      }
+    },
+    "Christmas Time Is Here - Mark Kozelek": {
+      "looked": true,
+      "query": {
+        "artist": "Mark Kozelek",
+        "track": "Christmas Time Is Here"
+      },
+      "release": {
+        "id": 6306432,
+        "title": "Mark Kozelek - Sings Christmas Carols",
+        "year": "2014",
+        "compilation": false,
+        "genres": ["Rock", "Folk, World, & Country"],
+        "styles": ["Acoustic", "Holiday"]
+      }
+    },
+    "Christmas Time Is Here - Steve Vai": {
+      "looked": true,
+      "query": {
+        "artist": "Steve Vai",
+        "track": "Christmas Time Is Here"
+      },
+      "release": {
+        "id": 3357096,
+        "title": "Steve Vai - The 7th Song: Enchanting Guitar Melodies - Archives Vol. 1",
+        "year": "2000",
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": ["Hard Rock"]
+      }
+    },
+    "Christmas Time Is Here (alternate vocal take) - Vince Guaraldi": {
+      "looked": true,
+      "query": {
+        "artist": "Vince Guaraldi",
+        "track": "Christmas Time Is Here"
+      },
+      "release": {
+        "id": 14909420,
+        "title": "Vince Guaraldi - A Charlie Brown Christmas",
+        "year": "1965",
+        "compilation": false,
+        "genres": ["Jazz", "Stage & Screen"],
+        "styles": ["Soundtrack", "Holiday"]
+      }
+    },
+    "Christmas Time is Here Again - Spoon": {
+      "looked": true,
+      "query": {
+        "artist": "Spoon",
+        "track": "Christmas Time is Here Again"
+      },
+      "release": {
+        "id": 25164502,
+        "title": "Spoon - Christmas Time (Is Here Again)",
+        "year": "2021",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Alternative Rock"]
+      }
+    },
+    "Christmas Time Is Here Again - The Flirtations": {
+      "looked": true,
+      "query": {
+        "artist": "The Flirtations",
+        "track": "Christmas Time Is Here Again"
+      },
+      "release": {
+        "id": 3364592,
+        "title": "The Flirtations - Nothing But A Heartache",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Christmas Tree On Fire - Holly Golightly": {
+      "looked": true,
+      "query": {
+        "artist": "Holly Golightly",
+        "track": "Christmas Tree On Fire"
+      },
+      "release": {
+        "id": 21370489,
+        "title": "Holly Golightly - Christmas Tree On Fire",
+        "year": "2006",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Country Rock", "Indie Rock", "Holiday"]
+      }
+    },
+    "Christmas Vacation - Descendents": {
+      "looked": true,
+      "query": {
+        "artist": "Descendents",
+        "track": "Christmas Vacation"
+      },
+      "release": {
+        "id": 26540540,
+        "title": "Descendents - I Don't Want To Grow Up",
+        "year": "2023",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Punk"]
+      }
+    },
+    "Christmas Vibes - Half Pint": {
+      "looked": true,
+      "release": null
+    },
+    "Christmas Was Better In The 80s - The Futureheads": {
+      "looked": true,
+      "query": {
+        "artist": "The Futureheads",
+        "track": "Christmas Was Better In The 80s"
+      },
+      "release": {
+        "id": 12790704,
+        "title": "The Futureheads - Christmas Was Better In The 80's",
+        "year": "2010",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Christmas Will Really Be Christmas - Black Pumas": {
+      "looked": true,
+      "query": {
+        "artist": "Black Pumas",
+        "track": "Christmas Will Really Be Christmas"
+      },
+      "release": {
+        "id": 16629741,
+        "title": "Black Pumas - Christmas Will Really Be Christmas",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Christmas Will Really Be Christmas - Lou Rawls": {
+      "looked": true,
+      "query": {
+        "artist": "Lou Rawls",
+        "track": "Christmas Will Really Be Christmas"
+      },
+      "release": {
+        "id": 18829063,
+        "title": "Lou Rawls - Merry Christmas. Ho! Ho! Ho!",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Christmas With The Hannons - The Divine Comedy": {
+      "looked": true,
+      "query": {
+        "artist": "The Divine Comedy",
+        "track": "Christmas With The Hannons"
+      },
+      "release": {
+        "id": 16198361,
+        "title": "The Divine Comedy - Liberation",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Indie Pop", "Art Rock", "Pop Rock"]
+      }
+    },
+    "Christmas Without Daddy - Loretta Lynn": {
+      "looked": true,
+      "query": {
+        "artist": "Loretta Lynn",
+        "track": "Christmas Without Daddy"
+      },
+      "release": {
+        "id": 24317483,
+        "title": "Loretta Lynn - Christmas Without Daddy / Country Christmas",
+        "year": "1973",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": []
+      }
+    },
+    "Christmas Wrapping - The Waitresses": {
+      "looked": true,
+      "query": {
+        "artist": "The Waitresses",
+        "track": "Christmas Wrapping"
+      },
+      "release": {
+        "id": 4049301,
+        "title": "The Waitresses - Christmas Wrapping",
+        "year": "1982",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["New Wave", "Pop Rock", "Holiday"]
+      }
+    },
+    "Christmas, Bring Us - The Grip Weeds": {
+      "looked": true,
+      "query": {
+        "artist": "The Grip Weeds",
+        "track": "Christmas, Bring Us"
+      },
+      "release": {
+        "id": 32033042,
+        "title": "The Grip Weeds - Under The Influence Of Christmas",
+        "year": "2023",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Psychedelic Rock"]
+      }
+    },
+    "Christmasland - The Spongetones": {
+      "looked": true,
+      "query": {
+        "artist": "The Spongetones",
+        "track": "Christmasland"
+      },
+      "release": {
+        "id": 5595397,
+        "title": "The Spongetones - Mersey Christmas",
+        "year": "2001",
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Indie Rock", "Power Pop", "Beat", "Holiday"]
+      }
+    },
+    "Cloches d'argent - Michèle Richard": {
+      "looked": true,
+      "query": {
+        "q": "Michèle Richard Cloches d'argent"
+      },
+      "release": {
+        "id": 7646290,
+        "title": "Michèle Richard - Noël Avec Michèle Richard",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Chanson", "Vocal", "Holiday"]
+      }
+    },
+    "Close Your Mouth (It's Christmas) - The Free Design": {
+      "looked": true,
+      "query": {
+        "artist": "The Free Design",
+        "track": "Close Your Mouth"
+      },
+      "release": {
+        "id": 4109276,
+        "title": "The Free Design - Close Your Mouth (It's Christmas) / Christmas Is The Day",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Vocal", "Holiday", "Pop Rock", "Baroque Pop"]
+      }
+    },
+    "Cold White Christmas - Casiotone for the Painfully Alone": {
+      "looked": true,
+      "query": {
+        "artist": "Casiotone for the Painfully Alone",
+        "track": "Cold White Christmas"
+      },
+      "release": {
+        "id": 16439940,
+        "title": "Casiotone For The Painfully Alone - Daytrotter Session - May 14, 2006",
+        "year": "2006",
+        "compilation": false,
+        "genres": ["Electronic", "Folk, World, & Country"],
+        "styles": ["Experimental", "Electro"]
+      }
+    },
+    "Coldest Night Of The Year (feat. Twice As Much) - Vashti Bunyan": {
+      "looked": true,
+      "query": {
+        "artist": "Vashti Bunyan",
+        "track": "Coldest Night Of The Year"
+      },
+      "release": {
+        "id": 1162785,
+        "title": "Vashti Bunyan - Some Things Just Stick In Your Mind (Singles And Demos 1964 To 1967)",
+        "year": "2007",
+        "compilation": true,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": ["Vocal", "Folk"]
+      }
+    },
+    "Comanche (Link Wray's Christmas) - Wild Billy Childish & The Musicians Of The British Empire": {
+      "looked": true,
+      "query": {
+        "artist": "Wild Billy Childish & The Musicians Of The British Empire",
+        "track": "Comanche"
+      },
+      "release": {
+        "id": 2327054,
+        "title": "Wild Billy Childish And The Musicians Of The British Empire* - Christmas 1979",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Garage Rock", "Punk", "Holiday"]
+      }
+    },
+    "Countdown To Christmas - Glam Chops": {
+      "looked": true,
+      "query": {
+        "artist": "Glam Chops",
+        "track": "Countdown To Christmas"
+      },
+      "release": {
+        "id": 16057078,
+        "title": "Glam Chops - Countdown To Christmas / Baby Jesus Was The First Glam Rocker",
+        "year": "2008",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Glam", "Holiday"]
+      }
+    },
+    "Cristo Redentor - Donald Byrd": {
+      "looked": true,
+      "query": {
+        "artist": "Donald Byrd",
+        "track": "Cristo Redentor"
+      },
+      "release": {
+        "id": 7384010,
+        "title": "Donald Byrd - Cristo Redentor / Elijah",
+        "year": "1963",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": ["Post Bop"]
+      }
+    },
+    "Cry Of A Tiny Babe (Live Version) - Bruce Cockburn with Lou Reed, Rosanne Cash & Rob Wasserman": {
+      "looked": true,
+      "query": {
+        "artist": "Bruce Cockburn",
+        "track": "Cry Of A Tiny Babe"
+      },
+      "release": {
+        "id": 3756898,
+        "title": "Bruce Cockburn - A Dream Like Mine",
+        "year": "1991",
+        "compilation": false,
+        "genres": ["Rock", "Folk, World, & Country"],
+        "styles": ["Folk Rock"]
+      }
+    },
+    "Dance of the Sugar Plum Fairy - Etienne Charles": {
+      "looked": true,
+      "query": {
+        "artist": "Etienne Charles",
+        "track": "Dance of the Sugar Plum Fairy"
+      },
+      "release": {
+        "id": 20647117,
+        "title": "Etienne Charles - Creole Christmas",
+        "year": "2015",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": ["Contemporary Jazz", "Holiday"]
+      }
+    },
+    "Dance of the Sugar Plum Fairy - Hal Mooney and his Orchestra": {
+      "looked": true,
+      "query": {
+        "artist": "Hal Mooney and his Orchestra",
+        "track": "Dance of the Sugar Plum Fairy"
+      },
+      "release": {
+        "id": 14454793,
+        "title": "Hal Mooney And His Orchestra - Ballet With A Beat",
+        "year": null,
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": []
+      }
+    },
+    "Dance Of The Sugar Plum Fairy - Woody Phillips": {
+      "looked": true,
+      "query": {
+        "artist": "Woody Phillips",
+        "track": "Dance Of The Sugar Plum Fairy"
+      },
+      "release": {
+        "id": 1239290,
+        "title": "Woody Phillips - A Toolbox Christmas",
+        "year": "1996",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Industrial", "Novelty", "Holiday"]
+      }
+    },
+    "Dans Des Mirlitons - R. Stevie Moore": {
+      "looked": true,
+      "release": null
+    },
+    "December Mourning - The Crocodile Shop": {
+      "looked": true,
+      "query": {
+        "q": "The Crocodile Shop December Mourning"
+      },
+      "release": {
+        "id": 4086822,
+        "title": "Crocodile Shop - Lullaby",
+        "year": "1988",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Garage Rock", "Psychedelic Rock"]
+      }
+    },
+    "December Skies - Steven Wilson": {
+      "looked": true,
+      "query": {
+        "artist": "Steven Wilson",
+        "track": "December Skies"
+      },
+      "release": {
+        "id": 32465829,
+        "title": "Steven Wilson - December Skies",
+        "year": "2024",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Art Rock", "Holiday"]
+      }
+    },
+    "Deck The Halls - Metal Mike, Alison & Julia": {
+      "looked": true,
+      "query": {
+        "artist": "Metal Mike, Alison & Julia",
+        "track": "Deck The Halls"
+      },
+      "release": {
+        "id": 10409253,
+        "title": "Metal Mike, Alison & Julia - Gnarly Xmas Single",
+        "year": "1991",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Punk"]
+      }
+    },
+    "Deck The Halls - The Moog Machine": {
+      "looked": true,
+      "query": {
+        "artist": "The Moog Machine",
+        "track": "Deck The Halls"
+      },
+      "release": {
+        "id": 32448921,
+        "title": "The Moog Machine - Christmas Becomes Electric",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Electronic", "Pop"],
+        "styles": ["Novelty", "Holiday"]
+      }
+    },
+    "Dig That Crazy Santa Claus - Oscar McLollie & His Honey Jumpers": {
+      "looked": true,
+      "query": {
+        "artist": "Oscar McLollie & His Honey Jumpers",
+        "track": "Dig That Crazy Santa Claus"
+      },
+      "release": {
+        "id": 13795224,
+        "title": "Oscar McLollie And His \"Honey Jumpers\"* - Dig That Crazy Santa Claus / God Gave Us Christmas",
+        "year": null,
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Rhythm & Blues", "Holiday"]
+      }
+    },
+    "Ding Dong Dandy Christmas - The Three Suns": {
+      "looked": true,
+      "query": {
+        "artist": "The Three Suns",
+        "track": "Ding Dong Dandy Christmas"
+      },
+      "release": {
+        "id": 4473556,
+        "title": "The Three Suns - A Ding Dong Dandy Christmas! Vol. I",
+        "year": "1960",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Vocal", "Holiday"]
+      }
+    },
+    "Disco Claus - THE BIONIC I": {
+      "looked": true,
+      "query": {
+        "artist": "THE BIONIC I",
+        "track": "Disco Claus"
+      },
+      "release": {
+        "id": 6545169,
+        "title": "The Bionic I - Disco Claus / Time Waits For No One",
+        "year": null,
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Disco"]
+      }
+    },
+    "Do You Know How Christmas Trees Are Grown? - Jackie Deshannon": {
+      "looked": true,
+      "query": {
+        "artist": "Jackie Deshannon",
+        "track": "Do You Know How Christmas Trees Are Grown?"
+      },
+      "release": {
+        "id": 3915395,
+        "title": "Jackie Deshannon - Christmas",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Donde Esta Santa Claus - 張露": {
+      "looked": true,
+      "query": {
+        "q": "張露 Donde Esta Santa Claus"
+      },
+      "release": {
+        "id": 8056714,
+        "title": "Chang Loo = 張露* - An Evening With Chang Loo + 蘋果花 ",
+        "year": "2015",
+        "compilation": true,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Vocal", "Mandopop", "Rock & Roll"]
+      }
+    },
+    "Driving Home for Xmas '95 - Saint Etienne": {
+      "looked": true,
+      "query": {
+        "q": "Saint Etienne Driving Home for Xmas '95"
+      },
+      "release": {
+        "id": 8511,
+        "title": "Saint Etienne - Xmas 95",
+        "year": "1995",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Indie Pop", "Holiday"]
+      }
+    },
+    "E Nasceu Jesus - The Pop's": {
+      "looked": true,
+      "query": {
+        "artist": "The Pop's",
+        "track": "E Nasceu Jesus"
+      },
+      "release": {
+        "id": 15105539,
+        "title": "The Pop's - Feliz Natal",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Latin", "Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Earth: The Story So Far - Prefab Sprout": {
+      "looked": true,
+      "query": {
+        "artist": "Prefab Sprout",
+        "track": "Earth: The Story So Far"
+      },
+      "release": {
+        "id": 1923543,
+        "title": "Prefab Sprout - Let's Change The World With Music",
+        "year": "2009",
+        "compilation": false,
+        "genres": ["Electronic", "Rock", "Pop"],
+        "styles": ["Pop Rock", "Synth-pop"]
+      }
+    },
+    "Egg Nog (Remastered) - Luna": {
+      "looked": true,
+      "query": {
+        "artist": "Luna",
+        "track": "Egg Nog"
+      },
+      "release": {
+        "id": 17447686,
+        "title": "Luna (5) - Time / Egg Nog",
+        "year": "1992",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Holiday"]
+      }
+    },
+    "Esta Navidad - Hector Lavoe & Willie Colon": {
+      "looked": true,
+      "query": {
+        "artist": "Hector Lavoe & Willie Colon",
+        "track": "Esta Navidad"
+      },
+      "release": {
+        "id": 22474901,
+        "title": "Willie Colón Canta: Héctor Lavoe* - Esta Navidad / Aires De Navidad",
+        "year": "1984",
+        "compilation": false,
+        "genres": ["Latin"],
+        "styles": ["Salsa", "Holiday"]
+      }
+    },
+    "Esta noche es Nochebuena - Los Chunguitos": {
+      "looked": true,
+      "query": {
+        "artist": "Los Chunguitos",
+        "track": "Esta noche es Nochebuena"
+      },
+      "release": {
+        "id": 33337388,
+        "title": "Bordon-4, Los Chunguitos, Azucar Moreno, Manuela (24) - Navidades Flamencas",
+        "year": "1984",
+        "compilation": false,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": ["Villancicos", "Flamenco"]
+      }
+    },
+    "Every Christmas We Know - Lois Lynn": {
+      "looked": true,
+      "query": {
+        "artist": "Lois Lynn",
+        "track": "Every Christmas We Know"
+      },
+      "release": {
+        "id": 10597393,
+        "title": "Lois Lynn - Every Christmas We Know / Lullaby, My Heart",
+        "year": "1956",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Vocal", "Holiday"]
+      }
+    },
+    "Every Day Is Christmas (When I'm Lovin' You) - Charles Bradley": {
+      "looked": true,
+      "release": null
+    },
+    "Exotic Night - Martin Denny": {
+      "looked": true,
+      "query": {
+        "artist": "Martin Denny",
+        "track": "Exotic Night"
+      },
+      "release": {
+        "id": 30628891,
+        "title": "Martin Denny - Exotica Classica (For Those In Love)",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Jazz", "Pop", "Folk, World, & Country"],
+        "styles": ["Easy Listening", "Pacific", "Exotica"]
+      }
+    },
+    "Fairy On The Christmas Tree - The Low Anthem": {
+      "looked": true,
+      "query": {
+        "artist": "The Low Anthem",
+        "track": "Fairy On The Christmas Tree"
+      },
+      "release": {
+        "id": 12982057,
+        "title": "The Low Anthem - Fairy On The Christmas Tree",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Far Away Christmas Blues - Little Esther & Mel Walker with Johnny Otis Orchestra": {
+      "looked": true,
+      "release": null
+    },
+    "Feliz Navi-Nada - El Vez": {
+      "looked": true,
+      "query": {
+        "artist": "El Vez",
+        "track": "Feliz Navi-Nada"
+      },
+      "release": {
+        "id": 15543173,
+        "title": "El Vez - Merry Mex-Mas For El Groovers",
+        "year": "1996",
+        "compilation": false,
+        "genres": ["Rock", "Latin"],
+        "styles": ["Parody", "Rockabilly", "Mariachi", "Holiday"]
+      }
+    },
+    "For Whom the Bell Tolls - Santa Claws and the Naughty But Nice Orchestra": {
+      "looked": true,
+      "query": {
+        "artist": "Santa Claws and the Naughty But Nice Orchestra",
+        "track": "For Whom the Bell Tolls"
+      },
+      "release": {
+        "id": 5667462,
+        "title": "Santa Claws And The Naughty But Nice Orchestra - ...And Christmas For All! The Holiday Tribute To Metallica",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Rock", "Classical"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Free Christmas - Johnny Marr and The Healers": {
+      "looked": true,
+      "query": {
+        "artist": "Johnny Marr",
+        "track": "Free Christmas"
+      },
+      "release": {
+        "id": 17727391,
+        "title": "Johnny Marr & The Healers (2) - Free Christmas",
+        "year": "2011",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Frosty The Snow Man - The Candy Store": {
+      "looked": true,
+      "query": {
+        "artist": "The Candy Store",
+        "track": "Frosty The Snow Man"
+      },
+      "release": {
+        "id": 10555821,
+        "title": "The Candy Store (2) - Turned On Christmas",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Psychedelic Rock", "Holiday"]
+      }
+    },
+    "Frosty the Snowman - Cocteau Twins": {
+      "looked": true,
+      "query": {
+        "artist": "Cocteau Twins",
+        "track": "Frosty the Snowman"
+      },
+      "release": {
+        "id": 173616,
+        "title": "Cocteau Twins - Snow",
+        "year": "1993",
+        "compilation": false,
+        "genres": ["Electronic", "Rock"],
+        "styles": ["Ethereal", "Pop Rock", "Downtempo", "Holiday"]
+      }
+    },
+    "Frosty the Snowman - Man or Astroman?": {
+      "looked": true,
+      "query": {
+        "q": "Man or Astroman? Frosty the Snowman"
+      },
+      "release": {
+        "id": 10936655,
+        "title": "Various, Man Or Astro-Man? - Inside The Vault Of Mr Astro",
+        "year": null,
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": ["Surf"]
+      }
+    },
+    "Frosty's Beach Party - Barbary Coasters": {
+      "looked": true,
+      "query": {
+        "q": "Barbary Coasters Frosty's Beach Party"
+      },
+      "release": {
+        "id": 3044418,
+        "title": "The Barbary Coasters - Hark! Tidings Of Barbary Joy",
+        "year": "2008",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Beat", "Novelty", "Holiday"]
+      }
+    },
+    "Funky Christmas feat. Big Freedia - Too Many Zooz": {
+      "looked": true,
+      "release": null
+    },
+    "Gaudete - Steeleye Span": {
+      "looked": true,
+      "query": {
+        "artist": "Steeleye Span",
+        "track": "Gaudete"
+      },
+      "release": {
+        "id": 2691668,
+        "title": "Steeleye Span - Gaudete",
+        "year": "1972",
+        "compilation": false,
+        "genres": ["Classical", "Folk, World, & Country"],
+        "styles": ["Early"]
+      }
+    },
+    "Get Down Santa - The Jive Turkeys": {
+      "looked": true,
+      "query": {
+        "artist": "The Jive Turkeys",
+        "track": "Get Down Santa"
+      },
+      "release": {
+        "id": 9381180,
+        "title": "The Jive Turkeys - Get Down Santa / Funky Jesus",
+        "year": "2016",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Gettin Down For Xmas - Milly & Silly": {
+      "looked": true,
+      "release": null
+    },
+    "Ghost of Christmas - Manic Street Preachers": {
+      "looked": true,
+      "query": {
+        "artist": "Manic Street Preachers",
+        "track": "Ghost of Christmas"
+      },
+      "release": {
+        "id": 13126207,
+        "title": "Manic Street Preachers - The Ghost Of Christmas",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Giddy Up - The Dumbells (aka Roxy Music)": {
+      "looked": true,
+      "release": null
+    },
+    "Gift X-change - Calexico": {
+      "looked": true,
+      "query": {
+        "artist": "Calexico",
+        "track": "Gift X-change"
+      },
+      "release": {
+        "id": 3639497,
+        "title": "Calexico - Aerocalexico",
+        "year": "2012",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Folk Rock", "Acoustic"]
+      }
+    },
+    "Glammy Little Christmas - The Cleaners From Venus": {
+      "looked": true,
+      "query": {
+        "q": "The Cleaners From Venus Glammy Little Christmas"
+      },
+      "release": {
+        "id": 7501783,
+        "title": "Cleaners From Venus - Rose Of The Lanes",
+        "year": "2015",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Psychedelic Rock", "Lo-Fi"]
+      }
+    },
+    "Gloria (In Excelsis Deo) - The Tryfles": {
+      "looked": true,
+      "release": null
+    },
+    "God Is My Santa Claus - Hank Snow": {
+      "looked": true,
+      "query": {
+        "artist": "Hank Snow",
+        "track": "God Is My Santa Claus"
+      },
+      "release": {
+        "id": 5078670,
+        "title": "Hank Snow - The Christmas Cannonball",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "God Rest Ye Merry Gentlemen - Jethro Tull": {
+      "looked": true,
+      "query": {
+        "artist": "Jethro Tull",
+        "track": "God Rest Ye Merry Gentlemen"
+      },
+      "release": {
+        "id": 12755265,
+        "title": "Jethro Tull - 3 Track Radio Sampler",
+        "year": "2003",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "God Rest Ye Merry Gentlemen - Jimmy Smith": {
+      "looked": true,
+      "query": {
+        "artist": "Jimmy Smith",
+        "track": "God Rest Ye Merry Gentlemen"
+      },
+      "release": {
+        "id": 5109721,
+        "title": "The Incredible Jimmy Smith* - Christmas '64",
+        "year": "2005",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": ["Holiday"]
+      }
+    },
+    "God Rest Ye Merry Gentlemen - Marcel": {
+      "looked": true,
+      "release": null
+    },
+    "God Rest Ye Merry Gentlemen - Smokey Robinson & the Miracles": {
+      "looked": true,
+      "query": {
+        "artist": "the Miracles",
+        "track": "God Rest Ye Merry Gentlemen"
+      },
+      "release": {
+        "id": 7383430,
+        "title": "Smokey Robinson & The Miracles* - The Season For Miracles",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "God Rest Ye Merry Gentlemen Fantasy - John Fahey": {
+      "looked": true,
+      "query": {
+        "artist": "John Fahey",
+        "track": "God Rest Ye Merry Gentlemen Fantasy"
+      },
+      "release": {
+        "id": 11952532,
+        "title": "John Fahey - Christmas With John Fahey",
+        "year": "1994",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Folk", "Holiday"]
+      }
+    },
+    "Got Something for You - Best Coast, Wavves": {
+      "looked": true,
+      "release": null
+    },
+    "Gotta Get Lucky For Xmas - Johnny Rabb": {
+      "looked": true,
+      "release": null
+    },
+    "Groovy Christmas & New Year - Pee Pee Dynamite": {
+      "looked": true,
+      "release": null
+    },
+    "Happy Birthday Jesus - Sam Sweetsinger Bell": {
+      "looked": true,
+      "release": null
+    },
+    "Happy New Year - Madder Rose": {
+      "looked": true,
+      "query": {
+        "artist": "Madder Rose",
+        "track": "Happy New Year"
+      },
+      "release": {
+        "id": 7243145,
+        "title": "Madder Rose - Panic On",
+        "year": "1994",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Happy New Year Blues - Mary Harris": {
+      "looked": true,
+      "query": {
+        "artist": "Mary Harris",
+        "track": "Happy New Year Blues"
+      },
+      "release": {
+        "id": 12516445,
+        "title": "Mary Harris (2) - No Christmas Blues / Happy New Year Blues",
+        "year": "1940",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Happy New Year Darling - Lonnie Johnson": {
+      "looked": true,
+      "query": {
+        "artist": "Lonnie Johnson",
+        "track": "Happy New Year Darling"
+      },
+      "release": {
+        "id": 15351100,
+        "title": "Lonnie Johnson (2) - Happy New Year, Darling / Backwater Blues",
+        "year": "1951",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": []
+      }
+    },
+    "Have Yourself A Merry Little Christmas - Ruth Brown": {
+      "looked": true,
+      "release": null
+    },
+    "Have Yourself A Merry Little Christmas - The Going Thing": {
+      "looked": true,
+      "query": {
+        "artist": "The Going Thing",
+        "track": "Have Yourself A Merry Little Christmas"
+      },
+      "release": {
+        "id": 9179431,
+        "title": "The Going Thing - Christmas 1968 With The Going Thing",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Novelty", "Holiday", "Promotional"]
+      }
+    },
+    "Hawaiian Christmas Song - Kalua Beach Boys": {
+      "looked": true,
+      "release": null
+    },
+    "Hello Santa - Gail Angelos": {
+      "looked": true,
+      "release": null
+    },
+    "Here Comes Santa Claus - You": {
+      "looked": true,
+      "query": {
+        "artist": "You",
+        "track": "Here Comes Santa Claus"
+      },
+      "release": {
+        "id": 27552450,
+        "title": "The New Adventures, You (66) - Big Beat X'Mas",
+        "year": "1973",
+        "compilation": false,
+        "genres": ["Jazz", "Rock", "Funk / Soul", "Pop"],
+        "styles": ["Jazz-Funk", "Jazz-Rock", "Psychedelic Rock", "Holiday"]
+      }
+    },
+    "Hey Santa Claus - The Moonglows": {
+      "looked": true,
+      "query": {
+        "artist": "The Moonglows",
+        "track": "Hey Santa Claus"
+      },
+      "release": {
+        "id": 21571591,
+        "title": "The Moonglows - Just A Lonely Christmas / Hey Santa Claus",
+        "year": "1953",
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul"],
+        "styles": ["Doo Wop", "Rhythm & Blues", "Holiday"]
+      }
+    },
+    "Holiday Hymn - Vic Godard & The Subway Sect": {
+      "looked": true,
+      "query": {
+        "artist": "Vic Godard",
+        "track": "Holiday Hymn"
+      },
+      "release": {
+        "id": 4731364,
+        "title": "Vic Godard - Holiday Hymn",
+        "year": "1985",
+        "compilation": false,
+        "genres": ["Jazz", "Rock"],
+        "styles": ["Bossa Nova"]
+      }
+    },
+    "Holiday On Skis - Al Caiola & Riz Ortolani": {
+      "looked": true,
+      "query": {
+        "artist": "Al Caiola & Riz Ortolani",
+        "track": "Holiday On Skis"
+      },
+      "release": {
+        "id": 9865108,
+        "title": "Al Caiola - Riz Ortolani - Holiday On Skis / Bossa Nova Noel",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Easy Listening", "Instrumental", "Holiday"]
+      }
+    },
+    "Holiday On The Moon - Love And Rockets": {
+      "looked": true,
+      "query": {
+        "artist": "Love And Rockets",
+        "track": "Holiday On The Moon"
+      },
+      "release": {
+        "id": 566472,
+        "title": "Love And Rockets - Kundalini Express",
+        "year": "1986",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Psychedelic Rock"]
+      }
+    },
+    "Holiday Road - Limp": {
+      "looked": true,
+      "query": {
+        "artist": "Limp",
+        "track": "Holiday Road"
+      },
+      "release": {
+        "id": 1146425,
+        "title": "Limp (2) - Pop & Disorderly",
+        "year": "1997",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Punk", "Pop Rock"]
+      }
+    },
+    "Holiday Tears - Jenny Don't And The Spurs": {
+      "looked": true,
+      "query": {
+        "artist": "Jenny Don't And The Spurs",
+        "track": "Holiday Tears"
+      },
+      "release": {
+        "id": 11274364,
+        "title": "Jenny Don't And The Spurs - A Western Holiday",
+        "year": "2017",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country", "Holiday"]
+      }
+    },
+    "Holy Babe (edit) - Kelly Pace, Aaron Brown, Joe Green, Paul Hayes, Matthew Johnson": {
+      "looked": true,
+      "query": {
+        "artist": "Kelly Pace, Aaron Brown, Joe Green, Paul Hayes, Matthew Johnson",
+        "track": "Holy Babe"
+      },
+      "release": {
+        "id": 32840520,
+        "title": "The Library Of Congress, Jimmie Strothers, Joe Lee (3), Bozie Sturdivant, Sin-Killer Griffin, Kelly Pace, Aaron Brown, Joe Green (2), Matthew Johnson, Paul Hayes (2), Turner Junior Johnson - Folk Music of the United States: Album 10- Negro Religious Songs and Services From the Archive of American Folk Song",
+        "year": "1943",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Spirituals"]
+      }
+    },
+    "Home for the Season - Neil Halstead": {
+      "looked": true,
+      "release": null
+    },
+    "Home On Christmas Day - Captain Elmo Mckenzie & The Roosters": {
+      "looked": true,
+      "release": null
+    },
+    "Hooked On Christmas - The Royal Philharmonic Orch. & David Arnold": {
+      "looked": true,
+      "release": null
+    },
+    "Hooray for Santy Claus! - Milton DeLugg & The Little Eskimos": {
+      "looked": true,
+      "release": null
+    },
+    "Hot Club Of Christmas - Aztec Camera": {
+      "looked": true,
+      "release": null
+    },
+    "Hurray for Santa Claus - The Fleshtones": {
+      "looked": true,
+      "query": {
+        "artist": "The Fleshtones",
+        "track": "Hurray for Santa Claus"
+      },
+      "release": {
+        "id": 2395206,
+        "title": "The Fleshtones - Stocking Stuffer",
+        "year": "2008",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Garage Rock", "Holiday"]
+      }
+    },
+    "I Don't Intend To Spend Christmas Without You - Claudine Longet": {
+      "looked": true,
+      "query": {
+        "q": "Claudine Longet I Don't Intend To Spend Christmas Without You"
+      },
+      "release": {
+        "id": 1257644,
+        "title": "Claudine Longet - I Don't Intend To Spend Christmas Without You / Snow",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Pop Rock", "Vocal", "Easy Listening", "Holiday"]
+      }
+    },
+    "I Just Want You For Christmas - The Golddiggers": {
+      "looked": true,
+      "query": {
+        "artist": "The Golddiggers",
+        "track": "I Just Want You For Christmas"
+      },
+      "release": {
+        "id": 8928130,
+        "title": "The Golddiggers - We Need A Little Christmas / I Just Want You For Christmas",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "I Like Christmas - Bruce Haak": {
+      "looked": true,
+      "release": null
+    },
+    "I Saw Mommy Kissing Santa Claus - Johnny Clarke": {
+      "looked": true,
+      "query": {
+        "artist": "Johnny Clarke",
+        "track": "I Saw Mommy Kissing Santa Claus"
+      },
+      "release": {
+        "id": 4284355,
+        "title": "Johnny Clarke - I Saw Mommy Kissing Santa Claus",
+        "year": null,
+        "compilation": false,
+        "genres": ["Reggae"],
+        "styles": ["Holiday"]
+      }
+    },
+    "I Still Believe in Christmas Trees - Telstar Ponies": {
+      "looked": true,
+      "query": {
+        "artist": "Telstar Ponies",
+        "track": "I Still Believe in Christmas Trees"
+      },
+      "release": {
+        "id": 22985519,
+        "title": "Telstar Ponies - I Still Believe In Christmas Trees",
+        "year": "1995",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Shoegaze", "Indie Rock", "Art Rock"]
+      }
+    },
+    "I Want To Come Home For Christmas - Long Version - Marvin Gaye": {
+      "looked": true,
+      "release": null
+    },
+    "I Wish It Was Christmas Today - Julian Casablancas": {
+      "looked": true,
+      "query": {
+        "artist": "Julian Casablancas",
+        "track": "I Wish It Was Christmas Today"
+      },
+      "release": {
+        "id": 3734999,
+        "title": "Julian Casablancas - I Wish It Was Christmas Today",
+        "year": "2009",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Holiday"]
+      }
+    },
+    "I'll Be Home for Christmas - Starflyer 59": {
+      "looked": true,
+      "release": null
+    },
+    "I'll Be Your Santa Baby - Rufus Thomas": {
+      "looked": true,
+      "query": {
+        "q": "Rufus Thomas I'll Be Your Santa Baby"
+      },
+      "release": {
+        "id": 6459032,
+        "title": "Rufus Thomas - I'll Be Your Santa Baby/That Makes Christmas Day",
+        "year": "1973",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "I'll Have A Merry Christmas Without You - Flat Duo Jets": {
+      "looked": true,
+      "query": {
+        "q": "Flat Duo Jets I'll Have A Merry Christmas Without You"
+      },
+      "release": {
+        "id": 1456615,
+        "title": "Flat Duo Jets - I'll Have A Merry Christmas Without You",
+        "year": "1994",
+        "compilation": false,
+        "genres": ["Rock", "Blues"],
+        "styles": ["Blues Rock", "Holiday"]
+      }
+    },
+    "I'll Make Every Day Christmas (For My Woman) - Joe Tex": {
+      "looked": true,
+      "query": {
+        "q": "Joe Tex I'll Make Every Day Christmas"
+      },
+      "release": {
+        "id": 6346671,
+        "title": "Joe Tex - I'll Make Every Day Christmas (For My Woman) / Don't Give Up",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Blues"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "I'm Going Christmas Shopping - Horace Williams": {
+      "looked": true,
+      "query": {
+        "q": "Horace Williams I'm Going Christmas Shopping"
+      },
+      "release": {
+        "id": 4326591,
+        "title": "Horace Williams, Choker Campbell And His Magic City Orchestra - I'm Going Christmas Shopping / Santa Goofed (And Fell Off The Roof)",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "I'm Gonna Spend My Christmas With A Dalek - The Go Go's": {
+      "looked": true,
+      "query": {
+        "q": "The Go Go's I'm Gonna Spend My Christmas With A Dalek"
+      },
+      "release": {
+        "id": 3505008,
+        "title": "The Go Go's - I'm Gonna Spend My Christmas With A Dalek",
+        "year": "1964",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Novelty", "Vocal", "Holiday"]
+      }
+    },
+    "I've Got My Love To Keep Me Warm (Psapp's Lady Remix) - Les Brown And His Band Of Renown": {
+      "looked": true,
+      "query": {
+        "q": "Les Brown And His Band Of Renown I've Got My Love To Keep Me Warm"
+      },
+      "release": {
+        "id": 4237168,
+        "title": "Les Brown And His Band Of Renown - I've Got My Love To Keep Me Warm",
+        "year": "1955",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Vocal"]
+      }
+    },
+    "If Christmas Can't Bring You Home - Reigning Sound": {
+      "looked": true,
+      "query": {
+        "q": "Reigning Sound If Christmas Can't Bring You Home"
+      },
+      "release": {
+        "id": 2402161,
+        "title": "Reigning Sound - If Christmas Can't Bring You Home",
+        "year": "2004",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Garage Rock", "Holiday"]
+      }
+    },
+    "Il Est Ne Le Divin Enfant - Siouxsie And The Banshees": {
+      "looked": true,
+      "query": {
+        "artist": "Siouxsie And The Banshees",
+        "track": "Il Est Ne Le Divin Enfant"
+      },
+      "release": {
+        "id": 384627,
+        "title": "Siouxsie And The Banshees* - Melt / Il Est Né Le Divin Enfant",
+        "year": "1982",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Post-Punk", "Art Rock"]
+      }
+    },
+    "Imagine Christmas - Alan Bernhoft": {
+      "looked": true,
+      "query": {
+        "artist": "Alan Bernhoft",
+        "track": "Imagine Christmas"
+      },
+      "release": {
+        "id": 12365179,
+        "title": "Alan Bernhoft - Beatlesque Four: Love Everyone",
+        "year": "2012",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Power Pop"]
+      }
+    },
+    "In Dulce Jubilo - Mike Oldfield": {
+      "looked": true,
+      "query": {
+        "artist": "Mike Oldfield",
+        "track": "In Dulce Jubilo"
+      },
+      "release": {
+        "id": 4510513,
+        "title": "Mike Oldfield - Ommadawn",
+        "year": "1977",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Prog Rock", "Folk Rock"]
+      }
+    },
+    "In the Bleak Mid Winter - Bert Jansch": {
+      "looked": true,
+      "query": {
+        "artist": "Bert Jansch",
+        "track": "In the Bleak Mid Winter"
+      },
+      "release": {
+        "id": 1779962,
+        "title": "Bert Jansch - The River Sessions",
+        "year": "2004",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Folk"]
+      }
+    },
+    "In the Bleak Midwinter - Marika Hackman": {
+      "looked": true,
+      "query": {
+        "artist": "Marika Hackman",
+        "track": "In the Bleak Midwinter"
+      },
+      "release": {
+        "id": 9445230,
+        "title": "Marika Hackman - Wonderland",
+        "year": "2016",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Folk", "Holiday"]
+      }
+    },
+    "in the bleak midwinter - the blind boys of alabama w. chrissie hynde & richard thompson": {
+      "looked": true,
+      "release": null
+    },
+    "Is It Christmas Tonight? - J Roddy Walston": {
+      "looked": true,
+      "query": {
+        "artist": "J Roddy Walston",
+        "track": "Is It Christmas Tonight?"
+      },
+      "release": {
+        "id": 32522664,
+        "title": "J Roddy Walston - Christmas To The Bone",
+        "year": "2024",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "It was a Silent Night at least until Jeff Lynne arrived - Grandaddy": {
+      "looked": true,
+      "query": {
+        "artist": "Grandaddy",
+        "track": "It was a Silent Night at least until Jeff Lynne arrived"
+      },
+      "release": {
+        "id": 21212926,
+        "title": "Grandaddy / Jason Lytle - It Was A Silent Night At Least Until Jeff Lynne Arrived",
+        "year": "2021",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Holiday"]
+      }
+    },
+    "It's Christmas - Pilot": {
+      "looked": true,
+      "query": {
+        "q": "Pilot It's Christmas"
+      },
+      "release": {
+        "id": 12972072,
+        "title": "Pilot - It's Christmas",
+        "year": "2017",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "It's Christmas (A Time for Giving) - Screamin' Jay Hawkins": {
+      "looked": true,
+      "release": null
+    },
+    "It's Christmas Time - The Louvin Brothers": {
+      "looked": true,
+      "query": {
+        "artist": "The Louvin Brothers",
+        "track": "It's Christmas Time"
+      },
+      "release": {
+        "id": 9932021,
+        "title": "The Louvin Brothers - Christmas With The Louvin Brothers",
+        "year": "1997",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country", "Bluegrass", "Holiday"]
+      }
+    },
+    "It's Christmas Time - Yo La Tengo": {
+      "looked": true,
+      "query": {
+        "q": "Yo La Tengo It's Christmas Time"
+      },
+      "release": {
+        "id": 1681036,
+        "title": "Yo La Tengo - Merry Christmas From Yo La Tengo",
+        "year": "2002",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock", "Holiday"]
+      }
+    },
+    "je & tu ne croient plus au père noël - Marianne Dissard & Amparo Sánchez": {
+      "looked": true,
+      "release": null
+    },
+    "Jesus Christ - Big Star": {
+      "looked": true,
+      "query": {
+        "artist": "Big Star",
+        "track": "Jesus Christ"
+      },
+      "release": {
+        "id": 4745331,
+        "title": "Big Star - Jesus Christ",
+        "year": "1978",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Jesus Christ - Hiss Golden Messenger": {
+      "looked": true,
+      "query": {
+        "artist": "Hiss Golden Messenger",
+        "track": "Jesus Christ"
+      },
+      "release": {
+        "id": 4009715,
+        "title": "Hiss Golden Messenger - Jesus Christ",
+        "year": "2011",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": []
+      }
+    },
+    "Jesus Christ the Apple Tree - Nico Muhly": {
+      "looked": true,
+      "release": null
+    },
+    "Jesus' Birthday - Joseph Washington Jr.": {
+      "looked": true,
+      "query": {
+        "artist": "Joseph Washington Jr.",
+        "track": "Jesus' Birthday"
+      },
+      "release": {
+        "id": 28634509,
+        "title": "Joseph Washington, Jr. - Merry Christmas To You From Joseph",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Jing Jing A Ling - Honey & The Bees": {
+      "looked": true,
+      "query": {
+        "artist": "Honey & The Bees",
+        "track": "Jing Jing A Ling"
+      },
+      "release": {
+        "id": 4813304,
+        "title": "Honey And The Bees - Jing Jing A-Ling / Auld Lang Syne",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Jingle Bells - Booker T. & The MG's": {
+      "looked": true,
+      "query": {
+        "artist": "Booker T. & The MG's",
+        "track": "Jingle Bells"
+      },
+      "release": {
+        "id": 8534108,
+        "title": "Booker T. & The M.G.'s* - Jingle Bells / Winter Wonderland",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Pop"],
+        "styles": ["Instrumental", "Rhythm & Blues", "Funk", "Holiday"]
+      }
+    },
+    "Jingle Bells - Duke Pearson": {
+      "looked": true,
+      "query": {
+        "artist": "Duke Pearson",
+        "track": "Jingle Bells"
+      },
+      "release": {
+        "id": 19134334,
+        "title": "Duke Pearson - Merry Ole Soul",
+        "year": "1989",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Jingle Bells - Floral Pops 70": {
+      "looked": true,
+      "query": {
+        "artist": "Floral Pops 70",
+        "track": "Jingle Bells"
+      },
+      "release": {
+        "id": 12491888,
+        "title": "Floral Pops 70* - Navidad Para Bailar",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Jingle Bells - Remastered - The Gladiators": {
+      "looked": true,
+      "release": null
+    },
+    "Jingle Bells - Roger Sprung": {
+      "looked": true,
+      "query": {
+        "artist": "Roger Sprung",
+        "track": "Jingle Bells"
+      },
+      "release": {
+        "id": 3420083,
+        "title": "Roger Sprung & His Progressive Bluegrassers* - Grassy Licks",
+        "year": null,
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Bluegrass"]
+      }
+    },
+    "Jingle Bells - Sy Mann with Jean-Jacques Perrey": {
+      "looked": true,
+      "query": {
+        "artist": "Sy Mann",
+        "track": "Jingle Bells"
+      },
+      "release": {
+        "id": 5045721,
+        "title": "Sy Mann - On The Moog Synthesizer",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Electronic", "Pop"],
+        "styles": ["Experimental", "Holiday"]
+      }
+    },
+    "Jingle Bells - The Blues Magoos": {
+      "looked": true,
+      "query": {
+        "q": "The Blues Magoos Jingle Bells"
+      },
+      "release": {
+        "id": 2965256,
+        "title": "Blues Magoos - Electric Comic Book",
+        "year": "2004",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Psychedelic Rock", "Garage Rock"]
+      }
+    },
+    "Jingle Bells - The Brute Force Steel Band": {
+      "looked": true,
+      "query": {
+        "q": "The Brute Force Steel Band Jingle Bells"
+      },
+      "release": {
+        "id": 9199146,
+        "title": "Brute Force Steel Band, Of Antigua* - Jingle Bells",
+        "year": "1957",
+        "compilation": false,
+        "genres": ["Reggae"],
+        "styles": ["Steel Band", "Holiday"]
+      }
+    },
+    "Jingle Bells on Trombone - Jarvis Fishwick": {
+      "looked": true,
+      "release": null
+    },
+    "Jingle Bells Part 2 - Pastor T.L. Barrett": {
+      "looked": true,
+      "release": null
+    },
+    "Jólakötturinn (Christmas Cat) - Björk": {
+      "looked": true,
+      "query": {
+        "artist": "Björk",
+        "track": "Jólakötturinn"
+      },
+      "release": {
+        "id": 521222,
+        "title": "Björk - Cover Me",
+        "year": "1997",
+        "compilation": true,
+        "genres": ["Electronic", "Rock", "Folk, World, & Country"],
+        "styles": ["Alternative Rock", "Electro", "Ambient", "Folk"]
+      }
+    },
+    "Joy Joy - Jackie Mittoo": {
+      "looked": true,
+      "query": {
+        "artist": "Jackie Mittoo",
+        "track": "Joy Joy"
+      },
+      "release": {
+        "id": 12275832,
+        "title": "Alton Ellis / Jackie Mittoo - Christmas Coming / Joy Joy (Ghetto Child)",
+        "year": null,
+        "compilation": false,
+        "genres": ["Reggae"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Joy To The World - Lalo Schifrin": {
+      "looked": true,
+      "query": {
+        "artist": "Lalo Schifrin",
+        "track": "Joy To The World"
+      },
+      "release": {
+        "id": 33319065,
+        "title": "Lalo Schifrin - The Sound Of Lalo Schifrin: Original Soundtracks, Jazz And Pop Albums, Songs And Covers, 1955-2017",
+        "year": "2024",
+        "compilation": true,
+        "genres": ["Jazz", "Pop", "Stage & Screen"],
+        "styles": []
+      }
+    },
+    "Joy to the World - R. Stevie Moore": {
+      "looked": true,
+      "query": {
+        "artist": "R. Stevie Moore",
+        "track": "Joy to the World"
+      },
+      "release": {
+        "id": 35546020,
+        "title": "R. Stevie Moore - Sheetrock",
+        "year": "1982",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Experimental"]
+      }
+    },
+    "Jungle Bells - Frankie Valli & The Four Seasons": {
+      "looked": true,
+      "query": {
+        "artist": "Frankie Valli & The Four Seasons",
+        "track": "Jungle Bells"
+      },
+      "release": {
+        "id": 27248577,
+        "title": "Frankie Valli And The Four Seasons - Working Our Way Back To You (The Ultimate Collection)",
+        "year": "2023",
+        "compilation": true,
+        "genres": ["Electronic", "Rock", "Pop"],
+        "styles": ["Vocal", "Pop Rock", "Disco", "Soft Rock", "Ballad"]
+      }
+    },
+    "Just a Sad Xmas - The Soul Duo": {
+      "looked": true,
+      "query": {
+        "artist": "The Soul Duo",
+        "track": "Just a Sad Xmas"
+      },
+      "release": {
+        "id": 25290511,
+        "title": "The Soul Duo - Just A Sad X-mas",
+        "year": "2022",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Just Like Christmas - Low": {
+      "looked": true,
+      "query": {
+        "artist": "Low",
+        "track": "Just Like Christmas"
+      },
+      "release": {
+        "id": 13920906,
+        "title": "Low - Christmas",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock", "Holiday"]
+      }
+    },
+    "Just Me and these Ponies (for Christmas this Year) - Corb Lund": {
+      "looked": true,
+      "release": null
+    },
+    "La Nuit - Superbravo": {
+      "looked": true,
+      "query": {
+        "artist": "Superbravo",
+        "track": "La Nuit"
+      },
+      "release": {
+        "id": 14322194,
+        "title": "Superbravo - La Nuit / Chanson Pour Les Enfants L'Hiver",
+        "year": "2019",
+        "compilation": false,
+        "genres": ["Electronic", "Rock", "Pop"],
+        "styles": ["Chanson", "Synth-pop", "Yé-Yé", "Indie Pop", "Holiday"]
+      }
+    },
+    "LAST CHRISTMAS - cumbia - FACHOSO": {
+      "looked": true,
+      "release": null
+    },
+    "Last Christmas - Erlend Oye": {
+      "looked": true,
+      "release": null
+    },
+    "Le Cantique de Noël - Röyksopp": {
+      "looked": true,
+      "query": {
+        "artist": "Röyksopp",
+        "track": "Le Cantique de Noël"
+      },
+      "release": {
+        "id": 2586746,
+        "title": "Röyksopp - Le Cantique De Noël",
+        "year": "2010",
+        "compilation": false,
+        "genres": ["Electronic"],
+        "styles": ["Ambient"]
+      }
+    },
+    "Le petit renne au nez rouge - Danièle & Michèle": {
+      "looked": true,
+      "query": {
+        "artist": "Danièle & Michèle",
+        "track": "Le petit renne au nez rouge"
+      },
+      "release": {
+        "id": 8453452,
+        "title": "Danièle Et Michèle - Noël À Deux",
+        "year": "1965",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Chanson", "Holiday"]
+      }
+    },
+    "Le Twist Du Père Noël - Les Chaussettes Noires": {
+      "looked": true,
+      "query": {
+        "artist": "Les Chaussettes Noires",
+        "track": "Le Twist Du Père Noël"
+      },
+      "release": {
+        "id": 15481821,
+        "title": "Les Chaussettes Noires - Noël De L'an Dernier",
+        "year": "1961",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Rock & Roll", "Twist", "Holiday"]
+      }
+    },
+    "Let It Snow, Let It Snow, Let It Snow - Herb Alpert": {
+      "looked": true,
+      "query": {
+        "artist": "Herb Alpert",
+        "track": "Let It Snow, Let It Snow, Let It Snow"
+      },
+      "release": {
+        "id": 26806679,
+        "title": "Herb Alpert & The TJB* - The Christmas Album",
+        "year": null,
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": ["Latin Jazz", "Easy Listening", "Holiday"]
+      }
+    },
+    "Let It Snow!  Let It Snow!  Let It Snow! - Vaughn Monroe": {
+      "looked": true,
+      "query": {
+        "artist": "Vaughn Monroe",
+        "track": "Let It Snow! Let It Snow! Let It Snow!"
+      },
+      "release": {
+        "id": 10673751,
+        "title": "Vaughn Monroe - There I Sing / Swing It Again",
+        "year": "1999",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Easy Listening"]
+      }
+    },
+    "Let Me Hang Your Stockings In Your Christmas Tree - Roosevelt Sykes": {
+      "looked": true,
+      "query": {
+        "artist": "Roosevelt Sykes",
+        "track": "Let Me Hang Your Stockings In Your Christmas Tree"
+      },
+      "release": {
+        "id": 7210214,
+        "title": "Roosevelt Sykes - Roosevelt Sykes (1929-1941) \"The Honey Dripper\"",
+        "year": "1988",
+        "compilation": true,
+        "genres": ["Blues"],
+        "styles": ["Piano Blues"]
+      }
+    },
+    "Let’s Get It Together This Christmas - Harvey Averne Band": {
+      "looked": true,
+      "query": {
+        "q": "Harvey Averne Band Let’s Get It Together This Christmas"
+      },
+      "release": {
+        "id": 9822507,
+        "title": "The Harvey Averne Band - Let's Get It Together This Christmas / Christmas Song",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Latin", "Funk / Soul"],
+        "styles": ["Holiday", "Soul", "Funk"]
+      }
+    },
+    "Let's Make Christmas Mean Something This Year, Pts. 1 & 2 - James Brown": {
+      "looked": true,
+      "query": {
+        "artist": "James Brown",
+        "track": "Let's Make Christmas Mean Something This Year, Pts. 1 & 2"
+      },
+      "release": {
+        "id": 11112311,
+        "title": "James Brown - Даёшь Музыку MP3 Collection CD3",
+        "year": "2006",
+        "compilation": true,
+        "genres": ["Funk / Soul"],
+        "styles": ["Funk"]
+      }
+    },
+    "Lil' Funky Drummer Boy - Amerigo Gazaway": {
+      "looked": true,
+      "query": {
+        "artist": "Amerigo Gazaway",
+        "track": "Lil' Funky Drummer Boy"
+      },
+      "release": {
+        "id": 16520235,
+        "title": "Amerigo Gazaway - A Christmas Album",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Hip Hop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Listen, The Snow Is Falling - Harry Nilsson": {
+      "looked": true,
+      "query": {
+        "artist": "Harry Nilsson",
+        "track": "Listen, The Snow Is Falling"
+      },
+      "release": {
+        "id": 14437797,
+        "title": "Harry Nilsson - Losst And Founnd",
+        "year": "2019",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Pop Rock", "Soft Rock"]
+      }
+    },
+    "Listening to Otis Redding at Home During Christmas - Okkervil River": {
+      "looked": true,
+      "query": {
+        "artist": "Okkervil River",
+        "track": "Listening to Otis Redding at Home During Christmas"
+      },
+      "release": {
+        "id": 1357119,
+        "title": "Okkervil River - Don't Fall In Love With Everyone You See.",
+        "year": "2002",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Little Christmas Tree - Kadhja Bonet": {
+      "looked": true,
+      "query": {
+        "artist": "Kadhja Bonet",
+        "track": "Little Christmas Tree"
+      },
+      "release": {
+        "id": 25806277,
+        "title": "Kadhja Bonet - California Holiday",
+        "year": "2022",
+        "compilation": false,
+        "genres": ["Electronic"],
+        "styles": ["Nu-Disco", "Holiday"]
+      }
+    },
+    "little drummer boy - Bing Crosby & David Bowie": {
+      "looked": true,
+      "query": {
+        "artist": "Bing Crosby & David Bowie",
+        "track": "little drummer boy"
+      },
+      "release": {
+        "id": 3905808,
+        "title": "David Bowie And Bing Crosby - Peace On Earth / Little Drummer Boy",
+        "year": "1982",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Easy Listening", "Vocal", "Holiday"]
+      }
+    },
+    "Little Drummer Boy - Joan Jett & the Blackhearts": {
+      "looked": true,
+      "query": {
+        "artist": "Joan Jett & the Blackhearts",
+        "track": "Little Drummer Boy"
+      },
+      "release": {
+        "id": 4519555,
+        "title": "Joan Jett And The Blackhearts* - Handyman / Secret Love",
+        "year": "1983",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Little Drummer Boy - Lenox Avenue": {
+      "looked": true,
+      "query": {
+        "artist": "Lenox Avenue",
+        "track": "Little Drummer Boy"
+      },
+      "release": {
+        "id": 13291677,
+        "title": "Lenox Avenue - Little Drummer Boy",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul"]
+      }
+    },
+    "Little Drummer Boy - Sparks": {
+      "looked": true,
+      "query": {
+        "artist": "Sparks",
+        "track": "Little Drummer Boy"
+      },
+      "release": {
+        "id": 13000559,
+        "title": "Sparks - Rare Sparks",
+        "year": "2000",
+        "compilation": true,
+        "genres": ["Electronic", "Rock"],
+        "styles": ["Alternative Rock"]
+      }
+    },
+    "Little Drummer Boy - The Crusaders": {
+      "looked": true,
+      "query": {
+        "artist": "The Crusaders",
+        "track": "Little Drummer Boy"
+      },
+      "release": {
+        "id": 6205574,
+        "title": "The Crusaders (6) - Little Drummer Boy",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Garage Rock", "Pop Rock", "Holiday"]
+      }
+    },
+    "Little Drummer Boy - The Dandy Warhols": {
+      "looked": true,
+      "query": {
+        "artist": "The Dandy Warhols",
+        "track": "Little Drummer Boy"
+      },
+      "release": {
+        "id": 16130696,
+        "title": "The Dandy Warhols - The Little Drummer Boy (Also Featuring Dick And (It Doesn't Take A) Genius)",
+        "year": "1994",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock", "Alternative Rock"]
+      }
+    },
+    "Little Drummer Boy (Up the Khyber) - Hoodoo Gurus": {
+      "looked": true,
+      "query": {
+        "artist": "Hoodoo Gurus",
+        "track": "Little Drummer Boy"
+      },
+      "release": {
+        "id": 741996,
+        "title": "Hoodoo Gurus - Castles In The Air",
+        "year": "1991",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Garage Rock"]
+      }
+    },
+    "Little Red Nose - Otis Gibbs": {
+      "looked": true,
+      "query": {
+        "artist": "Otis Gibbs",
+        "track": "Little Red Nose"
+      },
+      "release": {
+        "id": 12882250,
+        "title": "Otis Gibbs - Once I Dreamed Of Christmas",
+        "year": null,
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": []
+      }
+    },
+    "Llegó Navidad - Los Lobos": {
+      "looked": true,
+      "query": {
+        "artist": "Los Lobos",
+        "track": "Llegó Navidad"
+      },
+      "release": {
+        "id": 14471877,
+        "title": "Los Lobos - Llego Navidad",
+        "year": "2019",
+        "compilation": false,
+        "genres": ["Rock", "Latin", "Blues"],
+        "styles": ["Texas Blues", "Holiday"]
+      }
+    },
+    "lo, how a rose e're blooming - Feist": {
+      "looked": true,
+      "release": null
+    },
+    "Lonesome Christmas - Lowell Fulson": {
+      "looked": true,
+      "query": {
+        "artist": "Lowell Fulson",
+        "track": "Lonesome Christmas"
+      },
+      "release": {
+        "id": 16218366,
+        "title": "Lowell Fulson - Lonesome Christmas",
+        "year": "1950",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Blues"],
+        "styles": ["Rhythm & Blues", "Holiday"]
+      }
+    },
+    "Lonesome Christmas, Pt. 1 - Lowell Fulson": {
+      "looked": true,
+      "query": {
+        "artist": "Lowell Fulson",
+        "track": "Lonesome Christmas, Pt. 1"
+      },
+      "release": {
+        "id": 14660346,
+        "title": "J.B. Lenoir, Lowell Fulson - The Mojo Boogie And The Low Society Blues",
+        "year": "1965",
+        "compilation": true,
+        "genres": ["Blues"],
+        "styles": ["Chicago Blues"]
+      }
+    },
+    "Lonesome Christmas, Pt. 2 - Lowell Fulson": {
+      "looked": true,
+      "query": {
+        "artist": "Lowell Fulson",
+        "track": "Lonesome Christmas, Pt. 2"
+      },
+      "release": {
+        "id": 14660346,
+        "title": "J.B. Lenoir, Lowell Fulson - The Mojo Boogie And The Low Society Blues",
+        "year": "1965",
+        "compilation": true,
+        "genres": ["Blues"],
+        "styles": ["Chicago Blues"]
+      }
+    },
+    "Long Way Around the Sea - Low": {
+      "looked": true,
+      "query": {
+        "artist": "Low",
+        "track": "Long Way Around the Sea"
+      },
+      "release": {
+        "id": 2051536,
+        "title": "Low - Low In Europe",
+        "year": "2003",
+        "compilation": false,
+        "genres": ["Rock", "Non-Music", "Stage & Screen"],
+        "styles": ["Concert Film", "Indie Rock", "Interview", "Slowcore"]
+      }
+    },
+    "Love-In (December) - Hal Blaine": {
+      "looked": true,
+      "query": {
+        "artist": "Hal Blaine",
+        "track": "Love-In"
+      },
+      "release": {
+        "id": 16618551,
+        "title": "Hal Blaine - Wiggy (November) / Love-In (December)",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Jazz", "Rock"],
+        "styles": ["Free Jazz", "Psychedelic Rock", "Experimental"]
+      }
+    },
+    "Mary's Little Boy Child - Jim Reeves": {
+      "looked": true,
+      "query": {
+        "artist": "Jim Reeves",
+        "track": "Mary's Little Boy Child"
+      },
+      "release": {
+        "id": 9981244,
+        "title": "Jim Reeves - The New Gospel Recordings",
+        "year": "2015",
+        "compilation": true,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country"]
+      }
+    },
+    "Mele Kalikimaka - Arthur Lyman": {
+      "looked": true,
+      "query": {
+        "artist": "Arthur Lyman",
+        "track": "Mele Kalikimaka"
+      },
+      "release": {
+        "id": 3528230,
+        "title": "Arthur Lyman - With A Christmas Vibe",
+        "year": "1996",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Easy Listening", "Holiday", "Hawaiian", "Exotica"]
+      }
+    },
+    "Mele Kalikimaka (Hawaiian Christmas) - Bing Crosby": {
+      "looked": true,
+      "query": {
+        "artist": "Bing Crosby",
+        "track": "Mele Kalikimaka"
+      },
+      "release": {
+        "id": 35696194,
+        "title": "Bing Crosby - It's Beginning To Look Like Christmas / Mele Kalikimaka",
+        "year": "1964",
+        "compilation": false,
+        "genres": ["Jazz", "Pop", "Folk, World, & Country"],
+        "styles": ["Big Band", "Easy Listening", "Swing", "Holiday"]
+      }
+    },
+    "Merry Christmas - The Cameos": {
+      "looked": true,
+      "query": {
+        "artist": "The Cameos",
+        "track": "Merry Christmas"
+      },
+      "release": {
+        "id": 4226460,
+        "title": "The Cameos (3) - Merry Christmas / New Year's Eve",
+        "year": "1957",
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul", "Pop"],
+        "styles": ["Doo Wop", "Holiday"]
+      }
+    },
+    "Merry Christmas Baby - Dr. John": {
+      "looked": true,
+      "release": null
+    },
+    "Merry Christmas Baby - Jimmy McGriff": {
+      "looked": true,
+      "query": {
+        "artist": "Jimmy McGriff",
+        "track": "Merry Christmas Baby"
+      },
+      "release": {
+        "id": 18412615,
+        "title": "Jimmy McGriff - The Best Of The Headfirst Years",
+        "year": "2003",
+        "compilation": true,
+        "genres": ["Jazz"],
+        "styles": []
+      }
+    },
+    "Merry Christmas Baby - Luther \\\"Guitar Junior\\\" Johnson & The Magic Rockers": {
+      "looked": true,
+      "query": {
+        "artist": "Luther \\\"Guitar Junior\\\" Johnson & The Magic Rockers",
+        "track": "Merry Christmas Baby"
+      },
+      "release": {
+        "id": 6736017,
+        "title": "Luther \"Guitar Junior\" Johnson And The Magic Rockers - I Want To Groove With You",
+        "year": "1990",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": []
+      }
+    },
+    "Merry Christmas Baby - Vernon Garrett": {
+      "looked": true,
+      "query": {
+        "artist": "Vernon Garrett",
+        "track": "Merry Christmas Baby"
+      },
+      "release": {
+        "id": 16134614,
+        "title": "Vernon Garrett With Sir Stan And The Counts - Merry Christmas Baby",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Funk", "Soul", "Holiday"]
+      }
+    },
+    "Merry Christmas Baby (alt edit) - Elvis Presley": {
+      "looked": true,
+      "query": {
+        "artist": "Elvis Presley",
+        "track": "Merry Christmas Baby"
+      },
+      "release": {
+        "id": 38285994,
+        "title": "Elvis Presley - Blue Christmas",
+        "year": "2022",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Rock & Roll", "Holiday"]
+      }
+    },
+    "Merry Christmas Boogaloo - Johnny Albino": {
+      "looked": true,
+      "query": {
+        "artist": "Johnny Albino",
+        "track": "Merry Christmas Boogaloo"
+      },
+      "release": {
+        "id": 11155466,
+        "title": "Johnny Albino - Yo Soy Tu Santa Claus Merry Christmas",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Latin"],
+        "styles": ["Bolero", "Guaracha", "Boogaloo", "Cha-Cha", "Merengue", "Holiday", "Aguinaldo"]
+      }
+    },
+    "Merry Christmas Will Do - Material Issue": {
+      "looked": true,
+      "query": {
+        "artist": "Material Issue",
+        "track": "Merry Christmas Will Do"
+      },
+      "release": {
+        "id": 412180,
+        "title": "Material Issue - Gone But Not Forgotten",
+        "year": "2000",
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": ["Rock & Roll", "Power Pop"]
+      }
+    },
+    "Merry Christmas You Suckers - Paddy Roberts": {
+      "looked": true,
+      "query": {
+        "artist": "Paddy Roberts",
+        "track": "Merry Christmas You Suckers"
+      },
+      "release": {
+        "id": 9578921,
+        "title": "Paddy Roberts (2) - Merry Christmas You Suckers",
+        "year": "1963",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Vocal", "Novelty", "Holiday"]
+      }
+    },
+    "Merry Christmas, Baby - Charles Brown & Band": {
+      "looked": true,
+      "query": {
+        "artist": "Charles Brown & Band",
+        "track": "Merry Christmas, Baby"
+      },
+      "release": {
+        "id": 16909626,
+        "title": "Charles Brown And Band* - Black Night / Merry Christmas, Baby",
+        "year": "1956",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Piano Blues", "Holiday"]
+      }
+    },
+    "Merry Christmas, Baby - Otis Redding": {
+      "looked": true,
+      "query": {
+        "artist": "Otis Redding",
+        "track": "Merry Christmas, Baby"
+      },
+      "release": {
+        "id": 5629946,
+        "title": "Otis Redding - White Christmas / Merry Christmas, Baby",
+        "year": null,
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Merry Christmas, Happy New Year - The Chambers Brothers": {
+      "looked": true,
+      "query": {
+        "artist": "The Chambers Brothers",
+        "track": "Merry Christmas, Happy New Year"
+      },
+      "release": {
+        "id": 6572490,
+        "title": "The Chambers Brothers - Merry Christmas,Happy New Year / Did You Stop To Pray This Morning",
+        "year": "1972",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Merry Christmas, Pretty Baby - Jessie Mae Hemphill": {
+      "looked": true,
+      "query": {
+        "artist": "Jessie Mae Hemphill",
+        "track": "Merry Christmas, Pretty Baby"
+      },
+      "release": {
+        "id": 6135826,
+        "title": "Jessie Mae Hemphill - Merry Christmas, Pretty Baby",
+        "year": "1985",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Electric Blues", "Hill Country Blues", "Holiday"]
+      }
+    },
+    "Merry Merry Christmas Time (For My Baby) - Ronnie Martin": {
+      "looked": true,
+      "query": {
+        "artist": "Ronnie Martin",
+        "track": "Merry Merry Christmas Time"
+      },
+      "release": {
+        "id": 35564185,
+        "title": "Ronnie Martin - Evergreen Melodie (The Christmas Recordings)",
+        "year": "2025",
+        "compilation": false,
+        "genres": ["Electronic", "Pop"],
+        "styles": ["Synth-pop", "Holiday"]
+      }
+    },
+    "Midnight Clear - Roger McGuinn": {
+      "looked": true,
+      "release": null
+    },
+    "Ms. Claus - The Grapes & Friends": {
+      "looked": true,
+      "release": null
+    },
+    "Must Be Santa - Bob Dylan": {
+      "looked": true,
+      "query": {
+        "artist": "Bob Dylan",
+        "track": "Must Be Santa"
+      },
+      "release": {
+        "id": 31572364,
+        "title": "Bob Dylan - Christmas In The Heart (Album Sampler)",
+        "year": "2008",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "My Christmas Prayer - Billy Fury": {
+      "looked": true,
+      "query": {
+        "artist": "Billy Fury",
+        "track": "My Christmas Prayer"
+      },
+      "release": {
+        "id": 33032592,
+        "title": "Billy Fury - My Christmas Prayer",
+        "year": "1959",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "My Santa Daddy - Kay Martin": {
+      "looked": true,
+      "query": {
+        "artist": "Kay Martin",
+        "track": "My Santa Daddy"
+      },
+      "release": {
+        "id": 10576899,
+        "title": "Kay Martin - Kay Martin At Las Vegas",
+        "year": null,
+        "compilation": false,
+        "genres": ["Jazz", "Non-Music"],
+        "styles": ["Easy Listening", "Comedy", "Erotic"]
+      }
+    },
+    "No Cure for the Common Christmas - Saint Etienne": {
+      "looked": true,
+      "query": {
+        "artist": "Saint Etienne",
+        "track": "No Cure for the Common Christmas"
+      },
+      "release": {
+        "id": 3292768,
+        "title": "Saint Etienne - Xmas '11 EP",
+        "year": "2011",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Indie Pop", "Novelty", "Holiday"]
+      }
+    },
+    "Noelle A Hawaii - Antena": {
+      "looked": true,
+      "query": {
+        "artist": "Antena",
+        "track": "Noelle A Hawaii"
+      },
+      "release": {
+        "id": 26043568,
+        "title": "Antena - Les Demoiselles De Rochefort ",
+        "year": "2023",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "Non non rien n'a changé - Les Poppys": {
+      "looked": true,
+      "query": {
+        "q": "Les Poppys Non non rien n'a changé"
+      },
+      "release": {
+        "id": 1062236,
+        "title": "Les Poppys* - Les Poppys",
+        "year": "1982",
+        "compilation": true,
+        "genres": ["Pop"],
+        "styles": ["Chanson", "Schlager"]
+      }
+    },
+    "Now Sound of Christmas - The Free Design": {
+      "looked": true,
+      "query": {
+        "artist": "The Free Design",
+        "track": "Now Sound of Christmas"
+      },
+      "release": {
+        "id": 7546631,
+        "title": "United States Air Force Band Featuring Sandler & Young And The Free Design - \"The Now Sound Of Christmas\" And \"A Christmas Party\" 1968",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Pop", "Brass & Military", "Folk, World, & Country"],
+        "styles": ["Holiday", "Sunshine Pop", "Vocal"]
+      }
+    },
+    "Nut Rocker - B. Bumble and the Stingers": {
+      "looked": true,
+      "query": {
+        "artist": "B. Bumble and the Stingers",
+        "track": "Nut Rocker"
+      },
+      "release": {
+        "id": 9805545,
+        "title": "B. Bumble & The Stingers - Nut Rocker / Nautilus",
+        "year": "1962",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Rock & Roll"]
+      }
+    },
+    "O Come All Ye Faithful - Cochise": {
+      "looked": true,
+      "query": {
+        "artist": "Cochise",
+        "track": "O Come All Ye Faithful"
+      },
+      "release": {
+        "id": 31459751,
+        "title": "Cochise (7) - Swallow Tales",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Blues Rock", "Classic Rock"]
+      }
+    },
+    "O Come, O Come Emmanuel - Bad Religion": {
+      "looked": true,
+      "query": {
+        "artist": "Bad Religion",
+        "track": "O Come, O Come Emmanuel"
+      },
+      "release": {
+        "id": 16007215,
+        "title": "Bad Religion - White Christmas / O Come, O Come Emmanuel",
+        "year": "2013",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Punk"]
+      }
+    },
+    "O Come, O Come, Emmanuel - Bodies of Water w/ No Small Kindness": {
+      "looked": true,
+      "release": null
+    },
+    "O Holy Night - Smoking Popes": {
+      "looked": true,
+      "query": {
+        "artist": "Smoking Popes",
+        "track": "O Holy Night"
+      },
+      "release": {
+        "id": 2919950,
+        "title": "Smoking Popes - Egg Nog EP",
+        "year": "1997",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Holiday"]
+      }
+    },
+    "O Little Town Of Bethlehem - Sister Rosetta Tharpe": {
+      "looked": true,
+      "release": null
+    },
+    "O Tannenbaum - Mirror Image": {
+      "looked": true,
+      "query": {
+        "artist": "Mirror Image",
+        "track": "O Tannenbaum"
+      },
+      "release": {
+        "id": 13472686,
+        "title": "Mirror Image (4) - Yuletide Disco",
+        "year": "1979",
+        "compilation": false,
+        "genres": ["Electronic", "Funk / Soul"],
+        "styles": ["Easy Listening", "Disco", "Holiday"]
+      }
+    },
+    "Old Hippie Christmas - Bellamy Bros": {
+      "looked": true,
+      "release": null
+    },
+    "Old Toy Trains - Dean & Britta, Sonic Boom, Dean Wareham, Britta Phillips": {
+      "looked": true,
+      "query": {
+        "artist": "Dean",
+        "track": "Old Toy Trains"
+      },
+      "release": {
+        "id": 1366888,
+        "title": "Dean & Britta With Sonic Boom (2) - He's Coming Home",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Rock & Roll", "Indie Rock", "Holiday"]
+      }
+    },
+    "One Christmas Catalogue - Captain Sensible": {
+      "looked": true,
+      "query": {
+        "artist": "Captain Sensible",
+        "track": "One Christmas Catalogue"
+      },
+      "release": {
+        "id": 3975284,
+        "title": "Captain Sensible - One Christmas Catalogue",
+        "year": "1984",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["New Wave", "Synth-pop"]
+      }
+    },
+    "One Christmas for Your Thoughts - The Durutti Column": {
+      "looked": true,
+      "query": {
+        "artist": "The Durutti Column",
+        "track": "One Christmas for Your Thoughts"
+      },
+      "release": {
+        "id": 3124246,
+        "title": "The Durutti Column - LC",
+        "year": "2011",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Avantgarde"]
+      }
+    },
+    "One Of You (In Every Size) - Marty Robbins": {
+      "looked": true,
+      "query": {
+        "artist": "Marty Robbins",
+        "track": "One Of You"
+      },
+      "release": {
+        "id": 23977262,
+        "title": "Marty Robbins - El Paso",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country"]
+      }
+    },
+    "Papa Ain't No Santa Clause, Mama Ain't No Christmas Tree - Butterbeans & Susie": {
+      "looked": true,
+      "release": null
+    },
+    "Parade Of The Wooden Soldiers - The Crystals": {
+      "looked": true,
+      "query": {
+        "artist": "The Crystals",
+        "track": "Parade Of The Wooden Soldiers"
+      },
+      "release": {
+        "id": 16788399,
+        "title": "The Crystals - I Wonder / Parade Of The Wooden Soldiers",
+        "year": "1964",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "Party for Santa Claus - Lord Nelson": {
+      "looked": true,
+      "query": {
+        "artist": "Lord Nelson",
+        "track": "Party for Santa Claus"
+      },
+      "release": {
+        "id": 31980263,
+        "title": "Lord Nelson (2) - Stella / Party For Santa Claus",
+        "year": "1963",
+        "compilation": false,
+        "genres": ["Reggae"],
+        "styles": ["Calypso", "Holiday"]
+      }
+    },
+    "Player's Ball - Outkast": {
+      "looked": true,
+      "query": {
+        "artist": "Outkast",
+        "track": "Player's Ball"
+      },
+      "release": {
+        "id": 6340120,
+        "title": "OutKast - Player's Ball EP",
+        "year": "2014",
+        "compilation": false,
+        "genres": ["Hip Hop"],
+        "styles": []
+      }
+    },
+    "Please Come Home For Christmas - The Insight (featuring Johnny & Edgar Winter)": {
+      "looked": true,
+      "release": null
+    },
+    "Please Come Home for Christmas - The Uniques": {
+      "looked": true,
+      "query": {
+        "artist": "The Uniques",
+        "track": "Please Come Home for Christmas"
+      },
+      "release": {
+        "id": 5057729,
+        "title": "The Uniques (2) - Please Come Home For Christmas",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul"],
+        "styles": ["Garage Rock", "Pop Rock", "Holiday"]
+      }
+    },
+    "Please Leave Me Home For Christmas - Imperial Drag": {
+      "looked": true,
+      "release": null
+    },
+    "Presents for Christmas - Solomon Burke": {
+      "looked": true,
+      "query": {
+        "artist": "Solomon Burke",
+        "track": "Presents for Christmas"
+      },
+      "release": {
+        "id": 37201899,
+        "title": "Solomon Burke - Presents For Christmas",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Pretty Paper - Roy Orbison": {
+      "looked": true,
+      "query": {
+        "artist": "Roy Orbison",
+        "track": "Pretty Paper"
+      },
+      "release": {
+        "id": 5068228,
+        "title": "Roy Orbison - Oh, Pretty Woman / Pretty Paper",
+        "year": "1988",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "Psychedelic Visions - The Underground": {
+      "looked": true,
+      "query": {
+        "artist": "The Underground",
+        "track": "Psychedelic Visions"
+      },
+      "release": {
+        "id": 2613367,
+        "title": "The Underground (6) - Psychedelic Visions",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Psychedelic Rock", "Garage Rock", "Blues Rock"]
+      }
+    },
+    "Pull My Sled - Raindeer Runners": {
+      "looked": true,
+      "query": {
+        "artist": "Raindeer Runners",
+        "track": "Pull My Sled"
+      },
+      "release": {
+        "id": 931715,
+        "title": "Raindeer Runners - Super Smooth / Pull My Sled",
+        "year": "2000",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Funk"]
+      }
+    },
+    "Purple Snowflakes - Marvin Gaye": {
+      "looked": true,
+      "query": {
+        "artist": "Marvin Gaye",
+        "track": "Purple Snowflakes"
+      },
+      "release": {
+        "id": 35243188,
+        "title": "Marvin Gaye - Perpetual Star (The Best Of Marvin Gaye)",
+        "year": "1996",
+        "compilation": true,
+        "genres": ["Funk / Soul"],
+        "styles": []
+      }
+    },
+    "Rain, Sleet, Snow - Paul Revere & The Raiders": {
+      "looked": true,
+      "query": {
+        "artist": "Paul Revere & The Raiders",
+        "track": "Rain, Sleet, Snow"
+      },
+      "release": {
+        "id": 12369373,
+        "title": "Paul Revere & The Raiders - A Christmas Present...And Past",
+        "year": "1996",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Red Lights (Merry Christmas) - Dreams So Real": {
+      "looked": true,
+      "query": {
+        "artist": "Dreams So Real",
+        "track": "Red Lights"
+      },
+      "release": {
+        "id": 8954945,
+        "title": "Dreams So Real - Red Lights (Merry Christmas)",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Jangle Pop", "Alternative Rock", "Holiday"]
+      }
+    },
+    "Remember Bethlehem - The Intake School Carol; 2006 Remaster - Jake Thackray": {
+      "looked": true,
+      "query": {
+        "artist": "Jake Thackray",
+        "track": "Remember Bethlehem - The Intake School Carol; 2006 Remaster"
+      },
+      "release": {
+        "id": 4160706,
+        "title": "Jake Thackray - Jake In A Box: The EMI Recordings 1967-1976 [Box Set]",
+        "year": "2006",
+        "compilation": true,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Folk"]
+      }
+    },
+    "Ring out the bells for Christmas - Edison Concert Band": {
+      "looked": true,
+      "query": {
+        "artist": "Edison Concert Band",
+        "track": "Ring out the bells for Christmas"
+      },
+      "release": {
+        "id": 8470761,
+        "title": "Edison Concert Band - Ring Out The Bells For Christmas",
+        "year": "1913",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Ringing Bells (Sweet Music) - The Young Senators": {
+      "looked": true,
+      "query": {
+        "artist": "The Young Senators",
+        "track": "Ringing Bells"
+      },
+      "release": {
+        "id": 8500781,
+        "title": "The Young Senators - Ringing Bells (Sweet Music)",
+        "year": "2016",
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul"],
+        "styles": ["Psychedelic Rock", "Funk"]
+      }
+    },
+    "Ringing Bells (Sweet Music), Pt. 2 - Young Senators": {
+      "looked": true,
+      "release": null
+    },
+    "Riu Chiu - The Monkees": {
+      "looked": true,
+      "query": {
+        "artist": "The Monkees",
+        "track": "Riu Chiu"
+      },
+      "release": {
+        "id": 14463742,
+        "title": "The Monkees - Christmas Party Plus!",
+        "year": "2019",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Rock", "Holiday"]
+      }
+    },
+    "River - Cee Lo Green": {
+      "looked": true,
+      "query": {
+        "q": "Cee Lo Green River"
+      },
+      "release": {
+        "id": 3992828,
+        "title": "Cee Lo Green* - CeeLo's Magic Moment",
+        "year": "2012",
+        "compilation": false,
+        "genres": ["Hip Hop", "Funk / Soul", "Pop"],
+        "styles": ["Rhythm & Blues", "Funk", "Holiday"]
+      }
+    },
+    "River (It's Coming On Christmas) - Max Richter": {
+      "looked": true,
+      "query": {
+        "artist": "Max Richter",
+        "track": "River"
+      },
+      "release": {
+        "id": 11541463,
+        "title": "Max Richter - Hostiles (Original Motion Picture Soundtrack)",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Classical", "Stage & Screen"],
+        "styles": ["Score", "Contemporary", "Soundtrack"]
+      }
+    },
+    "Rock 'n' Roll Santa - Jr. and His Soulettes": {
+      "looked": true,
+      "query": {
+        "artist": "Jr. and His Soulettes",
+        "track": "Rock 'n' Roll Santa"
+      },
+      "release": {
+        "id": 6826001,
+        "title": "Jr. And His Soulettes - Psychodelic Sounds",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Psychedelic", "Funk"]
+      }
+    },
+    "Rock and Roll Christmas - Cordell Jackson": {
+      "looked": true,
+      "query": {
+        "artist": "Cordell Jackson",
+        "track": "Rock and Roll Christmas"
+      },
+      "release": {
+        "id": 9191477,
+        "title": "Cordell Jackson -  Rock And Roll Christmas / Beboppers' Christmas",
+        "year": "1956",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Rockabilly", "Rock & Roll", "Holiday"]
+      }
+    },
+    "Rockin' Santa Claus - The Moods": {
+      "looked": true,
+      "query": {
+        "artist": "The Moods",
+        "track": "Rockin' Santa Claus"
+      },
+      "release": {
+        "id": 8252589,
+        "title": "The Moods (9) - Teenager's Past / Rockin' Santa Claus",
+        "year": "1960",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Garage Rock", "Doo Wop", "Holiday"]
+      }
+    },
+    "Rudolph the Red Nosed Reindeer - Galaxies": {
+      "looked": true,
+      "release": null
+    },
+    "Run Rudolph Run - Keith Richards": {
+      "looked": true,
+      "query": {
+        "artist": "Keith Richards",
+        "track": "Run Rudolph Run"
+      },
+      "release": {
+        "id": 16916064,
+        "title": "Keith Richards - Run Rudolph Run",
+        "year": "1978",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Run with the Fox - Chris Squire & Alan White": {
+      "looked": true,
+      "query": {
+        "artist": "Chris Squire & Alan White",
+        "track": "Run with the Fox"
+      },
+      "release": {
+        "id": 4736310,
+        "title": "Chris Squire & Alan White - Run With The Fox",
+        "year": "1981",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Santa - Lightnin' Hopkins": {
+      "looked": true,
+      "query": {
+        "artist": "Lightnin' Hopkins",
+        "track": "Santa"
+      },
+      "release": {
+        "id": 7717991,
+        "title": "Lightnin' Hopkins - Santa / Black Mare Trot",
+        "year": "1965",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Santa & The Satellite Pt.1 - Buchanan & Goodman": {
+      "looked": true,
+      "query": {
+        "artist": "Buchanan & Goodman",
+        "track": "Santa & The Satellite Pt.1"
+      },
+      "release": {
+        "id": 14000614,
+        "title": "Buchanan & Goodman - The Flying Saucer Story Volume One",
+        "year": "1976",
+        "compilation": true,
+        "genres": ["Rock", "Non-Music", "Pop"],
+        "styles": ["Rock & Roll", "Novelty", "Pop Rock", "Break-In"]
+      }
+    },
+    "Santa & The Satellite Pt.2 - Buchanan & Goodman": {
+      "looked": true,
+      "query": {
+        "artist": "Buchanan & Goodman",
+        "track": "Santa & The Satellite Pt.2"
+      },
+      "release": {
+        "id": 14000614,
+        "title": "Buchanan & Goodman - The Flying Saucer Story Volume One",
+        "year": "1976",
+        "compilation": true,
+        "genres": ["Rock", "Non-Music", "Pop"],
+        "styles": ["Rock & Roll", "Novelty", "Pop Rock", "Break-In"]
+      }
+    },
+    "Santa Can't Stay - Dwight Yoakam": {
+      "looked": true,
+      "query": {
+        "q": "Dwight Yoakam Santa Can't Stay"
+      },
+      "release": {
+        "id": 4110584,
+        "title": "Dwight Yoakam - Santa Can't Stay / The Christmas Song (Chestnuts Roasting On An Open Fire)",
+        "year": "1997",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country", "Holiday"]
+      }
+    },
+    "Santa Claus - Sonny Boy Williamson": {
+      "looked": true,
+      "query": {
+        "artist": "Sonny Boy Williamson",
+        "track": "Santa Claus"
+      },
+      "release": {
+        "id": 7141678,
+        "title": "Sonny Boy Williamson (2) - Bummer Road",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Chicago Blues"]
+      }
+    },
+    "Santa Claus - The Woggles": {
+      "looked": true,
+      "release": null
+    },
+    "Santa Claus Ain't A Hippie - Charlie Stewart": {
+      "looked": true,
+      "query": {
+        "q": "Charlie Stewart Santa Claus Ain't A Hippie"
+      },
+      "release": {
+        "id": 14803414,
+        "title": "Charlie Stewart (2) - Santa Claus Ain't A Hippie",
+        "year": "1972",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Santa Claus Blues - Black Ace": {
+      "looked": true,
+      "query": {
+        "artist": "Black Ace",
+        "track": "Santa Claus Blues"
+      },
+      "release": {
+        "id": 4347717,
+        "title": "Black Ace - The Black Ace",
+        "year": "1960",
+        "compilation": false,
+        "genres": ["Blues"],
+        "styles": ["Texas Blues"]
+      }
+    },
+    "Santa Claus Got Stuck (In My Chimney) - Ella Fitzgerald": {
+      "looked": true,
+      "query": {
+        "artist": "Ella Fitzgerald",
+        "track": "Santa Claus Got Stuck"
+      },
+      "release": {
+        "id": 22229455,
+        "title": "Ella Fitzgerald -  Molasses, Molasses / Santa Claus Got Stuck ",
+        "year": "1949",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Vocal", "Holiday"]
+      }
+    },
+    "Santa Claus is Back in Town - Elvis Presley": {
+      "looked": true,
+      "query": {
+        "artist": "Elvis Presley",
+        "track": "Santa Claus is Back in Town"
+      },
+      "release": {
+        "id": 37944903,
+        "title": "Elvis Presley - Santa Claus Is Back In Town / Here Comes Santa Claus",
+        "year": "1957",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Rock & Roll", "Holiday"]
+      }
+    },
+    "Santa Claus Is Back In Town - Elvis Presley": {
+      "looked": true,
+      "query": {
+        "artist": "Elvis Presley",
+        "track": "Santa Claus Is Back In Town"
+      },
+      "release": {
+        "id": 37944903,
+        "title": "Elvis Presley - Santa Claus Is Back In Town / Here Comes Santa Claus",
+        "year": "1957",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Rock & Roll", "Holiday"]
+      }
+    },
+    "Santa Claus Is Coming To Town - 2002 Version - The Revillos": {
+      "looked": true,
+      "release": null
+    },
+    "Santa Claus Is Coming to Town - The Shades": {
+      "looked": true,
+      "query": {
+        "artist": "The Shades",
+        "track": "Santa Claus Is Coming to Town"
+      },
+      "release": {
+        "id": 11301490,
+        "title": "The Shades (25) - Santa Claus Is Coming To Town",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Vocal", "Holiday"]
+      }
+    },
+    "Santa Claus Wants Some Lovin' - Mack Rice": {
+      "looked": true,
+      "query": {
+        "artist": "Mack Rice",
+        "track": "Santa Claus Wants Some Lovin'"
+      },
+      "release": {
+        "id": 5379054,
+        "title": "Little Johnny Taylor / Mack Rice* - Please Come Home For Christmas / Santa Claus Wants Some Lovin'",
+        "year": "1982",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Santa Claus, Go Straight to the Ghetto - Belle & Sebastian": {
+      "looked": true,
+      "query": {
+        "artist": "Belle & Sebastian",
+        "track": "Santa Claus, Go Straight to the Ghetto"
+      },
+      "release": {
+        "id": 28422433,
+        "title": "Belle & Sebastian - Live John Peel Sessions",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "Santa Knows (I've Been Bad) - Kim Gray": {
+      "looked": true,
+      "query": {
+        "artist": "Kim Gray",
+        "track": "Santa Knows"
+      },
+      "release": {
+        "id": 6427668,
+        "title": "Kim Gray (2) - Kingfisher Bluez Christmas Single 2014",
+        "year": "2014",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Lo-Fi", "Indie Pop", "Garage Rock", "Holiday"]
+      }
+    },
+    "Santa Miss Those Missiles - Reece Shipley": {
+      "looked": true,
+      "query": {
+        "artist": "Reece Shipley",
+        "track": "Santa Miss Those Missiles"
+      },
+      "release": {
+        "id": 7159427,
+        "title": "Reece Shipley - \"Tennessee Swing\"",
+        "year": "2003",
+        "compilation": false,
+        "genres": ["Rock", "Folk, World, & Country"],
+        "styles": ["Honky Tonk", "Rockabilly"]
+      }
+    },
+    "Santa Mouse - Bob Morrison": {
+      "looked": true,
+      "query": {
+        "artist": "Bob Morrison",
+        "track": "Santa Mouse"
+      },
+      "release": {
+        "id": 6461705,
+        "title": "Bob Morrison - Santa Mouse / It's Christmas",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Vocal", "Holiday"]
+      }
+    },
+    "Santa Stay Home - U.S. Girls/Rich Morel": {
+      "looked": true,
+      "release": null
+    },
+    "Santa to the Moon - Sonny Cole": {
+      "looked": true,
+      "query": {
+        "artist": "Sonny Cole",
+        "track": "Santa to the Moon"
+      },
+      "release": {
+        "id": 35685244,
+        "title": "Sonny Cole - Truck Driver's Hell / Santa To The Moon",
+        "year": "1965",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country", "Vocal", "Spoken Word", "Holiday"]
+      }
+    },
+    "Santa's Beard - They Might Be Giants": {
+      "looked": true,
+      "query": {
+        "artist": "They Might Be Giants",
+        "track": "Santa's Beard"
+      },
+      "release": {
+        "id": 840890,
+        "title": "They Might Be Giants - Holidayland",
+        "year": "2001",
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock"]
+      }
+    },
+    "Santa's Gone Surfin' - The Malibooz": {
+      "looked": true,
+      "query": {
+        "q": "The Malibooz Santa's Gone Surfin'"
+      },
+      "release": {
+        "id": 6408836,
+        "title": "The Malibooz - Santa's Gone Surfin'",
+        "year": "1981",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Surf", "Holiday"]
+      }
+    },
+    "Santa's Gonna Shut 'em Down - Untamed Youth": {
+      "looked": true,
+      "query": {
+        "q": "Untamed Youth Santa's Gonna Shut 'em Down"
+      },
+      "release": {
+        "id": 1561727,
+        "title": "The Untamed Youth* - Santa's Gonna Shut 'Em Down!",
+        "year": "1989",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Surf", "Garage Rock", "Holiday"]
+      }
+    },
+    "Santa's Got A Bag Of Soul - The Soul Saints Orchestra": {
+      "looked": true,
+      "query": {
+        "q": "The Soul Saints Orchestra Santa's Got A Bag Of Soul"
+      },
+      "release": {
+        "id": 589246,
+        "title": "The Soul Saints Orch.* - Santa's Got A Bag Of Soul / Bag Of Soul",
+        "year": "2005",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Funk", "Holiday"]
+      }
+    },
+    "Santa's Got a GTO - The Ramonas": {
+      "looked": true,
+      "release": null
+    },
+    "Santa's Little Helper - Evan Johns and his H-Bombs": {
+      "looked": true,
+      "query": {
+        "q": "Evan Johns and his H-Bombs Santa's Little Helper"
+      },
+      "release": {
+        "id": 2406760,
+        "title": "Evan Johns And His H-Bombs* - Please Mr. Santa Claus",
+        "year": "1990",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Rock & Roll", "Rockabilly", "Holiday"]
+      }
+    },
+    "Santy's Movin' On - Homer & Jethro": {
+      "looked": true,
+      "query": {
+        "q": "Homer Santy's Movin' On"
+      },
+      "release": {
+        "id": 23253095,
+        "title": "Homer And Jethro - Nuttin' For Christmas / Santy's Movin' On",
+        "year": "1955",
+        "compilation": false,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": ["Country", "Parody", "Hillbilly", "Holiday"]
+      }
+    },
+    "Secret Santa - The Flirtations": {
+      "looked": true,
+      "release": null
+    },
+    "Sexy Christmas Baby Mine - morphine": {
+      "looked": true,
+      "query": {
+        "artist": "morphine",
+        "track": "Sexy Christmas Baby Mine"
+      },
+      "release": {
+        "id": 14789049,
+        "title": "Morphine (2) - Sexy Christmas Baby Mine",
+        "year": "1993",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock"]
+      }
+    },
+    "Silent Night - Charles T. Chapman": {
+      "looked": true,
+      "query": {
+        "artist": "Charles T. Chapman",
+        "track": "Silent Night"
+      },
+      "release": {
+        "id": 5964203,
+        "title": "Charles T. Chapman - A Carillon Concert (Luray Singing Tower, Virginia)",
+        "year": "1967",
+        "compilation": false,
+        "genres": ["Classical"],
+        "styles": ["Neo-Romantic"]
+      }
+    },
+    "Silent Night - Douglas Leedy": {
+      "looked": true,
+      "query": {
+        "artist": "Douglas Leedy",
+        "track": "Silent Night"
+      },
+      "release": {
+        "id": 35091713,
+        "title": "Douglas Leedy - A Very Merry Electric Christmas To You!",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Electronic"],
+        "styles": ["Experimental", "Holiday"]
+      }
+    },
+    "Silent Night - Nick Lowe": {
+      "looked": true,
+      "query": {
+        "artist": "Nick Lowe",
+        "track": "Silent Night"
+      },
+      "release": {
+        "id": 5181605,
+        "title": "Nick Lowe - Quality Street",
+        "year": "2013",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Silent Night - Nik Turner": {
+      "looked": true,
+      "release": null
+    },
+    "Silent Night - Sinéad O'Connor": {
+      "looked": true,
+      "query": {
+        "artist": "Sinéad O'Connor",
+        "track": "Silent Night"
+      },
+      "release": {
+        "id": 2953095,
+        "title": "Sinéad O'Connor - Silent Night",
+        "year": "1991",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Rock"]
+      }
+    },
+    "Silent Night - William Shatner": {
+      "looked": true,
+      "query": {
+        "artist": "William Shatner",
+        "track": "Silent Night"
+      },
+      "release": {
+        "id": 30038359,
+        "title": "William Shatner - Jingle Bells b/w Silent Night",
+        "year": "2023",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Punk", "Holiday"]
+      }
+    },
+    "Silent Night (acapella) - Eddie Kendricks": {
+      "looked": true,
+      "release": null
+    },
+    "Silent Night (Re-Recorded Version) - The Temptations": {
+      "looked": true,
+      "query": {
+        "artist": "The Temptations",
+        "track": "Silent Night"
+      },
+      "release": {
+        "id": 3368584,
+        "title": "The Temptations - Silent Night / Everything For Christmas",
+        "year": "1980",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "Silver Bells - Arlo Guthrie & Ed Gerhard": {
+      "looked": true,
+      "release": null
+    },
+    "Silver Bells - Chet Atkins": {
+      "looked": true,
+      "query": {
+        "artist": "Chet Atkins",
+        "track": "Silver Bells"
+      },
+      "release": {
+        "id": 14701037,
+        "title": "Chet Atkins - Songs For Christmas",
+        "year": "2012",
+        "compilation": false,
+        "genres": ["Jazz", "Folk, World, & Country"],
+        "styles": ["Country", "Holiday"]
+      }
+    },
+    "Silver Bells - The Flaming Lips": {
+      "looked": true,
+      "release": null
+    },
+    "Sleigh Bell Rock - Three Aces and a Joker": {
+      "looked": true,
+      "query": {
+        "artist": "Three Aces and a Joker",
+        "track": "Sleigh Bell Rock"
+      },
+      "release": {
+        "id": 6768928,
+        "title": "Three Aces And A Joker* - Booze Party / Sleigh Bell Rock",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Rock & Roll", "Rockabilly"]
+      }
+    },
+    "Sleigh Ride - Carpenters": {
+      "looked": true,
+      "query": {
+        "artist": "Carpenters",
+        "track": "Sleigh Ride"
+      },
+      "release": {
+        "id": 27979275,
+        "title": "Carpenters - Christmas Portrait",
+        "year": "1978",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Ballad", "Holiday"]
+      }
+    },
+    "Sleigh Ride - Omni Gardens": {
+      "looked": true,
+      "release": null
+    },
+    "Sleigh Ride - The Salsoul Orchestra": {
+      "looked": true,
+      "query": {
+        "artist": "The Salsoul Orchestra",
+        "track": "Sleigh Ride"
+      },
+      "release": {
+        "id": 5210172,
+        "title": "The Salsoul Orchestra - Little Drummer Boy /  Sleigh Ride",
+        "year": "1977",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Disco", "Holiday"]
+      }
+    },
+    "Sleighride - Lloyd Glenn": {
+      "looked": true,
+      "release": null
+    },
+    "Snails Christmas (I Want A New Shell) - The Snails": {
+      "looked": true,
+      "query": {
+        "artist": "The Snails",
+        "track": "Snails Christmas"
+      },
+      "release": {
+        "id": 29741671,
+        "title": "The Snails (7) - Songs From The Shoebox",
+        "year": "2016",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "Snoopy's Christmas - The Royal Guardsmen": {
+      "looked": true,
+      "query": {
+        "artist": "The Royal Guardsmen",
+        "track": "Snoopy's Christmas"
+      },
+      "release": {
+        "id": 8798288,
+        "title": "The Royal Guardsmen - Snoopy Versus The Red Baron / Snoopy's Christmas",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Classic Rock", "Pop Rock"]
+      }
+    },
+    "Snow - Alternate Version - Harry Nilsson": {
+      "looked": true,
+      "query": {
+        "artist": "Harry Nilsson",
+        "track": "Snow - Alternate Version"
+      },
+      "release": {
+        "id": 8677869,
+        "title": "Harry Nilsson - Zapata/Harry Does Yoko",
+        "year": "2011",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": []
+      }
+    },
+    "Sock It to 'em Santa - Joe Shinall": {
+      "looked": true,
+      "query": {
+        "artist": "Joe Shinall",
+        "track": "Sock It to 'em Santa"
+      },
+      "release": {
+        "id": 29169538,
+        "title": "Joe Shinall (2) - Christmas Won't Seem The Same / Sock It To 'Em Santa",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Funk", "Holiday"]
+      }
+    },
+    "Sock It To Me Santa - Bob Seger and The Last Heard": {
+      "looked": true,
+      "query": {
+        "artist": "Bob Seger and The Last Heard",
+        "track": "Sock It To Me Santa"
+      },
+      "release": {
+        "id": 39282434,
+        "title": "Bob Seger & The Last Heard* - Sock It To Me Santa",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul"],
+        "styles": ["Garage Rock", "Rhythm & Blues", "Soul", "Holiday"]
+      }
+    },
+    "Someday At Christmas (Alternate Mix) - Stevie Wonder": {
+      "looked": true,
+      "query": {
+        "artist": "Stevie Wonder",
+        "track": "Someday At Christmas"
+      },
+      "release": {
+        "id": 8502613,
+        "title": "Stevie Wonder & Andra Day - Someday At Christmas",
+        "year": "2015",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "Song To A Shepherd - Karen Beth": {
+      "looked": true,
+      "query": {
+        "artist": "Karen Beth",
+        "track": "Song To A Shepherd"
+      },
+      "release": {
+        "id": 14766994,
+        "title": "Karen Beth - The Joys Of Life",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Rock", "Folk, World, & Country"],
+        "styles": ["Folk Rock", "Acoustic"]
+      }
+    },
+    "Soul Santa - Brook Benton": {
+      "looked": true,
+      "query": {
+        "artist": "Brook Benton",
+        "track": "Soul Santa"
+      },
+      "release": {
+        "id": 9469713,
+        "title": "Brook Benton - Soul Santa",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Pop"],
+        "styles": ["Vocal"]
+      }
+    },
+    "Soulful Christmas (DJ Catalist Remix) - James Brown": {
+      "looked": true,
+      "query": {
+        "artist": "James Brown",
+        "track": "Soulful Christmas"
+      },
+      "release": {
+        "id": 767518,
+        "title": "James Brown - Soulful Christmas / Christmas Is Coming",
+        "year": "2004",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Funk", "Holiday"]
+      }
+    },
+    "Still, Still, Still - Otto Lechner & Klaus Trabitsch": {
+      "looked": true,
+      "query": {
+        "artist": "Otto Lechner & Klaus Trabitsch",
+        "track": "Still, Still, Still"
+      },
+      "release": {
+        "id": 14032855,
+        "title": "Otto Lechner * Klaus Trabitsch - Still (Weihnachtslieder)",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Jazz", "Reggae", "Funk / Soul", "Blues", "Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Stone Soul Christmas - Binky Griptite": {
+      "looked": true,
+      "query": {
+        "artist": "Binky Griptite",
+        "track": "Stone Soul Christmas"
+      },
+      "release": {
+        "id": 2980555,
+        "title": "Binky Griptite - Happy Holidays",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Funk", "Holiday"]
+      }
+    },
+    "Stop The Cavalry - Jona Lewie": {
+      "looked": true,
+      "query": {
+        "artist": "Jona Lewie",
+        "track": "Stop The Cavalry"
+      },
+      "release": {
+        "id": 32968233,
+        "title": "Jona Lewie - Stop The Cavalry",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Electronic", "Pop", "Folk, World, & Country"],
+        "styles": ["Synth-pop", "Folk", "Holiday"]
+      }
+    },
+    "Suddenly It's Christmas - Loudon Wainwright III": {
+      "looked": true,
+      "query": {
+        "q": "Loudon Wainwright III Suddenly It's Christmas"
+      },
+      "release": {
+        "id": 7850714,
+        "title": "Loudon Wainwright III - Suddenly It's Christmas",
+        "year": "1993",
+        "compilation": false,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "Teenage Christmas - Jacobites": {
+      "looked": true,
+      "query": {
+        "artist": "Jacobites",
+        "track": "Teenage Christmas"
+      },
+      "release": {
+        "id": 2425902,
+        "title": "Silvain Vanot /  Jacobites* - Un Jour Se Lève / Teenage Christmas",
+        "year": "1996",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": []
+      }
+    },
+    "Thank You for Christmas - Bee Gees": {
+      "looked": true,
+      "query": {
+        "artist": "Bee Gees",
+        "track": "Thank You for Christmas"
+      },
+      "release": {
+        "id": 1438705,
+        "title": "Bee Gees - Horizontal",
+        "year": "2007",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Pop Rock", "Ballad"]
+      }
+    },
+    "Thanks For Christmas - The Three Wise Men (aka XTC)": {
+      "looked": true,
+      "release": null
+    },
+    "That Punchbowl Full of Joy - Sonny Columbus & the Del Fuegos": {
+      "looked": true,
+      "release": null
+    },
+    "The Bell That Couldn't Jingle - Bobby Vinton": {
+      "looked": true,
+      "query": {
+        "artist": "Bobby Vinton",
+        "track": "The Bell That Couldn't Jingle"
+      },
+      "release": {
+        "id": 32801007,
+        "title": "Bobby Vinton - A Very Merry Christmas ",
+        "year": null,
+        "compilation": false,
+        "genres": ["Children's"],
+        "styles": ["Nursery Rhymes"]
+      }
+    },
+    "The Bells Of St. Mary - Bob B Soxx And the Blue Jeans": {
+      "looked": true,
+      "query": {
+        "artist": "Bob B Soxx And the Blue Jeans",
+        "track": "The Bells Of St. Mary"
+      },
+      "release": {
+        "id": 17434222,
+        "title": "Bob B. Soxx And The Blue Jeans - Greatest Hits",
+        "year": "2010",
+        "compilation": true,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "The Bells of St. Mary's - 45 Version - The Drifters": {
+      "looked": true,
+      "query": {
+        "q": "The Drifters The Bells of St. Mary's - 45 Version"
+      },
+      "release": {
+        "id": 14895485,
+        "title": "Clyde McPhatter & The Drifters - White Christmas / The Bells Of St. Mary's",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul"],
+        "styles": ["Rhythm & Blues", "Doo Wop", "Holiday"]
+      }
+    },
+    "The Blizzard - Camera Obscura": {
+      "looked": true,
+      "query": {
+        "artist": "Camera Obscura",
+        "track": "The Blizzard"
+      },
+      "release": {
+        "id": 9816938,
+        "title": "Camera Obscura - The Blizzard",
+        "year": "2009",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock"]
+      }
+    },
+    "The Chipmunk Song - Canned Heat": {
+      "looked": true,
+      "query": {
+        "artist": "Canned Heat",
+        "track": "The Chipmunk Song"
+      },
+      "release": {
+        "id": 13828255,
+        "title": "Canned Heat & The Chipmunks - The Chipmunk Song / Christmas Blues",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Rock", "Blues", "Pop"],
+        "styles": ["Electric Blues", "Blues Rock", "Novelty", "Holiday"]
+      }
+    },
+    "The Christmas Boogie - The Davis Sisters": {
+      "looked": true,
+      "query": {
+        "artist": "The Davis Sisters",
+        "track": "The Christmas Boogie"
+      },
+      "release": {
+        "id": 8450541,
+        "title": "The Davis Sisters - The Christmas Boogie / Tomorrow I'll Cry",
+        "year": "1954",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country", "Holiday"]
+      }
+    },
+    "The Christmas Song - Angel": {
+      "looked": true,
+      "query": {
+        "artist": "Angel",
+        "track": "The Christmas Song"
+      },
+      "release": {
+        "id": 3260222,
+        "title": "Angel (24) - The Winter Song",
+        "year": "1977",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Pop Rock", "Holiday"]
+      }
+    },
+    "The Christmas Song - Jimmy Smith": {
+      "looked": true,
+      "query": {
+        "artist": "Jimmy Smith",
+        "track": "The Christmas Song"
+      },
+      "release": {
+        "id": 12149290,
+        "title": "The Incredible Jimmy Smith* - Christmas Cookin'",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": ["Bop", "Big Band"]
+      }
+    },
+    "The Christmas Song - Jørgen Ingmann": {
+      "looked": true,
+      "query": {
+        "artist": "Jørgen Ingmann",
+        "track": "The Christmas Song"
+      },
+      "release": {
+        "id": 14479835,
+        "title": "Jørgen Ingmann - Merry Christmas",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "The Christmas Song - King Curtis": {
+      "looked": true,
+      "query": {
+        "artist": "King Curtis",
+        "track": "The Christmas Song"
+      },
+      "release": {
+        "id": 30775572,
+        "title": "King Curtis - The Christmas Song",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Jazz", "Funk / Soul"],
+        "styles": ["Holiday"]
+      }
+    },
+    "The Christmas Song (Merry Christmas To You) - The Jackie Davis Trio": {
+      "looked": true,
+      "query": {
+        "q": "The Jackie Davis Trio The Christmas Song"
+      },
+      "release": {
+        "id": 3608010,
+        "title": "The Jackie Davis Trio* - Organistics",
+        "year": "1956",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": []
+      }
+    },
+    "The Holly And The Ivy - The Roches": {
+      "looked": true,
+      "query": {
+        "artist": "The Roches",
+        "track": "The Holly And The Ivy"
+      },
+      "release": {
+        "id": 14454648,
+        "title": "The Roches - We Three Kings",
+        "year": "1990",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Holiday"]
+      }
+    },
+    "The Last Time I Saw You (O Christmas) - Porridge Radio": {
+      "looked": true,
+      "query": {
+        "artist": "Porridge Radio",
+        "track": "The Last Time I Saw You"
+      },
+      "release": {
+        "id": 23122652,
+        "title": "Porridge Radio - The Last Time I Saw You (O Christmas)",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Indie Rock", "Indie Pop", "Lo-Fi", "Dream Pop"]
+      }
+    },
+    "The Loneliest Christmas Tree - Lisa Miller": {
+      "looked": true,
+      "query": {
+        "q": "Lisa Miller The Loneliest Christmas Tree"
+      },
+      "release": {
+        "id": 4555379,
+        "title": "Lisa Miller* - Within Myself",
+        "year": "2010",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Pop"],
+        "styles": []
+      }
+    },
+    "The Loneliest Time Of Year - Single Version - The Wedding Present": {
+      "looked": true,
+      "query": {
+        "q": "The Wedding Present The Loneliest Time Of Year - Single Version"
+      },
+      "release": {
+        "id": 25490356,
+        "title": "The Wedding Present - The Loneliest Time Of Year (7\" Version)",
+        "year": "2022",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock", "Alternative Rock"]
+      }
+    },
+    "The Night Before Christmas - Eek-A-Mouse": {
+      "looked": true,
+      "query": {
+        "artist": "Eek-A-Mouse",
+        "track": "The Night Before Christmas"
+      },
+      "release": {
+        "id": 12049257,
+        "title": "Eek-A-Mouse - RAS Portraits",
+        "year": "1997",
+        "compilation": true,
+        "genres": ["Reggae"],
+        "styles": ["Dancehall"]
+      }
+    },
+    "The Snow Goose - Camel": {
+      "looked": true,
+      "query": {
+        "artist": "Camel",
+        "track": "The Snow Goose"
+      },
+      "release": {
+        "id": 12281449,
+        "title": "Camel - «A Live Record» Part 2",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Art Rock"]
+      }
+    },
+    "The Spirit of Christmas Yet to Come - The Church": {
+      "looked": true,
+      "release": null
+    },
+    "The Toys Gave a Party for Poppa Santa Claus - Bing Crosby & The Andrews Sisters": {
+      "looked": true,
+      "query": {
+        "artist": "Bing Crosby & The Andrews Sisters",
+        "track": "The Toys Gave a Party for Poppa Santa Claus"
+      },
+      "release": {
+        "id": 4890561,
+        "title": "Bing Crosby & The Andrews Sisters - (The Toys Gave A Party For) Poppa Santa Claus / Christmas In Killarney",
+        "year": "1951",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Vocal", "Holiday", "Schlager"]
+      }
+    },
+    "The Wassailing Song - Blur": {
+      "looked": true,
+      "query": {
+        "artist": "Blur",
+        "track": "The Wassailing Song"
+      },
+      "release": {
+        "id": 17829571,
+        "title": "Blur - The Wassailing Song",
+        "year": "2000",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Folk", "Indie Rock", "Britpop", "Holiday"]
+      }
+    },
+    "The Wildest Christmas - The Boys Next Door": {
+      "looked": true,
+      "query": {
+        "artist": "The Boys Next Door",
+        "track": "The Wildest Christmas"
+      },
+      "release": {
+        "id": 2690406,
+        "title": "The Boys Next Door (3) - The Wildest Christmas",
+        "year": "1966",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Pop Rock", "Holiday"]
+      }
+    },
+    "There's No Lights On The Christmas Tree, Mother... - Sensational Alex Harvey Band": {
+      "looked": true,
+      "query": {
+        "artist": "Sensational Alex Harvey Band",
+        "track": "There's No Lights On The Christmas Tree, Mother..."
+      },
+      "release": {
+        "id": 9256277,
+        "title": "The Sensational Alex Harvey Band - Framed",
+        "year": "1973",
+        "compilation": false,
+        "genres": ["Rock", "Blues"],
+        "styles": ["Prog Rock"]
+      }
+    },
+    "They Stood In Silent Prayer - Charley Pride": {
+      "looked": true,
+      "query": {
+        "artist": "Charley Pride",
+        "track": "They Stood In Silent Prayer"
+      },
+      "release": {
+        "id": 4397317,
+        "title": "Charley Pride - Wings Of A Dove / They Stood In Silent Prayer",
+        "year": "1969",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Country"]
+      }
+    },
+    "Things Fall Apart - Cristina": {
+      "looked": true,
+      "query": {
+        "artist": "Cristina",
+        "track": "Things Fall Apart"
+      },
+      "release": {
+        "id": 6492199,
+        "title": "Cristina - Things Fall Apart",
+        "year": "1981",
+        "compilation": false,
+        "genres": ["Electronic"],
+        "styles": ["Disco"]
+      }
+    },
+    "This Christmas - Alternate Version - Diana Ross": {
+      "looked": true,
+      "query": {
+        "artist": "Diana Ross",
+        "track": "This Christmas - Alternate Version"
+      },
+      "release": {
+        "id": 29244709,
+        "title": "Diana Ross - Diana Ross - Expanded Edition",
+        "year": "2023",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Pop"],
+        "styles": ["Soul", "Disco", "Ballad", "Vocal"]
+      }
+    },
+    "This Christmas - Color TV": {
+      "looked": true,
+      "query": {
+        "artist": "Color TV",
+        "track": "This Christmas"
+      },
+      "release": {
+        "id": 12562612,
+        "title": "Color TV (4) - This Christmas",
+        "year": "2016",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Power Pop"]
+      }
+    },
+    "This Christmas - Donny Hathaway": {
+      "looked": true,
+      "query": {
+        "artist": "Donny Hathaway",
+        "track": "This Christmas"
+      },
+      "release": {
+        "id": 3787937,
+        "title": "Donny Hathaway - This Christmas",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "This Christmas - Shoes": {
+      "looked": true,
+      "release": null
+    },
+    "Three Ships - Jon Anderson": {
+      "looked": true,
+      "query": {
+        "artist": "Jon Anderson",
+        "track": "Three Ships"
+      },
+      "release": {
+        "id": 1004723,
+        "title": "Jon Anderson - Easier Said Than Done / Three Ships",
+        "year": "1985",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Soft Rock", "Pop Rock"]
+      }
+    },
+    "Tijuana Christmas - Switched on Santa": {
+      "looked": true,
+      "release": null
+    },
+    "Time of the Season - Isobel Campbell & Mark Lanegan": {
+      "looked": true,
+      "query": {
+        "artist": "Isobel Campbell & Mark Lanegan",
+        "track": "Time of the Season"
+      },
+      "release": {
+        "id": 6954988,
+        "title": "Isobel Campbell & Mark Lanegan - Time Of The Season",
+        "year": "2010",
+        "compilation": false,
+        "genres": ["Jazz", "Rock"],
+        "styles": ["Alternative Rock", "Easy Listening"]
+      }
+    },
+    "Tinsel And Ivy - Montage": {
+      "looked": true,
+      "query": {
+        "artist": "Montage",
+        "track": "Tinsel And Ivy"
+      },
+      "release": {
+        "id": 6449482,
+        "title": "The Montage* - Tinsel And Ivy",
+        "year": "1968",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Psychedelic Rock"]
+      }
+    },
+    "Twistin' Bells - Santo & Johnny": {
+      "looked": true,
+      "query": {
+        "artist": "Santo & Johnny",
+        "track": "Twistin' Bells"
+      },
+      "release": {
+        "id": 6913507,
+        "title": "Santo & Johnny - Twistin' Bells",
+        "year": "1961",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Easy Listening", "Twist"]
+      }
+    },
+    "una canción muy corta de navidad - Bratty": {
+      "looked": true,
+      "release": null
+    },
+    "Uncomfortable Christmas - CMAT, Junior Brother": {
+      "looked": true,
+      "query": {
+        "artist": "CMAT, Junior Brother",
+        "track": "Uncomfortable Christmas"
+      },
+      "release": {
+        "id": 16714281,
+        "title": "CMAT (2) & Junior Brother - Uncomfortable Christmas",
+        "year": "2020",
+        "compilation": false,
+        "genres": ["Pop", "Folk, World, & Country"],
+        "styles": []
+      }
+    },
+    "Variations on a Christmas Theme - Modern Jazz Quartet": {
+      "looked": true,
+      "query": {
+        "artist": "Modern Jazz Quartet",
+        "track": "Variations on a Christmas Theme"
+      },
+      "release": {
+        "id": 14853780,
+        "title": "The Modern Jazz Quartet - Plastic Dreams",
+        "year": "1971",
+        "compilation": false,
+        "genres": ["Jazz"],
+        "styles": []
+      }
+    },
+    "Variations On Carol of the Bells - The Mermen": {
+      "looked": true,
+      "query": {
+        "artist": "The Mermen",
+        "track": "Variations On Carol of the Bells"
+      },
+      "release": {
+        "id": 5994208,
+        "title": "The Mermen - Do You Hear What I Hear (A Very Mermen Christmas)",
+        "year": "2012",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Surf", "Psychedelic Rock"]
+      }
+    },
+    "Virgin Mary - Folkal Point": {
+      "looked": true,
+      "query": {
+        "artist": "Folkal Point",
+        "track": "Virgin Mary"
+      },
+      "release": {
+        "id": 12358774,
+        "title": "Folkal Point - Folkal Point",
+        "year": "2018",
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Folk"]
+      }
+    },
+    "Virgin Mary Had a One Son - The Retreat Singers": {
+      "looked": true,
+      "release": null
+    },
+    "Virgin Mary Had One Son - Joan Baez": {
+      "looked": true,
+      "query": {
+        "artist": "Joan Baez",
+        "track": "Virgin Mary Had One Son"
+      },
+      "release": {
+        "id": 17770237,
+        "title": "Joan Baez - Joan Baez At Newport Live!",
+        "year": null,
+        "compilation": false,
+        "genres": ["Folk, World, & Country"],
+        "styles": ["Folk"]
+      }
+    },
+    "Warm December - Julie London": {
+      "looked": true,
+      "query": {
+        "artist": "Julie London",
+        "track": "Warm December"
+      },
+      "release": {
+        "id": 2120317,
+        "title": "Julie London - Calendar Girl (Part Three)",
+        "year": "1956",
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Vocal"]
+      }
+    },
+    "We Four King (Little Drummer Boy) - The Blue Hawaiians": {
+      "looked": true,
+      "release": null
+    },
+    "We Free Kings - Rahsaan Roland Kirk Quartet": {
+      "looked": true,
+      "release": null
+    },
+    "We Three Kings - The Reverend Horton Heat": {
+      "looked": true,
+      "query": {
+        "q": "The Reverend Horton Heat We Three Kings"
+      },
+      "release": {
+        "id": 2185498,
+        "title": "Reverend Horton Heat - We Three Kings",
+        "year": "2005",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Holiday", "Psychobilly", "Rockabilly"]
+      }
+    },
+    "We Three Kings (2016 Remaster) - Book Of Love": {
+      "looked": true,
+      "query": {
+        "artist": "Book Of Love",
+        "track": "We Three Kings"
+      },
+      "release": {
+        "id": 1808579,
+        "title": "Book Of Love - Book Of Love",
+        "year": "2009",
+        "compilation": false,
+        "genres": ["Electronic", "Pop"],
+        "styles": ["Synth-pop"]
+      }
+    },
+    "We Wish You A Merry Christmas - The Ventures": {
+      "looked": true,
+      "query": {
+        "artist": "The Ventures",
+        "track": "We Wish You A Merry Christmas"
+      },
+      "release": {
+        "id": 8235172,
+        "title": "The Ventures - The Ventures' Christmas",
+        "year": "1965",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Rock & Roll", "Holiday"]
+      }
+    },
+    "Welcome Christmas - 2021 Remaster - Love Spirals Downwards": {
+      "looked": true,
+      "release": null
+    },
+    "Welcome Christmas - Red Red Meat": {
+      "looked": true,
+      "query": {
+        "artist": "Red Red Meat",
+        "track": "Welcome Christmas"
+      },
+      "release": {
+        "id": 775111,
+        "title": "Red Red Meat - There's A Star Above The Manger Tonight",
+        "year": "1997",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Indie Rock", "Holiday"]
+      }
+    },
+    "Wexford Carole - David Frost And Billy Taylor": {
+      "looked": true,
+      "query": {
+        "artist": "David Frost",
+        "track": "Wexford Carole"
+      },
+      "release": {
+        "id": 16868712,
+        "title": "David Frost, Billy Taylor - From David Frost And Billy Taylor - Merry Christmas",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Jazz", "Funk / Soul", "Pop"],
+        "styles": ["Funk", "Soul", "Vocal", "Easy Listening", "Theme", "Holiday"]
+      }
+    },
+    "What Do The Lonely Do At Christmas? - The Emotions": {
+      "looked": true,
+      "query": {
+        "artist": "The Emotions",
+        "track": "What Do The Lonely Do At Christmas?"
+      },
+      "release": {
+        "id": 11480376,
+        "title": "The Emotions - What Do The Lonely Do At Christmas",
+        "year": "1978",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Holiday"]
+      }
+    },
+    "When I Get Home For Christmas - Snow Patrol": {
+      "looked": true,
+      "query": {
+        "artist": "Snow Patrol",
+        "track": "When I Get Home For Christmas"
+      },
+      "release": {
+        "id": 25755103,
+        "title": "Snow Patrol - When I Get Home For Christmas",
+        "year": null,
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": []
+      }
+    },
+    "When Was the Baby Born - The Swan Silvertones": {
+      "looked": true,
+      "release": null
+    },
+    "White Christmas - Clyde McPhatter & The Drifters": {
+      "looked": true,
+      "query": {
+        "artist": "Clyde McPhatter & The Drifters",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 6335959,
+        "title": "Clyde McPhatter & The Drifters - White Christmas / The Bells Of St. Mary's",
+        "year": null,
+        "compilation": false,
+        "genres": ["Rock", "Funk / Soul"],
+        "styles": ["Rhythm & Blues", "Doo Wop", "Holiday"]
+      }
+    },
+    "White Christmas - Davy Jones": {
+      "looked": true,
+      "query": {
+        "artist": "Davy Jones",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 30266678,
+        "title": "Davy Jones - It's Christmas Time Once More",
+        "year": "2023",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Ballad", "Vocal", "Holiday"]
+      }
+    },
+    "White Christmas - Delicate Steve": {
+      "looked": true,
+      "query": {
+        "artist": "Delicate Steve",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 14377350,
+        "title": "Delicate Steve - The Christmas Album",
+        "year": "2019",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Holiday"]
+      }
+    },
+    "White Christmas - Dreamliners, Cobra": {
+      "looked": true,
+      "release": null
+    },
+    "White Christmas - Harold Steinbach": {
+      "looked": true,
+      "release": null
+    },
+    "White Christmas - He5": {
+      "looked": true,
+      "release": null
+    },
+    "White Christmas - Henrik Cornelius (Arr. Max Seide Leth)": {
+      "looked": true,
+      "release": null
+    },
+    "White Christmas - I New Dada, Gianni Pettenati, The Motowns": {
+      "looked": true,
+      "release": null
+    },
+    "White Christmas - Jo Stafford": {
+      "looked": true,
+      "query": {
+        "artist": "Jo Stafford",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 8866290,
+        "title": "Jo Stafford - White Christmas / Silent Night",
+        "year": null,
+        "compilation": false,
+        "genres": ["Jazz", "Pop"],
+        "styles": ["Big Band", "Vocal", "Holiday"]
+      }
+    },
+    "White Christmas - Julian Koster": {
+      "looked": true,
+      "query": {
+        "artist": "Julian Koster",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 1727111,
+        "title": "Julian Koster - The Singing Saw At Christmastime",
+        "year": "2008",
+        "compilation": false,
+        "genres": ["Classical", "Children's", "Folk, World, & Country"],
+        "styles": ["Folk", "Novelty", "Holiday"]
+      }
+    },
+    "White Christmas - Les Paul & Mary Ford": {
+      "looked": true,
+      "query": {
+        "artist": "Les Paul & Mary Ford",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 17090415,
+        "title": "Les Paul & Mary Ford - White Christmas / Jungle Bells",
+        "year": "1953",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "White Christmas - Mark Kozelek": {
+      "looked": true,
+      "query": {
+        "artist": "Mark Kozelek",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 695331,
+        "title": "Mark Kozelek - White Christmas Live",
+        "year": "2001",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Acoustic", "Indie Rock"]
+      }
+    },
+    "White Christmas - The Wedding Present": {
+      "looked": true,
+      "query": {
+        "artist": "The Wedding Present",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 2837367,
+        "title": "The Wedding Present - Holly Jolly Hollywood EP",
+        "year": "2008",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Acoustic", "Indie Rock"]
+      }
+    },
+    "White Christmas (Guitar Stooge Version) - Iggy Pop": {
+      "looked": true,
+      "query": {
+        "artist": "Iggy Pop",
+        "track": "White Christmas"
+      },
+      "release": {
+        "id": 37262802,
+        "title": "Iggy And The Stooges* / Iggy Pop - I Got A Right / White Christmas (Guitar Stooge Mix)",
+        "year": "2014",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Holiday"]
+      }
+    },
+    "Who Took The Merry Out Of Christmas? - The Staple Singers": {
+      "looked": true,
+      "query": {
+        "artist": "The Staple Singers",
+        "track": "Who Took The Merry Out Of Christmas?"
+      },
+      "release": {
+        "id": 8349233,
+        "title": "The Staple Singers - Who Took The Merry Out Of Christmas",
+        "year": "1970",
+        "compilation": false,
+        "genres": ["Funk / Soul"],
+        "styles": ["Soul", "Gospel", "Holiday"]
+      }
+    },
+    "Winter Song - 2004 Digital Remaster - Lindisfarne": {
+      "looked": true,
+      "release": null
+    },
+    "Winter Wonderland - Byron Lee & The Dragonaires": {
+      "looked": true,
+      "query": {
+        "artist": "Byron Lee & The Dragonaires",
+        "track": "Winter Wonderland"
+      },
+      "release": {
+        "id": 2605361,
+        "title": "Byron Lee And The Dragonaires - Christmas Party Time",
+        "year": null,
+        "compilation": false,
+        "genres": ["Jazz", "Reggae", "Pop"],
+        "styles": ["Reggae", "Ballad", "Easy Listening", "Holiday"]
+      }
+    },
+    "Winter Wonderland - Goldfrapp": {
+      "looked": true,
+      "query": {
+        "artist": "Goldfrapp",
+        "track": "Winter Wonderland"
+      },
+      "release": {
+        "id": 1709836,
+        "title": "Goldfrapp - Winter Wonderland",
+        "year": "2008",
+        "compilation": false,
+        "genres": ["Electronic", "Folk, World, & Country"],
+        "styles": ["Downtempo", "Folk"]
+      }
+    },
+    "Winter Wonderland - Ruth Welcome": {
+      "looked": true,
+      "query": {
+        "artist": "Ruth Welcome",
+        "track": "Winter Wonderland"
+      },
+      "release": {
+        "id": 13578552,
+        "title": "Ruth Welcome - Christmas In Zitherland",
+        "year": "1962",
+        "compilation": false,
+        "genres": ["Pop"],
+        "styles": ["Ballad", "Holiday"]
+      }
+    },
+    "Winter Wooskie - Belle and Sebastian": {
+      "looked": true,
+      "query": {
+        "artist": "Belle and Sebastian",
+        "track": "Winter Wooskie"
+      },
+      "release": {
+        "id": 4409539,
+        "title": "Belle And Sebastian* - Legal Man",
+        "year": "2000",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Indie Rock", "Indie Pop"]
+      }
+    },
+    "Wonderful Christmastime - Cassie Ramone": {
+      "looked": true,
+      "query": {
+        "artist": "Cassie Ramone",
+        "track": "Wonderful Christmastime"
+      },
+      "release": {
+        "id": 7848941,
+        "title": "Cassie Ramone - Christmas In Reno",
+        "year": "2015",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Lo-Fi", "Garage Rock", "Power Pop", "Holiday"]
+      }
+    },
+    "X-Mas Song - Glenn Phillips": {
+      "looked": true,
+      "query": {
+        "artist": "Glenn Phillips",
+        "track": "X-Mas Song"
+      },
+      "release": {
+        "id": 8627572,
+        "title": "Glenn Phillips - Swim In The Wind",
+        "year": "1978",
+        "compilation": false,
+        "genres": ["Rock"],
+        "styles": ["Psychedelic Rock", "Prog Rock"]
+      }
+    },
+    "Xmas (Baby, Please Come Home) - Arab Strap": {
+      "looked": true,
+      "release": null
+    },
+    "Xmas Baby - Riff Ruffin": {
+      "looked": true,
+      "release": null
+    },
+    "Xmas Done Got Funky - Jimmy Jules & Nuclear Soul System": {
+      "looked": true,
+      "query": {
+        "artist": "Jimmy Jules & Nuclear Soul System",
+        "track": "Xmas Done Got Funky"
+      },
+      "release": {
+        "id": 13885341,
+        "title": "Jimmy Jules & The Nuclear Soul System With Jackie Spencer - Xmas Done Got Funky",
+        "year": "2019",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Pop"],
+        "styles": ["Soul", "Funk", "Holiday"]
+      }
+    },
+    "You Trashed My Christmas - The Primitives": {
+      "looked": true,
+      "query": {
+        "artist": "The Primitives",
+        "track": "You Trashed My Christmas"
+      },
+      "release": {
+        "id": 33290580,
+        "title": "The Primitives - Let's Go Round Again: Second Wave Singles & Rarities 2011-2025",
+        "year": "2025",
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": ["Alternative Rock", "Indie Rock"]
+      }
+    },
+    "You're A Mean One Mr Grinch - Sixpence None The Richer": {
+      "looked": true,
+      "query": {
+        "q": "Sixpence None The Richer You're A Mean One Mr Grinch"
+      },
+      "release": {
+        "id": 1947845,
+        "title": "Sixpence None The Richer - Collage: A Portrait Of Their Best",
+        "year": "1998",
+        "compilation": true,
+        "genres": ["Rock"],
+        "styles": ["Soft Rock"]
+      }
+    },
+    "Yuletide Throwdown - Cut Chemist Remix - Blondie/Fab 5 Freddy/Cut Chemist": {
+      "looked": true,
+      "release": null
+    },
+    "Zat You Santa Claus - Buster Poindexter And His Banshees Of Blue": {
+      "looked": true,
+      "query": {
+        "artist": "Buster Poindexter And His Banshees Of Blue",
+        "track": "Zat You Santa Claus"
+      },
+      "release": {
+        "id": 7778818,
+        "title": "Buster Poindexter And His Banshees Of Blue - Zat You Santa Claus",
+        "year": "1987",
+        "compilation": false,
+        "genres": ["Rock", "Pop"],
+        "styles": ["Holiday"]
+      }
+    },
+    "クリスマス・イブ (Christmas Eve) - Tatsuro Yamashita": {
+      "looked": true,
+      "query": {
+        "artist": "Tatsuro Yamashita",
+        "track": "クリスマス・イブ"
+      },
+      "release": {
+        "id": 12402393,
+        "title": "Tatsuro Yamashita - クリスマス・イブ",
+        "year": "1990",
+        "compilation": false,
+        "genres": ["Funk / Soul", "Pop"],
+        "styles": ["Ballad", "City Pop", "Holiday"]
+      }
+    },
+    "サンタクロースがやってくる - 和田 弘, マヒナスターズ": {
+      "looked": true,
+      "release": null
+    }
+  }
+}
