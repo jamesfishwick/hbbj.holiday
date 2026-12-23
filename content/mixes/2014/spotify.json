@@ -3,7 +3,7 @@
   "scorer": 2,
   "matchedAt": "2026-12-15",
   "generatedBy": "scripts/spotify/match-tracks.mjs",
-  "matched": 21,
+  "matched": 19,
   "total": 26,
   "tracks": [
     {
@@ -76,13 +76,19 @@
         "name": "White Christmas",
         "artist": "Davy Jones"
       },
-      "uri": "spotify:track:5lzkeQuAOcvEGi2noKCrNe",
+      "uri": null,
       "name": "White Christmas",
       "artist": "Sharon Jones & The Dap-Kings",
       "durationMs": 137720,
-      "confidence": "exact",
+      "confidence": "rejected",
       "query": "White Christmas Davy Jones",
-      "score": 1
+      "score": 1,
+      "candidate": {
+        "uri": "spotify:track:5lzkeQuAOcvEGi2noKCrNe",
+        "name": "White Christmas",
+        "artist": "Sharon Jones & The Dap-Kings",
+        "durationMs": 137720
+      }
     },
     {
       "index": 6,
@@ -305,13 +311,19 @@
         "name": "Midnight Clear",
         "artist": "Roger McGuinn"
       },
-      "uri": "spotify:track:4BLUejrndpnAYaCZMZg91k",
+      "uri": null,
       "name": "Midnight Hour",
       "artist": "Roger",
       "durationMs": 420266,
-      "confidence": "likely",
+      "confidence": "rejected",
       "query": "Midnight Clear Roger McGuinn",
-      "score": 0.6
+      "score": 0.6,
+      "candidate": {
+        "uri": "spotify:track:4BLUejrndpnAYaCZMZg91k",
+        "name": "Midnight Hour",
+        "artist": "Roger",
+        "durationMs": 420266
+      }
     },
     {
       "index": 23,
