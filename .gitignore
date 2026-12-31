@@ -30,6 +30,7 @@ yarn.lock
 
 # claude settings
 .claude/settings.local.json
+.claude/worktrees/
 
 # local env files
 .env
